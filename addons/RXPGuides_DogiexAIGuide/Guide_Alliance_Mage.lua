@@ -9008,7 +9008,7 @@ RXPGuides.RegisterGuide([[
 #name 38-42 1K Needles, Desolace, Dustwallow + Exc. Site (Mage)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
-#next 42-46 Wetlands, Arathi, Badlands + Dalaran/SM/RFD/Ulda (Mage)
+#next 42-46 Redridge, Arathi, Badlands + Dalaran/SM/RFD/Ulda (Mage)
 
 step
     .xp 30 >>Tavoitetaso 30 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
@@ -9959,6 +9959,16 @@ step
     .accept 95646 >>Ota: Horrors in the Highland
     .target Rethiel the Greenwarden
 step
+    .goto 1437/0,-782.03,-3793.12
+    .fly Lakeshire >>Lennä: Lakeshire
+    .target Shellei Brondir
+    .zoneskip Redridge Mountains
+step
+    .goto 1433/0,-2241.33,-9246.83
+    >>Puhu: |cRXP_FRIENDLY_Dorin Songblade|r
+    .accept 95772 >>Ota: Songblade Search
+    .target Dorin Songblade
+step
     .zone Darkshore >>Matkusta: Darkshore. Vaihda mannerta laivalla (Menethil Harbor - Auberdine / Theramore) ja lennä perille. Laiva Menethil Harborista Auberdineen tai lento Rut'theranista. Auberdine on länsirannikolla
 step
     .goto 1439/1,561.40,6343.01
@@ -9976,6 +9986,7 @@ step
     .goto 1437/0,-881.70,-3768.59
     >>Puhu: |cRXP_FRIENDLY_Caitlin Grassman|r
     .turnin 95737 >>Palauta: Seeking Caitlin
+    .accept 95647 >>Ota: Lost in the Thicket Things
     .target Caitlin Grassman
 step
     .goto 1437/0,-2365.90,-3695.83
@@ -9986,9 +9997,23 @@ step
     >>|cRXP_WARN_Mene dungeoniin: Excavation Site|r. Korjaa varusteet ja osta vettä ennen sisäänmenoa
     >>Tee vettä ja ruokaa koko ryhmälle
     >>Kerää |cRXP_LOOT_Horrible Rootcore|r (|cRXP_ENEMY_Highland Horror|r)
+    >>Tapa |cRXP_ENEMY_Ardin Grassman|r
     >>Kerää |cRXP_LOOT_Titan Relic|r (|cRXP_ENEMY_Relic Guardian|r)
     .complete 95646,1
+    .complete 95647,1
     .complete 95810,1
+step
+    .goto 1437/0,-2365.90,-3695.83
+    >>Dungeonin sisällä - Puhu: |cRXP_FRIENDLY_Ardin Grassman|r
+    .turnin 95647 >>Palauta: Lost in the Thicket Things
+    .accept 95809 >>Ota: Heartwoven
+    .target Ardin Grassman
+step
+    .goto 1437/0,-2365.90,-3695.83
+    >>Dungeonin sisällä - Puhu: |cRXP_FRIENDLY_Daewyn Songblade|r
+    .turnin 95772 >>Palauta: Songblade Search
+    .accept 95795 >>Ota: Fallen in the Fen
+    .target Daewyn Songblade
 step
     .goto 1437/0,-1994.12,-3592.19
     >>Puhu: |cRXP_FRIENDLY_Prospector Whelgar|r
@@ -10000,12 +10025,27 @@ step
     >>Puhu: |cRXP_FRIENDLY_Rethiel the Greenwarden|r
     .turnin 95646 >>Palauta: Horrors in the Highland
     .target Rethiel the Greenwarden
+step
+    .goto 1437/0,-881.70,-3768.59
+    >>Puhu: |cRXP_FRIENDLY_Caitlin Grassman|r
+    .turnin 95809 >>Palauta: Heartwoven
+    .target Caitlin Grassman
+step
+    .goto 1437/0,-782.03,-3793.12
+    .fly Lakeshire >>Lennä: Lakeshire
+    .target Shellei Brondir
+    .zoneskip Redridge Mountains
+step
+    .goto 1433/0,-2241.33,-9246.83
+    >>Puhu: |cRXP_FRIENDLY_Dorin Songblade|r
+    .turnin 95795 >>Palauta: Fallen in the Fen
+    .target Dorin Songblade
 ]])
 
 RXPGuides.RegisterGuide([[
 #forever
 << Alliance Mage
-#name 42-46 Wetlands, Arathi, Badlands + Dalaran/SM/RFD/Ulda (Mage)
+#name 42-46 Redridge, Arathi, Badlands + Dalaran/SM/RFD/Ulda (Mage)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
 #next 46-50 Badlands, Dustwallow, Tanaris (Mage)
@@ -10013,7 +10053,14 @@ RXPGuides.RegisterGuide([[
 step
     .xp 33 >>Tavoitetaso 33 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
-    .zone Arathi Highlands >>Matkusta: Arathi Highlands. Kävele suoraan, kohde on lähellä (lento ei säästä aikaa)
+    .goto 1433/0,-2241.11,-9247.41
+    .vendor >>Myy harmaat roinat (Dorin Songblade)
+    .target Dorin Songblade
+step
+    .goto 1433/0,-2234.81,-9435.21
+    .fly Refuge Pointe >>Lennä: Refuge Pointe
+    .target Ariena Stormfeather
+    .zoneskip Arathi Highlands
 step
     .goto 1417/0,-2029.47,-2086.93
     >>Puhu: |cRXP_FRIENDLY_Shakes O'Breen|r
@@ -10324,6 +10371,12 @@ step
     .turnin 971 >>Palauta: Knowledge in the Deeps
     .target Gerrig Bonegrip
 step
+    .goto 1455/0,-1129.06,-4787.99
+    .trainer >>|cRXP_WARN_Ammatti: Blacksmithing 200+|r. Opettele Artisan Blacksmithing (max 300) ja uudet reseptit: |cRXP_FRIENDLY_Bengus Deepforge|r
+    .skill blacksmithing,<200,1
+    .skill blacksmithing,300,1,1
+    .target Bengus Deepforge
+step
     .goto 1455/0,-1306.56,-4635.19
     >>Puhu: |cRXP_FRIENDLY_Librarian Mae Paledust|r
     .turnin 1050 >>Palauta: Mythology of the Titans
@@ -10348,12 +10401,6 @@ step
     >>Puhu: |cRXP_FRIENDLY_High Tinker Mekkatorque|r
     .turnin 2929 >>Palauta: The Grand Betrayal
     .target High Tinker Mekkatorque
-step
-    .goto 1455/0,-1129.06,-4787.99
-    .trainer >>|cRXP_WARN_Ammatti: Blacksmithing 200+|r. Opettele Artisan Blacksmithing (max 300) ja uudet reseptit: |cRXP_FRIENDLY_Bengus Deepforge|r
-    .skill blacksmithing,<200,1
-    .skill blacksmithing,300,1,1
-    .target Bengus Deepforge
 step
     .goto 1455/0,-1263.08,-4834.63
     >>Puhu: |cRXP_FRIENDLY_Tinkmaster Overspark|r
@@ -11731,7 +11778,7 @@ step
     .complete 5863,3
     .mob Gor'marok the Ravager
 step
-    .goto 1446/1,-2371.55,-8851.20
+    .goto 1446/1,-2164.55,-8768.40
     >>Kerää |cRXP_LOOT_Laden Dew Gland|r (|cRXP_ENEMY_Thistleshrub Dew Collector|r)
     .complete 2605,1
     .mob Thistleshrub Dew Collector

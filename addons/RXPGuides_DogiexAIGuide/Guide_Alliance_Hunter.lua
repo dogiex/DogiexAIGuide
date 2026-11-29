@@ -10599,6 +10599,16 @@ step
     .accept 95646 >>Ota: Horrors in the Highland
     .target Rethiel the Greenwarden
 step
+    .goto 1437/0,-782.03,-3793.12
+    .fly Lakeshire >>Lennä: Lakeshire
+    .target Shellei Brondir
+    .zoneskip Redridge Mountains
+step
+    .goto 1433/0,-2241.33,-9246.83
+    >>Puhu: |cRXP_FRIENDLY_Dorin Songblade|r
+    .accept 95772 >>Ota: Songblade Search
+    .target Dorin Songblade
+step
     .zone Darkshore >>Matkusta: Darkshore. Vaihda mannerta laivalla (Menethil Harbor - Auberdine / Theramore) ja lennä perille. Laiva Menethil Harborista Auberdineen tai lento Rut'theranista. Auberdine on länsirannikolla
 step
     .goto 1439/1,561.40,6343.01
@@ -10616,6 +10626,7 @@ step
     .goto 1437/0,-881.70,-3768.59
     >>Puhu: |cRXP_FRIENDLY_Caitlin Grassman|r
     .turnin 95737 >>Palauta: Seeking Caitlin
+    .accept 95647 >>Ota: Lost in the Thicket Things
     .target Caitlin Grassman
 step
     .goto 1437/0,-2365.90,-3695.83
@@ -10626,9 +10637,23 @@ step
     >>|cRXP_WARN_Mene dungeoniin: Excavation Site|r. Korjaa varusteet ja osta vettä ennen sisäänmenoa
     >>Täytä ammukset ja lemmikin ruoka
     >>Kerää |cRXP_LOOT_Horrible Rootcore|r (|cRXP_ENEMY_Highland Horror|r)
+    >>Tapa |cRXP_ENEMY_Ardin Grassman|r
     >>Kerää |cRXP_LOOT_Titan Relic|r (|cRXP_ENEMY_Relic Guardian|r)
     .complete 95646,1
+    .complete 95647,1
     .complete 95810,1
+step
+    .goto 1437/0,-2365.90,-3695.83
+    >>Dungeonin sisällä - Puhu: |cRXP_FRIENDLY_Ardin Grassman|r
+    .turnin 95647 >>Palauta: Lost in the Thicket Things
+    .accept 95809 >>Ota: Heartwoven
+    .target Ardin Grassman
+step
+    .goto 1437/0,-2365.90,-3695.83
+    >>Dungeonin sisällä - Puhu: |cRXP_FRIENDLY_Daewyn Songblade|r
+    .turnin 95772 >>Palauta: Songblade Search
+    .accept 95795 >>Ota: Fallen in the Fen
+    .target Daewyn Songblade
 step
     .goto 1437/0,-1994.12,-3592.19
     >>Puhu: |cRXP_FRIENDLY_Prospector Whelgar|r
@@ -10641,9 +10666,35 @@ step
     .turnin 95646 >>Palauta: Horrors in the Highland
     .target Rethiel the Greenwarden
 step
+    .goto 1437/0,-881.70,-3768.59
+    >>Puhu: |cRXP_FRIENDLY_Caitlin Grassman|r
+    .turnin 95809 >>Palauta: Heartwoven
+    .target Caitlin Grassman
+step
+    .goto 1437/0,-782.03,-3793.12
+    .fly Lakeshire >>Lennä: Lakeshire
+    .target Shellei Brondir
+    .zoneskip Redridge Mountains
+step
+    .goto 1433/0,-2241.33,-9246.83
+    >>Puhu: |cRXP_FRIENDLY_Dorin Songblade|r
+    .turnin 95795 >>Palauta: Fallen in the Fen
+    .target Dorin Songblade
+step
     .xp 33 >>Tavoitetaso 33 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
-    .zone Arathi Highlands >>Matkusta: Arathi Highlands. Kävele suoraan, kohde on lähellä (lento ei säästä aikaa)
+    .goto 1433/0,-2241.11,-9247.41
+    .vendor >>Myy harmaat roinat (Dorin Songblade)
+    .target Dorin Songblade
+step
+    .goto 1433/0,-2157.10,-9223.96
+    .vendor >>Osta ammuksia (quiver täyteen), vettä (Moonberry Juice) ja ruokaa itsellesi ja lemmikille
+    .target Innkeeper Brianna
+step
+    .goto 1433/0,-2234.81,-9435.21
+    .fly Refuge Pointe >>Lennä: Refuge Pointe
+    .target Ariena Stormfeather
+    .zoneskip Arathi Highlands
 step
     .goto 1417/0,-2047.47,-2089.33
     >>Puhu: |cRXP_FRIENDLY_First Mate Nilzlix|r
@@ -10806,10 +10857,6 @@ step
     .goto 1455/0,-1069.29,-4605.07
     .vendor >>Myy harmaat roinat ja korjaa varusteet (Hjoldir Stoneblade)
     .target Hjoldir Stoneblade
-step
-    .goto 1455/0,-857.09,-4840.69
-    .vendor >>Osta ammuksia (quiver täyteen), vettä (Moonberry Juice) ja ruokaa itsellesi ja lemmikille
-    .target Innkeeper Firebrew
 step
     .goto 1455/0,-1152.39,-4821.12
     .fly Thelsamar >>Lennä: Thelsamar

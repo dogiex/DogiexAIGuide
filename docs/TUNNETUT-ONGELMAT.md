@@ -35,6 +35,7 @@ Opasta ei ole pelitestattu kokonaisuutena. Quest-data tulee QuestieDB:n Forever-
 - Ammattitehtävä on oppaassa vain, jos reitti kulkee sen antajan ja palauttajan kautta. Siksi **A Yeti of Your Own** (Engineering) puuttuu osalta luokista (v4.5:ssä kaikilta paitsi Horden Druidilta ja Roguelta) ja **Wild Leather** -tehtävät (Leatherworking) sekä **My First Alchemy Set** (Alchemy) osalta tai kaikilta Alliancen luokista.
 
 ## Dungeonit
+- **Lost in the Thicket Things** (Alliance, Excavation Site, v4.13): askel sanoo "Tapa Ardin Grassman", mutta Ardin on ystävällinen NPC, joka pitää todennäköisesti vain löytää dungeonista. Älä yritä hyökätä häneen; quest palautetaan hänelle samassa paikassa.
 - **Test of Faith** (Horde, Thousand Needles, v4.7): QuestieDB-datassa ei ole enää hyppypaikan sijaintia, joten opas näyttää tehtävän tekstin Dorn Plainstalkerin luona. Hyppää lankuilta Thousand Needlesin reunalla ja palaa Dornin luo. Ketju jatkuu Scarlet Monasteryn Test of Lore -questiin.
 - **Craftsman's Writ: Truesilver Transformer** (Blackrock Depths, v4.7): QuestieDB merkitsi sen toistettavaksi päivittäiseksi questiksi, joten se ei ole enää oppaassa.
 - **Ruins of Lordaeron** (Alliance): reitti kulkee Southshoresta Undercityyn, joten PvP-merkintä tulee päälle Undercityssä.

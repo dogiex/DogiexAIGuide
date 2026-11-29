@@ -8833,6 +8833,16 @@ step
     .accept 95646 >>Ota: Horrors in the Highland
     .target Rethiel the Greenwarden
 step
+    .goto 1437/0,-782.03,-3793.12
+    .fly Lakeshire >>Lennä: Lakeshire
+    .target Shellei Brondir
+    .zoneskip Redridge Mountains
+step
+    .goto 1433/0,-2241.33,-9246.83
+    >>Puhu: |cRXP_FRIENDLY_Dorin Songblade|r
+    .accept 95772 >>Ota: Songblade Search
+    .target Dorin Songblade
+step
     .zone Darkshore >>Matkusta: Darkshore. Vaihda mannerta laivalla (Menethil Harbor - Auberdine / Theramore) ja lennä perille. Laiva Menethil Harborista Auberdineen tai lento Rut'theranista. Auberdine on länsirannikolla
 step
     .goto 1439/1,561.40,6343.01
@@ -8850,6 +8860,7 @@ step
     .goto 1437/0,-881.70,-3768.59
     >>Puhu: |cRXP_FRIENDLY_Caitlin Grassman|r
     .turnin 95737 >>Palauta: Seeking Caitlin
+    .accept 95647 >>Ota: Lost in the Thicket Things
     .target Caitlin Grassman
 step
     .goto 1437/0,-2365.90,-3695.83
@@ -8860,9 +8871,23 @@ step
     >>|cRXP_WARN_Mene dungeoniin: Excavation Site|r. Korjaa varusteet ja osta vettä ennen sisäänmenoa
     >>Varaa vettä
     >>Kerää |cRXP_LOOT_Horrible Rootcore|r (|cRXP_ENEMY_Highland Horror|r)
+    >>Tapa |cRXP_ENEMY_Ardin Grassman|r
     >>Kerää |cRXP_LOOT_Titan Relic|r (|cRXP_ENEMY_Relic Guardian|r)
     .complete 95646,1
+    .complete 95647,1
     .complete 95810,1
+step
+    .goto 1437/0,-2365.90,-3695.83
+    >>Dungeonin sisällä - Puhu: |cRXP_FRIENDLY_Ardin Grassman|r
+    .turnin 95647 >>Palauta: Lost in the Thicket Things
+    .accept 95809 >>Ota: Heartwoven
+    .target Ardin Grassman
+step
+    .goto 1437/0,-2365.90,-3695.83
+    >>Dungeonin sisällä - Puhu: |cRXP_FRIENDLY_Daewyn Songblade|r
+    .turnin 95772 >>Palauta: Songblade Search
+    .accept 95795 >>Ota: Fallen in the Fen
+    .target Daewyn Songblade
 step
     .goto 1437/0,-1994.12,-3592.19
     >>Puhu: |cRXP_FRIENDLY_Prospector Whelgar|r
@@ -8875,9 +8900,31 @@ step
     .turnin 95646 >>Palauta: Horrors in the Highland
     .target Rethiel the Greenwarden
 step
+    .goto 1437/0,-881.70,-3768.59
+    >>Puhu: |cRXP_FRIENDLY_Caitlin Grassman|r
+    .turnin 95809 >>Palauta: Heartwoven
+    .target Caitlin Grassman
+step
+    .goto 1437/0,-782.03,-3793.12
+    .fly Lakeshire >>Lennä: Lakeshire
+    .target Shellei Brondir
+    .zoneskip Redridge Mountains
+step
+    .goto 1433/0,-2241.33,-9246.83
+    >>Puhu: |cRXP_FRIENDLY_Dorin Songblade|r
+    .turnin 95795 >>Palauta: Fallen in the Fen
+    .target Dorin Songblade
+step
     .xp 33 >>Tavoitetaso 33 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
-    .zone Arathi Highlands >>Matkusta: Arathi Highlands. Kävele suoraan, kohde on lähellä (lento ei säästä aikaa)
+    .goto 1433/0,-2241.11,-9247.41
+    .vendor >>Myy harmaat roinat (Dorin Songblade)
+    .target Dorin Songblade
+step
+    .goto 1433/0,-2234.81,-9435.21
+    .fly Refuge Pointe >>Lennä: Refuge Pointe
+    .target Ariena Stormfeather
+    .zoneskip Arathi Highlands
 step
     .goto 1417/0,-2029.47,-2086.93
     >>Puhu: |cRXP_FRIENDLY_Shakes O'Breen|r
@@ -9479,6 +9526,12 @@ step
     .hs >>Hearthstone: Innkeeper Skindle
     .cooldown item,6948,>0
 step
+    .goto 1434/0,471.09,-14451.26
+    >>|cRXP_WARN_Ammatti: Fishing 125+|r. Osta ja lue kirja |cRXP_BUY_Expert Fishing - The Bass and You|r (Old Man Heming) avataksesi Expert Fishing (max 225)
+    .skill fishing,<125,1
+    .skill fishing,225,1,1
+    .target Old Man Heming
+step
     .goto 1434/0,478.75,-14465.73
     >>Puhu: |cRXP_FRIENDLY_Catelyn the Blade|r
     .turnin 603 >>Palauta: Ansirem's Key
@@ -9495,12 +9548,6 @@ step
     .turnin 2759 >>Palauta: In Search of Galvan
     .isOnQuest 2759
     .target McGavan
-step
-    .goto 1434/0,471.09,-14451.26
-    >>|cRXP_WARN_Ammatti: Fishing 125+|r. Osta ja lue kirja |cRXP_BUY_Expert Fishing - The Bass and You|r (Old Man Heming) avataksesi Expert Fishing (max 225)
-    .skill fishing,<125,1
-    .skill fishing,225,1,1
-    .target Old Man Heming
 step
     .goto 1434/0,370.91,-14383.20
     .trainer >>|cRXP_WARN_Ammatti: Blacksmithing 200+|r. Opettele Artisan Blacksmithing (max 300) ja uudet reseptit: |cRXP_FRIENDLY_Brikk Keencraft|r

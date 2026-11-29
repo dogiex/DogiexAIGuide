@@ -1,3 +1,25 @@
+Dogiex's AI Guide: 1-60 (Forever) v4.13
+
+Quest-datan päivitys (QuestieDB 593e1d5 -> 46d104c, 1.1.7; 5 committia: Foreverin quest-korjauksia ja versionnosto). Dataan muuttui 23 questia, oppaan questeista vain Seeking Caitlin 95737 (nyt Lost in the Thicket Thingsin 95647 jatkoa edeltävä osa ja ketjun alku).
+
+Uutena (datakorjausten ansiosta):
+- Alliance, kaikki luokat: Wetlandsin Excavation Site -dungeonin ketju Lost in the Thicket Things 95647, Heartwoven 95809, Songblade Search 95772 ja Fallen in the Fen 95795 (QuestieDB lisäsi antajat, palauttajat ja ketjulinkit). Songblade Search otetaan Lakeshiresta ja Fallen in the Fen palautetaan sinne, joten reitti lentää Wetlandsista Lakeshireen ennen ja jälkeen dungeonin. Siksi luvun nimi muuttui viidellä luokalla (Mage, Paladin, Shaman, Warlock, Warrior): "42-46 Wetlands, Arathi, Badlands ..." -> "42-46 Redridge, Arathi, Badlands ...". Jos olet juuri tässä luvussa, RestedXP voi aloittaa luvun alusta.
+- Horde: ei questimuutoksia. Cracked Sentry Coren tekstiin lisättiin uusi lähde Fragmented Sentry (kaikki Horden luokat).
+
+Ei poistoja. Kaikki luokat tasolle 60 kummallakin factionilla, class- ja dungeon-kattavuus ennallaan (Excavation Site -questeja enemmän).
+Simuloitu aika tasolle 60 (timesim.py, 18 s/tappo, 28 yhdistelmää): Alliance 6194 -> 6209 min (+0,2 %, +13...+16 min, 4 questia lisää). Horde ennallaan (vain tekstimuutos).
+Validointi 0 virhettä ja Lua-latauskoe kaikille faction- ja luokkayhdistelmille.
+
+Korjatut issuet: ei.
+
+Quest-data: QuestieDB (Forever), commit 46d104c (1.1.7). Opasta ei ole pelitestattu kokonaisuutena.
+
+Asennus: poista vanhat kansiot ja pura zip kansioon `World of Warcraft\_forever_\Interface\AddOns\`.
+- RestedXP: `RXPGuides_DogiexAIGuide_v4.13.zip` -> `Interface/AddOns/RXPGuides_DogiexAIGuide`
+- Guidelime: `Guidelime_DogiexAIGuide_v4.13.zip` -> `Interface/AddOns/Guidelime_DogiexAIGuide`
+
+---
+
 Dogiex's AI Guide: 1-60 (Forever) v4.12
 
 Reitin parannus (ehdotus #5): Hearthstonen asetus ei enää jää erilliseksi juoksuksi kesken alueen tehtävien. Asetus tehdään nyt vain questin oton tai palautuksen yhteydessä enintään 80 jaardin päässä majatalosta. Jos sellaista askelta ei heti ole, asetus siirtyy seuraavaan samalla alueella. Ennen asetus saattoi tulla tavoiteaskeleen kohdalle, jolloin majatalolle juostiin erikseen (pahimmillaan noin 690 jaardia, esim. Grom'gol).
