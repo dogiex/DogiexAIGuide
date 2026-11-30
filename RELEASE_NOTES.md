@@ -1,3 +1,32 @@
+Dogiex's AI Guide: 1-60 (Forever) v4.14
+
+Quest-datan päivitys (QuestieDB 46d104c -> 3d6ad7a, 1.1.7; 7 committia: Foreverin quest-, NPC- ja objektidata, quest-XP, käännökset sekä tavoitesijainnit questeille Blood of My Blood, This Light of Mine ja No Honor Among Thieves). Dataan muuttui 130 questia ja 930 NPC:tä; oppaan questeista 26 (lähinnä triggerEnd- ja maineriviä), ei poistoja datasta.
+
+Uutena (datakorjausten ansiosta):
+- Molemmat factionit, tasolla 55-60: Frosty Favors 84138, Bookin' it Back 84212 (NPC:iden 228956 ja 228216 sijainnit korjattiin) ja Kum'isha's Endeavors 93686 (NPC:n questilista korjattiin). Horden Druidilla, Roguella ja Warriorilla Frosty Favors oli jo ennestään.
+- Horde: Just Compensation 84174 ja 84175 (NPC:n 230317 questilista korjattiin), Warrior myös Rift Away 84213.
+- Alliance: Blood of My Blood 93429 (uusi tavoitesijainti; Druid, Hunter, Paladin, Priest ja Rogue), Dutiful Steps 92872 ja Hillsbrad's Hoard 98059 kaikille luokille (reitti järjestyi uudelleen).
+
+Reittisiirtymät (Alliance; uudet questit vievät ajan ja reitti järjestyy uudelleen, kaikki poistuneet ovat normaaleja questeja):
+- Druid, Shaman, Warrior: pois MacKreel's Moonshine 647. Warrior: uutena Brother Anton 6141. Rogue: uutena End of the Dark Horde 97883.
+- Mage: pois Draenethyst Crystals 1389, Taking the Bait Back 93430, The Visiting Mage 93464, Notes on Draenethyst 93465 ja Abridged Notes on Draenethyst 93678 (questeja yhtä monta kuin ennen).
+- Warlock: pois 647 ja sama Draenethyst-ketju (1389, 93430, 93464, 93465, 93678); uutena Krazek's Cookery 210, Return to Corporal Kaleb 622 ja Favor for Krazek 627 (questeja 2 enemmän).
+- Paladin: pois 647, Therylune's Escape 945, Elmore's Task 1097, Dustwallow Marshin questit (1177, 1252, 1253, 1259, 1282, 1284, 1285, 1302, 1319, 1320), Feralasin questit (2969, 2970, 2972, 3841) ja Assisting Arch Druid Staghelm 3789; uutena Hinterlandsin The Divination 2992, Return to the Hinterlands 2993, Saving Sharpbeak 2994, Assisting Arch Druid Staghelm 3763 ja Draenethyst-ketju (1389, 93429, 93430, 93464, 93465, 93678). Questeja 3 vähemmän (969 -> 966), mutta simuloitu aika lyheni (-2 min).
+
+Kaikki luokat tasolle 60 kummallakin factionilla, class- ja dungeon-kattavuus ei heikentynyt (Paladinin Aeonas the Vindicated -ketjun tasonimiö muuttui 37 -> 38, edelleen ilman reititettävää dataa; uutena valmis A Lost Brother -ketju 2/2).
+Simuloitu aika tasolle 60 (timesim.py, 18 s/tappo, 28 yhdistelmää per factioni): Horde 5890 -> 5871 min (-0,3 %), Alliance 6209 -> 6200 min (-0,1 %).
+Validointi 0 virhettä ja Lua-latauskoe kaikille faction- ja luokkayhdistelmille.
+
+Korjatut issuet: ei.
+
+Quest-data: QuestieDB (Forever), commit 3d6ad7a (1.1.7). Opasta ei ole pelitestattu kokonaisuutena.
+
+Asennus: poista vanhat kansiot ja pura zip kansioon `World of Warcraft\_forever_\Interface\AddOns\`.
+- RestedXP: `RXPGuides_DogiexAIGuide_v4.14.zip` -> `Interface/AddOns/RXPGuides_DogiexAIGuide`
+- Guidelime: `Guidelime_DogiexAIGuide_v4.14.zip` -> `Interface/AddOns/Guidelime_DogiexAIGuide`
+
+---
+
 Dogiex's AI Guide: 1-60 (Forever) v4.13
 
 Quest-datan päivitys (QuestieDB 593e1d5 -> 46d104c, 1.1.7; 5 committia: Foreverin quest-korjauksia ja versionnosto). Dataan muuttui 23 questia, oppaan questeista vain Seeking Caitlin 95737 (nyt Lost in the Thicket Thingsin 95647 jatkoa edeltävä osa ja ketjun alku).
