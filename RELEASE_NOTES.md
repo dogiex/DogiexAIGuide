@@ -1,3 +1,38 @@
+Dogiex's AI Guide: 1-60 (Forever) v4.15
+
+Quest-datan päivitys (QuestieDB 3d6ad7a -> e0908f7, 1.1.8; 26 committia: luokka- ja roturajat jäljitysdatasta, tavoitteet ja triggerEnd-rivit, aloittajat ja palauttajat, faction-kohtaiset korjaukset, quest-XP, NPC-, objekti- ja esinedata, yrttien ja leiriytymisvarusteiden spawnit poistettu, Rift Away -ketjun korjaus). Dataan muuttui 1649 questia ja 961 NPC:tä; oppaan questeista 555 (lähinnä luokkamaskin tyhjästä arvosta 0:ksi).
+
+Datasta perustellut poistot:
+- An Earnest Proposition (Blackrock Spire ja Stratholme): QuestieDB antoi questin muunnelmille luokkarajat (84147-84162, 97411, 97447). Ennen opas teki jokaisella luokalla kaikki Horden muunnelmat, nyt vain oman luokan omat. Siksi dungeon-questien määrä laskee: Horde BRS 1-3 ja Stratholme 1-3 vähemmän luokasta riippuen, Alliance Hunter, Paladin ja Warrior Stratholme 1 vähemmän (97447). Tehtyjen ja mahdollisten määrä laski yhtä paljon, joten kattavuus ei oikeasti heikentynyt.
+- Frosty Favors -ketju (Tanaris, taso 55-60): QuestieDB ketjutti questit Beach Bot 84135 -> Mechanical Romance 84137 -> Frosty Favors 84138 -> Red Bag Blues 84146 -> Poacher's Den 84211 -> Bookin' it Back 84212 -> Rift Away 84213. Ennen 84138, 84146 ja 84212 tehtiin ilman edeltäjiä. Nyt koko ketju on reitillä Horden Druidilla, Magella, Roguella ja Warriorilla. Muilla se jää kokonaan pois (ketju arvioidaan kokonaisuutena).
+- Rogue (molemmat factionit): The Horn of Xelthos 78261 ja 78307 jäävät pois. QuestieDB lisäsi tavoitteiksi Veenixin (Stonetalon) ja Horn of Xelthos -esineen Shadowfang Keepin Ornamented Chestistä, jolla ei ole sijaintia datassa. Ennen tavoitteita ei ollut, ja opas ohjasi suoraan palautukseen.
+- Horde Shaman: Silvia's Sword 79363 (ja Grant's Shield 79362) on nyt Duskwoodin quest vain Alliancen roduille, ei enää Shamanin class-quest.
+- Horde Mage, Tirisfal: Camping 101: Blacksmithing 97952 (luokkaraja ei enää sisällä Magea).
+
+Uutena (datakorjausten ansiosta):
+- Horde, Zephras Isle (Skyborne, kaikki luokat): 17 questia, esim. Stolen Supplies 92551, The Broken Construct 93735 ja The Cult's True Plans 94568 (rotu- ja luokkarajat korjattiin). Luvun nimi muuttui "1-14" -> "1-15".
+- Horde, kaikki luokat: Anthion's Parting Words 97413 (palauttaja lisättiin) ja Supplies and Studies 97663 (tavoitteet lisättiin). Druid, Paladin ja Priest: Swift as the Wind 99204; Druid, Hunter ja Shaman: 99208, Druid: Rear Guard Patrol 99156 ja The Wrath of Rath'mael 92422.
+- Alliance, kaikki luokat: Treaty Obligations 86615 ja Sword in the Slime 98233. Priest: Divine Grace 94776 (Coldridge), Confounding Flash 94821 (Northshire, Shadowglen). Priest ja Warrior, Shadowglen: Camping 101: Leatherworking 97946 (ehdollinen ammattitehtävä).
+
+Reittisiirtymät (uudet ja muuttuneet questit vievät ajan ja reitti järjestyy uudelleen; kaikki poistuneet ovat normaaleja questeja):
+- Alliance Paladin: pois Draenethyst-ketju (1389, 93429, 93430, 93464, 93465, 93678) ja Hillsbrad's Hoard 98059; uutena Dustwallow Marshin questit (1177, 1252, 1253, 1259, 1282, 1284, 1285, 1302, 1319, 1320). Alliance Druid: pois samat Dustwallow-questit. Alliance Warlock: pois Krazek's Cookery 210, Return to Corporal Kaleb 622 ja Favor for Krazek 627. Alliance Warrior: Assisting Arch Druid Staghelm 3789 ja A Call to Arms 5066 pois, 5090 tilalle. Alliance Shaman: 98059 pois, MacKreel's Moonshine 647 tilalle.
+- Horde Rogue: Assisting Arch Druid Runetotem 3762 -> 3784 ja A Call to Arms 5095 -> 5093 (saman questin vaihtoehtoiset versiot), uutena Study of the Elements: Rock 710-712. Horde Mage: Timbermaw Ally 8460 ja Speak to Nafien 8462 pois, A Call to Arms 5093 -> 5094. Horde Shaman: Call of Air 1532 -> 1531 (vaihtoehtoinen versio), Family Tree 5361 pois, Message to Freewind Post 4542 uutena. Horde Warlock ja Warrior: uutena 3762.
+- Luvun nimi muuttui useilla luokilla (esim. Horde Rogue 22-57, Alliance Rogue, Paladin, Priest, Shaman). Jos olet juuri tällaisessa luvussa, RestedXP voi aloittaa luvun alusta.
+
+Kaikki luokat tasolle 60 kummallakin factionilla. Class- ja dungeon-kattavuus heikkeni vain yllä mainituista datasyistä (luokkarajat, Horn of Xelthos, Silvia's Sword). Shamanin Call of Earth -ketjun tasonimiöt muuttuivat, mutta questit ovat ennallaan.
+Simuloitu aika tasolle 60 (timesim.py, 18 s/tappo, 28 yhdistelmää per factioni): Horde 5870 -> 5862 min (-0,1 %), Alliance 6200 -> 6204 min (+0,1 %; eniten Night Elf Priest +74 min).
+Validointi 0 virhettä ja Lua-latauskoe kaikille faction- ja luokkayhdistelmille.
+
+Korjatut issuet: ei.
+
+Quest-data: QuestieDB (Forever), commit e0908f7 (1.1.8). Opasta ei ole pelitestattu kokonaisuutena.
+
+Asennus: poista vanhat kansiot ja pura zip kansioon `World of Warcraft\_forever_\Interface\AddOns\`.
+- RestedXP: `RXPGuides_DogiexAIGuide_v4.15.zip` -> `Interface/AddOns/RXPGuides_DogiexAIGuide`
+- Guidelime: `Guidelime_DogiexAIGuide_v4.15.zip` -> `Interface/AddOns/Guidelime_DogiexAIGuide`
+
+---
+
 Dogiex's AI Guide: 1-60 (Forever) v4.14
 
 Quest-datan päivitys (QuestieDB 46d104c -> 3d6ad7a, 1.1.7; 7 committia: Foreverin quest-, NPC- ja objektidata, quest-XP, käännökset sekä tavoitesijainnit questeille Blood of My Blood, This Light of Mine ja No Honor Among Thieves). Dataan muuttui 130 questia ja 930 NPC:tä; oppaan questeista 26 (lähinnä triggerEnd- ja maineriviä), ei poistoja datasta.
