@@ -1461,13 +1461,6 @@ step
     .skill fishing,<1,1
     .target Sam Sarsaparilla
 step
-    .goto 1429/0,-22.99,-9406.10
-    >>|cRXP_WARN_Ammattitehtävä (Mining 1+)|r: puhu |cRXP_FRIENDLY_Sam Sarsaparilla|r
-    .accept 97923 >>Ota: Camping 101: Mining
-    >>Tavoite: Speak with Gelman Stonehand in Stormwind to learn to craft a camping item for your profession once you have shown proficiency in your skill.
-    .skill mining,<1,1
-    .target Sam Sarsaparilla
-step
     .goto 1429/0,-22.99,-9407.03
     >>Puhu: |cRXP_FRIENDLY_Sam Sarsaparilla|r
     .turnin 95998 >>Palauta: The Great Outdoors
@@ -1774,12 +1767,6 @@ step
     .turnin 97918 >>Palauta: Camping 101: Engineering
     .isOnQuest 97918
     .target Sprite Jumpsprocket
-step
-    .goto 1453/0,693.45,-8434.03
-    >>|cRXP_WARN_Ammattitehtävä (Mining)|r: palauta jos tavoite on valmis, muuten ohita
-    .turnin 97923 >>Palauta: Camping 101: Mining
-    .isOnQuest 97923
-    .target Gelman Stonehand
 step
     .goto 1453/0,802.04,-8513.38
     .trainer >>|cRXP_WARN_Ammatti: First Aid 50+|r. Opettele Journeyman First Aid (max 150) ja uudet reseptit: |cRXP_FRIENDLY_Shaina Fuller|r
@@ -9133,20 +9120,6 @@ step
     .goto 1437/0,-2519.32,-2395.98
     >>Puhu: |cRXP_FRIENDLY_Essene Villard|r
     .turnin 87318 >>Palauta: Hearts of the Lost
-    .accept 88757 >>Ota: Accessories of the Lost
-    .target Essene Villard
-step
-    .goto 1437/0,-2515.19,-2373.93
-    >>Kerää |cRXP_LOOT_Essene's Necklace|r (|cRXP_PICK_Essene's Necklace|r)
-    >>Kerää |cRXP_LOOT_Essene's Waterskin|r (|cRXP_PICK_Essene's Waterskin|r)
-    >>Kerää |cRXP_LOOT_Essene's Spellbook|r (|cRXP_PICK_Essene's Spellbook|r)
-    .complete 88757,1
-    .complete 88757,3
-    .complete 88757,2
-step
-    .goto 1437/0,-2519.32,-2395.98
-    >>Puhu: |cRXP_FRIENDLY_Essene Villard|r
-    .turnin 88757 >>Palauta: Accessories of the Lost
     .target Essene Villard
 step
     .xp 27 >>Tavoitetaso 27 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
@@ -9181,10 +9154,6 @@ step
     .accept 564 >>Ota: Costly Menace
     .target Darren Malvew
 step
-    .goto 1424/0,-572.05,-815.57
-    .vendor >>Myy harmaat roinat (Robert Aebischer)
-    .target Robert Aebischer
-step
     .goto 1424/0,-472.53,-860.80
     >>Puhu: |cRXP_FRIENDLY_Magistrate Henry Maleb|r
     .accept 505 >>Ota: Syndicate Assassins
@@ -9197,10 +9166,12 @@ step
 step
     .goto 1424/0,-354.13,-1018.67
     >>Tapa |cRXP_ENEMY_Torn Fin Oracle|r
-    >>Tapa |cRXP_ENEMY_Torn Fin Tidehunter|r
     .complete 536,2
-    .complete 536,1
     .mob Torn Fin Oracle
+step
+    .goto 1424/0,-405.33,-965.33
+    >>Tapa |cRXP_ENEMY_Torn Fin Tidehunter|r
+    .complete 536,1
     .mob Torn Fin Tidehunter
 step
     .goto 1424/0,-570.77,-857.17
@@ -9212,6 +9183,10 @@ step
     .turnin 536 >>Palauta: Down the Coast
     .accept 559 >>Ota: Farren's Proof
     .target Lieutenant Farren Orinelle
+step
+    .goto 1424/0,-572.05,-815.57
+    .vendor >>Myy harmaat roinat (Robert Aebischer)
+    .target Robert Aebischer
 step
     .goto 1424/0,-405.33,-965.33
     >>Kerää |cRXP_LOOT_Murloc Head|r (|cRXP_ENEMY_Torn Fin Coastrunner|r, |cRXP_ENEMY_Torn Fin Muckdweller|r, |cRXP_ENEMY_Torn Fin Oracle|r)
@@ -9479,8 +9454,10 @@ step
 step
     .goto 1413/1,-3690.15,-927.85
     >>Kerää |cRXP_LOOT_Crate With Holes|r (|cRXP_PICK_Crate with Holes|r)
-    >>Kerää |cRXP_LOOT_Snufflenose Owner's Manual|r (|cRXP_PICK_Snufflenose Owner's Manual|r)
     .complete 1221,2
+step
+    .goto 1413/1,-3690.15,-927.85
+    >>Kerää |cRXP_LOOT_Snufflenose Owner's Manual|r (|cRXP_PICK_Snufflenose Owner's Manual|r)
     .complete 1221,3
 step
     .goto 1413/1,-3769.19,-898.12
@@ -9809,15 +9786,6 @@ step
     .accept 2745 >>Ota: Infiltrating the Castle
     .target Elling Trias
 step
-    .goto 1453/0,325.79,-8688.52
-    .trainer >>Warrior-trainer (taso 36): Whirlwind
-    .target Ilsa Corbin
-step
-    .goto 1453/0,808.99,-8496.23
-    >>Puhu: |cRXP_FRIENDLY_Brother Crowley|r
-    .accept 6141 >>Ota: Brother Anton
-    .target Brother Crowley
-step
     .goto 1453/0,451.07,-8408.20
     >>Puhu: |cRXP_FRIENDLY_Tyrion|r
     .turnin 2745 >>Palauta: Infiltrating the Castle
@@ -9845,7 +9813,7 @@ step
     .target Lord Grayson Shadowbreaker
 step
     .goto 1453/0,886.66,-8634.31
-    .vendor >>Myy harmaat roinat ja korjaa varusteet (Gregory Ardus)
+    .vendor >>Myy harmaat roinat (Gregory Ardus)
     .target Gregory Ardus
 step
     .goto 1453/0,484.25,-8832.50
@@ -9884,11 +9852,19 @@ step
     .target Shellei Brondir
     .zoneskip Stormwind City
 step
+    .goto 1453/0,325.79,-8688.52
+    .trainer >>Warrior-trainer (taso 36): Whirlwind
+    .target Ilsa Corbin
+step
     .goto 1453/0,685.63,-8387.35
     >>Puhu: |cRXP_FRIENDLY_Grimand Elmore|r
     .turnin 322 >>Palauta: Blessed Arm
     .accept 325 >>Ota: Armed and Ready
     .target Grimand Elmore
+step
+    .goto 1453/0,692.58,-8387.58
+    .vendor >>Myy harmaat roinat ja korjaa varusteet (Kathrum Axehand)
+    .target Kathrum Axehand
 step
     .goto 1453/0,484.25,-8832.50
     .fly Darkshire >>Lennä: Darkshire
@@ -10813,7 +10789,6 @@ step
 step
     .goto 1443/1,1243.60,215.25
     >>Puhu: |cRXP_FRIENDLY_Brother Anton|r
-    .turnin 6141 >>Palauta: Brother Anton
     .accept 261 >>Ota: Down the Scarlet Path
     .target Brother Anton
 step
@@ -13353,16 +13328,16 @@ step
     .accept 2606 >>Ota: In Good Taste
     .target Marin Noggenfogger
 step
-    .goto 1446/1,-3779.15,-7107.80
-    >>Puhu: |cRXP_FRIENDLY_Tran'rek|r
-    .accept 3362 >>Ota: Thistleshrub Valley
-    .target Tran'rek
-step
     .goto 1446/1,-3744.65,-7112.40
     >>Puhu: |cRXP_FRIENDLY_Sprinkle|r
     .turnin 2606 >>Palauta: In Good Taste
     .accept 2641 >>Ota: Sprinkle's Secret Ingredient
     .target Sprinkle
+step
+    .goto 1446/1,-3779.15,-7107.80
+    >>Puhu: |cRXP_FRIENDLY_Tran'rek|r
+    .accept 3362 >>Ota: Thistleshrub Valley
+    .target Tran'rek
 step
     .goto 1446/1,-4814.15,-6900.80
     >>Puhu: |cRXP_FRIENDLY_Haughty Modiste|r
@@ -15002,13 +14977,11 @@ step
     >>Puhu: |cRXP_FRIENDLY_Kum'isha the Collector|r
     .accept 2521 >>Ota: To Serve Kum'isha
     .accept 3501 >>Ota: Everything Counts In Large Amounts
-    .accept 93686 >>Ota: Kum'isha's Endeavors
     .target Kum'isha the Collector
 step
     .goto 1419/0,-2943.47,-11352.80
     >>Kerää |cRXP_LOOT_Flawless Draenethyst Sphere|r (|cRXP_ENEMY_Helboar|r, |cRXP_ENEMY_Nethergarde Miner|r, |cRXP_ENEMY_Scorpok Stinger|r)
     >>Kerää |cRXP_LOOT_Imperfect Draenethyst Fragment|r (|cRXP_ENEMY_Helboar|r, |cRXP_ENEMY_Nethergarde Miner|r, |cRXP_ENEMY_Scorpok Stinger|r)
-    .complete 93686,1
     .complete 2521,1
     .complete 3501,1
     .mob Helboar
@@ -15019,7 +14992,6 @@ step
     >>Puhu: |cRXP_FRIENDLY_Kum'isha the Collector|r
     .turnin 2521 >>Palauta: To Serve Kum'isha
     .turnin 3501 >>Palauta: Everything Counts In Large Amounts
-    .turnin 93686 >>Palauta: Kum'isha's Endeavors
     .target Kum'isha the Collector
 step
     .goto 1419/0,-3482.82,-11002.17
@@ -17411,11 +17383,6 @@ step
     .accept 8912 >>Ota: An Earnest Proposition
     .target Deliana
 step
-    .goto 1455/0,-1058.30,-4846.76
-    >>Puhu: |cRXP_FRIENDLY_Deliana|r
-    .accept 97448 >>Ota: Just Compensation
-    .target Deliana
-step
     .xp 55 >>Tavoitetaso 55 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
     .goto 1455/0,-1152.39,-4821.12
@@ -17853,8 +17820,6 @@ step
     .complete 96075,1
     .complete 96075,2
     .complete 96075,3
-    .complete 97448,1
-    .complete 97448,2
 step
     .goto 1427/0,-1099.39,-7368.84
     >>Dungeonin sisällä - Puhu: |cRXP_FRIENDLY_Scarshield Infiltrator|r
@@ -17912,11 +17877,6 @@ step
     .goto 1455/0,-1057.51,-4846.76
     >>Puhu: |cRXP_FRIENDLY_Deliana|r
     .turnin 8912 >>Palauta: An Earnest Proposition
-    .target Deliana
-step
-    .goto 1455/0,-1058.30,-4846.76
-    >>Puhu: |cRXP_FRIENDLY_Deliana|r
-    .turnin 97448 >>Palauta: Just Compensation
     .target Deliana
 step
     .goto 1455/0,-1152.39,-4821.12
@@ -18016,13 +17976,17 @@ step
     .fp Cenarion Hold >>Hae flight path: Cenarion Hold
     .target Cloud Skydancer
 step
+    .goto 1451/1,757.52,-6848.01
+    >>Puhu: |cRXP_FRIENDLY_Windcaller Proudhorn|r
+    .turnin 8275 >>Palauta: Taking Back Silithus
+    .target Windcaller Proudhorn
+step
     .goto 1451/1,730.00,-6867.99
     .home >>Aseta Hearthstone tähän (Calandrath)
     .target Calandrath
 step
     .goto 1451/1,757.52,-6848.01
     >>Puhu: |cRXP_FRIENDLY_Windcaller Proudhorn|r
-    .turnin 8275 >>Palauta: Taking Back Silithus
     .accept 8280 >>Ota: Securing the Supply Lines
     .target Windcaller Proudhorn
 step

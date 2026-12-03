@@ -710,6 +710,8 @@ def route(vis,level,done,known_fp,bounds,maxchain=99,final=True):
         s.steps=reorder_visits(s.steps)
         # v4.0: vaihtoehtoinen versio (exclusiveTo, esim. sama class-quest Orgrimmarissa tai Undercityssä) korvaa menetetyn
         lost={x for x in prot_done(old[0])-prot_done(s) if not any(y in s.done for y in aslist(q(x,'exclusiveTo') or []))}
+        # v4.16 (vaihtoehto 2, käyttäjän päätös 3.12.2026): class-ohjausquest (breadcrumbForQuestId, ei dungeon-quest) saa jäädä pois, kun sen kohdequest tehdään (esim. Chillwind Point 8415 -> Dispelling Evil 8414)
+        lost={x for x in lost if not (x in CLASSQ and x not in QD and any(y in s.done for y in aslist(q(x,'breadcrumbForQuestId') or [])))}
         if os.environ.get('PRUNE_LOG'): print('PRUNE iter bad=%d lost=%s'%(len(bad),sorted(lost)),file=sys.stderr)
         if lost:   # karsinta ei saa poistaa yhtään dungeon- tai class-questia (esim. tason muutoksen kautta)
             s,vis0,ps=old; PRUNE_SKIP.clear(); PRUNE_SKIP.update(ps); break

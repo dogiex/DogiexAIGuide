@@ -1,3 +1,45 @@
+Dogiex's AI Guide: 1-60 (Forever) v4.16
+
+Quest-datan päivitys (QuestieDB e0908f7 -> e185058, 1.1.10; 19 committia: Foreverin luokka- ja roturajoja korjattu jäljitysdatasta ja osa siitä peruttu, questikorjaukset, Shen'dralasin NPC-data, Enchanted Silver Ingotin sijainti Shadowfang Keepissä, Mirage Mirrorin aloittaja). Dataan muuttui 353 questia, joista 170 on oppaassa (lähes kaikki luokka- tai rotumaskeja).
+
+Reitin muutos (käyttäjän päätös 3.12.2026): questien karsinta saa nyt jättää pois class-ohjausquestin, kun ohjauksen kohdequest tehdään silti. Ennen tällainen ohjausquest esti koko karsinnan, jolloin reitille jäi kymmeniä hitaita questeja. Pois jäävät ohjausquestit:
+- Alliance Paladin: Chillwind Point 8415 (Dispelling Evil 8414 -ketju tehdään). Ilman muutosta tämän päivityksen data olisi pidentänyt Paladinin reittiä noin 445 min.
+- Horde Druid: Torwa Pathfinder 9063 (Bloodpetal Poison 9052 -ketju tehdään).
+- Horde Rogue: A Simple Request 8233 (Sealed Azure Bag 8234 -ketju tehdään).
+Karsinnan ansiosta Horde Druid ja Rogue jättävät pois noin 50 hidasta normaalia questia (esim. Orgrimmarin, Thunder Bluffin, Barrensin, Winterspringin ja Dustwallow'n questeja sekä Frosty Favors -ketju), ja simuloitu aika lyhenee 166-192 min.
+
+Datasta perustellut poistot:
+- An Earnest Proposition, Just Compensation ja Anthion's Parting Words (Blackrock Spire ja Stratholme): QuestieDB rajasi muunnelmat 84155-84178, 97411-97413 ja 97447-97448 kukin yhdelle luokalle. Jokainen luokka tekee yhä oman versionsa, mutta ei enää muiden luokkien versioita (BRS ja Stratholme 1-4 questia vähemmän luokasta riippuen).
+- Horde, Zephras Isle (Skyborne, Druid, Hunter, Rogue, Shaman, Warrior): The Grand Skyseer 92700 ja The Broken Construct 93735 ovat datassa nyt vain Taurenille ja Stolen Supplies 92551 vain Alliancen Skybornelle, joten niistä alkavat ketjut (17 questia, v4.15:ssä lisätyt) jäävät pois. Luvun nimi "1-15" -> "1-14". Tämä voi olla QuestieDB:n datavirhe.
+- Kum'isha's Endeavors 93686 (molemmat factionit): vaatii nyt esiquestin To Serve Kum'isha 93685. Alliancen Druid, Hunter, Priest ja Rogue tekevät uuden esiketjun (Visions of Another 93679, The Found One 93684, 93685), Horde jättää questin pois.
+- Horde Druid: Rear Guard Patrol 99156 on nyt vain Orcille ja Undeadille, joten myös The Wrath of Rath'mael 92422 jää pois (Ruins of Lordaeron 9/9 -> 8/9).
+- Horde: Swift as the Wind 99204 (nyt vain Orc) pois Druidilta, Paladinilta ja Priestiltä, 99208 (nyt vain Undead) Druidilta, Hunterilta ja Shamanilta.
+- Hearts of the Lost 87318 ja Accessories of the Lost 88757 (Alliance): saivat luokkarajat: 87318 jää pois Druidilta, Priestiltä, Roguelta ja Warlockilta, 88757 kaikilta paitsi Paladinilta ja Hunterilta.
+- Alliancen aloitukset: Taming the Beast 94864 ja Training the Beast 94793 (nyt Dwarf/Night Elf, Northshiren Hunter), Confounding Flash 94821 (nyt Gnome Priest), Divine Grace 94776 (nyt Human Priest, Coldridge) ja Camping 101: Mining 97923 (nyt Night Elf/Gnome).
+
+Uutena:
+- Horde Paladin: A Moon-Kissed Blade -ketju (95036, 95111, 95125, 95126, 95140; Enchanted Silver Ingotin sijainti lisättiin) ja The Knight of Mourning 93030.
+- Horde Mage, Tirisfal: Camping 101: Blacksmithing 97952 (ehdollinen ammattitehtävä).
+
+Reittisiirtymät (muuttuneet questit vievät ajan ja reitti järjestyy uudelleen; kaikki poistuneet ovat normaaleja questeja):
+- Alliance: Better Late Than Never -ketju (5021, 5022, 5048, 5050) pois Druidilta, Hunterilta, Priestiltä ja Roguelta. Rogue: Ectoplasm-ketju (8921, 8922, 8924, 8925, 8928, 8977) pois. Warrior: Brother Anton 6141 pois. Shaman: MacKreel's Moonshine 647 pois, Hillsbrad's Hoard 98059 tilalle. Paladin: Dustwallow-questit (1177, 1252, 1253, 1259, 1282, 1284, 1285, 1302, 1319, 1320) ja Hinterlandsin The Divination -ketju 2992-2994 pois, A Call to Arms 5090 -> 5091 ja 98059 uutena. Druid ja Warlock: Dustwallow-questit uutena.
+- Horde Mage: Frosty Favors -ketju (84135, 84137, 84138, 84146, 84211, 84212, 84213) pois, Timbermaw Ally 8460 ja Speak to Nafien 8462 uutena. Druid ja Rogue: The New Frontier 1000 ja 8460/8462 uutena; Druid myös Study of the Elements: Rock 710-712. Paladin: The New Frontier 1000 -> 1004 (vaihtoehtoinen versio).
+- Luvun nimi muuttui useilla luokilla (Horde Druid, Paladin ja Rogue, Alliancen kaikki luokat paitsi Warlock ja Warrior). Jos olet jo aloittanut luvun, edistyminen kyseisessä luvussa voi nollautua.
+
+Kaikki luokat tasolle 60 kummallakin factionilla. Class- ja dungeon-kattavuus heikkeni vain yllä mainituista datasyistä ja kolmen ohjausquestin osalta (Chillwind Point, Bloodpetal Poison / Toxic Test ja A Simple Request 4/4 -> 3/4; kohdequestit tehdään).
+Simuloitu aika tasolle 60 (timesim.py, 18 s/tappo, 28 yhdistelmää per factioni): Horde 5862 -> 5848 min (-0,2 %), Alliance 6204 -> 6223 min (+0,3 %; Kum'isha-esiketju ja Paladinin reittimuutos).
+Validointi 0 virhettä ja Lua-latauskoe kaikille faction- ja luokkayhdistelmille.
+
+Korjatut issuet: ei.
+
+Quest-data: QuestieDB (Forever), commit e185058 (1.1.10). Opasta ei ole pelitestattu kokonaisuutena.
+
+Asennus: poista vanhat kansiot ja pura zip kansioon `World of Warcraft\_forever_\Interface\AddOns\`.
+- RestedXP: `RXPGuides_DogiexAIGuide_v4.16.zip` -> `Interface/AddOns/RXPGuides_DogiexAIGuide`
+- Guidelime: `Guidelime_DogiexAIGuide_v4.16.zip` -> `Interface/AddOns/Guidelime_DogiexAIGuide`
+
+---
+
 Dogiex's AI Guide: 1-60 (Forever) v4.15
 
 Quest-datan päivitys (QuestieDB 3d6ad7a -> e0908f7, 1.1.8; 26 committia: luokka- ja roturajat jäljitysdatasta, tavoitteet ja triggerEnd-rivit, aloittajat ja palauttajat, faction-kohtaiset korjaukset, quest-XP, NPC-, objekti- ja esinedata, yrttien ja leiriytymisvarusteiden spawnit poistettu, Rift Away -ketjun korjaus). Dataan muuttui 1649 questia ja 961 NPC:tä; oppaan questeista 555 (lähinnä luokkamaskin tyhjästä arvosta 0:ksi).
