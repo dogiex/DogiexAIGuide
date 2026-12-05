@@ -9,7 +9,7 @@ Opasta ei ole pelitestattu kokonaisuutena. Quest-data tulee QuestieDB:n Forever-
 - **An Alarming Request, Starving Arcane ja Heart of Disruption** (Alliance, Dalaran, v4.5): QuestieDB-datassa questin antajalta (Emissary Jacques) puuttuu faction-tieto, joten ne puuttuvat oppaasta.
 - **The Source of the Corruption** (Felwood/Mount Hyjal, Horde v4.8, Alliance v4.9): QuestieDB-datassa palauttaja Ketharas on vain Alliancelle ystävällinen ja nyt vain Mount Hyjalissa, joten quest puuttuu kummankin factionin oppaasta. Jos teet sen pelissä, kerro missä Ketharas on ja onnistuiko palautus.
 - **Ratsuquestit Your First Riding Wolf ja An Epic Ride** (Horde, v4.11): QuestieDB näyttää ne nyt vasta, kun hahmolla on Riding-taito, eikä opas opeta ratsastusta, joten ne puuttuvat oppaasta.
-- **Zephras Islen aloitusquestit Horden Skybornelle** (v4.16): QuestieDB-datassa The Grand Skyseer ja The Broken Construct ovat nyt vain Taureneille ja Stolen Supplies vain Alliancen Skybornelle, joten niistä alkavat ketjut (17 questia) puuttuvat Horden Skyborne-aloituksesta. Todennäköisesti datavirhe; palaa oppaaseen, kun data korjataan.
+- **Zephras Islen aloitusquestit Horden Skybornelle** (v4.16): QuestieDB-datassa The Grand Skyseer ja The Broken Construct ovat nyt vain Taureneille ja Stolen Supplies vain Alliancen Skybornelle, joten niistä alkavat ketjut puuttuivat Horden Skyborne-aloituksesta. v4.17:ssä Stolen Supplies, The Grand Skyseer ja Unwelcome Spirits palasivat oppaaseen; muut puuttuvat yhä. Todennäköisesti datavirhe; palaa oppaaseen, kun data korjataan.
 - **22 questia**, joiden tavoite-esineelle datassa ei ole lähdettä (esim. Elixir of Agony, Coolant Heads Prevail), ja 3 maineeseen sidottua questia.
 
 ## Class-questit, jotka eivät ole reitillä
@@ -36,6 +36,7 @@ Opasta ei ole pelitestattu kokonaisuutena. Quest-data tulee QuestieDB:n Forever-
 - Ammattitehtävä on oppaassa vain, jos reitti kulkee sen antajan ja palauttajan kautta. Siksi **A Yeti of Your Own** (Engineering) puuttuu osalta luokista (v4.5:ssä kaikilta paitsi Horden Druidilta ja Roguelta) ja **Wild Leather** -tehtävät (Leatherworking) sekä **My First Alchemy Set** (Alchemy) osalta tai kaikilta Alliancen luokista.
 
 ## Dungeonit
+- **Just Compensation** (Alliance Shaman ja Horde Priest, Blackrock Spire, v4.17): QuestieDB-datassa quest vaatii nyt Return to Delianan / Mokvarin, joka tulee vasta Ectoplasm-ketjun lopussa, joten se puuttuu näiden luokkien oppaasta. Jos sinulla on Tier 0 -vyö ja -hanskat, voit tehdä sen itse ketjun jälkeen.
 - **Lost in the Thicket Things** (Alliance, Excavation Site, v4.13): askel sanoo "Tapa Ardin Grassman", mutta Ardin on ystävällinen NPC, joka pitää todennäköisesti vain löytää dungeonista. Älä yritä hyökätä häneen; quest palautetaan hänelle samassa paikassa.
 - **Test of Faith** (Horde, Thousand Needles, v4.7): QuestieDB-datassa ei ole enää hyppypaikan sijaintia, joten opas näyttää tehtävän tekstin Dorn Plainstalkerin luona. Hyppää lankuilta Thousand Needlesin reunalla ja palaa Dornin luo. Ketju jatkuu Scarlet Monasteryn Test of Lore -questiin.
 - **Craftsman's Writ: Truesilver Transformer** (Blackrock Depths, v4.7): QuestieDB merkitsi sen toistettavaksi päivittäiseksi questiksi, joten se ei ole enää oppaassa.

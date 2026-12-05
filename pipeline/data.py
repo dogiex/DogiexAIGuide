@@ -77,4 +77,8 @@ WARLOCK,CLASS_SORT=CLASSES[CLASSNAME]
 HORDE_ALL=2|16|32|128|(1<<33)
 ALLIANCE_ALL=1|4|8|64|(1<<32)
 _tr=set(int(m.group(1)) for m in re.finditer(r'QuestXP\.db\[(\d+)\]', open(R+'/QuestieDB/support/Forever/QuestXP/xpDB-traces.lua').read()))
-def TRACE_OK(qid): return qid in _tr
+# Tier 0.5 -ketjun Forever-luokkaquestit (An Earnest Proposition / Just Compensation 84147-84178):
+# quest-jäljityksissä (foreverQuestTraces.lua), mutta osa puuttuu XP-jäljityksistä. QuestieDB 217ea44
+# teki niistä 8922/8923- ja 8929/8930-ketjun ainoat aloitukset (käyttäjän valinta 2, 5.12.2026).
+TRACE_EXTRA=set(range(84147,84179))
+def TRACE_OK(qid): return qid in _tr or qid in TRACE_EXTRA
