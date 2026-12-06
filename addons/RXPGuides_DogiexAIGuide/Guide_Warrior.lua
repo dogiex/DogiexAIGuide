@@ -3226,7 +3226,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 << Horde Warrior
-#name 1-14 Zephras Isle, Barrens, Durotar (Warrior)
+#name 1-15 Zephras Isle, Barrens, Durotar (Warrior)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
 #defaultfor Skyborne
@@ -4012,18 +4012,161 @@ step
     .turnin 92700 >>Palauta: The Grand Skyseer
     .target Ayessa Dawnsinger
 step
-    .goto 2521,59.72,75.95
-    .vendor >>Myy harmaat roinat ja korjaa varusteet (Ergaan Eastwind)
-    .target Ergaan Eastwind
-step
-    .goto 2521,62.19,72.61
-    .vendor >>Osta ruokaa, noin 20
-    .target Donaal Downbreeze
+    .goto 2521,59.10,79.80
+    >>Puhu: |cRXP_FRIENDLY_Ayessa Dawnsinger|r
+    .accept 93735 >>Ota: The Broken Construct
+    .target Ayessa Dawnsinger
 step
     .goto 2521,58.10,78.30
     >>Puhu: |cRXP_FRIENDLY_Endaria Mistgaze|r
     .accept 93736 >>Ota: Unwelcome Spirits
     .target Endaria Mistgaze
+step
+    .goto 2521,59.10,73.00
+    >>Puhu: |cRXP_FRIENDLY_Riaani Nightwind|r
+    .turnin 93735 >>Palauta: The Broken Construct
+    .accept 93737 >>Ota: The Broken Construct
+    .target Riaani Nightwind
+step
+    .goto 2521,58.98,75.46
+    .vendor >>Myy harmaat roinat ja korjaa varusteet (Railee Thriceforged)
+    .target Railee Thriceforged
+step
+    .goto 2521,62.19,72.61
+    .vendor >>Osta ruokaa, noin 20
+    .target Donaal Downbreeze
+step
+    .goto 2521,59.10,73.00
+    >>Tapa |cRXP_ENEMY_Riaani Nightwind|r
+    .complete 93737,1
+    .mob Riaani Nightwind
+step
+    .goto 2521,52.10,66.50
+    >>Kerää |cRXP_LOOT_Crystallized Lightning|r (|cRXP_PICK_Construct Parts|r)
+    .complete 93737,2
+step
+    .goto 2521,44.20,75.00
+    >>Kerää |cRXP_LOOT_Air Construct Core|r (|cRXP_PICK_Construct Parts|r)
+    .complete 93737,4
+step
+    .goto 2521,52.90,51.70
+    >>Kerää |cRXP_LOOT_Enchanted Gyrozephyr|r (|cRXP_PICK_Construct Parts|r)
+    .complete 93737,3
+step
+    .goto 2521,59.10,73.00
+    >>Puhu: |cRXP_FRIENDLY_Riaani Nightwind|r
+    .turnin 93737 >>Palauta: The Broken Construct
+    .accept 93738 >>Ota: The Broken Construct
+    .target Riaani Nightwind
+step
+    .goto 2521,59.10,79.80
+    >>Puhu: |cRXP_FRIENDLY_Ayessa Dawnsinger|r
+    .turnin 93738 >>Palauta: The Broken Construct
+    .accept 93746 >>Ota: A Firm Response
+    .target Ayessa Dawnsinger
+step
+    .goto 2521,59.90,56.90
+    >>Tapa |cRXP_ENEMY_Belathaan Brightwish|r
+    .complete 93746,1
+    .mob Belathaan Brightwish
+step
+    .goto 2521,59.10,79.80
+    >>Puhu: |cRXP_FRIENDLY_Ayessa Dawnsinger|r
+    .turnin 93746 >>Palauta: A Firm Response
+    .accept 92871 >>Ota: In Service of Zephras
+    .accept 93740 >>Ota: Blood for Blood
+    .target Ayessa Dawnsinger
+step
+    .goto 2521,66.10,76.70
+    >>Puhu: |cRXP_FRIENDLY_Valennia Stormfist|r
+    .turnin 92871 >>Palauta: In Service of Zephras
+    .accept 93320 >>Ota: Tower Defense
+    .target Valennia Stormfist
+step
+    .goto 2521,69.70,67.10
+    >>Puhu: |cRXP_FRIENDLY_Yorana Windyreed|r
+    .turnin 93320 >>Palauta: Tower Defense
+    .accept 92642 >>Ota: Disrupting Logistics
+    .accept 92645 >>Ota: Breaking the Breaker
+    .target Yorana Windyreed
+step
+    .goto 2521,69.40,67.30
+    >>Tapa |cRXP_ENEMY_Al'Aketh Healer|r
+    >>Tapa |cRXP_ENEMY_Al'Aketh Brawler|r
+    .complete 92642,1
+    .complete 92642,2
+    .mob Al'Aketh Healer
+    .mob Al'Aketh Brawler
+step
+    .goto 2521,69.70,67.10
+    >>Puhu: |cRXP_FRIENDLY_Yorana Windyreed|r
+    .turnin 92642 >>Palauta: Disrupting Logistics
+    .target Yorana Windyreed
+step
+    .goto 2521,65.60,65.60
+    >>Tapa |cRXP_ENEMY_Commander Belguilos|r
+    .complete 92645,1
+    .mob Commander Belguilos
+step
+    .goto 2521,69.70,67.10
+    >>Puhu: |cRXP_FRIENDLY_Yorana Windyreed|r
+    .turnin 92645 >>Palauta: Breaking the Breaker
+    .accept 92880 >>Ota: Return to Valanaar
+    .target Yorana Windyreed
+step
+    .goto 2521,66.10,76.70
+    >>Puhu: |cRXP_FRIENDLY_Valennia Stormfist|r
+    .turnin 92880 >>Palauta: Return to Valanaar
+    .accept 92881 >>Ota: The High Elder's Request
+    .target Valennia Stormfist
+step
+    .goto 2521,66.20,76.50
+    >>Puhu: |cRXP_FRIENDLY_Talaanis Shadowsong|r
+    .turnin 92881 >>Palauta: The High Elder's Request
+    .accept 92643 >>Ota: The Turncoat
+    .target Talaanis Shadowsong
+step
+    .goto 2521,63.80,68.60
+    >>Kerää |cRXP_LOOT_Al'Aketh Windstone Charm|r (|cRXP_ENEMY_Al'Aketh Preacher|r, |cRXP_ENEMY_Al'Aketh Pillager|r, |cRXP_ENEMY_Al'Aketh Guardian|r)
+    .complete 93740,1
+    .mob Al'Aketh Preacher
+    .mob Al'Aketh Pillager
+    .mob Al'Aketh Guardian
+step
+    .goto 2521,59.10,79.80
+    >>Puhu: |cRXP_FRIENDLY_Ayessa Dawnsinger|r
+    .turnin 93740 >>Palauta: Blood for Blood
+    .target Ayessa Dawnsinger
+step
+    .goto 2521,56.20,60.60
+    >>Tapa |cRXP_ENEMY_DNT KILL CREDIT|r
+    >>Tapa |cRXP_ENEMY_Dead Cultist|r
+    .complete 92643,1
+    .complete 92643,2
+    .mob DNT KILL CREDIT
+    .mob Dead Cultist
+step
+    .goto 2521,56.30,59.20
+    >>Puhu: |cRXP_FRIENDLY_Dead Cultist|r
+    .turnin 92643 >>Palauta: The Turncoat
+    .accept 92644 >>Ota: Unfortunate News
+    .target Dead Cultist
+step
+    .goto 2521,66.20,76.50
+    >>Puhu: |cRXP_FRIENDLY_Talaanis Shadowsong|r
+    .turnin 92644 >>Palauta: Unfortunate News
+    .accept 94568 >>Ota: The Cult's True Plans
+    .target Talaanis Shadowsong
+step
+    .goto 2521,66.20,76.50
+    >>Tapa |cRXP_ENEMY_Talaanis Shadowsong|r
+    .complete 94568,1
+    .mob Talaanis Shadowsong
+step
+    .goto 2521,66.20,76.50
+    >>Puhu: |cRXP_FRIENDLY_Talaanis Shadowsong|r
+    .turnin 94568 >>Palauta: The Cult's True Plans
+    .target Talaanis Shadowsong
 step
     .goto 2521,56.70,35.30
     >>Kerää |cRXP_LOOT_Wind Hollow Essence|r (|cRXP_ENEMY_Wind Hollow|r)
@@ -4065,6 +4208,10 @@ step
     .turnin 1498 >>Palauta: Path of Defense
     .accept 1502 >>Ota: Thun'grim Firegaze
     .target Uzzek
+step
+    .goto 1413/1,-2568.39,-356.95
+    .vendor >>Myy harmaat roinat (Nargal Deatheye)
+    .target Nargal Deatheye
 step
     .goto 1413/1,-3173.35,-434.64
     >>Puhu: |cRXP_FRIENDLY_Thun'grim Firegaze|r

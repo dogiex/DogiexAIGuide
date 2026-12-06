@@ -492,6 +492,7 @@ step
     .goto 1426/0,-527.44,-5590.98
     >>Puhu: |cRXP_FRIENDLY_Maxan Anvol|r
     .accept 5637 >>Ota: Desperate Prayer
+    .accept 94776 >>Ota: Divine Grace
     .accept 94824 >>Ota: Confounding Flash
     .target Maxan Anvol
 step
@@ -520,14 +521,26 @@ step
     .turnin 320 >>Palauta: Return to Bellowfiz
     .target Pilot Bellowfiz
 step
+    .goto 1426/0,-529.41,-5590.65
+    .trainer >>Priest-trainer (taso 10): Desperate Prayer Human Dwarf, Mind Blast, Shadow Word Pain r2, Lesser Heal r3, Touch of Weakness Undead
+    .target Maxan Anvol
+step
+    .goto 1426/0,-660.91,-5528.93
+    .trainer >>|cRXP_WARN_Ammatti: Mining 50+|r. Opettele Journeyman Mining (max 150) ja uudet reseptit: |cRXP_FRIENDLY_Yarr Hammerstone|r
+    .skill mining,<50,1
+    .skill mining,150,1,1
+    .target Yarr Hammerstone
+step
+    .goto 1426/0,-669.28,-5531.23
+    .trainer >>|cRXP_WARN_Ammatti: Engineering 50+|r. Opettele Journeyman Engineering (max 150) ja uudet reseptit: |cRXP_FRIENDLY_Bronk Guzzlegear|r
+    .skill engineering,<50,1
+    .skill engineering,150,1,1
+    .target Bronk Guzzlegear
+step
     .goto 1426/0,-680.12,-5489.20
     >>Puhu: |cRXP_FRIENDLY_Beldin Steelgrill|r
     .turnin 400 >>Palauta: Tools for Steelgrill
     .target Beldin Steelgrill
-step
-    .goto 1426/0,-529.41,-5590.65
-    .trainer >>Priest-trainer (taso 10): Desperate Prayer Human Dwarf, Mind Blast, Shadow Word Pain r2, Lesser Heal r3, Touch of Weakness Undead
-    .target Maxan Anvol
 step
     .goto 1426/0,-818.02,-5807.68
     >>Kerää |cRXP_LOOT_Stoneanvil's Rifle|r (|cRXP_PICK_Stoneanvil's Rifle|r)
@@ -596,12 +609,6 @@ step
     .skill fishing,150,1,1
     .target Arnold Leland
 step
-    .goto 1453/0,693.45,-8434.03
-    .trainer >>|cRXP_WARN_Ammatti: Mining 50+|r. Opettele Journeyman Mining (max 150) ja uudet reseptit: |cRXP_FRIENDLY_Gelman Stonehand|r
-    .skill mining,<50,1
-    .skill mining,150,1,1
-    .target Gelman Stonehand
-step
     .goto 1453/0,1175.61,-8721.07
     .trainer >>|cRXP_WARN_Ammatti: Herbalism 50+|r. Opettele Journeyman Herbalism (max 150) ja uudet reseptit: |cRXP_FRIENDLY_Shylamiir|r
     .skill herbalism,<50,1
@@ -632,12 +639,6 @@ step
     .skill enchanting,150,1,1
     .target Betty Quin
 step
-    .goto 1453/0,647.75,-8349.82
-    .trainer >>|cRXP_WARN_Ammatti: Engineering 50+|r. Opettele Journeyman Engineering (max 150) ja uudet reseptit: |cRXP_FRIENDLY_Sprite Jumpsprocket|r
-    .skill engineering,<50,1
-    .skill engineering,150,1,1
-    .target Sprite Jumpsprocket
-step
     .goto 1453/0,477.30,-8725.58
     .trainer >>|cRXP_WARN_Ammatti: Leatherworking 50+|r. Opettele Journeyman Leatherworking (max 150) ja uudet reseptit: |cRXP_FRIENDLY_Simon Tanner|r
     .skill leatherworking,<50,1
@@ -649,6 +650,11 @@ step
     .skill tailoring,<50,1
     .skill tailoring,150,1,1
     .target Georgio Bolero
+step
+    .goto 1453/0,862.86,-8512.45
+    >>Puhu: |cRXP_FRIENDLY_High Priestess Laurena|r
+    .turnin 94776 >>Palauta: Divine Grace
+    .target High Priestess Laurena
 step << Dwarf
     .goto 1453/0,862.86,-8512.45
     >>Puhu: |cRXP_FRIENDLY_High Priestess Laurena|r
@@ -662,6 +668,10 @@ step
     >>Puhu: |cRXP_FRIENDLY_Senir Whitebeard|r
     .accept 287 >>Ota: Frostmane Hold
     .target Senir Whitebeard
+step
+    .goto 1426/0,-428.45,-5590.65
+    .vendor >>Myy harmaat roinat ja korjaa varusteet (Grawn Thromwyn)
+    .target Grawn Thromwyn
 step
     .goto 1426/0,-458.49,-5499.05
     >>Puhu: |cRXP_FRIENDLY_Razzle Sprysprocket|r
@@ -706,14 +716,6 @@ step
     .turnin 287 >>Palauta: Frostmane Hold
     .accept 291 >>Ota: The Reports
     .target Senir Whitebeard
-step
-    .goto 1426/0,-428.45,-5590.65
-    .vendor >>Myy harmaat roinat ja korjaa varusteet (Grawn Thromwyn)
-    .target Grawn Thromwyn
-step
-    .goto 1426/0,-531.38,-5601.49
-    .vendor >>Osta vettä (Ice Cold Milk) ja ruokaa, noin 20+20
-    .target Innkeeper Belm
 step
     .goto 1426/0,-222.09,-5351.30
     >>Kerää |cRXP_LOOT_Shimmerweed|r (|cRXP_ENEMY_Frostmane Seer|r, |cRXP_PICK_Shimmerweed Basket|r)
@@ -877,6 +879,10 @@ step
     .vendor >>Myy harmaat roinat (Grenil Steelfury)
     .target Grenil Steelfury
 step
+    .goto 1455/0,-857.09,-4840.69
+    .vendor >>Osta vettä (Ice Cold Milk) ja ruokaa, noin 20+20
+    .target Innkeeper Firebrew
+step
     .zone Loch Modan >>Matkusta: Loch Modan. Dun Moroghin itäpäästä tunnelin läpi Loch Modaniin. Thelsamar on länsiosassa
 step
     .goto 1432/0,-2929.93,-5424.77
@@ -898,6 +904,10 @@ step
     >>Puhu: |cRXP_FRIENDLY_Grenhild Darktalon|r
     .accept 86667 >>Ota: Snowbound
     .target Grenhild Darktalon
+step
+    .goto 1432/0,-2973.79,-5377.86
+    .home >>Aseta Hearthstone tähän (Innkeeper Hearthstove)
+    .target Innkeeper Hearthstove
 step
     .goto 1432/0,-3014.33,-5366.82
     >>Puhu: |cRXP_FRIENDLY_Brock Stoneseeker|r
@@ -1088,10 +1098,8 @@ step
     .vendor >>Osta vettä (Ice Cold Milk) ja ruokaa, noin 20+20
     .target Innkeeper Firebrew
 step
-    .goto 1455/0,-1152.39,-4821.12
-    .fly Thelsamar >>Lennä: Thelsamar
-    .target Gryth Thurden
-    .zoneskip Loch Modan
+    .hs >>Hearthstone: Innkeeper Hearthstove
+    .cooldown item,6948,>0
 step
     .goto 1432/0,-3014.33,-5366.82
     >>Puhu: |cRXP_FRIENDLY_Brock Stoneseeker|r
@@ -2091,7 +2099,7 @@ RXPGuides.RegisterGuide([[
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
 #defaultfor NightElf
-#next 10-13 Teldrassil, Darkshore (Priest)
+#next 10-13 Teldrassil, Dun Morogh, Darkshore (Priest)
 
 step
     .goto 1438/1,800.32,10460.17
@@ -2480,6 +2488,8 @@ step
     .goto 1438/1,983.62,9903.60
     >>Puhu: |cRXP_FRIENDLY_Laurna Morninglight|r
     .accept 5629 >>Ota: Returning Home
+    .accept 94775 >>Ota: Divine Grace
+    .accept 94823 >>Ota: Confounding Flash
     .target Laurna Morninglight
 step
     .goto 1438/1,879.75,9767.85
@@ -2533,14 +2543,102 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 << Alliance Priest
-#name 10-13 Teldrassil, Darkshore (Priest)
+#name 10-13 Teldrassil, Dun Morogh, Darkshore (Priest)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
 #defaultfor NightElf
 #next 12-15 Dun Morogh, Westfall (Priest)
 
 step
-    .zone Darnassus >>Matkusta: Darnassus. Darnassus: lennä Rut'theran Villageen ja kulje portaalista Darnassukseen
+    +Matkusta: Dun Morogh. Vaihda mannerta laivalla (Menethil Harbor - Auberdine / Theramore). Ironforgen portista ulos Dun Moroghiin
+step
+    .goto 1426/0,-906.67,-4612.55
+    >>Puhu: |cRXP_FRIENDLY_High Priestess Mims|r
+    .turnin 94823 >>Palauta: Confounding Flash
+    .target High Priestess Mims
+step
+    .zone Stormwind City >>Matkusta: Stormwind City. Stormwind: lento, tai Deeprun Tram Ironforgesta
+step
+    .goto 1453/0,484.25,-8832.50
+    .fp Stormwind >>Hae flight path: Stormwind
+    .target Dungar Longdrink
+step
+    .goto 1453/0,364.71,-8610.91
+    .trainer >>|cRXP_WARN_Ammatti: Cooking 50+|r. Opettele Journeyman Cooking (max 150) ja uudet reseptit: |cRXP_FRIENDLY_Stephen Ryback|r
+    .skill cooking,<50,1
+    .skill cooking,150,1,1
+    .target Stephen Ryback
+step
+    .goto 1453/0,767.47,-8802.61
+    .trainer >>|cRXP_WARN_Ammatti: Fishing 50+|r. Opettele Journeyman Fishing (max 150) ja uudet reseptit: |cRXP_FRIENDLY_Arnold Leland|r
+    .skill fishing,<50,1
+    .skill fishing,150,1,1
+    .target Arnold Leland
+step
+    .goto 1453/0,693.45,-8434.03
+    .trainer >>|cRXP_WARN_Ammatti: Mining 50+|r. Opettele Journeyman Mining (max 150) ja uudet reseptit: |cRXP_FRIENDLY_Gelman Stonehand|r
+    .skill mining,<50,1
+    .skill mining,150,1,1
+    .target Gelman Stonehand
+step
+    .goto 1453/0,1175.61,-8721.07
+    .trainer >>|cRXP_WARN_Ammatti: Herbalism 50+|r. Opettele Journeyman Herbalism (max 150) ja uudet reseptit: |cRXP_FRIENDLY_Shylamiir|r
+    .skill herbalism,<50,1
+    .skill herbalism,150,1,1
+    .target Shylamiir
+step
+    .goto 1453/0,469.48,-8716.43
+    .trainer >>|cRXP_WARN_Ammatti: Skinning 50+|r. Opettele Journeyman Skinning (max 150) ja uudet reseptit: |cRXP_FRIENDLY_Maris Granger|r
+    .skill skinning,<50,1
+    .skill skinning,150,1,1
+    .target Maris Granger
+step
+    .goto 1453/0,616.82,-8424.53
+    .trainer >>|cRXP_WARN_Ammatti: Blacksmithing 50+|r. Opettele Journeyman Blacksmithing (max 150) ja uudet reseptit: |cRXP_FRIENDLY_Therum Deepforge|r
+    .skill blacksmithing,<50,1
+    .skill blacksmithing,150,1,1
+    .target Therum Deepforge
+step
+    .goto 1453/0,801.52,-8849.87
+    .trainer >>|cRXP_WARN_Ammatti: Enchanting 50+|r. Opettele Journeyman Enchanting (max 150) ja uudet reseptit: |cRXP_FRIENDLY_Betty Quin|r
+    .skill enchanting,<50,1
+    .skill enchanting,150,1,1
+    .target Betty Quin
+step
+    .goto 1453/0,647.75,-8349.82
+    .trainer >>|cRXP_WARN_Ammatti: Engineering 50+|r. Opettele Journeyman Engineering (max 150) ja uudet reseptit: |cRXP_FRIENDLY_Sprite Jumpsprocket|r
+    .skill engineering,<50,1
+    .skill engineering,150,1,1
+    .target Sprite Jumpsprocket
+step
+    .goto 1453/0,800.65,-8938.14
+    .trainer >>|cRXP_WARN_Ammatti: Tailoring 50+|r. Opettele Journeyman Tailoring (max 150) ja uudet reseptit: |cRXP_FRIENDLY_Georgio Bolero|r
+    .skill tailoring,<50,1
+    .skill tailoring,150,1,1
+    .target Georgio Bolero
+step
+    .goto 1453/0,862.86,-8512.45
+    >>Puhu: |cRXP_FRIENDLY_High Priestess Laurena|r
+    .turnin 94775 >>Palauta: Divine Grace
+    .target High Priestess Laurena
+step
+    .goto 1453/0,796.14,-8520.56
+    .vendor >>Myy harmaat roinat (Brother Cassius)
+    .target Brother Cassius
+step
+    .zone Darnassus >>Matkusta: Darnassus. Vaihda mannerta laivalla (Menethil Harbor - Auberdine / Theramore). Darnassus: lennä Rut'theran Villageen ja kulje portaalista Darnassukseen
+step
+    .goto 1457/1,2431.53,9838.52
+    >>|cRXP_WARN_Ammattitehtävä (Fishing)|r: palauta jos tavoite on valmis, muuten ohita
+    .turnin 97943 >>Palauta: Camping 101: Fishing
+    .isOnQuest 97943
+    .target Astaia
+step
+    .goto 1457/1,2265.79,10088.63
+    >>|cRXP_WARN_Ammattitehtävä (Tailoring)|r: palauta jos tavoite on valmis, muuten ohita
+    .turnin 97950 >>Palauta: Camping 101: Tailoring
+    .isOnQuest 97950
+    .target Trianna
 step
     .goto 1457/1,2256.80,10081.50
     >>|cRXP_WARN_Ammattitehtävä (Leatherworking 90+)|r: puhu |cRXP_FRIENDLY_Lotherias|r
@@ -2548,42 +2646,6 @@ step
     >>Tavoite: Bring 1 Embossed Leather Gloves, 5 Embossed Leather Boots and 5 Embossed Leather Cloaks to Lotherias in Darnassus.
     .skill leatherworking,<90,1
     .target Lotherias
-step
-    .goto 1457/1,2419.46,10088.42
-    .trainer >>|cRXP_WARN_Ammatti: Cooking 50+|r. Opettele Journeyman Cooking (max 150) ja uudet reseptit: |cRXP_FRIENDLY_Alegorn|r
-    .skill cooking,<50,1
-    .skill cooking,150,1,1
-    .target Alegorn
-step
-    .goto 1457/1,2431.53,9838.52
-    .trainer >>|cRXP_WARN_Ammatti: Fishing 50+|r. Opettele Journeyman Fishing (max 150) ja uudet reseptit: |cRXP_FRIENDLY_Astaia|r
-    .skill fishing,<50,1
-    .skill fishing,150,1,1
-    .target Astaia
-step
-    .goto 1457/1,2430.89,9758.21
-    .trainer >>|cRXP_WARN_Ammatti: Herbalism 50+|r. Opettele Journeyman Herbalism (max 150) ja uudet reseptit: |cRXP_FRIENDLY_Firodren Mooncaller|r
-    .skill herbalism,<50,1
-    .skill herbalism,150,1,1
-    .target Firodren Mooncaller
-step
-    .goto 1457/1,2259.55,10081.22
-    .trainer >>|cRXP_WARN_Ammatti: Skinning 50+|r. Opettele Journeyman Skinning (max 150) ja uudet reseptit: |cRXP_FRIENDLY_Eladriel|r
-    .skill skinning,<50,1
-    .skill skinning,150,1,1
-    .target Eladriel
-step
-    .goto 1457/1,2320.30,10145.72
-    .trainer >>|cRXP_WARN_Ammatti: Enchanting 50+|r. Opettele Journeyman Enchanting (max 150) ja uudet reseptit: |cRXP_FRIENDLY_Taladan|r
-    .skill enchanting,<50,1
-    .skill enchanting,150,1,1
-    .target Taladan
-step
-    .goto 1457/1,2267.27,10080.37
-    .trainer >>|cRXP_WARN_Ammatti: Tailoring 50+|r. Opettele Journeyman Tailoring (max 150) ja uudet reseptit: |cRXP_FRIENDLY_Me'lynn|r
-    .skill tailoring,<50,1
-    .skill tailoring,150,1,1
-    .target Me'lynn
 step
     .goto 1457/1,2520.32,9665.26
     >>Puhu: |cRXP_FRIENDLY_Priestess Alathea|r
@@ -2598,28 +2660,8 @@ step
     .goto 1457/1,2534.08,10085.88
     >>Puhu: |cRXP_FRIENDLY_Rellian Greenspyre|r
     .turnin 922 >>Palauta: Rellian Greenspyre
-    .target Rellian Greenspyre
-step
-    .goto 1457/1,2431.53,9838.52
-    >>|cRXP_WARN_Ammattitehtävä (Fishing)|r: palauta jos tavoite on valmis, muuten ohita
-    .turnin 97943 >>Palauta: Camping 101: Fishing
-    .isOnQuest 97943
-    .target Astaia
-step
-    .goto 1457/1,2265.79,10088.63
-    >>|cRXP_WARN_Ammattitehtävä (Tailoring)|r: palauta jos tavoite on valmis, muuten ohita
-    .turnin 97950 >>Palauta: Camping 101: Tailoring
-    .isOnQuest 97950
-    .target Trianna
-step
-    .goto 1457/1,2534.08,10085.88
-    >>Puhu: |cRXP_FRIENDLY_Rellian Greenspyre|r
     .accept 923 >>Ota: Tumors
     .target Rellian Greenspyre
-step
-    .goto 1457/1,2533.23,10129.92
-    .vendor >>Myy harmaat roinat (Lelanai)
-    .target Lelanai
 step
     .goto 1457/1,2551.01,9632.09
     >>Puhu: |cRXP_FRIENDLY_Priestess A'moora|r
@@ -2725,6 +2767,10 @@ step
     .turnin 97942 >>Palauta: Camping 101: First Aid
     .isOnQuest 97942
     .target Byancie
+step
+    .goto 1438/1,968.85,9821.81
+    .vendor >>Myy harmaat roinat (Jeena Featherbow)
+    .target Jeena Featherbow
 step
     .goto 1438/1,963.25,9811.97
     >>Puhu: |cRXP_FRIENDLY_Sentinel Kyra Starsong|r
@@ -2972,10 +3018,6 @@ RXPGuides.RegisterGuide([[
 step
     .zone Stormwind City >>Matkusta: Stormwind City. Stormwind: lento, tai Deeprun Tram Ironforgesta
 step
-    .goto 1453/0,484.25,-8832.50
-    .fp Stormwind >>Hae flight path: Stormwind
-    .target Dungar Longdrink
-step
     .goto 1453/0,862.33,-8512.45
     .trainer >>Priest-trainer (taso 12): Shadow Word Pain, Lesser Heal r2, Smite r2, Power Word Shield, Renew, Desperate Prayer Human Dwarf, Mind Blast, Shadow Word Pain r2, Lesser Heal r3 ...
     .target High Priestess Laurena
@@ -3059,21 +3101,21 @@ step
     .skill tailoring,<50,1
     .skill tailoring,150,1,1
     .target Georgio Bolero
-step << Gnome
+step << Dwarf/Gnome/NightElf
     .goto 1453/0,862.86,-8512.45
     >>Puhu: |cRXP_FRIENDLY_High Priestess Laurena|r
     .accept 94821 >>Ota: Confounding Flash
     .target High Priestess Laurena
 step
     +Matkusta: Dun Morogh. Ironforgen portista ulos Dun Moroghiin
-step << Gnome
+step << Dwarf/Gnome/NightElf
     .goto 1426/0,-906.67,-4612.55
     >>Puhu: |cRXP_FRIENDLY_High Priestess Mims|r
     .turnin 94821 >>Palauta: Confounding Flash
     .target High Priestess Mims
 step
     .zone Stormwind City >>Matkusta: Stormwind City. Stormwind: lento, tai Deeprun Tram Ironforgesta
-step << Human
+step << Dwarf/Human
     .goto 1453/0,862.86,-8512.45
     >>Puhu: |cRXP_FRIENDLY_High Priestess Laurena|r
     .accept 94773 >>Ota: Divine Grace
@@ -3081,7 +3123,7 @@ step << Human
 step
     .goto 1453/0,862.86,-8512.45
     >>Suorita questin tavoite
-step << Human
+step << Dwarf/Human
     .goto 1453/0,862.86,-8512.45
     >>Puhu: |cRXP_FRIENDLY_High Priestess Laurena|r
     .turnin 94773 >>Palauta: Divine Grace
@@ -10167,7 +10209,7 @@ step
     >>Tapa |cRXP_ENEMY_Scarlet Commander Mograine|r
     >>Tapa |cRXP_ENEMY_Herod|r
     >>Tapa |cRXP_ENEMY_Houndmaster Loksey|r
-    >>Kerää |cRXP_LOOT_The Lost Magic of the Runemasters|r
+    >>Kerää |cRXP_LOOT_The Lost Magic of the Runemasters|r (|cRXP_PICK_The Lost Magic of the Runemasters|r)
     .complete 1050,1
     .complete 1053,1
     .complete 1053,2

@@ -9,7 +9,6 @@ Opasta ei ole pelitestattu kokonaisuutena. Quest-data tulee QuestieDB:n Forever-
 - **An Alarming Request, Starving Arcane ja Heart of Disruption** (Alliance, Dalaran, v4.5): QuestieDB-datassa questin antajalta (Emissary Jacques) puuttuu faction-tieto, joten ne puuttuvat oppaasta.
 - **The Source of the Corruption** (Felwood/Mount Hyjal, Horde v4.8, Alliance v4.9): QuestieDB-datassa palauttaja Ketharas on vain Alliancelle ystävällinen ja nyt vain Mount Hyjalissa, joten quest puuttuu kummankin factionin oppaasta. Jos teet sen pelissä, kerro missä Ketharas on ja onnistuiko palautus.
 - **Ratsuquestit Your First Riding Wolf ja An Epic Ride** (Horde, v4.11): QuestieDB näyttää ne nyt vasta, kun hahmolla on Riding-taito, eikä opas opeta ratsastusta, joten ne puuttuvat oppaasta.
-- **Zephras Islen aloitusquestit Horden Skybornelle** (v4.16): QuestieDB-datassa The Grand Skyseer ja The Broken Construct ovat nyt vain Taureneille ja Stolen Supplies vain Alliancen Skybornelle, joten niistä alkavat ketjut puuttuivat Horden Skyborne-aloituksesta. v4.17:ssä Stolen Supplies, The Grand Skyseer ja Unwelcome Spirits palasivat oppaaseen; muut puuttuvat yhä. Todennäköisesti datavirhe; palaa oppaaseen, kun data korjataan.
 - **22 questia**, joiden tavoite-esineelle datassa ei ole lähdettä (esim. Elixir of Agony, Coolant Heads Prevail), ja 3 maineeseen sidottua questia.
 
 ## Class-questit, jotka eivät ole reitillä

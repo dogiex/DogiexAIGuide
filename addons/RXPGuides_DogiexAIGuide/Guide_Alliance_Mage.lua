@@ -10375,7 +10375,7 @@ step
     >>Tapa |cRXP_ENEMY_Herod|r
     >>Tapa |cRXP_ENEMY_Houndmaster Loksey|r
     >>Kerää |cRXP_LOOT_Rituals of Power|r (|cRXP_PICK_Rituals of Power|r)
-    >>Kerää |cRXP_LOOT_The Lost Magic of the Runemasters|r
+    >>Kerää |cRXP_LOOT_The Lost Magic of the Runemasters|r (|cRXP_PICK_The Lost Magic of the Runemasters|r)
     .complete 1050,1
     .complete 1053,1
     .complete 1053,2

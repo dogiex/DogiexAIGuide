@@ -1668,7 +1668,24 @@ step
     .goto 1429/0,108.90,-9471.84
     >>Puhu: |cRXP_FRIENDLY_Josephine Carson|r
     .turnin 94863 >>Palauta: Taming the Beast
+    .accept 94864 >>Ota: Taming the Beast
     .target Josephine Carson
+step
+    .goto 1429/0,1.31,-9721.81
+    >>Tapa |cRXP_ENEMY_Young Forest Bear|r
+    .complete 94864,1
+    .mob Young Forest Bear
+step
+    .goto 1429/0,108.90,-9471.84
+    >>Puhu: |cRXP_FRIENDLY_Josephine Carson|r
+    .turnin 94864 >>Palauta: Taming the Beast
+    .accept 94793 >>Ota: Training the Beast
+    .target Josephine Carson
+step
+    .goto 1429/0,84.61,-9476.47
+    >>Puhu: |cRXP_FRIENDLY_Isaac Chan|r
+    .turnin 94793 >>Palauta: Training the Beast
+    .target Isaac Chan
 ]])
 
 RXPGuides.RegisterGuide([[
@@ -1783,6 +1800,10 @@ step
     .accept 35 >>Ota: Further Concerns
     .accept 76 >>Ota: The Jasperlode Mine
     .target Marshal Dughan
+step
+    .goto 1429/0,77.32,-9476.23
+    .vendor >>Myy harmaat roinat ja korjaa varusteet (Nordun Steadysight)
+    .target Nordun Steadysight
 step
     .goto 1429/0,331.04,-9895.41
     >>Puhu: |cRXP_FRIENDLY_Ma Stonefield|r
@@ -1901,9 +1922,12 @@ step
     >>Scout through the Jasperlode Mine
     .complete 76,1
 step
-    .goto 1429/0,77.32,-9476.23
-    .vendor >>Myy harmaat roinat ja korjaa varusteet (Nordun Steadysight)
-    .target Nordun Steadysight
+    .goto 1429/0,107.17,-9472.53
+    .trainer >>Hunter-trainer (taso 12): Wing Clip, Mend Pet, Great Stamina r2, Natural Armor r2
+    .target Josephine Carson
+step
+    .hs >>Hearthstone: Innkeeper Farley
+    .cooldown item,6948,>0
 step
     .goto 1429/0,74.20,-9464.89
     >>Puhu: |cRXP_FRIENDLY_Marshal Dughan|r
@@ -1912,10 +1936,6 @@ step
     .accept 59 >>Ota: Cloth and Leather Armor
     .accept 239 >>Ota: Westbrook Garrison Needs Help!
     .target Marshal Dughan
-step
-    .goto 1429/0,107.17,-9472.53
-    .trainer >>Hunter-trainer (taso 12): Wing Clip, Mend Pet, Great Stamina r2, Natural Armor r2
-    .target Josephine Carson
 step
     .goto 1429/0,695.47,-9663.95
     >>Puhu: |cRXP_FRIENDLY_Deputy Rainer|r
@@ -11062,7 +11082,7 @@ step
     >>Tapa |cRXP_ENEMY_Scarlet Commander Mograine|r
     >>Tapa |cRXP_ENEMY_Herod|r
     >>Tapa |cRXP_ENEMY_Houndmaster Loksey|r
-    >>Kerää |cRXP_LOOT_The Lost Magic of the Runemasters|r
+    >>Kerää |cRXP_LOOT_The Lost Magic of the Runemasters|r (|cRXP_PICK_The Lost Magic of the Runemasters|r)
     .complete 1050,1
     .complete 1053,1
     .complete 1053,2
