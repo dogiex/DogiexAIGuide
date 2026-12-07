@@ -1,22 +1,31 @@
-Dogiex's AI Guide: 1-60 (Forever) v4.18
+Dogiex's AI Guide: 1-60 (Forever) v4.19
 
-Quest-datan päivitys (QuestieDB 7bf6f56 -> be58060, 1.1.10; 8 committia: rotuvaatimukset jäljitysdatasta, Zephras Islen Call of Earth -ketju kaikille Horden Shamaneille ja Call of Fire 98517 vain Horden Skybornelle, The Curse of the Tidesin alttarin sijainti, The Lost Magic of the Runemasters Scarlet Monasteryyn, outojen NPC- ja objektihavaintojen poisto, lentomestareiden npcFlags, käännös). Dataan muuttui 89 questia, joista 63 on oppaassa (lähinnä rotuvaatimuksia).
+Quest-datan päivitys (QuestieDB be58060 -> 3544060, 1.1.11; 20 committia: Forever-questikorjaukset, quest-jäljitysten uudelleengenerointi koko arkistosta, tarpeettomien rotukorjausten poisto, NPC-korjaukset). Dataan muuttui 222 questia, joista 96 on oppaassa (lähinnä vaihtoehtoiset versiot `exclusiveTo` ja esiquestit).
 
-Uutena (datakorjausten myötä, ei poistoja):
-- Horde, Skyborne-aloitus Zephras Islella (Druid, Hunter, Rogue, Shaman, Warrior): 14 questia palasi: Disrupting Logistics 92642, The Turncoat 92643, Unfortunate News 92644, Breaking the Breaker 92645, In Service of Zephras 92871, Return to Valanaar 92880, The High Elder's Request 92881, Tower Defense 93320, The Broken Construct 93735, 93737 ja 93738, Blood for Blood 93740, A Firm Response 93746 ja The Cult's True Plans 94568. v4.16:ssa pudonneet 17 Zephras-questia ovat nyt kaikki taas oppaassa.
-- Alliance Hunter, Northshire-aloitus: Training the Beast 94793 ja Taming the Beast 94864 (class-questit, rotuvaatimus korjattiin datassa).
-- Alliance Priest: Divine Grace 94776 (Coldridge-aloitus), Divine Grace 94775 ja Confounding Flash 94823 (Shadowglen-aloitus).
+Poistuneet (peruste datassa):
+- An Earnest Proposition, vanhat versiot 8905-8920 (kaikki luokat paitsi Horde Paladin): data merkitsi ne uusien versioiden (84147-84162, 97411, 97447) vaihtoehdoiksi, joten jokainen luokka tekee nyt vain yhden version. Blackrock Spire tai Stratholme -1 questi; Tier 0.5 -ketju itse ennallaan.
+- Toil and Trouble 86925 ja Felfire Burn, Cauldron Bubble 86926 (kaikki luokat): ketju vaatii nyt An Unlikely Source 86804:n, joka ei ole reitillä.
+- Microcrystal Contamination 87494 (kaikki luokat): alkaa nyt Un'Goron raptorien pudottamasta esineestä NPC:n sijaan.
+- Horde: Notarized Claim 97006 ja Wood Remains 97007 (vaatii nyt Sawyer's Legacy 97001:n, joka alkaa objektista eikä ole reitillä).
+- Alliance: Old Habits 98223 (vaatii nyt From the Ashes 98221:n, ei reitillä) ja End of the Dark Horde 97883 (vaatii questin 84377, jolla ei ole antajaa).
+- Alliance Paladin: Some Good News -ketju 81762, 81764, 81765 ja In Search of Aeonas 96476 (vaativat nyt Aeonas the Vindicated 79970:n ja By The Light's Grace 79963:n tai questin 81766, joita ei voi reitittää).
+- Rogue (molemmat factionit): Best Laid Plans -ketju 80453, 80454, 80455 (vaatii nyt The Talisman of Kazdor 80411:n, Season of Discovery -quest, ei reitillä).
+- Alliance Druid: Assisting Arch Druid Staghelm 3763 ja A Call to Arms: The Plaguelands! 5091 korvautuivat vaihtoehtoisilla versioillaan 3789 ja 5066.
 
-Muut muutokset: The Lost Magic of the Runemasters -keräysaskeleeseen lisättiin datan objektilähde (tekstimuutos, useimmat Alliancen luokat).
+Reittisiirtymät (normaaleja questeja, data muutti reittiä):
+- Horde, kaikki luokat: uutena A Pain in the Neck 96873. Paladin: uutena Ott of Tarren Mill 97178. Warlock ja Warrior: uutena Timbermaw Ally 8460 ja Speak to Nafien 8462. Warrior: pois Frosty Favors -ketju (84135, 84137, 84138, 84146, 84211, 84212, 84213). Rogue: pois Swift as the Wind 99204.
+- Alliance Druid: uutena Krazek-ketju (1056, 1057, 1059), 1097, 2969, 2970, 2972, 3789, 3841, Better Late Than Never -ketju (5021, 5022, 5048, 5050) ja 5066. Hunter: pois 97883 (yllä), uutena Hungry! 1177. Paladin: pois Better Late Than Never -ketju (5021, 5022, 5048, 5050), uutena 2992, 2993, 2994. Shaman: uutena Material Assistance 97168. Warlock: uutena 1389 ja Kum'ishan ketju (93429, 93430, 93464, 93465, 93678, 93679, 93684, 93685).
 
-Pääreittien (tasot 22-60) questit ennallaan. Kaikki luokat tasolle 60 kummallakin factionilla. Class- ja dungeon-kattavuus ei heikentynyt.
-Simuloitu aika tasolle 60 (timesim.py, 18 s/tappo, 28 yhdistelmää per factioni): Horde 5858 -> 5860 min (+0,0 %; Skyborne-aloitusten lisäquestit), Alliance 6234 -> 6237 min (+0,0 %).
+Huomio: Priestin Cenarion Aid 8254 on datassa merkitty oman itsensä ohjausquestiksi, joten Of Coursers We Know 8255 tehdään nyt ennen Cenarion Aidia. Jos Cenarion Aid ei enää ole otettavissa, ohita sen askeleet (ks. Tunnetut ongelmat).
+
+Kaikki luokat tasolle 60 kummallakin factionilla. Class- ja dungeon-kattavuuden muutokset johtuvat yllä luetelluista datamuutoksista.
+Simuloitu aika tasolle 60 (timesim.py, 18 s/tappo, 28 yhdistelmää per factioni): Horde 5859 -> 5866 min (+0,1 %), Alliance 6237 -> 6241 min (+0,1 %).
 Validointi 0 virhettä ja Lua-latauskoe kaikille faction- ja luokkayhdistelmille.
 
 Korjatut issuet: ei.
 
-Quest-data: QuestieDB (Forever), commit be58060 (1.1.10). Opasta ei ole pelitestattu kokonaisuutena.
+Quest-data: QuestieDB (Forever), commit 3544060 (1.1.11). Opasta ei ole pelitestattu kokonaisuutena.
 
 Asennus: poista vanhat kansiot ja pura zip kansioon `World of Warcraft\_forever_\Interface\AddOns\`.
-- RestedXP: `RXPGuides_DogiexAIGuide_v4.18.zip` -> `Interface/AddOns/RXPGuides_DogiexAIGuide`
-- Guidelime: `Guidelime_DogiexAIGuide_v4.18.zip` -> `Interface/AddOns/Guidelime_DogiexAIGuide`
+- RestedXP: `RXPGuides_DogiexAIGuide_v4.19.zip` -> `Interface/AddOns/RXPGuides_DogiexAIGuide`
+- Guidelime: `Guidelime_DogiexAIGuide_v4.19.zip` -> `Interface/AddOns/Guidelime_DogiexAIGuide`

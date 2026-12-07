@@ -5,6 +5,8 @@ Nämä asiat tiedetään jo. Niistä ei tarvitse tehdä uutta ilmoitusta, ellei 
 Opasta ei ole pelitestattu kokonaisuutena. Quest-data tulee QuestieDB:n Forever-datasta, joten osa puutteista korjautuu, kun QuestieDB päivittyy.
 
 ## Questit, jotka puuttuvat oppaasta
+- **Toil and Trouble ja Felfire Burn, Cauldron Bubble** (v4.19): QuestieDB-datassa ketju vaatii nyt An Unlikely Source -questin, joka ei ole reitillä.
+- **Microcrystal Contamination** (Un'Goro, v4.19): alkaa datassa nyt raptorien pudottamasta esineestä, joten se ei ole oppaassa. Jos esine putoaa, voit tehdä questin itse.
 - **Noin 30 questia kummallekin factionille**: kohde on elite- tai rare-mob (esim. WANTED: Bruuz, Chol'aruk the Ravener) tai Foreverin uusi quest ilman sijaintitietoa (esim. Finding Warmth, Rime's Wrath, Important Heirlooms).
 - **An Alarming Request, Starving Arcane ja Heart of Disruption** (Alliance, Dalaran, v4.5): QuestieDB-datassa questin antajalta (Emissary Jacques) puuttuu faction-tieto, joten ne puuttuvat oppaasta.
 - **The Source of the Corruption** (Felwood/Mount Hyjal, Horde v4.8, Alliance v4.9): QuestieDB-datassa palauttaja Ketharas on vain Alliancelle ystävällinen ja nyt vain Mount Hyjalissa, joten quest puuttuu kummankin factionin oppaasta. Jos teet sen pelissä, kerro missä Ketharas on ja onnistuiko palautus.
@@ -17,10 +19,14 @@ Opasta ei ole pelitestattu kokonaisuutena. Quest-data tulee QuestieDB:n Forever-
 - **Master of Disguise** (Rogue): antajalla ja palauttajalla ei ole sijaintia datassa.
 - **The Horn of Xelthos, Goblin Lockpicks ja The Eye of Bhossca** (Rogue, v4.15): QuestieDB-datassa The Horn of Xelthos vaatii nyt arkun Shadowfang Keepistä, mutta arkun sijaintia ei ole datassa, joten ketju puuttuu oppaasta. (v4.7-v4.14 opas ohjasi The Horn of Xelthosiin ilman tavoitetta.)
 
+- **Best Laid Plans, One Last Drop ja Biding Our Time** (Rogue, v4.19): QuestieDB-datassa ketju vaatii nyt The Talisman of Kazdorin (Season of Discovery -quest), joten se puuttuu oppaasta.
+- **Cenarion Aid** (Priest, v4.19): QuestieDB-datassa Cenarion Aid on virheellisesti merkitty oman itsensä ohjausquestiksi, joten opas tekee Of Coursers We Know -questin ensin ja Cenarion Aidin myöhemmin. Jos Cenarion Aid ei ole otettavissa (tai Of Coursers We Know ei ole otettavissa ilman sitä), ohita kyseiset askeleet. Kerro, miten pelissä toimi.
+
 ### Alliance (v3.0)
 - **Paladin**: The Test of Righteousness vaatii esineet Deadminesista ja Shadowfang Keepistä sekä Purified Kor Gemin (sama rakenne kuin Horden A Moon-Kissed Bladella), A Brother In Need -ketjun esiquest alkaa esineestä ja NPC:ltä puuttuu sijainti, Materials of Significance -questin esineillä ei ole lähdettä datassa, Oi! on Season of Discovery -quest (Alliancella v4.5:stä ja Hordella v4.10:stä alkaen se on reitillä, mutta sen olemassaolo Foreverissa on epävarma: ohita, jos sitä ei löydy).
 - **Rogue**: Ravenholdtin ketju (Syndicate Sabotage, What's the Big Idea?, Covert Extraction, A Way In, Master of Disguise) jää pois kuten Hordella, koska The Manor, Ravenholdt alkaa esineestä. SI:7 ja To Hulfdan! ovat vaihtoehtoisia ohjausquesteja.
 - **Mage**: Investigate the Blue Recluse -ketju (Manaweave Robe) ei ole reitillä, ja Research Access vaatii Season of Discovery -kirjastoquestit.
+- **Paladin (v4.19)**: Some Good News -ketju (The Mysterious Merchant, Elrick, Paladin of the Silver Hand) ja In Search of Aeonas puuttuvat, koska QuestieDB-datassa ne vaativat nyt questeja, joita ei voi reitittää.
 - **Warlock**: You Have Served Us Well (esiquest ei reitillä) ja Seeking Strahad.
 - **Druid**: Torwa Pathfinder.
 
