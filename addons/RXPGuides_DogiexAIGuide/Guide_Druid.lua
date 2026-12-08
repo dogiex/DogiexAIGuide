@@ -15005,8 +15005,16 @@ step
 step
     .goto 1418/0,-2223.44,-6677.29
     >>Puhu: |cRXP_FRIENDLY_Warlord Goretooth|r
-    .accept 4903 >>Ota: Warlord's Command
     .accept 98325 >>Ota: Blood and Thunder
+    .accept 4903 >>Ota: Warlord's Command
+    .target Warlord Goretooth
+step
+    .goto 1418/0,-2223.44,-6677.29
+    >>Puhu: |cRXP_FRIENDLY_Warlord Goretooth|r
+    .complete 98325,1
+step
+    .goto 1418/0,-2223.44,-6677.29
+    >>Puhu: |cRXP_FRIENDLY_Warlord Goretooth|r
     .turnin 98325 >>Palauta: Blood and Thunder
     .target Warlord Goretooth
 step
@@ -15168,6 +15176,10 @@ step
     .target Grisha
     .zoneskip Badlands
 step
+    .goto 1418/0,-2151.55,-6673.15
+    .vendor >>Myy harmaat roinat (Sranda)
+    .target Sranda
+step
     .goto 1418/0,-2228.42,-6680.61
     >>Puhu: |cRXP_FRIENDLY_Galamav the Marksman|r
     .turnin 4724 >>Palauta: The Pack Mistress
@@ -15182,10 +15194,6 @@ step
     >>Puhu: |cRXP_FRIENDLY_Warlord Goretooth|r
     .turnin 4903 >>Palauta: Warlord's Command
     .target Warlord Goretooth
-step
-    .goto 1418/0,-2151.55,-6673.15
-    .vendor >>Myy harmaat roinat (Sranda)
-    .target Sranda
 step
     .goto 1418/0,-2178.42,-6632.18
     .fly Flame Crest >>Lennä: Flame Crest
@@ -15383,6 +15391,10 @@ step
     .accept 8282 >>Ota: Noggle's Lost Satchel
     .target Noggle Ficklespragg
 step
+    .goto 1451/1,730.00,-6867.99
+    .home >>Aseta Hearthstone tähän (Calandrath)
+    .target Calandrath
+step
     .goto 1451/1,757.52,-6848.01
     >>Puhu: |cRXP_FRIENDLY_Windcaller Proudhorn|r
     .turnin 8281 >>Palauta: Stepping Up Security
@@ -15403,10 +15415,6 @@ step
     .turnin 8284 >>Palauta: The Twilight Mystery
     .accept 8285 >>Ota: The Deserter
     .target Geologist Larksbane
-step
-    .goto 1451/1,730.00,-6867.99
-    .home >>Aseta Hearthstone tähän (Calandrath)
-    .target Calandrath
 step
     .goto 1451/1,754.03,-6861.95
     >>Puhu: |cRXP_FRIENDLY_Vargus|r

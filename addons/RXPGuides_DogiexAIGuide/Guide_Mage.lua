@@ -15608,8 +15608,16 @@ step
 step
     .goto 1418/0,-2223.44,-6677.29
     >>Puhu: |cRXP_FRIENDLY_Warlord Goretooth|r
-    .accept 4903 >>Ota: Warlord's Command
     .accept 98325 >>Ota: Blood and Thunder
+    .accept 4903 >>Ota: Warlord's Command
+    .target Warlord Goretooth
+step
+    .goto 1418/0,-2223.44,-6677.29
+    >>Puhu: |cRXP_FRIENDLY_Warlord Goretooth|r
+    .complete 98325,1
+step
+    .goto 1418/0,-2223.44,-6677.29
+    >>Puhu: |cRXP_FRIENDLY_Warlord Goretooth|r
     .turnin 98325 >>Palauta: Blood and Thunder
     .target Warlord Goretooth
 step
