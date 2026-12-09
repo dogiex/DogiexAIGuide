@@ -1852,21 +1852,21 @@ step
     .accept 92462 >>Ota: Infestation Investigation
     .target Elatrell Featherlight
 step
-    .goto 2521,44.90,24.90
+    .goto 2521,43.90,26.20
     >>Tapa |cRXP_ENEMY_Pesky Cirrusfly|r
     .complete 92462,1
     .mob Pesky Cirrusfly
-step
-    .goto 2521,43.80,24.10
-    >>Puhu: |cRXP_FRIENDLY_Halaan Hawk-Eye|r
-    .accept 94414 >>Ota: The Anchors of Zephras
-    .target Halaan Hawk-Eye
 step
     .goto 2521,43.40,24.80
     >>Puhu: |cRXP_FRIENDLY_Elatrell Featherlight|r
     .turnin 92462 >>Palauta: Infestation Investigation
     .accept 92463 >>Ota: The Cirrusfly Queen
     .target Elatrell Featherlight
+step
+    .goto 2521,43.80,24.10
+    >>Puhu: |cRXP_FRIENDLY_Halaan Hawk-Eye|r
+    .accept 94414 >>Ota: The Anchors of Zephras
+    .target Halaan Hawk-Eye
 step
     .goto 2521,42.60,24.40
     >>Puhu: |cRXP_FRIENDLY_Ventaari Brightwish|r
@@ -1969,7 +1969,7 @@ step
     .turnin 92468 >>Palauta: Call of Earth
     .target Windshaper Boro
 step
-    .goto 2521,43.20,22.00
+    .goto 2521,43.20,21.90
     >>Tapa |cRXP_ENEMY_Juvenile Vuldren|r
     .complete 92461,1
     .mob Juvenile Vuldren
@@ -2015,7 +2015,7 @@ step
     .turnin 92469 >>Palauta: Return to Rorian
     .target Rorian the Dayseeker
 step
-    .goto 2521,39.80,27.10
+    .goto 2521,39.80,27.20
     >>Tapa |cRXP_ENEMY_Ursera Scavenger|r
     >>Kerää |cRXP_LOOT_Head of Urs'anah|r (|cRXP_ENEMY_Urs'anah|r)
     .complete 92470,1
@@ -2131,28 +2131,19 @@ step
     .accept 92553 >>Ota: Restocking the Larders
     .target Zerril Softbreeze
 step
-    .goto 2521,44.50,43.00
-    >>Kerää |cRXP_LOOT_Prideclaw Pelt|r (|cRXP_ENEMY_Prideclaw|r)
-    .complete 92515,1
-    .mob Prideclaw
-step
-    .goto 2521,44.70,44.50
-    >>Puhu: |cRXP_FRIENDLY_Indari Sunseam|r
-    .turnin 92515 >>Palauta: The Problem With Prideclaws
-    .target Indari Sunseam
-step
     .goto 2521,44.00,42.60
+    >>Kerää |cRXP_LOOT_Small Egg|r (|cRXP_ENEMY_Galestrider|r, |cRXP_ENEMY_Shadowgale Ursera|r, |cRXP_ENEMY_Highlands Ursera|r)
     >>Kerää |cRXP_LOOT_Strider Meat|r (|cRXP_ENEMY_Galestrider|r)
-    >>Tapa |cRXP_ENEMY_High Order Apprentice|r
+    .complete 92553,1
     .complete 92553,2
-    .complete 94411,1
     .mob Galestrider
-    .mob High Order Apprentice
+    .mob Shadowgale Ursera
+    .mob Highlands Ursera
 step
-    .goto 2521,43.50,44.80
-    >>Puhu: |cRXP_FRIENDLY_Illaya Amberwind|r
-    .turnin 94411 >>Palauta: Meddlesome Mages
-    .target Illaya Amberwind
+    .goto 2521,43.90,43.80
+    >>Puhu: |cRXP_FRIENDLY_Zerril Softbreeze|r
+    .turnin 92553 >>Palauta: Restocking the Larders
+    .target Zerril Softbreeze
 step
     .goto 2521,41.70,44.80
     >>Käytä / kerää: |cRXP_PICK_Basic Campfire|r
@@ -2165,18 +2156,6 @@ step
     .accept 96646 >>Ota: Camping 101: Cooking
     .target Raan Wildwind
 step
-    .goto 2521,41.40,46.00
-    >>Kerää |cRXP_LOOT_Small Egg|r (|cRXP_ENEMY_Galestrider|r, |cRXP_ENEMY_Hippogryph Youth|r, |cRXP_ENEMY_Shadowgale Ursera|r)
-    .complete 92553,1
-    .mob Galestrider
-    .mob Hippogryph Youth
-    .mob Shadowgale Ursera
-step
-    .goto 2521,43.90,43.80
-    >>Puhu: |cRXP_FRIENDLY_Zerril Softbreeze|r
-    .turnin 92553 >>Palauta: Restocking the Larders
-    .target Zerril Softbreeze
-step
     .goto 2521,43.90,43.80
     >>Puhu: |cRXP_FRIENDLY_Zerril Softbreeze|r
     .complete 96646,1
@@ -2186,7 +2165,17 @@ step
     .turnin 96646 >>Palauta: Camping 101: Cooking
     .target Zerril Softbreeze
 step
-    .goto 2521,46.90,39.50
+    .goto 2521,45.00,41.60
+    >>Tapa |cRXP_ENEMY_High Order Apprentice|r
+    .complete 94411,1
+    .mob High Order Apprentice
+step
+    .goto 2521,43.50,44.80
+    >>Puhu: |cRXP_FRIENDLY_Illaya Amberwind|r
+    .turnin 94411 >>Palauta: Meddlesome Mages
+    .target Illaya Amberwind
+step
+    .goto 2521,47.20,39.00
     >>Tapa |cRXP_ENEMY_Highlands Bandit|r
     >>Kerää |cRXP_LOOT_Pilfered Windstone|r (|cRXP_ENEMY_Highlands Bandit|r, |cRXP_ENEMY_"Badwind" Bennic|r)
     .complete 92517,1
@@ -2199,24 +2188,20 @@ step
     .turnin 93319 >>Palauta: Pilfered Windstones
     .target Teeri Wellwind
 step
-    .goto 2521,37.70,49.10
-    >>Tapa |cRXP_ENEMY_Hippogryph Protector|r
-    >>Tapa |cRXP_ENEMY_Hippogryph Youth|r
+    .goto 2521,36.50,50.90
     >>Kerää |cRXP_LOOT_Hippogryph Down|r (|cRXP_PICK_Hippogryph Down|r)
-    .complete 92516,2
-    .complete 92516,1
-    .complete 93951,1
-    .mob Hippogryph Protector
-    .mob Hippogryph Youth
-step
-    .goto 2521,34.10,54.40
     >>Tapa |cRXP_ENEMY_Hippogryph Matriarch|r
+    .complete 93951,1
     .complete 92516,3
     .mob Hippogryph Matriarch
 step
-    .goto 2521,43.45,44.87
-    .trainer >>Shaman-trainer (taso 10): Flame Shock, Strength of Earth Totem, Flametongue Weapon
-    .target Aarnor Galestrike
+    .goto 2521,34.70,56.80
+    >>Tapa |cRXP_ENEMY_Hippogryph Protector|r
+    >>Tapa |cRXP_ENEMY_Hippogryph Youth|r
+    .complete 92516,2
+    .complete 92516,1
+    .mob Hippogryph Protector
+    .mob Hippogryph Youth
 step
     .goto 2521,44.50,45.00
     >>Puhu: |cRXP_FRIENDLY_Teeri Wellwind|r
@@ -2227,6 +2212,11 @@ step
     >>Puhu: |cRXP_FRIENDLY_Taleen Shimmerthread|r
     .turnin 93951 >>Palauta: A Little Beauty
     .target Taleen Shimmerthread
+step
+    .goto 2521,50.60,34.30
+    >>Tapa |cRXP_ENEMY_"Badwind" Bennic|r
+    .complete 92517,2
+    .mob "Badwind" Bennic
 step
     .goto 2521,54.00,38.90
     >>Puhu: |cRXP_FRIENDLY_Strange Hermit|r
@@ -2253,20 +2243,9 @@ step
     .turnin 93160 >>Palauta: The Forest's Bounty
     .target Strange Hermit
 step
-    .goto 2521,56.70,35.30
-    >>Tapa |cRXP_ENEMY_Wind Hollow|r
-    .complete 93172,1
-    .mob Wind Hollow
-step
-    .goto 2521,54.00,38.90
-    >>Puhu: |cRXP_FRIENDLY_Strange Hermit|r
-    .turnin 93172 >>Palauta: Free the Hollows
-    .target Strange Hermit
-step
-    .goto 2521,50.60,34.30
-    >>Tapa |cRXP_ENEMY_"Badwind" Bennic|r
-    .complete 92517,2
-    .mob "Badwind" Bennic
+    .goto 2521,43.45,44.87
+    .trainer >>Shaman-trainer (taso 10): Flame Shock, Strength of Earth Totem, Flametongue Weapon
+    .target Aarnor Galestrike
 step
     .goto 2521,45.70,45.50
     >>Puhu: |cRXP_FRIENDLY_Constable Aonda|r
@@ -2308,12 +2287,15 @@ step
     .goto 2521,49.00,53.80
     >>Tapa |cRXP_ENEMY_Al'Aketh Stormcaller|r
     >>Tapa |cRXP_ENEMY_Living Lightning|r
+    >>Kerää |cRXP_LOOT_Stolen Shen'dar Supplies|r (|cRXP_ENEMY_Al'Aketh Stormcaller|r, |cRXP_ENEMY_Al'Aketh Healer|r, |cRXP_PICK_Supply Cache|r)
     >>Kerää |cRXP_LOOT_Commander Cyclas's Head|r (|cRXP_ENEMY_Commander Cyclas|r)
     .complete 92550,1
     .complete 92550,2
+    .complete 92551,1
     .complete 92550,3
     .mob Al'Aketh Stormcaller
     .mob Living Lightning
+    .mob Al'Aketh Healer
     .mob Commander Cyclas
 step
     .goto 2521,56.80,61.10
@@ -2321,7 +2303,7 @@ step
     .accept 98512 >>Ota: Al'Aketh Assassins
     .target Fendaal Windstone
 step
-    .goto 2521,57.90,61.10
+    .goto 2521,55.90,59.20
     >>Tapa |cRXP_ENEMY_Al'Aketh Assassin|r
     .complete 98512,1
     .mob Al'Aketh Assassin
@@ -2368,7 +2350,34 @@ step
     .complete 92679,1
     .mob Aamelia Windfield
 step
-    .goto 2521,51.70,74.50
+    .goto 2521,46.60,70.10
+    >>Kerää |cRXP_LOOT_Prideclaw Pelt|r (|cRXP_ENEMY_Prideclaw|r)
+    .complete 92515,1
+    .mob Prideclaw
+step
+    .goto 2521,42.30,62.00
+    >>Tapa |cRXP_ENEMY_Peacekeeper Vaaniel|r
+    .complete 93926,1
+    .mob Peacekeeper Vaaniel
+step
+    .goto 2521,42.30,62.00
+    >>Puhu: |cRXP_FRIENDLY_Peacekeeper Vaaniel|r
+    .turnin 93926 >>Palauta: The Western Watch
+    .accept 93927 >>Ota: A Last Request
+    .target Peacekeeper Vaaniel
+step
+    .goto 2521,42.40,62.10
+    >>Kerää |cRXP_LOOT_Bloody Note|r (|cRXP_PICK_Bloody Note|r)
+    >>Kerää |cRXP_LOOT_Raani's Lucky Feather|r (|cRXP_PICK_Raani Windgazer|r)
+    >>Kerää |cRXP_LOOT_Shadowsong Family Signet|r (|cRXP_PICK_Arvensus Shadowsong|r)
+    >>Tapa |cRXP_ENEMY_Skypriest Aanders|r
+    .complete 93927,2
+    .complete 93927,3
+    .complete 93927,4
+    .complete 93927,1
+    .mob Skypriest Aanders
+step
+    .goto 2521,53.30,60.50
     >>Kerää |cRXP_LOOT_Windsong Crawler Meat|r (|cRXP_ENEMY_Windsong Crawler|r)
     .complete 93317,1
     .mob Windsong Crawler
@@ -2380,12 +2389,8 @@ step
 step
     .goto 2521,62.10,73.30
     >>Tapa |cRXP_ENEMY_Alvarion Windfield|r
-    >>Kerää |cRXP_LOOT_Stolen Shen'dar Supplies|r (|cRXP_ENEMY_Al'Aketh Healer|r, |cRXP_ENEMY_Al'Aketh Stormcaller|r, |cRXP_PICK_Supply Cache|r)
     .complete 92679,2
-    .complete 92551,1
     .mob Alvarion Windfield
-    .mob Al'Aketh Healer
-    .mob Al'Aketh Stormcaller
 step
     .goto 2521,64.40,63.70
     >>Kerää |cRXP_LOOT_Faladiel's Heart|r (|cRXP_ENEMY_Skypriest Faladiel|r)
@@ -2405,17 +2410,7 @@ step
     .accept 93165 >>Ota: Mercy Falls on Deaf Ears
     .target Vayn Moongaze
 step
-    .goto 2521,63.60,36.40
-    >>Kerää |cRXP_LOOT_Pristine Shriekling Feather|r (|cRXP_ENEMY_Shadowgale Shriekling|r)
-    .complete 94486,1
-    .mob Shadowgale Shriekling
-step
-    .goto 2521,61.80,39.10
-    >>Puhu: |cRXP_FRIENDLY_Elegael Thornpaw|r
-    .turnin 94486 >>Palauta: Feathers for Binding
-    .target Elegael Thornpaw
-step
-    .goto 2521,61.60,39.00
+    .goto 2521,63.00,38.10
     >>Kerää |cRXP_LOOT_Bloody Heirloom|r (|cRXP_ENEMY_Al'Aketh Stormchaser|r, |cRXP_ENEMY_Al'Aketh Footsoldier|r)
     .complete 94487,1
     .mob Al'Aketh Stormchaser
@@ -2433,6 +2428,16 @@ step
     .goto 2521,61.80,39.10
     >>Puhu: |cRXP_FRIENDLY_Elegael Thornpaw|r
     .turnin 94485 >>Palauta: Tears of the Lady
+    .target Elegael Thornpaw
+step
+    .goto 2521,59.60,41.10
+    >>Kerää |cRXP_LOOT_Pristine Shriekling Feather|r (|cRXP_ENEMY_Shadowgale Shriekling|r)
+    .complete 94486,1
+    .mob Shadowgale Shriekling
+step
+    .goto 2521,61.80,39.10
+    >>Puhu: |cRXP_FRIENDLY_Elegael Thornpaw|r
+    .turnin 94486 >>Palauta: Feathers for Binding
     .accept 94488 >>Ota: The Ties That Bind
     .accept 94489 >>Ota: The Wounds of Betrayal
     .target Elegael Thornpaw
@@ -2449,7 +2454,54 @@ step
 step
     .goto 2521,59.00,34.80
     >>Kerää |cRXP_LOOT_Abandoned Belongings|r (|cRXP_PICK_Abandoned Belongings|r)
+    >>Tapa |cRXP_ENEMY_Wind Hollow|r
     .complete 94896,1
+    .complete 93172,1
+    .mob Wind Hollow
+step
+    .goto 2521,57.00,29.40
+    >>Kerää |cRXP_LOOT_Resaan's Heirloom|r (|cRXP_ENEMY_Resaan Nimbuswalker|r)
+    .complete 94897,1
+    .mob Resaan Nimbuswalker
+step
+    .goto 2521,54.00,38.90
+    >>Puhu: |cRXP_FRIENDLY_Strange Hermit|r
+    .turnin 93172 >>Palauta: Free the Hollows
+    .target Strange Hermit
+step
+    .goto 2521,43.45,44.87
+    .trainer >>Shaman-trainer (taso 12): Fire Nova Totem, Healing Wave r3, Purge
+    .target Aarnor Galestrike
+step
+    .goto 2521,45.70,45.50
+    >>Puhu: |cRXP_FRIENDLY_Constable Aonda|r
+    .turnin 92550 >>Palauta: Havoc in the Highlands
+    .turnin 93927 >>Palauta: A Last Request
+    .accept 92579 >>Ota: To Valanaar
+    .accept 93948 >>Ota: Deliver the Signet
+    .target Constable Aonda
+step
+    .goto 2521,45.20,45.20
+    >>Puhu: |cRXP_FRIENDLY_Danarii Bellowveil|r
+    .turnin 92551 >>Palauta: Stolen Supplies
+    .target Danarii Bellowveil
+step
+    .goto 2521,44.70,44.50
+    >>Puhu: |cRXP_FRIENDLY_Indari Sunseam|r
+    .turnin 92515 >>Palauta: The Problem With Prideclaws
+    .target Indari Sunseam
+step
+    .goto 2521,58.70,50.00
+    >>Kerää |cRXP_LOOT_Al'Aketh Cultist's Ear|r (|cRXP_ENEMY_Al'Aketh Guardian|r, |cRXP_ENEMY_Al'Aketh Spiritcaller|r, |cRXP_ENEMY_Al'Aketh Blademaster|r)
+    .complete 93165,1
+    .mob Al'Aketh Guardian
+    .mob Al'Aketh Spiritcaller
+    .mob Al'Aketh Blademaster
+step
+    .goto 2521,63.80,36.00
+    >>Puhu: |cRXP_FRIENDLY_Vayn Moongaze|r
+    .turnin 93165 >>Palauta: Mercy Falls on Deaf Ears
+    .target Vayn Moongaze
 step
     .goto 2521,64.50,34.70
     >>Tapa |cRXP_ENEMY_Jorel Windsinger|r
@@ -2466,58 +2518,63 @@ step
     .turnin 94489 >>Palauta: The Wounds of Betrayal
     .target Elegael Thornpaw
 step
-    .goto 2521,64.00,45.60
-    >>Kerää |cRXP_LOOT_Al'Aketh Cultist's Ear|r (|cRXP_ENEMY_Al'Aketh Preacher|r, |cRXP_ENEMY_Al'Aketh Pillager|r, |cRXP_ENEMY_Al'Aketh Guardian|r)
-    .complete 93165,1
-    .mob Al'Aketh Preacher
-    .mob Al'Aketh Pillager
-    .mob Al'Aketh Guardian
+    .goto 2521,66.00,74.30
+    >>Puhu: |cRXP_FRIENDLY_Ealaane Nimbuswalker|r
+    .turnin 94896 >>Palauta: Aid For The Refugees
+    .turnin 94897 >>Palauta: The Fate of a Loved One
+    .target Ealaane Nimbuswalker
 step
-    .goto 2521,63.80,36.00
-    >>Puhu: |cRXP_FRIENDLY_Vayn Moongaze|r
-    .turnin 93165 >>Palauta: Mercy Falls on Deaf Ears
-    .target Vayn Moongaze
+    .goto 2521,66.20,76.50
+    >>Puhu: |cRXP_FRIENDLY_Talaanis Shadowsong|r
+    .turnin 93948 >>Palauta: Deliver the Signet
+    .target Talaanis Shadowsong
 step
-    .goto 2521,57.00,29.40
-    >>Kerää |cRXP_LOOT_Resaan's Heirloom|r (|cRXP_ENEMY_Resaan Nimbuswalker|r)
-    .complete 94897,1
-    .mob Resaan Nimbuswalker
+    .goto 2521,66.10,76.70
+    >>Puhu: |cRXP_FRIENDLY_Valennia Stormfist|r
+    .turnin 92579 >>Palauta: To Valanaar
+    .accept 92700 >>Ota: The Grand Skyseer
+    .accept 93949 >>Ota: Bugged
+    .target Valennia Stormfist
 step
-    .goto 2521,43.45,44.87
-    .trainer >>Shaman-trainer (taso 12): Fire Nova Totem, Healing Wave r3, Purge
-    .target Aarnor Galestrike
+    .goto 2521,59.10,79.80
+    >>Puhu: |cRXP_FRIENDLY_Ayessa Dawnsinger|r
+    .turnin 92700 >>Palauta: The Grand Skyseer
+    .accept 93735 >>Ota: The Broken Construct
+    .target Ayessa Dawnsinger
 step
-    .goto 2521,45.70,45.50
-    >>Puhu: |cRXP_FRIENDLY_Constable Aonda|r
-    .turnin 92550 >>Palauta: Havoc in the Highlands
-    .target Constable Aonda
+    .goto 2521,58.10,78.30
+    >>Puhu: |cRXP_FRIENDLY_Endaria Mistgaze|r
+    .accept 93736 >>Ota: Unwelcome Spirits
+    .target Endaria Mistgaze
 step
-    .goto 2521,45.20,45.20
-    >>Puhu: |cRXP_FRIENDLY_Danarii Bellowveil|r
-    .turnin 92551 >>Palauta: Stolen Supplies
-    .target Danarii Bellowveil
+    .goto 2521,59.10,73.00
+    >>Puhu: |cRXP_FRIENDLY_Riaani Nightwind|r
+    .turnin 93735 >>Palauta: The Broken Construct
+    .accept 93737 >>Ota: The Broken Construct
+    .target Riaani Nightwind
 step
-    .goto 2521,42.30,62.00
-    >>Tapa |cRXP_ENEMY_Peacekeeper Vaaniel|r
-    .complete 93926,1
-    .mob Peacekeeper Vaaniel
+    .goto 2521,58.31,78.51
+    .trainer >>Shaman-trainer (taso 14): Earth Shock r3, Lightning Bolt r3
+    .target Sessaria Skystride
 step
-    .goto 2521,42.30,62.00
-    >>Puhu: |cRXP_FRIENDLY_Peacekeeper Vaaniel|r
-    .turnin 93926 >>Palauta: The Western Watch
-    .accept 93927 >>Ota: A Last Request
-    .target Peacekeeper Vaaniel
+    .goto 2521,59.10,73.00
+    >>Tapa |cRXP_ENEMY_Riaani Nightwind|r
+    >>Tapa |cRXP_ENEMY_Skyhopper|r
+    .complete 93737,1
+    .complete 93949,1
+    .mob Riaani Nightwind
+    .mob Skyhopper
 step
-    .goto 2521,42.40,62.10
-    >>Kerää |cRXP_LOOT_Bloody Note|r (|cRXP_PICK_Bloody Note|r)
-    >>Kerää |cRXP_LOOT_Raani's Lucky Feather|r (|cRXP_PICK_Raani Windgazer|r)
-    >>Tapa |cRXP_ENEMY_Skypriest Aanders|r
-    >>Kerää |cRXP_LOOT_Shadowsong Family Signet|r (|cRXP_PICK_Arvensus Shadowsong|r)
-    .complete 93927,2
-    .complete 93927,3
-    .complete 93927,1
-    .complete 93927,4
-    .mob Skypriest Aanders
+    .goto 2521,66.10,76.70
+    >>Puhu: |cRXP_FRIENDLY_Valennia Stormfist|r
+    .turnin 93949 >>Palauta: Bugged
+    .target Valennia Stormfist
+step
+    .goto 2521,51.20,86.20
+    >>Puhu: |cRXP_FRIENDLY_Olariaan Swiftburn|r
+    .turnin 97244 >>Palauta: Call of Fire
+    .accept 97245 >>Ota: Call of Fire
+    .target Olariaan Swiftburn
 step
     .goto 2521,46.70,82.00
     >>Puhu: |cRXP_FRIENDLY_Aamelia Windfield|r
@@ -2537,14 +2594,10 @@ step
     .turnin 92698 >>Palauta: What Is My Purpose?
     .target Aamelia Windfield
 step
-    .goto 2521,51.20,86.20
-    >>Puhu: |cRXP_FRIENDLY_Olariaan Swiftburn|r
-    .turnin 97244 >>Palauta: Call of Fire
-    .accept 97245 >>Ota: Call of Fire
-    .target Olariaan Swiftburn
-step
-    .goto 2521,51.10,83.50
+    .goto 2521,47.30,81.30
+    >>Kerää |cRXP_LOOT_Ripe Stormapple|r (|cRXP_PICK_Ripe Stormapple|r)
     >>Kerää |cRXP_LOOT_Flutterfly Dust|r (|cRXP_PICK_Flutterfly Dust|r)
+    .complete 92682,1
     .complete 92683,1
 step
     .goto 2521,46.70,82.00
@@ -2552,10 +2605,8 @@ step
     .turnin 92683 >>Palauta: Flutterfly Dust
     .target Aamelia Windfield
 step
-    .goto 2521,47.30,81.30
-    >>Kerää |cRXP_LOOT_Ripe Stormapple|r (|cRXP_PICK_Ripe Stormapple|r)
+    .goto 2521,46.70,78.50
     >>Tapa |cRXP_ENEMY_Hungry Bandit|r
-    .complete 92682,1
     .complete 92682,2
     .mob Hungry Bandit
 step
@@ -2564,11 +2615,7 @@ step
     .turnin 92682 >>Palauta: Make Yourself Useful
     .target Aamelia Windfield
 step
-    .goto 2521,58.31,78.51
-    .trainer >>Shaman-trainer (taso 14): Earth Shock r3, Lightning Bolt r3
-    .target Sessaria Skystride
-step
-    .goto 2521,48.50,82.20
+    .goto 2521,50.20,82.50
     >>Kerää |cRXP_LOOT_Lowlands Galestrider Tenderloin|r (|cRXP_ENEMY_Ornery Galestrider|r)
     .complete 92684,1
     .mob Ornery Galestrider
@@ -2579,7 +2626,7 @@ step
     .accept 92685 >>Ota: The Hills Have Eyes
     .target Aamelia Windfield
 step
-    .goto 2521,46.10,78.80
+    .goto 2521,46.00,77.70
     >>Kerää |cRXP_LOOT_Blood-Stained Bandit Mask|r (|cRXP_ENEMY_Bandit Highwayman|r)
     .complete 92685,1
     .mob Bandit Highwayman
@@ -2604,29 +2651,35 @@ step
     .accept 92703 >>Ota: Deliver the News
     .target Aamelia Windfield
 step
-    .goto 2521,62.10,73.30
-    >>Puhu: |cRXP_FRIENDLY_Alvarion Windfield|r
-    .turnin 92703 >>Palauta: Deliver the News
-    .target Alvarion Windfield
-step
-    .goto 2521,66.00,74.30
-    >>Puhu: |cRXP_FRIENDLY_Ealaane Nimbuswalker|r
-    .turnin 94896 >>Palauta: Aid For The Refugees
-    .turnin 94897 >>Palauta: The Fate of a Loved One
-    .target Ealaane Nimbuswalker
-step
-    .goto 2521,62.89,77.44
-    .vendor >>Myy harmaat roinat ja korjaa varusteet (Belann Windwood)
-    .target Belann Windwood
-step
-    .goto 2521,62.19,72.61
-    .vendor >>Osta vettä (Ice Cold Milk) ja ruokaa, noin 20+20
-    .target Donaal Downbreeze
+    .goto 2521,44.20,75.00
+    >>Kerää |cRXP_LOOT_Air Construct Core|r (|cRXP_PICK_Construct Parts|r)
+    .complete 93737,4
 step
     .goto 2521,42.40,68.80
     >>Kerää |cRXP_LOOT_Kuramaa's Mask|r (|cRXP_ENEMY_Kuramaa|r)
     .complete 97245,1
     .mob Kuramaa
+step
+    .goto 2521,52.10,66.50
+    >>Kerää |cRXP_LOOT_Crystallized Lightning|r (|cRXP_PICK_Construct Parts|r)
+    .complete 93737,2
+step
+    .goto 2521,59.72,75.95
+    .vendor >>Myy harmaat roinat ja korjaa varusteet (Ergaan Eastwind)
+    .target Ergaan Eastwind
+step
+    .goto 2521,62.19,72.61
+    .vendor >>Osta vettä (Ice Cold Milk) ja ruokaa, noin 20+20
+    .target Donaal Downbreeze
+step
+    .goto 2521,62.19,72.61
+    .home >>Aseta Hearthstone tähän (Donaal Downbreeze)
+    .target Donaal Downbreeze
+step
+    .goto 2521,62.10,73.30
+    >>Puhu: |cRXP_FRIENDLY_Alvarion Windfield|r
+    .turnin 92703 >>Palauta: Deliver the News
+    .target Alvarion Windfield
 step
     .goto 2521,51.20,86.20
     >>Puhu: |cRXP_FRIENDLY_Olariaan Swiftburn|r
@@ -2648,72 +2701,6 @@ step
     >>Puhu: |cRXP_FRIENDLY_Sessaria Skystride|r
     .turnin 97257 >>Palauta: Call of Fire
     .target Sessaria Skystride
-step
-    .hs >>Hearthstone: Coriella Calmbreeze
-    .cooldown item,6948,>0
-step
-    .goto 2521,45.70,45.50
-    >>Puhu: |cRXP_FRIENDLY_Constable Aonda|r
-    .turnin 93927 >>Palauta: A Last Request
-    .accept 92579 >>Ota: To Valanaar
-    .accept 93948 >>Ota: Deliver the Signet
-    .target Constable Aonda
-step
-    .goto 2521,66.20,76.50
-    >>Puhu: |cRXP_FRIENDLY_Talaanis Shadowsong|r
-    .turnin 93948 >>Palauta: Deliver the Signet
-    .target Talaanis Shadowsong
-step
-    .goto 2521,66.10,76.70
-    >>Puhu: |cRXP_FRIENDLY_Valennia Stormfist|r
-    .turnin 92579 >>Palauta: To Valanaar
-    .accept 92700 >>Ota: The Grand Skyseer
-    .accept 93949 >>Ota: Bugged
-    .target Valennia Stormfist
-step
-    .goto 2521,65.50,75.80
-    >>Tapa |cRXP_ENEMY_Skyhopper|r
-    .complete 93949,1
-    .mob Skyhopper
-step
-    .goto 2521,66.10,76.70
-    >>Puhu: |cRXP_FRIENDLY_Valennia Stormfist|r
-    .turnin 93949 >>Palauta: Bugged
-    .target Valennia Stormfist
-step
-    .goto 2521,59.10,79.80
-    >>Puhu: |cRXP_FRIENDLY_Ayessa Dawnsinger|r
-    .turnin 92700 >>Palauta: The Grand Skyseer
-    .accept 93735 >>Ota: The Broken Construct
-    .target Ayessa Dawnsinger
-step
-    .goto 2521,58.10,78.30
-    >>Puhu: |cRXP_FRIENDLY_Endaria Mistgaze|r
-    .accept 93736 >>Ota: Unwelcome Spirits
-    .target Endaria Mistgaze
-step
-    .goto 2521,59.10,73.00
-    >>Puhu: |cRXP_FRIENDLY_Riaani Nightwind|r
-    .turnin 93735 >>Palauta: The Broken Construct
-    .accept 93737 >>Ota: The Broken Construct
-    .target Riaani Nightwind
-step
-    .goto 2521,58.98,75.46
-    .vendor >>Myy harmaat roinat (Railee Thriceforged)
-    .target Railee Thriceforged
-step
-    .goto 2521,59.10,73.00
-    >>Tapa |cRXP_ENEMY_Riaani Nightwind|r
-    .complete 93737,1
-    .mob Riaani Nightwind
-step
-    .goto 2521,52.10,66.50
-    >>Kerää |cRXP_LOOT_Crystallized Lightning|r (|cRXP_PICK_Construct Parts|r)
-    .complete 93737,2
-step
-    .goto 2521,44.20,75.00
-    >>Kerää |cRXP_LOOT_Air Construct Core|r (|cRXP_PICK_Construct Parts|r)
-    .complete 93737,4
 step
     .goto 2521,52.90,51.70
     >>Kerää |cRXP_LOOT_Enchanted Gyrozephyr|r (|cRXP_PICK_Construct Parts|r)
@@ -2756,27 +2743,27 @@ step
     .accept 92645 >>Ota: Breaking the Breaker
     .target Yorana Windyreed
 step
-    .goto 2521,69.40,67.30
+    .goto 2521,68.30,67.20
     >>Tapa |cRXP_ENEMY_Al'Aketh Healer|r
-    >>Tapa |cRXP_ENEMY_Al'Aketh Brawler|r
-    .complete 92642,1
-    .complete 92642,2
-    .mob Al'Aketh Healer
-    .mob Al'Aketh Brawler
-step
-    .goto 2521,69.70,67.10
-    >>Puhu: |cRXP_FRIENDLY_Yorana Windyreed|r
-    .turnin 92642 >>Palauta: Disrupting Logistics
-    .target Yorana Windyreed
-step
-    .goto 2521,65.60,65.60
     >>Tapa |cRXP_ENEMY_Commander Belguilos|r
+    .complete 92642,1
     .complete 92645,1
+    .mob Al'Aketh Healer
     .mob Commander Belguilos
 step
     .goto 2521,69.70,67.10
     >>Puhu: |cRXP_FRIENDLY_Yorana Windyreed|r
     .turnin 92645 >>Palauta: Breaking the Breaker
+    .target Yorana Windyreed
+step
+    .goto 2521,64.90,65.80
+    >>Tapa |cRXP_ENEMY_Al'Aketh Brawler|r
+    .complete 92642,2
+    .mob Al'Aketh Brawler
+step
+    .goto 2521,69.70,67.10
+    >>Puhu: |cRXP_FRIENDLY_Yorana Windyreed|r
+    .turnin 92642 >>Palauta: Disrupting Logistics
     .accept 92880 >>Ota: Return to Valanaar
     .target Yorana Windyreed
 step
@@ -2792,18 +2779,6 @@ step
     .accept 92643 >>Ota: The Turncoat
     .target Talaanis Shadowsong
 step
-    .goto 2521,63.80,68.60
-    >>Kerää |cRXP_LOOT_Al'Aketh Windstone Charm|r (|cRXP_ENEMY_Al'Aketh Preacher|r, |cRXP_ENEMY_Al'Aketh Pillager|r, |cRXP_ENEMY_Al'Aketh Guardian|r)
-    .complete 93740,1
-    .mob Al'Aketh Preacher
-    .mob Al'Aketh Pillager
-    .mob Al'Aketh Guardian
-step
-    .goto 2521,59.10,79.80
-    >>Puhu: |cRXP_FRIENDLY_Ayessa Dawnsinger|r
-    .turnin 93740 >>Palauta: Blood for Blood
-    .target Ayessa Dawnsinger
-step
     .goto 2521,56.20,60.60
     >>Tapa |cRXP_ENEMY_DNT KILL CREDIT|r
     >>Tapa |cRXP_ENEMY_Dead Cultist|r
@@ -2817,6 +2792,16 @@ step
     .turnin 92643 >>Palauta: The Turncoat
     .accept 92644 >>Ota: Unfortunate News
     .target Dead Cultist
+step
+    .goto 2521,59.00,54.00
+    >>Kerää |cRXP_LOOT_Al'Aketh Windstone Charm|r (|cRXP_ENEMY_Al'Aketh Guardian|r, |cRXP_ENEMY_Al'Aketh Spiritcaller|r, |cRXP_ENEMY_Al'Aketh Blademaster|r)
+    .complete 93740,1
+    .mob Al'Aketh Guardian
+    .mob Al'Aketh Spiritcaller
+    .mob Al'Aketh Blademaster
+step
+    .hs >>Hearthstone: Donaal Downbreeze
+    .cooldown item,6948,>0
 step
     .goto 2521,66.20,76.50
     >>Puhu: |cRXP_FRIENDLY_Talaanis Shadowsong|r
@@ -2834,7 +2819,12 @@ step
     .turnin 94568 >>Palauta: The Cult's True Plans
     .target Talaanis Shadowsong
 step
-    .goto 2521,56.70,35.30
+    .goto 2521,59.10,79.80
+    >>Puhu: |cRXP_FRIENDLY_Ayessa Dawnsinger|r
+    .turnin 93740 >>Palauta: Blood for Blood
+    .target Ayessa Dawnsinger
+step
+    .goto 2521,58.60,30.80
     >>Kerää |cRXP_LOOT_Wind Hollow Essence|r (|cRXP_ENEMY_Wind Hollow|r)
     .complete 93736,1
     .mob Wind Hollow
@@ -11132,10 +11122,6 @@ step
     .accept 5863 >>Ota: The Dunemaul Compound
     .target Andi Lynn
 step
-    .goto 1446/1,-3910.25,-7135.40
-    >>Kerää |cRXP_LOOT_Desert Debris|r (|cRXP_PICK_Gnomish Garbage|r)
-    .complete 97534,1
-step
     .goto 1446/1,-4386.35,-7015.80
     >>Tapa |cRXP_ENEMY_Wastewander Bandit|r
     .complete 1690,1
@@ -11238,6 +11224,10 @@ step
     .turnin 1707 >>Palauta: Water Pouch Bounty
     .target Spigot Operator Luglunket
 step
+    .goto 1446/1,-3813.65,-7158.40
+    >>Kerää |cRXP_LOOT_Desert Debris|r (|cRXP_PICK_Gnomish Garbage|r)
+    .complete 97534,1
+step
     .goto 1446/1,-3744.65,-7158.40
     >>Puhu: |cRXP_FRIENDLY_Quinn|r
     .turnin 97534 >>Palauta: Gritty Business
@@ -11320,6 +11310,10 @@ step
     .turnin 5863 >>Palauta: The Dunemaul Compound
     .target Andi Lynn
 step
+    .goto 1446/1,-3841.94,-7158.86
+    .vendor >>Myy harmaat roinat (Innkeeper Fizzgrimble)
+    .target Innkeeper Fizzgrimble
+step
     .goto 1446/1,-4814.15,-7057.20
     >>Puhu: |cRXP_FRIENDLY_Torta|r
     .complete 1560,1
@@ -11381,6 +11375,9 @@ step
     .turnin 3161 >>Palauta: Gahz'ridian
     .target Marvon Rivetseeker
 step
+    .hs >>Hearthstone: Innkeeper Fizzgrimble
+    .cooldown item,6948,>0
+step
     .goto 1446/1,-3682.55,-7140.00
     >>Puhu: |cRXP_FRIENDLY_Senior Surveyor Fizzledowser|r
     .turnin 10 >>Palauta: The Scrimshank Redemption
@@ -11398,10 +11395,6 @@ step
     .turnin 113 >>Palauta: Insect Part Analysis
     .accept 32 >>Ota: Rise of the Silithid
     .target Senior Surveyor Fizzledowser
-step
-    .goto 1446/1,-3719.81,-7141.38
-    .vendor >>Myy harmaat roinat (Blizrik Buckshot)
-    .target Blizrik Buckshot
 step
     .zone Stranglethorn Vale >>Matkusta: Stranglethorn Vale. Vaihda mannerta zeppeliinillä (Orgrimmar - Undercity / Grom'gol) ja lennä perille. Zeppeliini Orgrimmarin edustalta Grom'gol Base Campiin (Stranglethorn Vale)
 step
@@ -11432,6 +11425,10 @@ step
     .target Gorn
 step
     .xp 43 >>Tavoitetaso 43 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
+step
+    .goto 1418/0,-2151.55,-6673.15
+    .vendor >>Myy harmaat roinat (Sranda)
+    .target Sranda
 step
     .zone Orgrimmar >>Matkusta: Orgrimmar. Vaihda mannerta zeppeliinillä (Orgrimmar - Undercity / Grom'gol) ja lennä perille. Orgrimmar: lento (Kalimdor) tai zeppeliini Undercitystä / Grom'golista
 step
@@ -12859,14 +12856,11 @@ step
     .accept 86746 >>Ota: The Legashi Threat
     .target Ekkal
 step
-    .goto 1447/1,-5624.88,3823.49
-    >>Kerää |cRXP_LOOT_Highborne Treasure Fragment|r (|cRXP_ENEMY_Makrinni Burrower|r, |cRXP_PICK_Loose Sand|r)
+    .goto 1447/1,-5680.66,3779.53
     >>Kerää |cRXP_LOOT_Filled Vial Labeled #4|r (|cRXP_PICK_the Fourth Tide Pool|r)
     >>Kerää |cRXP_LOOT_Filled Vial Labeled #3|r (|cRXP_PICK_the Third Tide Pool|r)
-    .complete 91568,1
     .complete 3568,4
     .complete 3568,3
-    .mob Makrinni Burrower
 step
     .goto 1447/1,-5700.94,3603.70
     >>Kerää |cRXP_LOOT_Filled Vial Labeled #2|r (|cRXP_PICK_the Second Tide Pool|r)
@@ -12968,10 +12962,13 @@ step
 step
     .goto 1447/1,-5548.82,3870.82
     >>Kerää |cRXP_LOOT_Some Rune|r (|cRXP_ENEMY_Spitelash Siren|r, |cRXP_ENEMY_Spitelash Myrmidon|r, |cRXP_ENEMY_Spitelash Battlemaster|r)
+    >>Kerää |cRXP_LOOT_Highborne Treasure Fragment|r (|cRXP_ENEMY_Makrinni Burrower|r, |cRXP_PICK_Loose Sand|r)
     .complete 5534,1
+    .complete 91568,1
     .mob Spitelash Siren
     .mob Spitelash Myrmidon
     .mob Spitelash Battlemaster
+    .mob Makrinni Burrower
 step
     .goto 1447/1,-6294.23,4276.57
     >>Find Magus Rimtori's camp
@@ -12987,7 +12984,7 @@ step
     .accept 91497 >>Ota: Seals of the Sin'dorei
     .target Sin'dorei Tome of Summoning
 step
-    .goto 1447/1,-6147.17,4394.92
+    .goto 1447/1,-6152.25,4391.54
     >>Kerää |cRXP_LOOT_Seal of the Warrior|r (|cRXP_ENEMY_Magister Hawkhelm|r)
     .complete 91497,2
     .mob Magister Hawkhelm
@@ -12997,7 +12994,7 @@ step
     .complete 86746,1
     .mob Legashi Satyr
 step
-    .goto 1447/1,-6583.27,4455.78
+    .goto 1447/1,-6583.27,4432.11
     >>Kerää |cRXP_LOOT_Mana-Siphoning Wand|r (|cRXP_ENEMY_Blood Elf Arcanist|r)
     >>Kerää |cRXP_LOOT_Seal of the Warden|r (|cRXP_ENEMY_Lieutenant Suncrest|r)
     >>Kerää |cRXP_LOOT_Seal of the Ranger|r (|cRXP_ENEMY_Ranger Lydrea|r)
@@ -15417,34 +15414,15 @@ step
     .mob Chillwind Chimaera
     .mob Fledgling Chillwind
 step
-    .goto 1452/1,-4633.47,6744.13
-    >>Puhu: |cRXP_FRIENDLY_Evie Whirlbrew|r
-    .turnin 92859 >>Palauta: Shroud of the Winter Wilds
-    .accept 98462 >>Ota: Shroud of the Winter Wilds
-    .target Evie Whirlbrew
-step
     .goto 1452/1,-4690.27,6706.27
     >>Puhu: |cRXP_FRIENDLY_Felnok Steelspring|r
     .turnin 4809 >>Palauta: Chillwind Horns
     .accept 4810 >>Ota: Return to Tinkee
     .target Felnok Steelspring
 step
-    .goto 1452/1,-4874.87,6791.47
-    >>Kerää |cRXP_LOOT_Winterspring Owl Feather|r (|cRXP_ENEMY_Winterspring Owl|r, |cRXP_ENEMY_Winterspring Screecher|r)
-    .complete 98462,2
-    .mob Winterspring Owl
-    .mob Winterspring Screecher
-step
-    .goto 1452/1,-4711.57,7307.40
-    >>Kerää |cRXP_LOOT_Chillwind Chimaera Fur|r (|cRXP_ENEMY_Chillwind Ravager|r, |cRXP_ENEMY_Chillwind Chimaera|r, |cRXP_ENEMY_Fledgling Chillwind|r)
-    .complete 98462,1
-    .mob Chillwind Ravager
-    .mob Chillwind Chimaera
-    .mob Fledgling Chillwind
-step
     .goto 1452/1,-4633.47,6744.13
     >>Puhu: |cRXP_FRIENDLY_Evie Whirlbrew|r
-    .turnin 98462 >>Palauta: Shroud of the Winter Wilds
+    .turnin 92859 >>Palauta: Shroud of the Winter Wilds
     .target Evie Whirlbrew
 step
     .goto 1452/1,-4455.97,7922.73
@@ -15468,26 +15446,26 @@ step
     .accept 97404 >>Ota: Too Bad to Bear
     .target Sar Browneye
 step
-    .goto 1452/1,-4541.17,7993.73
-    >>Kerää |cRXP_LOOT_Kamuro's Head|r (|cRXP_ENEMY_Kamuro|r)
-    >>Kerää |cRXP_LOOT_Kuroma's Head|r (|cRXP_ENEMY_Kuroma|r)
+    .goto 1452/1,-4463.07,7776.00
     >>Tapa |cRXP_ENEMY_Chillwind Ravager|r
-    .complete 97404,2
-    .complete 97404,1
+    >>Kerää |cRXP_LOOT_Kuroma's Head|r (|cRXP_ENEMY_Kuroma|r)
+    >>Kerää |cRXP_LOOT_Kamuro's Head|r (|cRXP_ENEMY_Kamuro|r)
     .complete 97403,1
-    .mob Kamuro
-    .mob Kuroma
+    .complete 97404,1
+    .complete 97404,2
     .mob Chillwind Ravager
-step
-    .goto 1452/1,-4455.97,7922.73
-    >>Puhu: |cRXP_FRIENDLY_Rilan Howard|r
-    .turnin 97403 >>Palauta: Two-Headed Ravagers
-    .target Rilan Howard
+    .mob Kuroma
+    .mob Kamuro
 step
     .goto 1452/1,-4455.97,7927.47
     >>Puhu: |cRXP_FRIENDLY_Sar Browneye|r
     .turnin 97404 >>Palauta: Too Bad to Bear
     .target Sar Browneye
+step
+    .goto 1452/1,-4455.97,7922.73
+    >>Puhu: |cRXP_FRIENDLY_Rilan Howard|r
+    .turnin 97403 >>Palauta: Two-Headed Ravagers
+    .target Rilan Howard
 step
     .goto 1452/1,-2283.37,6900.33
     >>Puhu: |cRXP_FRIENDLY_Salfa|r

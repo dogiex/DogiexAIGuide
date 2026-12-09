@@ -74,20 +74,6 @@ step
     .accept 380 >>Ota: Night Web's Hollow
     .target Executor Arren
 step
-    .goto 1420/0,1605.41,1861.30
-    >>Puhu: |cRXP_FRIENDLY_Deathguard Saltain|r
-    .turnin 3902 >>Palauta: Scavenging Deathknell
-    .target Deathguard Saltain
-step
-    .goto 1420/0,1623.48,1876.36
-    >>Käytä / kerää: |cRXP_PICK_Marla's Grave|r
-    .complete 6395,1
-step
-    .goto 1420/0,1637.04,1849.25
-    >>Puhu: |cRXP_FRIENDLY_Novice Elreth|r
-    .turnin 6395 >>Palauta: Marla's Last Wish
-    .target Novice Elreth
-step
     .goto 1420/0,1641.56,1843.22
     >>Puhu: |cRXP_FRIENDLY_Shadow Priest Sarvis|r
     .turnin 364 >>Palauta: The Mindless Ones
@@ -101,9 +87,17 @@ step
     .accept 90902 >>Ota: Rediscovering the Light
     .target Aramis Hammerhand
 step
-    .goto 1420/0,1673.19,1828.16
+    .goto 1420/0,1605.41,1861.30
+    >>Puhu: |cRXP_FRIENDLY_Deathguard Saltain|r
+    .turnin 3902 >>Palauta: Scavenging Deathknell
+    .target Deathguard Saltain
+step
+    .goto 1420/0,1469.85,1897.45
+    >>Tapa |cRXP_ENEMY_Rattlecage Skeleton|r
     >>Tapa |cRXP_ENEMY_Injured Deathguard|r
+    .complete 3901,1
     .complete 90902,1
+    .mob Rattlecage Skeleton
     .mob Injured Deathguard
 step
     .goto 1420/0,1628.00,1837.20
@@ -112,29 +106,36 @@ step
     .accept 91208 >>Ota: Coming to Terms
     .target Aramis Hammerhand
 step
-    .goto 1420/0,1469.85,1897.45
-    >>Tapa |cRXP_ENEMY_Rattlecage Skeleton|r
-    .complete 3901,1
-    .mob Rattlecage Skeleton
-step
-    .goto 1420/0,1772.60,2014.94
-    >>Tapa |cRXP_ENEMY_Young Night Web Spider|r
-    >>Tapa |cRXP_ENEMY_Webbed Forsaken|r, |cRXP_ENEMY_Forsaken Adventurer|r
-    >>Tapa |cRXP_ENEMY_Night Web Spider|r
-    >>Tapa |cRXP_ENEMY_Frightened Paladin|r
-    .complete 380,1
-    .complete 98389,1
-    .complete 380,2
-    .complete 91208,1
-    .mob Young Night Web Spider
-    .mob Webbed Forsaken
-    .mob Forsaken Adventurer
-    .mob Night Web Spider
-step
     .goto 1420/0,1641.56,1843.22
     >>Puhu: |cRXP_FRIENDLY_Shadow Priest Sarvis|r
     .turnin 3901 >>Palauta: Rattling the Rattlecages
     .target Shadow Priest Sarvis
+step
+    .goto 1420/0,1781.64,1915.52
+    >>Tapa |cRXP_ENEMY_Frightened Paladin|r
+    .complete 91208,1
+    .mob Frightened Paladin
+step
+    .goto 1420/0,1917.20,2039.04
+    >>Tapa |cRXP_ENEMY_Night Web Spider|r
+    >>Tapa |cRXP_ENEMY_Webbed Forsaken|r, |cRXP_ENEMY_Forsaken Adventurer|r
+    >>Tapa |cRXP_ENEMY_Young Night Web Spider|r
+    .complete 380,2
+    .complete 98389,1
+    .complete 380,1
+    .mob Night Web Spider
+    .mob Webbed Forsaken
+    .mob Forsaken Adventurer
+    .mob Young Night Web Spider
+step
+    .goto 1420/0,1623.48,1876.36
+    >>Käytä / kerää: |cRXP_PICK_Marla's Grave|r
+    .complete 6395,1
+step
+    .goto 1420/0,1637.04,1849.25
+    >>Puhu: |cRXP_FRIENDLY_Novice Elreth|r
+    .turnin 6395 >>Palauta: Marla's Last Wish
+    .target Novice Elreth
 step
     .goto 1420/0,1628.00,1837.20
     >>Puhu: |cRXP_FRIENDLY_Aramis Hammerhand|r
@@ -548,7 +549,7 @@ step
     .accept 91316 >>Ota: Making Repairs
     .target Jorin Croge
 step
-    .goto 1420/0,2482.05,2069.16
+    .goto 1420/0,2482.05,2066.15
     >>Tapa |cRXP_ENEMY_Tarnished Zealot|r
     >>Tapa |cRXP_ENEMY_Tarnished Drudge|r
     .complete 91317,3
@@ -663,7 +664,7 @@ step
     .turnin 590 >>Palauta: A Rogue's Deal
     .target Calvin Montague
 step
-    .goto 1420/0,2260.63,1891.42
+    .goto 1420/0,2314.85,1936.61
     >>Kerää |cRXP_LOOT_Scarlet Insignia Ring|r (|cRXP_ENEMY_Tarnished Zealot|r, |cRXP_ENEMY_Scarlet Zealot|r, |cRXP_ENEMY_Scarlet Warrior|r)
     .complete 374,1
     .mob Tarnished Zealot
@@ -853,7 +854,7 @@ step
     .accept 94440 >>Ota: A Lesson in Divinity
     .target Deathguard Falgan
 step
-    .goto 1420/0,2260.63,1891.42
+    .goto 1420/0,2314.85,1936.61
     >>Kerää |cRXP_LOOT_Scarlet Crusade Attack Plans|r (|cRXP_ENEMY_Tarnished Zealot|r, |cRXP_ENEMY_Scarlet Zealot|r, |cRXP_ENEMY_Scarlet Friar|r)
     .complete 94440,1
     .mob Tarnished Zealot
@@ -1487,7 +1488,7 @@ step
     .accept 1358 >>Ota: Sample for Helbrim
     .target Apothecary Zinge
 step
-    .goto 1458/0,417.20,1781.99
+    .goto 1458/0,417.11,1781.99
     .trainer >>Paladin-trainer (taso 16): Retribution Aura
     .target Garen Largo
 step
@@ -1547,7 +1548,7 @@ step
 step
     .zone Undercity >>Matkusta: Undercity. Undercity: Tirisfal Gladesin kautta, tai lennä Undercityyn Tarren Millistä / Hammerfallista
 step
-    .goto 1458/0,417.20,1781.99
+    .goto 1458/0,417.11,1781.99
     .trainer >>Paladin-trainer (taso 12): Judgement, Blessing of Might, Holy Light R2, Parry, Divine Protection, Hammer of Justice, Purify, Lay On Hands, Blessing of Protection ...
     .target Garen Largo
 step
@@ -1805,7 +1806,7 @@ RXPGuides.RegisterGuide([[
 step
     .zone Thunder Bluff >>Matkusta: Thunder Bluff. Lennä Thunder Bluffiin
 step
-    .goto 1456/1,251.87,-951.87
+    .goto 1456/1,251.87,-952.01
     .trainer >>Paladin-trainer (taso 14): Blessing of Wisdom, Holy Light R3, Seal of the Crusader r1, Seal of the Crusader r2
     .target Alodan the Hopeful
 step
@@ -2329,7 +2330,7 @@ step
     .target Devrak
     .zoneskip Thunder Bluff
 step
-    .goto 1456/1,251.87,-951.87
+    .goto 1456/1,251.87,-952.01
     .trainer >>Paladin-trainer (taso 16): Retribution Aura
     .target Alodan the Hopeful
 step
@@ -2418,7 +2419,7 @@ step
     .target Tharm
     .zoneskip Thunder Bluff
 step
-    .goto 1456/1,251.87,-951.87
+    .goto 1456/1,251.87,-952.01
     .trainer >>Paladin-trainer (taso 18): Divine Protection R2, Seal of Rightousness
     .target Alodan the Hopeful
 step
@@ -2971,7 +2972,7 @@ step
     .target Doras
     .zoneskip Thunder Bluff
 step
-    .goto 1456/1,251.87,-951.87
+    .goto 1456/1,251.87,-952.01
     .trainer >>Paladin-trainer (taso 22): Holy Light R4, Blessing of Might r3, Seal of the Crusader r3
     .target Alodan the Hopeful
 step
@@ -3801,7 +3802,7 @@ step
     .turnin 5725 >>Palauta: The Power to Destroy...
     .target Varimathras
 step
-    .goto 1458/0,417.20,1781.99
+    .goto 1458/0,417.11,1781.99
     .trainer >>Paladin-trainer (taso 24): Blessing of Wisdom r2, Hammer of Justice r2, Blessing of Pretection r2, Turn Undead
     .target Garen Largo
 step
@@ -4028,7 +4029,7 @@ step
     .target Zarise
     .zoneskip Undercity
 step
-    .goto 1458/0,417.20,1781.99
+    .goto 1458/0,417.11,1781.99
     .trainer >>Paladin-trainer (taso 26): Flash of Light r2, Retribution Aura r2
     .target Garen Largo
 step
@@ -4200,7 +4201,7 @@ step
 step
     .zone Undercity >>Matkusta: Undercity. Undercity: Tirisfal Gladesin kautta, tai lennä Undercityyn Tarren Millistä / Hammerfallista
 step
-    .goto 1458/0,417.20,1781.99
+    .goto 1458/0,417.11,1781.99
     .trainer >>Paladin-trainer (taso 28): Exorcism r2, Concerntration Aura
     .target Garen Largo
 step
@@ -4910,7 +4911,7 @@ step
     .accept 1064 >>Ota: Forsaken Aid
     .target Magatha Grimtotem
 step
-    .goto 1456/1,251.87,-951.87
+    .goto 1456/1,251.87,-952.01
     .trainer >>Paladin-trainer (taso 30): Consecration r2, Holy Light r5, Devotion Aura r4, Lay of Hands r2, Seal of Command r2
     .target Alodan the Hopeful
 step
@@ -5268,7 +5269,7 @@ step
     .target Nyse
     .zoneskip Thunder Bluff
 step
-    .goto 1456/1,251.87,-951.87
+    .goto 1456/1,251.87,-952.01
     .trainer >>Paladin-trainer (taso 32): Blessing of Might r4, Seal of the Crusader r4
     .target Alodan the Hopeful
 step
@@ -5564,7 +5565,7 @@ step
     .target Zarise
     .zoneskip Undercity
 step
-    .goto 1458/0,417.20,1781.99
+    .goto 1458/0,417.11,1781.99
     .trainer >>Paladin-trainer (taso 34): Divine Shield, Flash of Light r3, Blessing of Wisdom r3
     .target Garen Largo
 step
@@ -6103,7 +6104,7 @@ step
     .target Nyse
     .zoneskip Thunder Bluff
 step
-    .goto 1456/1,251.87,-951.87
+    .goto 1456/1,251.87,-952.01
     .trainer >>Paladin-trainer (taso 36): Exorcism r3, Retribution Aura r3
     .target Alodan the Hopeful
 step
@@ -6628,7 +6629,7 @@ step
     .target Gringer
     .zoneskip Undercity
 step
-    .goto 1458/0,417.20,1781.99
+    .goto 1458/0,417.11,1781.99
     .trainer >>Paladin-trainer (taso 38): Blessing of Protection r3, Holy Light r6, Seal of Wisdom
     .target Garen Largo
 step
@@ -8122,7 +8123,7 @@ step
     .turnin 238 >>Palauta: Errand for Apothecary Zinge
     .target Apothecary Zinge
 step
-    .goto 1458/0,417.20,1781.99
+    .goto 1458/0,417.11,1781.99
     .trainer >>Paladin-trainer (taso 42): Cleanse, Blessing of Might r5, Flash of Light r4, Seal of the Crusader r5
     .target Garen Largo
 step
@@ -8602,7 +8603,7 @@ step
     .target Nyse
     .zoneskip Thunder Bluff
 step
-    .goto 1456/1,251.87,-951.87
+    .goto 1456/1,251.87,-952.01
     .trainer >>Paladin-trainer (taso 44): Hammer of Wrath, Exorcism r4, Blessing of Wisdom r4
     .target Alodan the Hopeful
 step
@@ -9356,7 +9357,7 @@ step
     .turnin 6521 >>Palauta: An Unholy Alliance
     .target Varimathras
 step
-    .goto 1458/0,417.20,1781.99
+    .goto 1458/0,417.11,1781.99
     .trainer >>Paladin-trainer (taso 46): Retribution Aura r4, Holy Light r7, Seal of Wisdom r2
     .target Garen Largo
 step
@@ -9635,10 +9636,6 @@ step
     .accept 5863 >>Ota: The Dunemaul Compound
     .target Andi Lynn
 step
-    .goto 1446/1,-3910.25,-7135.40
-    >>Kerää |cRXP_LOOT_Desert Debris|r (|cRXP_PICK_Gnomish Garbage|r)
-    .complete 97534,1
-step
     .goto 1446/1,-4386.35,-7015.80
     >>Tapa |cRXP_ENEMY_Wastewander Bandit|r
     .complete 1690,1
@@ -9741,6 +9738,10 @@ step
     .turnin 1707 >>Palauta: Water Pouch Bounty
     .target Spigot Operator Luglunket
 step
+    .goto 1446/1,-3813.65,-7158.40
+    >>Kerää |cRXP_LOOT_Desert Debris|r (|cRXP_PICK_Gnomish Garbage|r)
+    .complete 97534,1
+step
     .goto 1446/1,-3744.65,-7158.40
     >>Puhu: |cRXP_FRIENDLY_Quinn|r
     .turnin 97534 >>Palauta: Gritty Business
@@ -9823,6 +9824,10 @@ step
     .turnin 5863 >>Palauta: The Dunemaul Compound
     .target Andi Lynn
 step
+    .goto 1446/1,-3841.94,-7158.86
+    .vendor >>Myy roinat. Osta vettä (Morning Glory Dew) ja ruokaa, noin 20+20
+    .target Innkeeper Fizzgrimble
+step
     .goto 1446/1,-4814.15,-7057.20
     >>Puhu: |cRXP_FRIENDLY_Torta|r
     .complete 1560,1
@@ -9884,6 +9889,9 @@ step
     .turnin 3161 >>Palauta: Gahz'ridian
     .target Marvon Rivetseeker
 step
+    .hs >>Hearthstone: Innkeeper Fizzgrimble
+    .cooldown item,6948,>0
+step
     .goto 1446/1,-3682.55,-7140.00
     >>Puhu: |cRXP_FRIENDLY_Senior Surveyor Fizzledowser|r
     .turnin 10 >>Palauta: The Scrimshank Redemption
@@ -9901,14 +9909,6 @@ step
     .turnin 113 >>Palauta: Insect Part Analysis
     .accept 32 >>Ota: Rise of the Silithid
     .target Senior Surveyor Fizzledowser
-step
-    .goto 1446/1,-3719.81,-7141.38
-    .vendor >>Myy harmaat roinat (Blizrik Buckshot)
-    .target Blizrik Buckshot
-step
-    .goto 1446/1,-3841.94,-7158.86
-    .vendor >>Osta vettä (Morning Glory Dew) ja ruokaa, noin 20+20
-    .target Innkeeper Fizzgrimble
 step
     .zone Stranglethorn Vale >>Matkusta: Stranglethorn Vale. Vaihda mannerta zeppeliinillä (Orgrimmar - Undercity / Grom'gol) ja lennä perille. Zeppeliini Orgrimmarin edustalta Grom'gol Base Campiin (Stranglethorn Vale)
 step
@@ -9939,6 +9939,10 @@ step
     .target Gorn
 step
     .xp 43 >>Tavoitetaso 43 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
+step
+    .goto 1418/0,-2151.55,-6673.15
+    .vendor >>Myy harmaat roinat (Sranda)
+    .target Sranda
 step
     .zone Orgrimmar >>Matkusta: Orgrimmar. Vaihda mannerta zeppeliinillä (Orgrimmar - Undercity / Grom'gol) ja lennä perille. Orgrimmar: lento (Kalimdor) tai zeppeliini Undercitystä / Grom'golista
 step
@@ -10606,7 +10610,7 @@ step
     .target Gorkas
     .zoneskip Undercity
 step
-    .goto 1458/0,417.20,1781.99
+    .goto 1458/0,417.11,1781.99
     .trainer >>Paladin-trainer (taso 50): Divine Shield r2, Holy Wrath, Flash of Light r5, Lay of Hands r3, Devotion Aura r6, Consecration r4, Seal of Command r4
     .target Garen Largo
 step
@@ -11132,7 +11136,7 @@ step
     .target Bragok
     .zoneskip Thunder Bluff
 step
-    .goto 1456/1,251.87,-951.87
+    .goto 1456/1,251.87,-952.01
     .trainer >>Paladin-trainer (taso 52): Blessing of Might r6, Hammer of Wrath r2, Exorcism r5, Seal of the Crusader r6, Greater Blessing of Might
     .target Alodan the Hopeful
 step
@@ -11337,14 +11341,11 @@ step
     .accept 86746 >>Ota: The Legashi Threat
     .target Ekkal
 step
-    .goto 1447/1,-5624.88,3823.49
-    >>Kerää |cRXP_LOOT_Highborne Treasure Fragment|r (|cRXP_ENEMY_Makrinni Burrower|r, |cRXP_PICK_Loose Sand|r)
+    .goto 1447/1,-5680.66,3779.53
     >>Kerää |cRXP_LOOT_Filled Vial Labeled #4|r (|cRXP_PICK_the Fourth Tide Pool|r)
     >>Kerää |cRXP_LOOT_Filled Vial Labeled #3|r (|cRXP_PICK_the Third Tide Pool|r)
-    .complete 91568,1
     .complete 3568,4
     .complete 3568,3
-    .mob Makrinni Burrower
 step
     .goto 1447/1,-5700.94,3603.70
     >>Kerää |cRXP_LOOT_Filled Vial Labeled #2|r (|cRXP_PICK_the Second Tide Pool|r)
@@ -11446,10 +11447,13 @@ step
 step
     .goto 1447/1,-5548.82,3870.82
     >>Kerää |cRXP_LOOT_Some Rune|r (|cRXP_ENEMY_Spitelash Siren|r, |cRXP_ENEMY_Spitelash Myrmidon|r, |cRXP_ENEMY_Spitelash Battlemaster|r)
+    >>Kerää |cRXP_LOOT_Highborne Treasure Fragment|r (|cRXP_ENEMY_Makrinni Burrower|r, |cRXP_PICK_Loose Sand|r)
     .complete 5534,1
+    .complete 91568,1
     .mob Spitelash Siren
     .mob Spitelash Myrmidon
     .mob Spitelash Battlemaster
+    .mob Makrinni Burrower
 step
     .goto 1447/1,-6294.23,4276.57
     >>Find Magus Rimtori's camp
@@ -11465,7 +11469,7 @@ step
     .accept 91497 >>Ota: Seals of the Sin'dorei
     .target Sin'dorei Tome of Summoning
 step
-    .goto 1447/1,-6147.17,4394.92
+    .goto 1447/1,-6152.25,4391.54
     >>Kerää |cRXP_LOOT_Seal of the Warrior|r (|cRXP_ENEMY_Magister Hawkhelm|r)
     .complete 91497,2
     .mob Magister Hawkhelm
@@ -11475,7 +11479,7 @@ step
     .complete 86746,1
     .mob Legashi Satyr
 step
-    .goto 1447/1,-6583.27,4455.78
+    .goto 1447/1,-6583.27,4432.11
     >>Kerää |cRXP_LOOT_Mana-Siphoning Wand|r (|cRXP_ENEMY_Blood Elf Arcanist|r)
     >>Kerää |cRXP_LOOT_Seal of the Warden|r (|cRXP_ENEMY_Lieutenant Suncrest|r)
     >>Kerää |cRXP_LOOT_Seal of the Ranger|r (|cRXP_ENEMY_Ranger Lydrea|r)
@@ -11699,7 +11703,7 @@ step
     .target Kroum
     .zoneskip Thunder Bluff
 step
-    .goto 1456/1,251.87,-951.87
+    .goto 1456/1,251.87,-952.01
     .trainer >>Paladin-trainer (taso 54): Hammer of Justice r4, Holy Light r8, Blessing of Wisdom r5, Greater Blessing of Wisdom
     .target Alodan the Hopeful
 step
@@ -12157,7 +12161,7 @@ step
     .fp Light's Hope Chapel >>Hae flight path: Light's Hope Chapel
     .target Georgia
 step
-    .goto 1423/0,-4553.56,2014.67
+    .goto 1423/0,-4557.86,2014.67
     >>Puhu: |cRXP_FRIENDLY_Orthas|r
     .accept 84318 >>Ota: Oi!
     .target Orthas
@@ -12166,7 +12170,7 @@ step
     >>Kerää |cRXP_LOOT_Ornate Warhammer|r (|cRXP_PICK_Orthas's Hammer|r)
     .complete 84318,1
 step
-    .goto 1423/0,-4553.56,2014.67
+    .goto 1423/0,-4557.86,2014.67
     >>Puhu: |cRXP_FRIENDLY_Orthas|r
     .turnin 84318 >>Palauta: Oi!
     .accept 84319 >>Ota: Oh No Ye Don't!
@@ -12178,7 +12182,7 @@ step
     .mob Stitched Horror
     .mob Abomination
 step
-    .goto 1423/0,-4553.56,2014.67
+    .goto 1423/0,-4557.86,2014.67
     >>Puhu: |cRXP_FRIENDLY_Orthas|r
     .turnin 84319 >>Palauta: Oh No Ye Don't!
     .target Orthas
@@ -13877,34 +13881,15 @@ step
     .mob Chillwind Chimaera
     .mob Fledgling Chillwind
 step
-    .goto 1452/1,-4633.47,6744.13
-    >>Puhu: |cRXP_FRIENDLY_Evie Whirlbrew|r
-    .turnin 92859 >>Palauta: Shroud of the Winter Wilds
-    .accept 98462 >>Ota: Shroud of the Winter Wilds
-    .target Evie Whirlbrew
-step
     .goto 1452/1,-4690.27,6706.27
     >>Puhu: |cRXP_FRIENDLY_Felnok Steelspring|r
     .turnin 4809 >>Palauta: Chillwind Horns
     .accept 4810 >>Ota: Return to Tinkee
     .target Felnok Steelspring
 step
-    .goto 1452/1,-4874.87,6791.47
-    >>Kerää |cRXP_LOOT_Winterspring Owl Feather|r (|cRXP_ENEMY_Winterspring Owl|r, |cRXP_ENEMY_Winterspring Screecher|r)
-    .complete 98462,2
-    .mob Winterspring Owl
-    .mob Winterspring Screecher
-step
-    .goto 1452/1,-4711.57,7307.40
-    >>Kerää |cRXP_LOOT_Chillwind Chimaera Fur|r (|cRXP_ENEMY_Chillwind Ravager|r, |cRXP_ENEMY_Chillwind Chimaera|r, |cRXP_ENEMY_Fledgling Chillwind|r)
-    .complete 98462,1
-    .mob Chillwind Ravager
-    .mob Chillwind Chimaera
-    .mob Fledgling Chillwind
-step
     .goto 1452/1,-4633.47,6744.13
     >>Puhu: |cRXP_FRIENDLY_Evie Whirlbrew|r
-    .turnin 98462 >>Palauta: Shroud of the Winter Wilds
+    .turnin 92859 >>Palauta: Shroud of the Winter Wilds
     .target Evie Whirlbrew
 step
     .goto 1452/1,-4455.97,7922.73
@@ -13928,26 +13913,26 @@ step
     .accept 97404 >>Ota: Too Bad to Bear
     .target Sar Browneye
 step
-    .goto 1452/1,-4541.17,7993.73
-    >>Kerää |cRXP_LOOT_Kamuro's Head|r (|cRXP_ENEMY_Kamuro|r)
-    >>Kerää |cRXP_LOOT_Kuroma's Head|r (|cRXP_ENEMY_Kuroma|r)
+    .goto 1452/1,-4463.07,7776.00
     >>Tapa |cRXP_ENEMY_Chillwind Ravager|r
-    .complete 97404,2
-    .complete 97404,1
+    >>Kerää |cRXP_LOOT_Kuroma's Head|r (|cRXP_ENEMY_Kuroma|r)
+    >>Kerää |cRXP_LOOT_Kamuro's Head|r (|cRXP_ENEMY_Kamuro|r)
     .complete 97403,1
-    .mob Kamuro
-    .mob Kuroma
+    .complete 97404,1
+    .complete 97404,2
     .mob Chillwind Ravager
-step
-    .goto 1452/1,-4455.97,7922.73
-    >>Puhu: |cRXP_FRIENDLY_Rilan Howard|r
-    .turnin 97403 >>Palauta: Two-Headed Ravagers
-    .target Rilan Howard
+    .mob Kuroma
+    .mob Kamuro
 step
     .goto 1452/1,-4455.97,7927.47
     >>Puhu: |cRXP_FRIENDLY_Sar Browneye|r
     .turnin 97404 >>Palauta: Too Bad to Bear
     .target Sar Browneye
+step
+    .goto 1452/1,-4455.97,7922.73
+    >>Puhu: |cRXP_FRIENDLY_Rilan Howard|r
+    .turnin 97403 >>Palauta: Two-Headed Ravagers
+    .target Rilan Howard
 step
     .goto 1452/1,-2283.37,6900.33
     >>Puhu: |cRXP_FRIENDLY_Salfa|r
@@ -13992,7 +13977,7 @@ step
     .target Thysta
     .zoneskip Undercity
 step
-    .goto 1458/0,417.20,1781.99
+    .goto 1458/0,417.11,1781.99
     .trainer >>Paladin-trainer (taso 58): Flash of Light r6, Seal of Widom r3
     .target Garen Largo
 step
@@ -14942,7 +14927,7 @@ step
     .target Doras
     .zoneskip Thunder Bluff
 step
-    .goto 1456/1,251.87,-951.87
+    .goto 1456/1,251.87,-952.01
     .trainer >>Paladin-trainer (taso 60): Consecration r5, Blessing of Might r7, Exorcism r6, Holy Light r9, Holy Wrath r2, Devotion Aura r7, Blessing of Wisdom r6, Hammer of Wrath r3, Seal of Command r5
     .target Alodan the Hopeful
 step
@@ -14950,7 +14935,7 @@ step
     .vendor >>Myy harmaat roinat ja korjaa varusteet (Grod)
     .target Grod
 step
-    .goto 1456/1,251.55,-951.59
+    .goto 1456/1,251.55,-952.29
     >>Puhu: |cRXP_FRIENDLY_Alodan the Hopeful|r
     .accept 97174 >>Ota: A Worthy Endeavor
     .target Alodan the Hopeful

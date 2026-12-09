@@ -20,7 +20,7 @@ Opasta ei ole pelitestattu kokonaisuutena. Quest-data tulee QuestieDB:n Forever-
 - **The Horn of Xelthos, Goblin Lockpicks ja The Eye of Bhossca** (Rogue, v4.15): QuestieDB-datassa The Horn of Xelthos vaatii nyt arkun Shadowfang Keepistä, mutta arkun sijaintia ei ole datassa, joten ketju puuttuu oppaasta. (v4.7-v4.14 opas ohjasi The Horn of Xelthosiin ilman tavoitetta.)
 
 - **Best Laid Plans, One Last Drop ja Biding Our Time** (Rogue, v4.19): QuestieDB-datassa ketju vaatii nyt The Talisman of Kazdorin (Season of Discovery -quest), joten se puuttuu oppaasta.
-- **Cenarion Aid** (Priest, v4.19): QuestieDB-datassa Cenarion Aid on virheellisesti merkitty oman itsensä ohjausquestiksi, joten opas tekee Of Coursers We Know -questin ensin ja Cenarion Aidin myöhemmin. Jos Cenarion Aid ei ole otettavissa (tai Of Coursers We Know ei ole otettavissa ilman sitä), ohita kyseiset askeleet. Kerro, miten pelissä toimi.
+- **Mor'zul Bloodbringer, Rage of Blood, Wildeyes ja Doomsday Candle** (Horde Warlock, v4.21): Dreadsteed-ketjun alku vaatii tason 60, ja reitti ei enää ehdi sen kohdalle tasolla 60, joten se puuttuu oppaasta. Voit tehdä ketjun itse tason 60 jälkeen (alkaa Orgrimmarin warlock-trainerilta).
 
 ### Alliance (v3.0)
 - **Paladin**: The Test of Righteousness vaatii esineet Deadminesista ja Shadowfang Keepistä sekä Purified Kor Gemin (sama rakenne kuin Horden A Moon-Kissed Bladella), A Brother In Need -ketjun esiquest alkaa esineestä ja NPC:ltä puuttuu sijainti, Materials of Significance -questin esineillä ei ole lähdettä datassa, Oi! on Season of Discovery -quest (Alliancella v4.5:stä ja Hordella v4.10:stä alkaen se on reitillä, mutta sen olemassaolo Foreverissa on epävarma: ohita, jos sitä ei löydy).
