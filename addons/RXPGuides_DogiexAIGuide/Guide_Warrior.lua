@@ -1999,6 +1999,10 @@ step
     .accept 99144 >>Ota: Seeking Refuge
     .target Bareth Dawnstone
 step
+    .goto 1420/0,1271.02,2367.40
+    >>Escort Bareth Dawnstone out of Crusader's Outpost
+    .complete 99144,1
+step
     .goto 1420/0,439.57,2364.39
     >>Puhu: |cRXP_FRIENDLY_Junior Apothecary Holland|r
     .turnin 5481 >>Palauta: Gordo's Task
@@ -2149,14 +2153,14 @@ step
     .complete 99141,2
     .mob Deathguard Kristof
 step
+    .goto 1420/0,238.49,2254.73
+    .trainer >>Warrior-trainer (taso 8): Hamstring, Heroic Strike r2
+    .target Austil de Mon
+step
     .goto 1420/0,231.71,2292.09
     >>Puhu: |cRXP_FRIENDLY_Captured Scarlet Zealot|r
     .turnin 407 >>Palauta: Fields of Grief
     .target Captured Scarlet Zealot
-step
-    .goto 1420/0,238.49,2254.73
-    .trainer >>Warrior-trainer (taso 8): Hamstring, Heroic Strike r2
-    .target Austil de Mon
 step
     .goto 1420/0,240.75,2289.07
     >>Puhu: |cRXP_FRIENDLY_William Pickman|r
@@ -2243,11 +2247,10 @@ step
     .accept 1818 >>Ota: Speak with Dillinger
     .target Austil de Mon
 step
-    .goto 1420/0,403.42,2286.06
-    >>Puhu: |cRXP_FRIENDLY_Deathguard Dillinger|r
-    .turnin 426 >>Palauta: The Mills Overrun
-    .turnin 1818 >>Palauta: Speak with Dillinger
-    .target Deathguard Dillinger
+    .goto 1420/0,313.05,2249.91
+    >>Puhu: |cRXP_FRIENDLY_Shari Stilwell|r
+    .turnin 99144 >>Palauta: Seeking Refuge
+    .target Shari Stilwell
 step
     .goto 1420/0,238.49,2254.73
     .trainer >>Warrior-trainer (taso 10): Bloodrage, Rend 2
@@ -2261,6 +2264,8 @@ step
 step
     .goto 1420/0,403.42,2286.06
     >>Puhu: |cRXP_FRIENDLY_Deathguard Dillinger|r
+    .turnin 426 >>Palauta: The Mills Overrun
+    .turnin 1818 >>Palauta: Speak with Dillinger
     .accept 1819 >>Ota: Ulag the Cleaver
     .target Deathguard Dillinger
 step
@@ -2298,6 +2303,14 @@ step
     .turnin 1820 >>Palauta: Speak with Coleman
     .target Coleman Farthing
 step
+    .goto 1420/0,308.08,2246.30
+    .vendor >>Myy harmaat roinat ja korjaa varusteet (Eliza Callen)
+    .target Eliza Callen
+step
+    .goto 1420/0,244.36,2269.49
+    .vendor >>Osta ruokaa, noin 20
+    .target Innkeeper Renee
+step
     .goto 1420/0,245.26,2261.96
     >>Puhu: |cRXP_FRIENDLY_Coleman Farthing|r
     .accept 1821 >>Ota: Agamand Heirlooms
@@ -2314,14 +2327,6 @@ step
     .accept 405 >>Ota: The Prodigal Lich
     .target Magistrate Sevren
 step
-    .goto 1420/0,308.08,2246.30
-    .vendor >>Myy harmaat roinat ja korjaa varusteet (Eliza Callen)
-    .target Eliza Callen
-step
-    .goto 1420/0,244.36,2269.49
-    .vendor >>Osta ruokaa, noin 20
-    .target Innkeeper Renee
-step
     .goto 1420/0,1085.75,2189.66
     >>Kerää |cRXP_LOOT_Gordo's Report|r (|cRXP_ENEMY_Gordo|r)
     .complete 99141,3
@@ -2334,15 +2339,16 @@ step
 step
     .goto 1420/0,1307.17,2126.40
     >>Puhu: |cRXP_FRIENDLY_Calvin Montague|r
-    >>Defeat Calvin Montague
     .complete 590,1
-    .complete 590,2
+step
+    .goto 1420/0,1307.17,2126.40
+    >>Puhu: |cRXP_FRIENDLY_Calvin Montague|r
+    .turnin 590 >>Palauta: A Rogue's Deal
+    .target Calvin Montague
 step
     .goto 1420/0,1343.32,2400.54
     >>Tapa |cRXP_ENEMY_Scarlet Warrior|r
-    >>Escort Bareth Dawnstone out of Crusader's Outpost
     .complete 427,1
-    .complete 99144,1
     .mob Scarlet Warrior
 step
     .hs >>Hearthstone: Innkeeper Renee
@@ -2359,6 +2365,18 @@ step
     .accept 374 >>Ota: Proof of Demise
     .target Deathguard Burgess
 step
+    .goto 1420/0,344.68,2258.95
+    >>Puhu: |cRXP_FRIENDLY_Apothecary Johaan|r
+    .turnin 367 >>Palauta: A New Plague
+    .target Apothecary Johaan
+step
+    .goto 1420/0,2314.85,1936.61
+    >>Kerää |cRXP_LOOT_Scarlet Insignia Ring|r (|cRXP_ENEMY_Tarnished Zealot|r, |cRXP_ENEMY_Scarlet Zealot|r, |cRXP_ENEMY_Scarlet Warrior|r)
+    .complete 374,1
+    .mob Tarnished Zealot
+    .mob Scarlet Zealot
+    .mob Scarlet Warrior
+step
     .goto 1420/0,688.10,3021.11
     >>Kerää |cRXP_LOOT_Agamand Family Dagger|r (|cRXP_PICK_Agamand Weapon Rack|r)
     >>Kerää |cRXP_LOOT_Agamand Family Axe|r (|cRXP_PICK_Agamand Weapon Rack|r)
@@ -2368,6 +2386,14 @@ step
     .complete 1821,1
     .complete 1821,4
     .complete 1821,3
+step
+    #softcore
+    .deathskip >>Deathskip: kuole ja herää |cRXP_FRIENDLY_Spirit Healer|r:llä (Tirisfal Glades). Säästää juoksun takaisin. Hardcore: ohita ja kävele
+step
+    .goto 1420/0,281.41,2271.00
+    >>Puhu: |cRXP_FRIENDLY_Deathguard Burgess|r
+    .turnin 374 >>Palauta: Proof of Demise
+    .target Deathguard Burgess
 step
     .goto 1420/0,245.26,2261.96
     >>Puhu: |cRXP_FRIENDLY_Coleman Farthing|r
@@ -2382,33 +2408,6 @@ step
     >>Puhu: |cRXP_FRIENDLY_Coleman Farthing|r
     .turnin 1822 >>Palauta: Heirloom Weapon
     .target Coleman Farthing
-step
-    .goto 1420/0,313.05,2249.91
-    >>Puhu: |cRXP_FRIENDLY_Shari Stilwell|r
-    .turnin 99144 >>Palauta: Seeking Refuge
-    .target Shari Stilwell
-step
-    .goto 1420/0,1307.17,2126.40
-    >>Puhu: |cRXP_FRIENDLY_Calvin Montague|r
-    .turnin 590 >>Palauta: A Rogue's Deal
-    .target Calvin Montague
-step
-    .goto 1420/0,2314.85,1936.61
-    >>Kerää |cRXP_LOOT_Scarlet Insignia Ring|r (|cRXP_ENEMY_Tarnished Zealot|r, |cRXP_ENEMY_Scarlet Zealot|r, |cRXP_ENEMY_Scarlet Warrior|r)
-    .complete 374,1
-    .mob Tarnished Zealot
-    .mob Scarlet Zealot
-    .mob Scarlet Warrior
-step
-    .goto 1420/0,344.68,2258.95
-    >>Puhu: |cRXP_FRIENDLY_Apothecary Johaan|r
-    .turnin 367 >>Palauta: A New Plague
-    .target Apothecary Johaan
-step
-    .goto 1420/0,281.41,2271.00
-    >>Puhu: |cRXP_FRIENDLY_Deathguard Burgess|r
-    .turnin 374 >>Palauta: Proof of Demise
-    .target Deathguard Burgess
 ]])
 
 RXPGuides.RegisterGuide([[
@@ -2420,10 +2419,6 @@ RXPGuides.RegisterGuide([[
 #defaultfor Undead
 #next 12-14 Barrens (Warrior)
 
-step
-    .goto 1420/0,308.08,2246.30
-    .vendor >>Myy harmaat roinat (Eliza Callen)
-    .target Eliza Callen
 step
     .zone Undercity >>Matkusta: Undercity. Undercity: Tirisfal Gladesin kautta, tai lennä Undercityyn Tarren Millistä / Hammerfallista
 step
@@ -2503,6 +2498,10 @@ step
     .accept 357 >>Ota: The Lich's Identity
     .target Bethor Iceshard
 step
+    .goto 1458/0,79.02,1776.62
+    .vendor >>Myy harmaat roinat (Hannah Akeley)
+    .target Hannah Akeley
+step
     .zone Tirisfal Glades >>Matkusta: Tirisfal Glades. Undercityn ulkopuolelle Tirisfal Gladesiin
 step
     .goto 1420/0,-39.42,2569.24
@@ -2578,14 +2577,6 @@ step
     .goto 1420/0,245.26,2261.96
     >>Puhu: |cRXP_FRIENDLY_Coleman Farthing|r
     .accept 354 >>Ota: Deaths in the Family
-    .target Coleman Farthing
-step
-    .goto 1420/0,308.08,2246.30
-    .vendor >>Myy harmaat roinat ja korjaa varusteet (Eliza Callen)
-    .target Eliza Callen
-step
-    .goto 1420/0,245.26,2261.96
-    >>Puhu: |cRXP_FRIENDLY_Coleman Farthing|r
     .accept 362 >>Ota: The Haunted Mills
     .target Coleman Farthing
 step
@@ -2593,6 +2584,10 @@ step
     >>Puhu: |cRXP_FRIENDLY_Executor Zygand|r
     .accept 370 >>Ota: At War With The Scarlet Crusade
     .target Executor Zygand
+step
+    .goto 1420/0,308.08,2246.30
+    .vendor >>Myy harmaat roinat ja korjaa varusteet (Eliza Callen)
+    .target Eliza Callen
 step
     .goto 1420/0,290.45,2286.06
     >>Klikkaa: |cRXP_PICK_Wanted!|r
@@ -3031,16 +3026,6 @@ step
     .goto 1421/0,1593.60,552.27
     >>Puhu: |cRXP_FRIENDLY_Dalar Dawnweaver|r
     .turnin 423 >>Palauta: Arugal's Folly
-    .target Dalar Dawnweaver
-step
-    .goto 1421/0,1635.60,516.43
-    .trainer >>|cRXP_WARN_Ammatti: Blacksmithing 50+|r. Opettele Journeyman Blacksmithing (max 150) ja uudet reseptit: |cRXP_FRIENDLY_Guillaume Sorouy|r
-    .skill blacksmithing,<50,1
-    .skill blacksmithing,150,1,1
-    .target Guillaume Sorouy
-step
-    .goto 1421/0,1593.60,552.27
-    >>Puhu: |cRXP_FRIENDLY_Dalar Dawnweaver|r
     .accept 424 >>Ota: Arugal's Folly
     .target Dalar Dawnweaver
 step
@@ -3048,6 +3033,12 @@ step
     >>Kerää |cRXP_LOOT_Head of Grimson|r (|cRXP_ENEMY_Grimson the Pale|r)
     .complete 424,1
     .mob Grimson the Pale
+step
+    .goto 1421/0,1635.60,516.43
+    .trainer >>|cRXP_WARN_Ammatti: Blacksmithing 50+|r. Opettele Journeyman Blacksmithing (max 150) ja uudet reseptit: |cRXP_FRIENDLY_Guillaume Sorouy|r
+    .skill blacksmithing,<50,1
+    .skill blacksmithing,150,1,1
+    .target Guillaume Sorouy
 step
     .goto 1421/0,1593.60,552.27
     >>Puhu: |cRXP_FRIENDLY_Dalar Dawnweaver|r
@@ -7582,9 +7573,7 @@ step
 step
     .goto 1442/1,-1.58,1435.07
     >>Käytä / kerää: |cRXP_PICK_Venture Co. Copter Pad|r
-    >>Place the Toxic Fogger
     .complete 1086,1
-    .complete 1086,2
 step
     .goto 1442/1,1042.47,968.13
     .fly Thunder Bluff >>Lennä: Thunder Bluff
@@ -11081,10 +11070,8 @@ step
     .accept 1273 >>Ota: Questioning Reethe
     .target Ogron
 step
-    .goto 1445/1,-3206.25,-3366.83
-    >>Question Reethe with Ogron
+    .goto 1445/1,-3211.50,-3366.83
     >>Puhu: |cRXP_FRIENDLY_Paval Reethe|r
-    .complete 1273,2
     .complete 1273,1
 step
     .goto 1445/1,-2891.25,-3111.33
@@ -11227,8 +11214,8 @@ step
     .accept 1173 >>Ota: Challenge Overlord Mok'Morokk
     .target Overlord Mok'Morokk
 step
-    .goto 1445/1,-2886.00,-3132.33
-    >>Drive Overlord Mok'Morokk from Brackenwall Village
+    .goto 1445/1,-2880.75,-3132.33
+    >>Puhu: |cRXP_FRIENDLY_Overlord Mok'Morokk (elite, ryhmä)|r
     >>|cRXP_WARN_Elite-quest (ryhmä): voit ohittaa tämän, jos se tuntuu vaikealta, tai pyytää kavereita avuksi|r
     .isOnQuest 1173
     .complete 1173,1

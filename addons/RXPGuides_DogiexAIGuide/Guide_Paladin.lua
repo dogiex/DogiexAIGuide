@@ -502,9 +502,12 @@ step
 step
     .goto 1420/0,1307.17,2126.40
     >>Puhu: |cRXP_FRIENDLY_Calvin Montague|r
-    >>Defeat Calvin Montague
     .complete 590,1
-    .complete 590,2
+step
+    .goto 1420/0,1307.17,2126.40
+    >>Puhu: |cRXP_FRIENDLY_Calvin Montague|r
+    .turnin 590 >>Palauta: A Rogue's Deal
+    .target Calvin Montague
 step
     .goto 1420/0,2043.73,2475.85
     >>Puhu: |cRXP_FRIENDLY_Breton Samuels|r
@@ -564,17 +567,13 @@ step
     .complete 91317,1
     .mob Rudolph Gelhardt
 step
-    .goto 1420/0,2034.69,2490.91
-    >>Puhu: |cRXP_FRIENDLY_Danitha Morr|r
-    .turnin 91317 >>Palauta: The Tarnished
-    .target Danitha Morr
-step
     .goto 1420/0,2041.02,2414.09
     .trainer >>Paladin-trainer (taso 12): Seal of Righteousness R2, Blessing of Might R2
     .target Hilda the Breaker
 step
     .goto 1420/0,2034.69,2490.91
     >>Puhu: |cRXP_FRIENDLY_Danitha Morr|r
+    .turnin 91317 >>Palauta: The Tarnished
     .accept 94427 >>Ota: A Lesson in Divinity
     .accept 95803 >>Ota: A Token of Good Faith
     .target Danitha Morr
@@ -658,11 +657,6 @@ step
     >>Puhu: |cRXP_FRIENDLY_Deathguard Dillinger|r
     .turnin 426 >>Palauta: The Mills Overrun
     .target Deathguard Dillinger
-step
-    .goto 1420/0,1307.17,2126.40
-    >>Puhu: |cRXP_FRIENDLY_Calvin Montague|r
-    .turnin 590 >>Palauta: A Rogue's Deal
-    .target Calvin Montague
 step
     .goto 1420/0,2314.85,1936.61
     >>Kerää |cRXP_LOOT_Scarlet Insignia Ring|r (|cRXP_ENEMY_Tarnished Zealot|r, |cRXP_ENEMY_Scarlet Zealot|r, |cRXP_ENEMY_Scarlet Warrior|r)
@@ -879,12 +873,7 @@ step
     .turnin 95803 >>Palauta: A Token of Good Faith
     .target Lady Sylvanas Windrunner
 step
-    .goto 1458/0,377.10,1399.98
-    .vendor >>Myy harmaat roinat (Algernon)
-    .target Algernon
-step
-    .hs >>Hearthstone: Innkeeper Renee
-    .cooldown item,6948,>0
+    .zone Tirisfal Glades >>Matkusta: Tirisfal Glades. Undercityn ulkopuolelle Tirisfal Gladesiin
 step
     .goto 1420/0,245.26,2261.96
     >>Puhu: |cRXP_FRIENDLY_Coleman Farthing|r
@@ -914,6 +903,14 @@ step
     .goto 1420/0,344.68,2258.95
     >>Puhu: |cRXP_FRIENDLY_Apothecary Johaan|r
     .accept 368 >>Ota: A New Plague
+    .target Apothecary Johaan
+step
+    .goto 1420/0,308.08,2246.30
+    .vendor >>Myy harmaat roinat ja korjaa varusteet (Eliza Callen)
+    .target Eliza Callen
+step
+    .goto 1420/0,344.68,2258.95
+    >>Puhu: |cRXP_FRIENDLY_Apothecary Johaan|r
     .accept 445 >>Ota: Delivery to Silverpine Forest
     .target Apothecary Johaan
 step
@@ -1026,20 +1023,15 @@ step
     .mob Vile Fin Muckdweller
     .mob Vile Fin Minor Oracle
 step
+    .hs >>Hearthstone: Innkeeper Renee
+    .cooldown item,6948,>0
+step
     .goto 1420/0,245.26,2261.96
     >>Puhu: |cRXP_FRIENDLY_Coleman Farthing|r
     .turnin 354 >>Palauta: Deaths in the Family
     .turnin 362 >>Palauta: The Haunted Mills
     .accept 355 >>Ota: Speak with Sevren
     .target Coleman Farthing
-step
-    .goto 1420/0,308.08,2246.30
-    .vendor >>Myy harmaat roinat ja korjaa varusteet (Eliza Callen)
-    .target Eliza Callen
-step
-    .goto 1420/0,244.36,2269.49
-    .vendor >>Osta vettä (Ice Cold Milk) ja ruokaa, noin 20+20
-    .target Innkeeper Renee
 step
     .goto 1420/0,118.74,2111.34
     >>Kerää |cRXP_LOOT_Duskbat Wing Membrane|r (|cRXP_ENEMY_Vampiric Duskbat|r, |cRXP_ENEMY_Greater Duskbat|r)
@@ -1089,9 +1081,6 @@ step
     .complete 371,2
     .mob Captain Vachon
     .mob Scarlet Friar
-step
-    .hs >>Hearthstone: Innkeeper Renee
-    .cooldown item,6948,>0
 step
     .goto 1420/0,294.97,2277.02
     >>Puhu: |cRXP_FRIENDLY_Executor Zygand|r
@@ -1167,6 +1156,10 @@ step
     .goto 1420/0,242.55,2330.35
     .vendor >>Myy harmaat roinat (Selina Weston)
     .target Selina Weston
+step
+    .goto 1420/0,244.36,2269.49
+    .vendor >>Osta vettä (Melon Juice) ja ruokaa, noin 20+20
+    .target Innkeeper Renee
 step
     .goto 1420/0,679.06,2846.39
     >>Tapa |cRXP_ENEMY_Rotting Ancestor|r
@@ -1330,10 +1323,6 @@ step
     .goto 1421/0,1630.14,508.87
     .vendor >>Myy harmaat roinat (Sebastian Meloche)
     .target Sebastian Meloche
-step
-    .goto 1421/0,1636.44,510.83
-    .vendor >>Osta vettä (Melon Juice) ja ruokaa, noin 20+20
-    .target Innkeeper Bates
 step
     .goto 1421/0,1648.20,751.07
     >>Kerää |cRXP_LOOT_Glutton Shackle|r (|cRXP_ENEMY_Moonrage Glutton|r)
@@ -1507,6 +1496,10 @@ step
     .goto 1458/0,283.27,1610.45
     .vendor >>Myy harmaat roinat ja korjaa varusteet (Gordon Wendham)
     .target Gordon Wendham
+step
+    .goto 1458/0,223.31,1635.41
+    .vendor >>Osta vettä (Melon Juice) ja ruokaa, noin 20+20
+    .target Innkeeper Norman
 step
     .zone Silverpine Forest >>Matkusta: Silverpine Forest. Undercitystä lounaaseen Silverpine Forestiin
 step
@@ -4976,9 +4969,7 @@ step
 step
     .goto 1442/1,-1.58,1435.07
     >>Käytä / kerää: |cRXP_PICK_Venture Co. Copter Pad|r
-    >>Place the Toxic Fogger
     .complete 1086,1
-    .complete 1086,2
 step
     .goto 1442/1,1042.47,968.13
     .fly Thunder Bluff >>Lennä: Thunder Bluff
@@ -8320,10 +8311,8 @@ step
     .accept 1273 >>Ota: Questioning Reethe
     .target Ogron
 step
-    .goto 1445/1,-3206.25,-3366.83
-    >>Question Reethe with Ogron
+    .goto 1445/1,-3211.50,-3366.83
     >>Puhu: |cRXP_FRIENDLY_Paval Reethe|r
-    .complete 1273,2
     .complete 1273,1
 step
     .goto 1445/1,-2891.25,-3111.33
@@ -8466,8 +8455,8 @@ step
     .accept 1173 >>Ota: Challenge Overlord Mok'Morokk
     .target Overlord Mok'Morokk
 step
-    .goto 1445/1,-2886.00,-3132.33
-    >>Drive Overlord Mok'Morokk from Brackenwall Village
+    .goto 1445/1,-2880.75,-3132.33
+    >>Puhu: |cRXP_FRIENDLY_Overlord Mok'Morokk (elite, ryhmä)|r
     >>|cRXP_WARN_Elite-quest (ryhmä): voit ohittaa tämän, jos se tuntuu vaikealta, tai pyytää kavereita avuksi|r
     .isOnQuest 1173
     .complete 1173,1

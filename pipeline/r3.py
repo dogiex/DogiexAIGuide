@@ -42,6 +42,8 @@ def elig_d(qid):
     if qid in BLACK: return False
     nm=q(qid,'name') or ''
     if not nm or nm.startswith('<') or 'Legacy Reward' in nm: return False
+    # Craftsman's Writ (ammattien tilausjärjestelmä): aloitusesineellä ei ole lähdettä, ja eligible() hylkää ne jo; ennen QuestieDB 4486af0:aa ne olivat daily-questeja (specialFlags 1)
+    if nm.startswith("Craftsman's Writ"): return False
     rr=q(qid,'requiredRaces') or 0
     if rr and not (int(rr)&ORC): return False
     rc=q(qid,'requiredClasses') or 0

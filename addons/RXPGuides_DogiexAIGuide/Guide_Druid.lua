@@ -5505,9 +5505,7 @@ step
 step
     .goto 1442/1,-1.58,1435.07
     >>Käytä / kerää: |cRXP_PICK_Venture Co. Copter Pad|r
-    >>Place the Toxic Fogger
     .complete 1086,1
-    .complete 1086,2
 step
     .goto 1442/1,1042.47,968.13
     .fly Thunder Bluff >>Lennä: Thunder Bluff
@@ -8881,10 +8879,8 @@ step
     .accept 1273 >>Ota: Questioning Reethe
     .target Ogron
 step
-    .goto 1445/1,-3206.25,-3366.83
-    >>Question Reethe with Ogron
+    .goto 1445/1,-3211.50,-3366.83
     >>Puhu: |cRXP_FRIENDLY_Paval Reethe|r
-    .complete 1273,2
     .complete 1273,1
 step
     .goto 1445/1,-2891.25,-3111.33
@@ -9027,8 +9023,8 @@ step
     .accept 1173 >>Ota: Challenge Overlord Mok'Morokk
     .target Overlord Mok'Morokk
 step
-    .goto 1445/1,-2886.00,-3132.33
-    >>Drive Overlord Mok'Morokk from Brackenwall Village
+    .goto 1445/1,-2880.75,-3132.33
+    >>Puhu: |cRXP_FRIENDLY_Overlord Mok'Morokk (elite, ryhmä)|r
     >>|cRXP_WARN_Elite-quest (ryhmä): voit ohittaa tämän, jos se tuntuu vaikealta, tai pyytää kavereita avuksi|r
     .isOnQuest 1173
     .complete 1173,1

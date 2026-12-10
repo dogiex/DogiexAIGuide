@@ -1,24 +1,24 @@
-Dogiex's AI Guide: 1-60 (Forever) v4.21
+Dogiex's AI Guide: 1-60 (Forever) v4.22
 
-Quest-datan päivitys (QuestieDB 83878a6 -> 34d557b, 1.1.11; 19 committia: Forever-questikorjaukset, tavoitesijainnit (From Seed to Sprout, Rescue Roundup, Abominable Magics, Helping Hands, In Memoriam), Lost Horsen spawn, quest-, NPC-, objekti- ja esinedata, quest-XP, käännökset, TBC-tapahtumaquestit toistettaviksi, CI-muutokset). Dataan muuttui 31 questia, joista 5 on oppaassa.
+Quest-datan päivitys (QuestieDB 34d557b -> cfa65cc, 1.1.12; 36 committia: Warlockin questien tasot ja vaihtoehtoisuudet, Blackrock Mountainin questit Burning Steppesiin, Craftsman's Writ -questit eivät ole enää päivittäisiä, uudet ammattien tilausquestit (You're Hired!, Special Deliveries), ammattifraktioiden maineet pois, Crimson Crate Delivery ohjausquestiksi, QuestieDB:n rajapintamuutokset). Dataan muuttui 186 questia ja 4 lisättiin; oppaan questeista 17 (Warlockin Succubus-ketjun `exclusiveTo` ja tasot sekä tavoitetekstit).
 
-Muutokset (molemmat factionit):
-- Shroud of the Winter Wilds 98462 pois kaikilta luokilta: QuestieDB merkitsi sen toistettavaksi (`specialFlags` 1) ja 92859:n jatkoksi. Shroud of the Winter Wilds 92859 tehdään edelleen.
-- Cenarion Aid 8254 (Priest): QuestieDB korjasi v4.19:n datavirheen, ja Cenarion Aid on nyt Of Coursers We Know 8255:n ohjausquest. Horden Priest tekee taas ketjun järjestyksessä 8254 -> 8255 -> 8256 -> 8257. Alliancen Priest jättää ohjausquestin pois ja ottaa Of Coursers We Know -questin suoraan (8255 ei vaadi 8254:ää; sama sääntö kuin v4.16:ssa).
-- Muut oppaan questien datamuutokset: The Hunt Begins 747 (ketjulinkki 750:een), Grim Message 2932 (lähde-esine), ei vaikutusta reittiin.
+Muutokset:
+- Koodimuutos (pipeline/r3.py `elig_d`): Craftsman's Writ -questit jätetään pois myös dungeon-questeista. QuestieDB poisti niiden päivittäisyyden, ja Craftsman's Writ: Truesilver Transformer 94340 olisi tullut kaikille luokille Blackrock Depthsin dungeon-questiksi askeleella "looti writ dungeonissa", vaikka writ-esineellä ei ole lähdettä (se tulee ammattien tilausjärjestelmästä). Normaaleista questeista nämä oli jo suljettu pois. Ennen muutosta ne jäivät pois vain daily-lipun takia.
+- Horde Warlock: Succubus-ketjun kattavuusluku 16/16 -> 12/16, mutta oppaan questit eivät muuttuneet (samat 11 Orgrimmarin haaran questia). QuestieDB poisti Undercityn haaran questeilta (1474, 1476, 65593, 65597) vaihtoehtoisuuslinkin, jonka kautta ne laskettiin ennen tehdyiksi.
+- Pieniä askeljärjestyksen muutoksia (myynti, trainer, palautukset) ja Horden Warriorin Seeking Refuge 99144 -saattotavoite.
 
-Reittisiirtymät (normaaleja questeja, kattavuus ei heikentynyt):
-- Horde Warlock: Mor'zul Bloodbringer -ketjun alku (Mor'zul Bloodbringer 7562, Rage of Blood 7563, Wildeyes 7564, Doomsday Candle 7628) jäi pois. Questit vaativat tason 60, ja ne tulivat reitille v4.7:ssä normaaleina questeina (putki ei laske tason 60 questeja class-ketjuiksi). Data ei muuttunut; todennäköinen syy on XP:n ajoituksen muutos 98462:n poistuttua. Voit tehdä ketjun itse tason 60 jälkeen (alkaa Orgrimmarin warlock-trainerilta).
-- Horde Rogue: uutena Swift as the Wind 99204.
-- Alliance Rogue: uutena Elmore's Task 1097, Feralasin questit (2969, 2970, 2972, 3841) ja Better Late Than Never -ketju (5021, 5022, 5048, 5050); Assisting Arch Druid Staghelm ja A Call to Arms: The Plaguelands! vaihtuivat vaihtoehtoisiin versioihin (3763 -> 3789, 5091 -> 5066). Questeja 904 -> 912.
+Reittisiirtymät (normaaleja questeja, class- ja dungeon-kattavuus ei heikentynyt):
+- Alliance Warlock: Draenethyst Crystals -ketju jäi pois (1389, 93429, 93430, 93464, 93465, 93678, 93679, 93684, 93685; questeja 918 -> 909). Ketjun data ei muuttunut; todennäköinen syy on Warlockin questien tasojen muutos (Devourer of Souls 1716: taso -1 -> 20), joka siirsi XP:n ajoitusta. Simuloitu aika lyheni 13 min.
+- Alliance Paladin: uutena Therylune's Escape 945, Elmore's Task 1097, Feralasin questit (2969, 2970, 2972, 3841) ja Better Late Than Never -ketju (5021, 5022, 5048, 5050); Assisting Arch Druid Staghelm ja A Call to Arms: The Plaguelands! vaihtuivat vaihtoehtoisiin versioihin (3763 -> 3789, 5091 -> 5066). Questeja 941 -> 951.
+- Alliance Druid: uutena Hungry! 1177.
 
-Kaikki luokat tasolle 60. Simuloitu aika tasolle 60 (timesim.py, 18 s/tappo): Horde 5867 -> 5864 min (-0,0 %), Alliance 6241 -> 6246 min (+0,1 %).
+Kaikki luokat tasolle 60. Simuloitu aika tasolle 60 (timesim.py, 18 s/tappo): Horde 5863 -> 5860 min (-0,1 %), Alliance 6246 -> 6249 min (+0,1 %).
 Validointi 0 virhettä ja Lua-latauskoe kaikille faction- ja luokkayhdistelmille.
 
 Korjatut issuet: ei.
 
-Quest-data: QuestieDB (Forever), commit 34d557b (1.1.11). Opasta ei ole pelitestattu kokonaisuutena.
+Quest-data: QuestieDB (Forever), commit cfa65cc (1.1.12). Opasta ei ole pelitestattu kokonaisuutena.
 
 Asennus: poista vanhat kansiot ja pura zip kansioon `World of Warcraft\_forever_\Interface\AddOns\`.
-- RestedXP: `RXPGuides_DogiexAIGuide_v4.21.zip` -> `Interface/AddOns/RXPGuides_DogiexAIGuide`
-- Guidelime: `Guidelime_DogiexAIGuide_v4.21.zip` -> `Interface/AddOns/Guidelime_DogiexAIGuide`
+- RestedXP: `RXPGuides_DogiexAIGuide_v4.22.zip` -> `Interface/AddOns/RXPGuides_DogiexAIGuide`
+- Guidelime: `Guidelime_DogiexAIGuide_v4.22.zip` -> `Interface/AddOns/Guidelime_DogiexAIGuide`
