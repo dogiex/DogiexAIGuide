@@ -1,6 +1,6 @@
 # Pelin perustiedot
 
-Täydennä puuttuvat kohdat (merkitty "?"). Päivitetty 10.12.2026. Siirretty claude.ai-projektista repoon 13.11.2026.
+Täydennä puuttuvat kohdat (merkitty "?"). Päivitetty 11.12.2026. Siirretty claude.ai-projektista repoon 13.11.2026.
 
 ## Peli
 - Versio: World of Warcraft: Forever (RestedXP:n pelityyppi "camelot", TOC Interface 16001)
@@ -72,7 +72,7 @@ Täydennä puuttuvat kohdat (merkitty "?"). Päivitetty 10.12.2026. Siirretty cl
   - Ammattitehtävät: QuestieDB `requiredSkill`, taitovaatimus enintään 250. Otto vain, jos taito riittää; palautus aikaisintaan 15 askelta myöhemmin (`.isOnQuest`). Tehtävät, joiden palautusta reitti ei kohtaa, jätetty pois. 27-28 tehtävää per luokka.
   - Keräysohjeita (mistä materiaalit, farmausreitit, materiaalimäärät) ei lisätä lainkaan. Käyttäjän päätös 12.11.2026.
   - Oletus (ei varmistettu datasta): kaupunkien Herbalism-, Mining- ja Skinning-trainerit opettavat Artisanin asti; First Aid-, Cooking- ja Fishing-trainerit Journeymaniin asti.
-- Quest-data: QuestieDB 1.1.12 (Forever), commit cfa65cc (v4.22, 10.12.2026; aiemmin 34d557b, 83878a6, 3544060, be58060, 7bf6f56, e185058, e0908f7, 3d6ad7a, 46d104c, 593e1d5, 5c145e3, 498734b, 4377c98, 47a4756, e3c3bc4, 9921e9b, 48ce570, 4f628e8, 0f37b70, e1652ce, c071853, 4dbb824, 90ab55b, e19dfdf). Ei pelitestattu kokonaisuutena.
+- Quest-data: QuestieDB 1.1.13 (Forever), commit fd2269f (11.12.2026, opas ennallaan v4.22; aiemmin cfa65cc, 34d557b, 83878a6, 3544060, be58060, 7bf6f56, e185058, e0908f7, 3d6ad7a, 46d104c, 593e1d5, 5c145e3, 498734b, 4377c98, 47a4756, e3c3bc4, 9921e9b, 48ce570, 4f628e8, 0f37b70, e1652ce, c071853, 4dbb824, 90ab55b, e19dfdf). Ei pelitestattu kokonaisuutena.
 
 ## Alliance-opas (julkaistu v3.0:ssa 16.11.2026, aloitettu 13.11.2026)
 - Julkaistu v3.0:ssa samoissa addoneissa kuin Horde (alkuperäinen päätös 13.11.2026 alla). Alla oleva on kehityshistoriaa; testiaddonien versiot 0.1-0.9 olivat `pilot/`-kansiossa.
