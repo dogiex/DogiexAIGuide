@@ -14852,7 +14852,7 @@ RXPGuides.RegisterGuide([[
 #name 58-60 Winterspring, WPL, EPL + BRD (Druid)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
-#next 60 Searing Gorge, Silithus, WPL + LBRS/DM/Scholo/Strat (Druid)
+#next 60 (1/2) Searing Gorge, Silithus + LBRS (Druid)
 
 step
     .zone Wetlands >>Matkusta: Wetlands. Vaihda mannerta laivalla (Menethil Harbor - Auberdine / Theramore) ja lennä perille. Loch Modanin luoteiskulmasta Dun Algazin solan läpi Wetlandsiin. Menethil Harbor on länsirannikolla
@@ -15191,9 +15191,10 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 << Alliance Druid
-#name 60 Searing Gorge, Silithus, WPL + LBRS/DM/Scholo/Strat (Druid)
+#name 60 (1/2) Searing Gorge, Silithus + LBRS (Druid)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
+#next 60 (2/2) Silithus, WPL, EPL + DM/Scholo/Strat (Druid)
 
 step
     +|cRXP_WARN_Dungeon: Blackrock Spire|r (suositus taso 57+, ryhmä). Seuraavat askeleet hakevat puuttuvat dungeon-questit, vievät sisäänkäynnille (Searing Gorge) ja palauttavat questit. Etsi ryhmä jo matkalla. Jos et tee dungeonia, ohita nämä askeleet.
@@ -15692,6 +15693,15 @@ step
     >>Puhu: |cRXP_FRIENDLY_Hermit Ortell|r
     .turnin 8323 >>Palauta: True Believers
     .target Hermit Ortell
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Druid
+#name 60 (2/2) Silithus, WPL, EPL + DM/Scholo/Strat (Druid)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+
 step
     .zone Ironforge >>Matkusta: Ironforge. Vaihda mannerta laivalla (Menethil Harbor - Auberdine / Theramore) ja lennä perille. Ironforge: lento, tai Deeprun Tram Stormwindista
 step

@@ -1,13 +1,12 @@
-Dogiex's AI Guide: 1-60 (Forever) v4.25
+Dogiex's AI Guide: 1-60 (Forever) v4.26
 
-Pienemmät luvut (käyttäjän toive): oppaan luvut on jaettu yleensä 2-4 tason osiin, kun ennen luku saattoi kattaa jopa 6 tasoa (esim. 34-40). Koskee RestedXP- ja Guidelime-opasta sekä Hordea ja Alliancea.
+Tason 60 loppuosa pienempiin lukuihin (käyttäjän valinta).
 
-- Luku vaihtuu alueen vaihtuessa, kun edellisen luvun alusta on kulunut vähintään 2 tasoa. Pitkä aluekäynti jaetaan kesken questikohteen kohdalla, viimeistään 4 tason jälkeen (ei koskaan dungeonin keskellä).
-- Esimerkki (Horde Warlock): ennen 34-40 Hillsbrad, Arathi, 1K Needles; nyt 33-35, 35-37 ja 37-40. Warlockin lukuja 19 -> 31, kaikkiaan RestedXP-lukuja 353 -> 575.
-- Aloitusalueen 1-6-luku pysyy ennallaan. Skybornen Zephras-aloitus (ennen yksi luku 1-15) on nyt jaettu. Tason 60 jälkeinen loppuosa (dungeonit) on oma lukunsa "60 ...".
-- Reitti, askeleet ja niiden järjestys ovat täsmälleen samat kuin v4.24:ssä: vain lukujen rajat ja nimet muuttuivat. Questit, class- ja dungeon-kattavuus ja simuloitu aika (Horde 5855 min, Alliance 6251 min) ennallaan.
+- Reitin loppuosa tasolla 60 (Blackrock Depths, Blackrock Spire, Dire Maul, Scholomance, Stratholme ja niiden questit) oli ennen yksi valtava luku (simuloituna noin 13 tuntia, Alliancella jopa 23). Nyt se on jaettu 2-3 lukuun: "60 (1/3) ...", "60 (2/3) ..." jne., kukin noin 35-160 askelta.
+- Lukujen tasot olettavat, että teet reitin dungeonit (dungeonin tapot antavat paljon XP:tä). Jos ohitat dungeonit, olet loppupuolella jopa 4-5 tasoa luvun nimeä alempana. Jatka silti seuraavaan lukuun. Tämä on kerrottu myös LUEMINUT-tiedostossa.
+- Reitti, askeleet ja niiden järjestys ovat täsmälleen samat kuin v4.25:ssä. Questit, class- ja dungeon-kattavuus ja simuloitu aika ennallaan.
 
-HUOM: lukujen nimet muuttuivat, joten addon ei muista keskeneräisen hahmon kohtaa. Valitse tasoasi vastaava luku kerran uudelleen (RestedXP: oikea hiirennappi oppaaseen; Guidelime: /lime).
+HUOM: jos olet jo tason 60 luvussa, valitse "60 (1/n) ..." -luku ja jatka siitä, koska vanhan loppuluvun nimi muuttui.
 
 Validointi 0 virhettä ja Lua-latauskoe kaikille faction- ja luokkayhdistelmille.
 
@@ -16,5 +15,5 @@ Korjatut issuet: ei.
 Quest-data: QuestieDB (Forever), commit cca5535 (1.1.13), ennallaan. Opasta ei ole pelitestattu kokonaisuutena.
 
 Asennus: poista vanhat kansiot ja pura zip kansioon `World of Warcraft\_forever_\Interface\AddOns\`.
-- RestedXP: `RXPGuides_DogiexAIGuide_v4.25.zip` -> `Interface/AddOns/RXPGuides_DogiexAIGuide`
-- Guidelime: `Guidelime_DogiexAIGuide_v4.25.zip` -> `Interface/AddOns/Guidelime_DogiexAIGuide`
+- RestedXP: `RXPGuides_DogiexAIGuide_v4.26.zip` -> `Interface/AddOns/RXPGuides_DogiexAIGuide`
+- Guidelime: `Guidelime_DogiexAIGuide_v4.26.zip` -> `Interface/AddOns/Guidelime_DogiexAIGuide`

@@ -14521,7 +14521,7 @@ RXPGuides.RegisterGuide([[
 #name 57-59 Searing Gorge, Winterspring, WPL (Warlock)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
-#next 59-60 Blasted Lands, Silithus, WPL + BRD/LBRS/DM/Scholo (Warlock)
+#next 59-60 Blasted Lands + BRD/LBRS (Warlock)
 
 step
     .xp 54 >>Tavoitetaso 54 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
@@ -15016,9 +15016,10 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 << Alliance Warlock
-#name 59-60 Blasted Lands, Silithus, WPL + BRD/LBRS/DM/Scholo (Warlock)
+#name 59-60 Blasted Lands + BRD/LBRS (Warlock)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
+#next 60 (1/2) Burning Steppes, Silithus, WPL + DM/Scholo (Warlock)
 
 step
     .xp 60 >>Tavoitetaso 60 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
@@ -15324,6 +15325,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Marshal Maxwell|r
     .turnin 5081 >>Palauta: Maxwell's Mission
     .target Marshal Maxwell
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Warlock
+#name 60 (1/2) Burning Steppes, Silithus, WPL + DM/Scholo (Warlock)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 60 (2/2) EPL + Strat (Warlock)
+
 step
     .xp 56 >>Tavoitetaso 56 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
@@ -16083,6 +16094,15 @@ step
     .isOnQuest 5462
     .turnin 5462 >>Palauta: The Dying, Ras Frostwhisper
     .target Leonid Barthalomew the Revered
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Warlock
+#name 60 (2/2) EPL + Strat (Warlock)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+
 step
     +|cRXP_WARN_Dungeon: Stratholme|r (suositus taso 58+, ryhmä). Seuraavat askeleet hakevat puuttuvat dungeon-questit, vievät sisäänkäynnille (Eastern Plaguelands) ja palauttavat questit. Etsi ryhmä jo matkalla. Jos et tee dungeonia, ohita nämä askeleet.
 step

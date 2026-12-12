@@ -14949,7 +14949,7 @@ RXPGuides.RegisterGuide([[
 #name 57-59 Searing Gorge, Winterspring, WPL (Paladin)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
-#next 59-60 Blasted Lands, Silithus, WPL + BRD/LBRS/DM/Scholo (Paladin)
+#next 59-60 Blasted Lands + BRD/LBRS (Paladin)
 
 step
     .xp 54 >>Tavoitetaso 54 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
@@ -15424,9 +15424,10 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 << Alliance Paladin
-#name 59-60 Blasted Lands, Silithus, WPL + BRD/LBRS/DM/Scholo (Paladin)
+#name 59-60 Blasted Lands + BRD/LBRS (Paladin)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
+#next 60 (1/2) Burning Steppes, Silithus, WPL + DM (Paladin)
 
 step
     .xp 60 >>Tavoitetaso 60 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
@@ -15706,6 +15707,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Marshal Maxwell|r
     .turnin 5081 >>Palauta: Maxwell's Mission
     .target Marshal Maxwell
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Paladin
+#name 60 (1/2) Burning Steppes, Silithus, WPL + DM (Paladin)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 60 (2/2) Feralas + Scholo/Strat (Paladin)
+
 step
     .xp 56 >>Tavoitetaso 56 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
@@ -16168,6 +16179,15 @@ step
     >>Puhu: |cRXP_FRIENDLY_Latronicus Moonspear|r
     .turnin 7488 >>Palauta: Lethtendris's Web
     .target Latronicus Moonspear
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Paladin
+#name 60 (2/2) Feralas + Scholo/Strat (Paladin)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+
 step
     +|cRXP_WARN_Dungeon: Scholomance|r (suositus taso 58+, ryhmä). Seuraavat askeleet hakevat puuttuvat dungeon-questit, vievät sisäänkäynnille (Western Plaguelands) ja palauttavat questit. Etsi ryhmä jo matkalla. Jos et tee dungeonia, ohita nämä askeleet.
 step

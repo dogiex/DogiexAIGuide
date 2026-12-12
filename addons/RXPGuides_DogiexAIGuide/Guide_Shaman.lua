@@ -14416,7 +14416,7 @@ RXPGuides.RegisterGuide([[
 #name 57-59 Felwood, Barrens, Winterspring + BRD (Shaman)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
-#next 59-60 Badlands, Winterspring, WPL + BRD/LBRS/DM/Scholo (Shaman)
+#next 59-60 Badlands, Winterspring, WPL (Shaman)
 
 step
     .goto 1448/1,-338.63,5064.87
@@ -15434,9 +15434,10 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 << Horde Shaman
-#name 59-60 Badlands, Winterspring, WPL + BRD/LBRS/DM/Scholo (Shaman)
+#name 59-60 Badlands, Winterspring, WPL (Shaman)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
+#next 60 (1/3) WPL, EPL, Burning Steppes + BRD/LBRS (Shaman)
 
 step
     .xp 54 >>Tavoitetaso 54 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
@@ -15839,6 +15840,16 @@ step
     .isOnQuest 5804
     .turnin 5804 >>Palauta: Araj's Scarab
     .target Apothecary Dithers
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Horde Shaman
+#name 60 (1/3) WPL, EPL, Burning Steppes + BRD/LBRS (Shaman)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 60 (2/3) Searing Gorge, Silithus, WPL + DM (Shaman)
+
 step
     .xp 55 >>Tavoitetaso 55 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
@@ -16333,6 +16344,16 @@ step
     >>Dungeonin sisällä - Puhu: |cRXP_FRIENDLY_Scarshield Infiltrator|r
     .turnin 4743 >>Palauta: Seal of Ascension
     .target Scarshield Infiltrator
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Horde Shaman
+#name 60 (2/3) Searing Gorge, Silithus, WPL + DM (Shaman)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 60 (3/3) Feralas, EPL + Scholo/Strat (Shaman)
+
 step
     .xp 56 >>Tavoitetaso 56 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
@@ -16830,6 +16851,15 @@ step
     >>Puhu: |cRXP_FRIENDLY_Azj'Tordin|r
     .turnin 7441 >>Palauta: Pusillin and the Elder Azj'Tordin
     .target Azj'Tordin
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Horde Shaman
+#name 60 (3/3) Feralas, EPL + Scholo/Strat (Shaman)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+
 step
     +|cRXP_WARN_Dungeon: Scholomance|r (suositus taso 58+, ryhmä). Seuraavat askeleet hakevat puuttuvat dungeon-questit, vievät sisäänkäynnille (Western Plaguelands) ja palauttavat questit. Etsi ryhmä jo matkalla. Jos et tee dungeonia, ohita nämä askeleet.
 step

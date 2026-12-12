@@ -16613,7 +16613,7 @@ RXPGuides.RegisterGuide([[
 #name 58-60 Winterspring, WPL, EPL + BRD (Rogue)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
-#next 60 Searing Gorge, Silithus, WPL + LBRS/DM/Scholo/Strat (Rogue)
+#next 60 (1/3) Searing Gorge + LBRS (Rogue)
 
 step
     .zone Wetlands >>Matkusta: Wetlands. Vaihda mannerta laivalla (Menethil Harbor - Auberdine / Theramore) ja lennä perille. Loch Modanin luoteiskulmasta Dun Algazin solan läpi Wetlandsiin. Menethil Harbor on länsirannikolla
@@ -16957,9 +16957,10 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 << Alliance Rogue
-#name 60 Searing Gorge, Silithus, WPL + LBRS/DM/Scholo/Strat (Rogue)
+#name 60 (1/3) Searing Gorge + LBRS (Rogue)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
+#next 60 (2/3) Silithus, WPL, EPL + DM/Scholo (Rogue)
 
 step
     +|cRXP_WARN_Dungeon: Blackrock Spire|r (suositus taso 57+, ryhmä). Seuraavat askeleet hakevat puuttuvat dungeon-questit, vievät sisäänkäynnille (Searing Gorge) ja palauttavat questit. Etsi ryhmä jo matkalla. Jos et tee dungeonia, ohita nämä askeleet.
@@ -17459,6 +17460,16 @@ step
     .turnin 84168 >>Palauta: Just Compensation
     .accept 8929 >>Ota: In Search of Anthion
     .target Deliana
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Rogue
+#name 60 (2/3) Silithus, WPL, EPL + DM/Scholo (Rogue)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 60 (3/3) EPL + Strat (Rogue)
+
 step
     .xp 56 >>Tavoitetaso 56 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
@@ -18026,6 +18037,15 @@ step
     .isOnQuest 5462
     .turnin 5462 >>Palauta: The Dying, Ras Frostwhisper
     .target Leonid Barthalomew the Revered
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Rogue
+#name 60 (3/3) EPL + Strat (Rogue)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+
 step
     +|cRXP_WARN_Dungeon: Stratholme|r (suositus taso 58+, ryhmä). Seuraavat askeleet hakevat puuttuvat dungeon-questit, vievät sisäänkäynnille (Eastern Plaguelands) ja palauttavat questit. Etsi ryhmä jo matkalla. Jos et tee dungeonia, ohita nämä askeleet.
 step

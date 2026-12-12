@@ -1,4 +1,4 @@
-Dogiex's AI Guide: 1-60 (Forever) - Horde ja Alliance, kaikki rodut ja luokat - Guidelime-opas, WoW Forever (v4.25)
+Dogiex's AI Guide: 1-60 (Forever) - Horde ja Alliance, kaikki rodut ja luokat - Guidelime-opas, WoW Forever (v4.26)
 Varavaihtoehto, jos RestedXP ei toimi.
 
 ASENNUS
@@ -11,6 +11,8 @@ ASENNUS
    (esim. "1-6 Durotar (Warlock)" tai "1-6 Elwynn Forest (Warrior)"). Näet vain oman factionisi ja luokkasi oppaat.
    Alliance-testiversion (pilot, 0.x) käyttäjät: poista kansio Guidelime_DogiexAIGuide_Alliance.
    v4.25 jakoi oppaat pienemmiksi (yleensä 2-4 tasoa), joten nimet muuttuivat: valitse tasoasi vastaava opas kerran uudelleen.
+   Tason 60 osuus on v4.26:sta alkaen useampi opas ("60 (1/3) ..." jne.). Oppaiden tasot olettavat, että teet reitin
+   dungeonit; jos ohitat ne, olet loppupuolella jopa 4-5 tasoa nimeä alempana.
 
 SISÄLTÖ
 - Kokonaan oma reitti: aloitus jokaiselle aloitusalueelle (Horde: Durotar, Tirisfal, Mulgore, Zephras Isle;

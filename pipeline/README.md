@@ -62,7 +62,8 @@ Tavoite: mahdollisimman vähän ylimääräistä juoksemista. Kaikki koskevat se
 
 ## Luvut (v4.25, käyttäjän toive 12.12.2026: 2-4 tasoa)
 - r3out.py `to_ir`: uusi luku alkaa aluekäynnin alussa, kun luvun alusta on kulunut vähintään `CH_MIN=2` tasoa, ja kesken käynnin ota/palauta-askeleen kohdalla (ei dungeonissa eikä dungeon-käynnillä), kun kulunut on `CH_MAX=4` tasoa. `CH_FIX=6`: aloitusalueen 1-6-luku jatkuu kiinteään rajaan (sim7.py glstart `[CH_FIX,99]`); pääreitillä ei kiinteitä rajoja (`BOUNDS=[99]`).
-- Tason 60 jälkeinen loppuluku nimetään "60 ..." (r3out.py `title`, assemble7.py `gname`).
+- Tason 60 osuus (v4.26, käyttäjän valinta 12.12.2026): uusi luku käynnin alussa, kun reitti saavuttaa tason 60, ja sen jälkeen, kun luvussa on vähintään `CH60=90` askelta (tasolle 60 noustessa vain, jos edellisessä luvussa on jo `CH60_MIN=30` askelta); kesken käynnin (ota/palauta, ei dungeonissa) `CH60_MAX=140` askeleen jälkeen. Nimet "60 (k/n) ..." (r3out.py `route`, `title`; assemble7.py `gname`). Ennen v4.26:ta koko tason 60 osuus oli yksi luku (simuloituna 13-23 h).
+- Lukujen tasot tulevat reitin XP-mallista (engine.py), joka antaa jokaisesta dungeon-käynnistä 0,45 tasoa tappo-XP:tä. timesim.py ei laske dungeonien tappoja, joten sen tasot jäävät lopussa noin 4-5 tasoa alemmas (todettu 12.12.2026: kun dungeon-XP 0,45 tasoa lisätään timesimiin, tasot täsmäävät lukujen nimiin noin tason tarkkuudella).
 - Ennen v4.25:tä: kiinteät rajat 4 tason välein ja jako vain käynnin alussa (luku jopa 6 tasoa, Skybornen aloitus 1-15). Jako ei muuta askeleita eikä reittiä, vain lukuotsakkeet ja `#next`-ketjun.
 
 ## Questiketjut (v4.0, käyttäjän päätökset 17.11.2026)

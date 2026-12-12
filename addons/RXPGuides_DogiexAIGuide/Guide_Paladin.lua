@@ -13300,7 +13300,7 @@ RXPGuides.RegisterGuide([[
 #name 58-60 WPL, Burning Steppes, Searing Gorge + BRD (Paladin)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
-#next 60 WPL, EPL, Burning Steppes + BRD/LBRS/DM/Scholo (Paladin)
+#next 60 (1/3) WPL, EPL, Burning Steppes + BRD/LBRS (Paladin)
 
 step
     .goto 1422/0,-1815.03,2561.13
@@ -14324,9 +14324,10 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 << Horde Paladin
-#name 60 WPL, EPL, Burning Steppes + BRD/LBRS/DM/Scholo (Paladin)
+#name 60 (1/3) WPL, EPL, Burning Steppes + BRD/LBRS (Paladin)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
+#next 60 (2/3) Searing Gorge, Silithus, EPL (Paladin)
 
 step
     .xp 55 >>Tavoitetaso 55 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
@@ -14818,6 +14819,16 @@ step
     >>Dungeonin sisällä - Puhu: |cRXP_FRIENDLY_Scarshield Infiltrator|r
     .turnin 4743 >>Palauta: Seal of Ascension
     .target Scarshield Infiltrator
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Horde Paladin
+#name 60 (2/3) Searing Gorge, Silithus, EPL (Paladin)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 60 (3/3) EPL + DM/Scholo/Strat (Paladin)
+
 step
     .xp 56 >>Tavoitetaso 56 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
@@ -15273,6 +15284,15 @@ step
     >>Puhu: |cRXP_FRIENDLY_Shadow Priestess Vandis|r
     .turnin 5236 >>Palauta: Return to the Bulwark
     .target Shadow Priestess Vandis
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Horde Paladin
+#name 60 (3/3) EPL + DM/Scholo/Strat (Paladin)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+
 step
     +|cRXP_WARN_Dungeon: Dire Maul|r (suositus taso 58+, ryhmä). Seuraavat askeleet hakevat puuttuvat dungeon-questit, vievät sisäänkäynnille (Feralas) ja palauttavat questit. Etsi ryhmä jo matkalla. Jos et tee dungeonia, ohita nämä askeleet.
 step

@@ -15776,7 +15776,7 @@ RXPGuides.RegisterGuide([[
 #name 58-60 Winterspring, EPL, Azshara + BRD (Priest)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
-#next 60 Searing Gorge, Silithus, WPL + LBRS/DM/Scholo/Strat (Priest)
+#next 60 (1/2) Searing Gorge, Silithus + LBRS (Priest)
 
 step
     .xp 55 >>Tavoitetaso 55 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
@@ -16042,9 +16042,10 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 << Alliance Priest
-#name 60 Searing Gorge, Silithus, WPL + LBRS/DM/Scholo/Strat (Priest)
+#name 60 (1/2) Searing Gorge, Silithus + LBRS (Priest)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
+#next 60 (2/2) Silithus, WPL, EPL + DM/Scholo/Strat (Priest)
 
 step
     +|cRXP_WARN_Dungeon: Blackrock Spire|r (suositus taso 57+, ryhmä). Seuraavat askeleet hakevat puuttuvat dungeon-questit, vievät sisäänkäynnille (Searing Gorge) ja palauttavat questit. Etsi ryhmä jo matkalla. Jos et tee dungeonia, ohita nämä askeleet.
@@ -16522,6 +16523,15 @@ step
     >>Puhu: |cRXP_FRIENDLY_Hermit Ortell|r
     .turnin 8323 >>Palauta: True Believers
     .target Hermit Ortell
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Priest
+#name 60 (2/2) Silithus, WPL, EPL + DM/Scholo/Strat (Priest)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+
 step
     .xp 58 >>Tavoitetaso 58 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step

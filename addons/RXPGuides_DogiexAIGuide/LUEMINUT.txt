@@ -1,4 +1,4 @@
-Dogiex's AI Guide: 1-60 (Forever) - Horde ja Alliance, kaikki rodut ja luokat - RestedXP Guides -lisäosa, WoW Forever (v4.25)
+Dogiex's AI Guide: 1-60 (Forever) - Horde ja Alliance, kaikki rodut ja luokat - RestedXP Guides -lisäosa, WoW Forever (v4.26)
 
 ASENNUS
 1. Asenna ilmainen RestedXP Guides -addon (Forever-versio). Poista vanha kansio RXPGuides_DogiexAIGuide ennen uuden
@@ -11,6 +11,9 @@ ASENNUS
    automaattisesti 60:een asti. Näet vain oman factionisi ja luokkasi luvut.
    Jos sinulla on jo hahmo kesken, valitse tasoasi vastaava luku (esim. "31-33 ... (Warlock)").
    v4.25 jakoi luvut pienemmiksi (yleensä 2-4 tasoa), joten lukujen nimet muuttuivat: valitse tasoasi vastaava luku kerran uudelleen.
+   Tason 60 osuus (loppudungeonit) on v4.26:sta alkaen useampi luku: "60 (1/3) ...", "60 (2/3) ..." jne.
+   Lukujen tasot olettavat, että teet reitin dungeonit. Jos ohitat ne, olet loppupuolella jopa 4-5 tasoa luvun nimeä
+   alempana; jatka silti seuraavaan lukuun, sillä reitti kerää puuttuvan XP:n loppua kohden.
    v2.3 vaihtoi ryhmän nimen (ei enää "Horde"), joten RestedXP ei muista valittua lukua: valitse luku uudelleen kerran.
    Alliance-testiversion (pilot, 0.x) käyttäjät: poista kansio RXPGuides_DogiexAIGuide_Alliance ja valitse luku uudelleen.
 

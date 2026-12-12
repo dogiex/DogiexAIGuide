@@ -9,6 +9,10 @@ BOUNDS=[99]   # v4.25: kiinteät rajat vain aloitusalueella (sim7.py glstart [6,
 # CH_FIX: tätä matalammalta alkava luku (aloitusalue 1-6) jatkuu ensimmäiseen kiinteään rajaan asti.
 # Ennen: kiinteät rajat 4 tason välein ([14,18,22,26,...]) ja vain käynnin alussa, joten luku saattoi olla 6 tasoa (esim. 34-40).
 CH_MIN=2; CH_MAX=4; CH_FIX=6
+# v4.26 (käyttäjän valinta 12.12.2026, ehdotus 1): tason 60 osuus (loppudungeonit ja niiden questit) jaetaan askelmäärän mukaan:
+# uusi luku käynnin alussa, kun luvussa on vähintään CH60 askelta, ja kesken käynnin (ota/palauta, ei dungeonissa) CH60_MAX askeleen jälkeen.
+# Ennen koko tason 60 osuus oli yksi luku (Horde noin 310-400 RestedXP-askelta, simuloituna 13 h; Alliance Warrior noin 23 h).
+CH60=90; CH60_MAX=140; CH60_MIN=30   # CH60_MIN: tasolle 60 noustessa uusi luku vain, jos edellisessä on jo vähintään 30 askelta (ei 6 askeleen lukua)
 INN=collections.defaultdict(list); REP=collections.defaultdict(list); VEND=collections.defaultdict(list)
 # v3.2: ei myyjiksi tapahtuma- ja erikois-NPC:itä, joita ei välttämättä ole paikalla (Lunar Festival Vendor, Darkmoon Fairen Flik,
 # Children's Weekin Orphan Matron Nightingale), battleground-questien Horde Warbringer / Alliance Brigadier General, Season of
@@ -413,7 +417,7 @@ def to_ir(simsteps,known_fp,bounds,start_level,done0=()):
         if t=='visit':
             flush(); v=st['v']; lvl=st['level']
             if chap is None: newchap(start_level)
-            elif lvl>=bounds[bi] or (chap['lo']>=CH_FIX and lvl>=chap['lo']+CH_MIN):
+            elif lvl>=bounds[bi] or (chap['lo']>=CH_FIX and lvl>=chap['lo']+CH_MIN) or (lvl>=60 and len(chap['steps'])>=(CH60 if chap['lo']>=60 else CH60_MIN)):
                 while lvl>=bounds[bi]: bi+=1
                 newchap(lvl)
             S['block']=v.get('block')
@@ -437,7 +441,7 @@ def to_ir(simsteps,known_fp,bounds,start_level,done0=()):
             elif v.get('min'): add(dict(t='xp',level=v['min']))
             continue
         level=st['level']; S['lv']=level; ez,ep=effz(st['loc']); indung=st['loc'][0] in DUNG
-        if t in('accept','turnin') and not indung and not S['block'] and (level>=bounds[bi] or (chap['lo']>=CH_FIX and level>=chap['lo']+CH_MAX)):
+        if t in('accept','turnin') and not indung and not S['block'] and (level>=bounds[bi] or (chap['lo']>=CH_FIX and level>=chap['lo']+CH_MAX) or (chap['lo']>=60 and len(chap['steps'])>=CH60_MAX)):
             # v4.25: pitkä käynti jaetaan kesken (questikohteen kohdalla), ettei luku veny yli CH_MAX tason
             flush()
             while level>=bounds[bi]: bi+=1
@@ -753,8 +757,11 @@ def route(vis,level,done,known_fp,bounds,maxchain=99,final=True):
                 if z not in ch[-1][k]: ch[-1][k].append(z)
     for i,c in enumerate(ch):
         c['hi']=ch[i+1]['lo'] if i+1<len(ch) else (60 if final else max(c['lo']+1,s.L))
-        if c['hi']==c['lo'] and not (final and i+1==len(ch) and c['lo']>=60): c['hi']+=1   # v4.25: tason 60 loppuluku (dungeonit) nimetään "60 ..."
+        if c['hi']==c['lo'] and not (c['lo']>=60 and (final or i+1<len(ch))): c['hi']+=1   # v4.25: tason 60 luvut nimetään "60 ..."
         c['title']=title(c)
+    c60=[c for c in ch if c['lo']>=60 and c['hi']<=c['lo']]
+    if len(c60)>1:   # v4.26: tason 60 luvut numeroidaan, "60 (1/4) WPL, ..."
+        for k,c in enumerate(c60): c['title']=c['title'].replace('60 ','60 (%d/%d) '%(k+1,len(c60)),1)
     assert len({c['title'] for c in ch})==len(ch),[c['title'] for c in ch]
     if final: ch[-1]['steps'].append(dict(t='note',text='Reitti päättyy tähän. Jos et ole vielä 60: toista dungeoneita tai tee Foreverin uusien alueiden questeja.'))
     return s,vis,ch

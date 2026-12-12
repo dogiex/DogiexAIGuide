@@ -15090,7 +15090,7 @@ RXPGuides.RegisterGuide([[
 #name 58-60 WPL, Burning Steppes, Searing Gorge + BRD (Rogue)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
-#next 60 WPL, EPL, Burning Steppes + BRD/LBRS/DM/Scholo (Rogue)
+#next 60 (1/3) WPL, EPL, Burning Steppes + BRD/LBRS (Rogue)
 
 step
     .goto 1422/0,-1815.03,2561.13
@@ -16112,9 +16112,10 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 << Horde Rogue
-#name 60 WPL, EPL, Burning Steppes + BRD/LBRS/DM/Scholo (Rogue)
+#name 60 (1/3) WPL, EPL, Burning Steppes + BRD/LBRS (Rogue)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
+#next 60 (2/3) Silithus, WPL, EPL + DM (Rogue)
 
 step
     .xp 55 >>Tavoitetaso 55 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
@@ -16871,6 +16872,16 @@ step
     .turnin 84175 >>Palauta: Just Compensation
     .accept 8930 >>Ota: In Search of Anthion
     .target Mokvar
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Horde Rogue
+#name 60 (2/3) Silithus, WPL, EPL + DM (Rogue)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 60 (3/3) Feralas, EPL + Scholo/Strat (Rogue)
+
 step
     .xp 56 >>Tavoitetaso 56 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
@@ -17367,6 +17378,15 @@ step
     >>Puhu: |cRXP_FRIENDLY_Azj'Tordin|r
     .turnin 7441 >>Palauta: Pusillin and the Elder Azj'Tordin
     .target Azj'Tordin
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Horde Rogue
+#name 60 (3/3) Feralas, EPL + Scholo/Strat (Rogue)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+
 step
     +|cRXP_WARN_Dungeon: Scholomance|r (suositus taso 58+, ryhmä). Seuraavat askeleet hakevat puuttuvat dungeon-questit, vievät sisäänkäynnille (Western Plaguelands) ja palauttavat questit. Etsi ryhmä jo matkalla. Jos et tee dungeonia, ohita nämä askeleet.
 step
