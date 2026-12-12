@@ -8,7 +8,7 @@ Guidelime.registerGuide([[
 [D Dogiex's AI Guide: 1-60 (Forever) - Horde Hunter, aloitus: Orc/Troll. Quest-data: QuestieDB.]
 [GA Orc,Troll,Hunter]
 [N1-6 Durotar (Hunter)]
-[NX6-13 Durotar, Barrens (Hunter)]
+[NX6-9 Durotar (Hunter)]
 [G 42.1,68.3 Durotar]Puhu: *Gornek* [QA788 Cutting Teeth] [QA97279 Wayward Weapons]
 [G 44.1,70.3 Durotar]Kerää *Abandoned Training Weapon* (Abandoned Training Weapon) [QC97279,1 Wayward Weapons]
 [G 41.3,65.1 Durotar]Tapa *Mottled Boar* [QC788,1 Cutting Teeth]
@@ -33,15 +33,15 @@ Guidelime.registerGuide([[
 [G 42.9,69.2 Durotar]Puhu: *Zureetha Fargaze* [QT792 Vile Familiars] [QA794 Burning Blade Medallion]
 [G 42.7,67.2 Durotar]Puhu: *Galgar* [QT4402 Galgar's Cactus Apple Surprise]
 [G 42.7,53.0 Durotar]Kerää *Burning Blade Medallion* (Yarrog Baneshadow) [QC794,1 Burning Blade Medallion]
-[G 42.8,69.3 Durotar][T Hunter-trainer (taso 6)] (*Jen'shan*): Hunter's Mark
-[G 42.9,69.2 Durotar]Puhu: *Zureetha Fargaze* [QT794 Burning Blade Medallion]
 ]], "Dogiex's AI Guide: 1-60 (Forever)")
 
 Guidelime.registerGuide([[
 [D Dogiex's AI Guide: 1-60 (Forever) - Horde Hunter, aloitus: Orc/Troll. Quest-data: QuestieDB.]
 [GA Orc,Troll,Hunter]
-[N6-13 Durotar, Barrens (Hunter)]
-[NX12-14 Durotar, Mulgore, Barrens (Hunter)]
+[N6-9 Durotar (Hunter)]
+[NX9-13 Durotar (Hunter)]
+[G 42.8,69.3 Durotar][T Hunter-trainer (taso 6)] (*Jen'shan*): Hunter's Mark
+[G 42.9,69.2 Durotar]Puhu: *Zureetha Fargaze* [QT794 Burning Blade Medallion]
 [XP6 Tavoitetaso 6: jos olet alle, grindaa aloitusalueella ennen lähtöä]
 [G 42.9,69.2 Durotar]Puhu: *Zureetha Fargaze* [QA805 Report to Sen'jin Village]
 [G 42.8,69.1 Durotar]Klikkaa: *Lost Journal* [QA96652 The Adventurer]
@@ -100,6 +100,13 @@ Guidelime.registerGuide([[
 [G 61.8,45.8 Durotar]Kerää *Gnomish Tools* (Gnomish Toolbox) [QC825,1 From The Wreckage....]
 [G 52.0,43.5 Durotar]Puhu: *Gar'Thok* [QT825 From The Wreckage....]
 [G 52.2,43.1 Durotar]Puhu: *Orgnil Soulscar* [QT823 Report to Orgnil]
+]], "Dogiex's AI Guide: 1-60 (Forever)")
+
+Guidelime.registerGuide([[
+[D Dogiex's AI Guide: 1-60 (Forever) - Horde Hunter, aloitus: Orc/Troll. Quest-data: QuestieDB.]
+[GA Orc,Troll,Hunter]
+[N9-13 Durotar (Hunter)]
+[NX13-14 Durotar, Barrens (Hunter)]
 [G 52.2,43.1 Durotar]Puhu: *Orgnil Soulscar* [QA806 Dark Storms] [QA99048 A Missing Hand]
 [G 52.0,43.5 Durotar]Puhu: *Gar'Thok* [QA837 Encroachment]
 [G 49.2,48.4 Durotar]Tapa *Razormane Scout*; Tapa *Razormane Quilboar* [QC837,2 Encroachment] [QC837,1 Encroachment]
@@ -141,6 +148,13 @@ Guidelime.registerGuide([[
 [G 59.6,81.3 Durotar]Tapa *Surf Crawler* [QC6083,1 Taming the Beast]
 [G 55.3,75.5 Durotar]Puhu: *Xar'Ti* [QT97223 Bloodtalon Matriarch]
 [G 56.0,74.7 Durotar]Puhu: *Master Gadrin* [QT808 Minshina's Skull] [QT826 Zalazane] [QT97225 Forgotten Loa Idols]
+]], "Dogiex's AI Guide: 1-60 (Forever)")
+
+Guidelime.registerGuide([[
+[D Dogiex's AI Guide: 1-60 (Forever) - Horde Hunter, aloitus: Orc/Troll. Quest-data: QuestieDB.]
+[GA Orc,Troll,Hunter]
+[N13-14 Durotar, Barrens (Hunter)]
+[NX12-14 Durotar, Mulgore, Barrens (Hunter)]
 [G 51.9,43.5 Durotar][T Hunter-trainer (taso 12)] (*Thotar*): Wing Clip, Mend Pet, Great Stamina r2, Natural Armor r2
 [H Hearthstone: Innkeeper Grosk] (jos cooldownilla, juokse tai lennä)
 [G 51.9,43.5 Durotar]Puhu: *Thotar* [QT6083 Taming the Beast] [QA6082 Taming the Beast]
@@ -181,7 +195,7 @@ Guidelime.registerGuide([[
 [D Dogiex's AI Guide: 1-60 (Forever) - Horde Hunter, aloitus: Tauren. Quest-data: QuestieDB.]
 [GA Tauren,Hunter]
 [N1-6 Mulgore (Hunter)]
-[NX6-11 Mulgore (Hunter)]
+[NX6-10 Mulgore (Hunter)]
 [G 44.5,77.5 Mulgore]Puhu: *Grull Hawkwind* [QA747 The Hunt Begins]
 [G 43.9,76.7 Mulgore]Puhu: *Chief Hawkwind* [QA752 A Humble Task]
 [G 48.8,80.9 Mulgore]Puhu: *Greatmother Hawkwind* [QT752 A Humble Task] [QA753 A Humble Task]
@@ -200,17 +214,17 @@ Guidelime.registerGuide([[
 [G 56.6,88.7 Mulgore]Klikkaa: *Ritual Fire* [QT95805 Grace of An'she and Mu'sha]
 [OC]Deathskip: kuole ja herää *Spirit Healer*illa (Mulgore). Säästää juoksun takaisin. Hardcore: ohita ja kävele.
 [G 44.5,77.5 Mulgore]Puhu: *Grull Hawkwind* [QT780 The Battleboars]
-[G 44.0,76.3 Mulgore][T Hunter-trainer (taso 6)] (*Lanka Farshot*): Hunter's Mark
-[G 44.2,77.0 Mulgore]Puhu: *Brave Windfeather* [QT3376 Break Sharptusk!]
-[G 44.0,76.3 Mulgore]Puhu: *Lanka Farshot* [QT3092 Etched Note]
-[G 43.9,76.7 Mulgore]Puhu: *Chief Hawkwind* [QT757 Rite of Strength]
 ]], "Dogiex's AI Guide: 1-60 (Forever)")
 
 Guidelime.registerGuide([[
 [D Dogiex's AI Guide: 1-60 (Forever) - Horde Hunter, aloitus: Tauren. Quest-data: QuestieDB.]
 [GA Tauren,Hunter]
-[N6-11 Mulgore (Hunter)]
-[NX11-13 Mulgore (Hunter)]
+[N6-10 Mulgore (Hunter)]
+[NX10-13 Mulgore (Hunter)]
+[G 44.0,76.3 Mulgore][T Hunter-trainer (taso 6)] (*Lanka Farshot*): Hunter's Mark
+[G 44.2,77.0 Mulgore]Puhu: *Brave Windfeather* [QT3376 Break Sharptusk!]
+[G 44.0,76.3 Mulgore]Puhu: *Lanka Farshot* [QT3092 Etched Note]
+[G 43.9,76.7 Mulgore]Puhu: *Chief Hawkwind* [QT757 Rite of Strength]
 [XP6 Tavoitetaso 6: jos olet alle, grindaa aloitusalueella ennen lähtöä]
 [G 43.9,76.7 Mulgore]Puhu: *Chief Hawkwind* [QA763 Rites of the Earthmother] [QA96659 The Adventurer]
 [G 46.1,67.4 Mulgore]Puhu: *Kaga Wildhoof* [QT96659 The Adventurer] [QA96605 The Great Outdoors]
@@ -255,6 +269,13 @@ Guidelime.registerGuide([[
 [G 46.9,59.6 Mulgore]Puhu: *Yaw Sharpmane* [QT96130 Chakuyak] [QA6061 Taming the Beast]
 [G 46.9,59.6 Mulgore][T Hunter-trainer (taso 10)] (*Yaw Sharpmane*): Aspect of the Hawk, Serpent String r2, Parry, Great Stamina, Natural Armor, Track Beasts
 [G 41.1,63.0 Mulgore]Tapa *Adult Plainstrider* [QC6061,1 Taming the Beast]
+]], "Dogiex's AI Guide: 1-60 (Forever)")
+
+Guidelime.registerGuide([[
+[D Dogiex's AI Guide: 1-60 (Forever) - Horde Hunter, aloitus: Tauren. Quest-data: QuestieDB.]
+[GA Tauren,Hunter]
+[N10-13 Mulgore (Hunter)]
+[NX12-14 Durotar, Mulgore, Barrens (Hunter)]
 [G 46.9,59.6 Mulgore]Puhu: *Yaw Sharpmane* [QT6061 Taming the Beast] [QA6087 Taming the Beast]
 [G 45.9,53.2 Mulgore]Tapa *Prairie Stalker* [QC6087,1 Taming the Beast]
 [G 46.9,59.6 Mulgore]Puhu: *Yaw Sharpmane* [QT6087 Taming the Beast] [QA6088 Taming the Beast]
@@ -283,13 +304,6 @@ Guidelime.registerGuide([[
 [O][A Leatherworking1][G 44.9,61.5 Mulgore]Ammattitehtävä: palauta *Chaw Stronghide* [QT97934 Camping 101: Leatherworking] (jos tavoite valmis)
 [O][A Leatherworking50][G 44.9,61.5 Mulgore]Ammatti Leatherworking 50+: opettele Journeyman Leatherworking ja uudet reseptit (*Chaw Stronghide*) [LE Leatherworking 150]
 [G 46.2,60.8 Mulgore]Puhu: *Maur Raincaller* [QT766 Mazzranache]
-]], "Dogiex's AI Guide: 1-60 (Forever)")
-
-Guidelime.registerGuide([[
-[D Dogiex's AI Guide: 1-60 (Forever) - Horde Hunter, aloitus: Tauren. Quest-data: QuestieDB.]
-[GA Tauren,Hunter]
-[N11-13 Mulgore (Hunter)]
-[NX12-14 Durotar, Mulgore, Barrens (Hunter)]
 [OC]Matkusta: *Thunder Bluff*. Lennä Thunder Bluffiin
 [G 47.0,49.8 Thunder Bluff][P Thunder Bluff]Hae flight path (*Tal*)
 [O][A Alchemy1][G 46.7,34.4 Thunder Bluff]Ammattitehtävä: palauta *Kray* [QT97927 Camping 101: Alchemy] (jos tavoite valmis)
@@ -354,8 +368,8 @@ Guidelime.registerGuide([[
 Guidelime.registerGuide([[
 [D Dogiex's AI Guide: 1-60 (Forever) - Horde Hunter, aloitus: Skyborne. Quest-data: QuestieDB.]
 [GA Skyborne,Hunter]
-[N1-15 Zephras Isle (Hunter)]
-[NX12-14 Durotar, Mulgore, Barrens (Hunter)]
+[N1-6 Zephras Isle (Hunter)]
+[NX6-10 Zephras Isle (Hunter)]
 [G 42.8,23.4 Zephras Isle]Puhu: *Ailee Farheart* [QA92460 Coming of Age]
 [G 42.0,23.5 Zephras Isle]Puhu: *Rorian the Dayseeker* [QT92460 Coming of Age] [QA92461 Harmony in Balance]
 [G 43.4,24.8 Zephras Isle]Puhu: *Elatrell Featherlight* [QA92462 Infestation Investigation]
@@ -385,6 +399,13 @@ Guidelime.registerGuide([[
 [G 42.0,23.5 Zephras Isle]Puhu: *Rorian the Dayseeker* [QT92469 Return to Rorian]
 [G 42.5,23.8 Zephras Isle][T Hunter-trainer (taso 6)] (*Tai'ree Farsight*): Hunter's Mark
 [G 39.8,27.2 Zephras Isle]Tapa *Ursera Scavenger*; Kerää *Head of Urs'anah* (Urs'anah) [QC92470,1 Foul Matriarch] [QC92470,2 Foul Matriarch]
+]], "Dogiex's AI Guide: 1-60 (Forever)")
+
+Guidelime.registerGuide([[
+[D Dogiex's AI Guide: 1-60 (Forever) - Horde Hunter, aloitus: Skyborne. Quest-data: QuestieDB.]
+[GA Skyborne,Hunter]
+[N6-10 Zephras Isle (Hunter)]
+[NX10-14 Zephras Isle (Hunter)]
 [G 42.8,23.7 Zephras Isle]Puhu: *Aetheen of the Gales* [QT92470 Foul Matriarch] [QA92472 The Next Step] [QA96638 The Adventurer]
 [G 48.3,20.6 Zephras Isle]Käytä / kerää: *Elemental Convergence* [QC92598,1 The Gift of Skysight]
 [G 42.6,24.4 Zephras Isle]Puhu: *Ventaari Brightwish* [QT92598 The Gift of Skysight]
@@ -421,6 +442,13 @@ Guidelime.registerGuide([[
 [G 44.5,45.0 Zephras Isle]Puhu: *Teeri Wellwind* [QT92516 Hippogryph Harassment]
 [G 44.9,44.2 Zephras Isle]Puhu: *Taleen Shimmerthread* [QT93951 A Little Beauty]
 [G 50.6,34.3 Zephras Isle]Tapa *"Badwind" Bennic* [QC92517,2 The Criminal Element]
+]], "Dogiex's AI Guide: 1-60 (Forever)")
+
+Guidelime.registerGuide([[
+[D Dogiex's AI Guide: 1-60 (Forever) - Horde Hunter, aloitus: Skyborne. Quest-data: QuestieDB.]
+[GA Skyborne,Hunter]
+[N10-14 Zephras Isle (Hunter)]
+[NX14-15 Zephras Isle (Hunter)]
 [G 45.3,44.2 Zephras Isle][T Hunter-trainer (taso 10)] (*Elayaa Easewind*): Aspect of the Hawk, Serpent String r2, Parry, Great Stamina, Natural Armor, Track Beasts
 [G 45.7,45.5 Zephras Isle]Puhu: *Constable Aonda* [QT92517 The Criminal Element] [QA93036 Infiltrating the Cult]
 [G 44.9,45.5 Zephras Isle]Puhu: *Sania Silverstream* [QT93036 Infiltrating the Cult] [QA92529 Falaath Village]
@@ -480,6 +508,13 @@ Guidelime.registerGuide([[
 [G 58.1,78.3 Zephras Isle]Puhu: *Endaria Mistgaze* [QA93736 Unwelcome Spirits]
 [G 59.1,73.0 Zephras Isle]Puhu: *Riaani Nightwind* [QT93735 The Broken Construct] [QA93737 The Broken Construct]
 [G 59.1,73.0 Zephras Isle]Tapa *Riaani Nightwind*; Tapa *Skyhopper* [QC93737,1 The Broken Construct] [QC93949,1 Bugged]
+]], "Dogiex's AI Guide: 1-60 (Forever)")
+
+Guidelime.registerGuide([[
+[D Dogiex's AI Guide: 1-60 (Forever) - Horde Hunter, aloitus: Skyborne. Quest-data: QuestieDB.]
+[GA Skyborne,Hunter]
+[N14-15 Zephras Isle (Hunter)]
+[NX12-14 Durotar, Mulgore, Barrens (Hunter)]
 [G 59.6,72.6 Zephras Isle][T Hunter-trainer (taso 14)] (*Quel'ana Quickgale*): Eagle Eye
 [G 66.1,76.7 Zephras Isle]Puhu: *Valennia Stormfist* [QT93949 Bugged]
 [G 50.2,82.5 Zephras Isle]Tapa *Ornery Galestrider*; Tapa *Aamelia Windfield* [QC94979,1 Taming the Beast] [QC92679,1 Blood Tithe]
@@ -535,7 +570,7 @@ Guidelime.registerGuide([[
 [D Dogiex's AI Guide: 1-60 (Forever) - Horde Hunter. Quest-data: QuestieDB.]
 [GA Orc,Troll,Tauren,Skyborne,Hunter]
 [N12-14 Durotar, Mulgore, Barrens (Hunter)]
-[NX14-18 Barrens, Silverpine Forest, Stonetalon + RFC/WC (Hunter)]
+[NX14-17 Barrens + RFC (Hunter)]
 [OC]Matkusta: *Orgrimmar*. Orgrimmar: lento (Kalimdor) tai zeppeliini Undercitystä / Grom'golista
 [G 45.1,63.9 Orgrimmar][P Orgrimmar]Hae flight path (*Doras*)
 [G 68.0,17.8 Orgrimmar][T Hunter-trainer (taso 12)] (*Sian'dur*): Arcane Shot, Serpent Sting, Hunter's Mark, Concussive Shot, Raptor Strike r2, Aspect of the Monkey, Aspect of the Hawk, Serpent String r2, Parry ...
@@ -610,8 +645,8 @@ Guidelime.registerGuide([[
 Guidelime.registerGuide([[
 [D Dogiex's AI Guide: 1-60 (Forever) - Horde Hunter. Quest-data: QuestieDB.]
 [GA Orc,Troll,Tauren,Skyborne,Hunter]
-[N14-18 Barrens, Silverpine Forest, Stonetalon + RFC/WC (Hunter)]
-[NX18-22 Barrens (Hunter)]
+[N14-17 Barrens + RFC (Hunter)]
+[NX17-21 Barrens, Silverpine Forest, Stonetalon + WC (Hunter)]
 [G 51.5,30.3 The Barrens]Lennä (*Devrak*): [F Orgrimmar]
 [O][A Blacksmithing1][G 80.8,23.7 Orgrimmar]Ammattitehtävä: palauta *Ug'thok* [QT96874 This Is Spinal Axe] (jos tavoite valmis)
 [O][A Leatherworking1][G 63.3,44.8 Orgrimmar]Ammattitehtävä: palauta *Kamari* [QT96875 Beasts of Thunder Ridge] (jos tavoite valmis)
@@ -700,6 +735,13 @@ Guidelime.registerGuide([[
 [G 49.0,11.2 The Barrens]Puhu: *Wenikee Boltbucket* [QT3921 Wenikee Boltbucket] [QA3922 Nugget Slugs]
 [G 56.3,8.3 The Barrens]Kerää *Nugget Slug* (Tool Bucket) [QC3922,1 Nugget Slugs]
 [G 49.0,11.2 The Barrens]Puhu: *Wenikee Boltbucket* [QT3922 Nugget Slugs]
+]], "Dogiex's AI Guide: 1-60 (Forever)")
+
+Guidelime.registerGuide([[
+[D Dogiex's AI Guide: 1-60 (Forever) - Horde Hunter. Quest-data: QuestieDB.]
+[GA Orc,Troll,Tauren,Skyborne,Hunter]
+[N17-21 Barrens, Silverpine Forest, Stonetalon + WC (Hunter)]
+[NX21-23 Barrens + RoL (Hunter)]
 [G 49.0,11.2 The Barrens]Puhu: *Wenikee Boltbucket* [QA3923 Rilli Greasygob]
 [G 51.5,30.3 The Barrens]Lennä (*Devrak*): [F Orgrimmar]
 [G 67.2,20.2 Orgrimmar][T Hunter-trainer (taso 16)] (*Xor'juul*): Immolation Trap, Aspect of the Cheetah
@@ -746,13 +788,6 @@ Guidelime.registerGuide([[
 [G 46.0,35.7 The Barrens]Puhu: *Nalpak* [QT1486 Deviate Hides]
 [G 46.0,35.7 The Barrens]Puhu: *Ebru* [QT1487 Deviate Eradication]
 [G 62.4,37.6 The Barrens]Puhu: *Mebok Mizzyrix* [QT1491 Smart Drinks]
-]], "Dogiex's AI Guide: 1-60 (Forever)")
-
-Guidelime.registerGuide([[
-[D Dogiex's AI Guide: 1-60 (Forever) - Horde Hunter. Quest-data: QuestieDB.]
-[GA Orc,Troll,Tauren,Skyborne,Hunter]
-[N18-22 Barrens (Hunter)]
-[NX22-26 Ashenvale, Barrens, Stonetalon + RoL (Hunter)]
 [G 62.4,37.6 The Barrens]Puhu: *Mebok Mizzyrix* [QA1069 Deepmoss Spider Eggs]
 [G 63.4,38.5 The Barrens]Puhu: *Wharfmaster Dizzywig* [QA896 Miner's Fortune]
 [G 62.3,39.0 The Barrens]Puhu: *Captain Thalo'thas Brightsun* [QA891 The Guns of Northwatch]
@@ -801,6 +836,13 @@ Guidelime.registerGuide([[
 [G 45.3,28.4 The Barrens]Puhu: *Regthar Deathgate* [QT852 Hezrul Bloodmark] [QA4021 Counterattack!]
 [G 44.5,28.1 The Barrens]Kerää *Piece of Krom'zar's Banner* (Krom'zar's Banner) [QC4021,1 Counterattack!]
 [G 45.3,28.4 The Barrens]Puhu: *Regthar Deathgate* [QT4021 Counterattack!]
+]], "Dogiex's AI Guide: 1-60 (Forever)")
+
+Guidelime.registerGuide([[
+[D Dogiex's AI Guide: 1-60 (Forever) - Horde Hunter. Quest-data: QuestieDB.]
+[GA Orc,Troll,Tauren,Skyborne,Hunter]
+[N21-23 Barrens + RoL (Hunter)]
+[NX23-25 Ashenvale, Barrens, Stonetalon (Hunter)]
 [O][A Blacksmithing50][G 51.3,28.9 The Barrens]Ammatti Blacksmithing 50+: opettele Journeyman Blacksmithing ja uudet reseptit (*Traugh*) [LE Blacksmithing 150]
 [O][A Blacksmithing125][G 51.3,28.9 The Barrens]Ammatti Blacksmithing 125+: opettele Expert Blacksmithing ja uudet reseptit (*Traugh*) [LE Blacksmithing 225]
 [G 51.9,30.3 The Barrens]Puhu: *Gazrog* [QT3281 Stolen Silver]
@@ -829,13 +871,6 @@ Guidelime.registerGuide([[
 [G 22.8,20.9 Thunder Bluff]Puhu: *Apothecary Zamah* [QT853 Apothecary Zamah] [QT962 Serpentbloom]
 [G 42.7,43.5 Thunder Bluff][V Myy harmaat roinat] ja [R korjaa varusteet] (*Grod*)
 [G 70.1,29.5 Thunder Bluff]Puhu: *Rahauro* [QT5723 Testing an Enemy's Strength] [QT5724 Returning the Lost Satchel]
-]], "Dogiex's AI Guide: 1-60 (Forever)")
-
-Guidelime.registerGuide([[
-[D Dogiex's AI Guide: 1-60 (Forever) - Horde Hunter. Quest-data: QuestieDB.]
-[GA Orc,Troll,Tauren,Skyborne,Hunter]
-[N22-26 Ashenvale, Barrens, Stonetalon + RoL (Hunter)]
-[NX26-30 Hillsbrad, Ashenvale, Stonetalon + SFK/BFD (Hunter)]
 [OC]*Dungeon: Ruins of Lordaeron* (suositus taso 19+, ryhmä). Seuraavat rivit hakevat puuttuvat dungeon-questit, vievät sisäänkäynnille (Undercity) ja palauttavat questit. Jos et tee dungeonia, ohita ne.
 [G 55.5,57.1 Thunder Bluff][V Myy harmaat roinat] ja [R korjaa varusteet] (*Hogor Thunderhoof*)
 [G 59.1,86.9 Thunder Bluff][T Hunter-trainer (taso 22)] (*Urek Thunderhorn*): Hunters Mark r2, Arcane Res r1, Track Humanoids, Track Undead, Eyes of the Beast
@@ -894,6 +929,13 @@ Guidelime.registerGuide([[
 [G 48.8,69.3 Undercity]Puhu: *Master Apothecary Faranell* [QT97291 Unending Torment] [QA97292 Unending Torment]
 [G 46.0,61.9 Undercity]Käytä / kerää: *Othmar's Head* [QC97292,1 Unending Torment]
 [G 48.8,69.3 Undercity]Puhu: *Master Apothecary Faranell* [QT97292 Unending Torment]
+]], "Dogiex's AI Guide: 1-60 (Forever)")
+
+Guidelime.registerGuide([[
+[D Dogiex's AI Guide: 1-60 (Forever) - Horde Hunter. Quest-data: QuestieDB.]
+[GA Orc,Troll,Tauren,Skyborne,Hunter]
+[N23-25 Ashenvale, Barrens, Stonetalon (Hunter)]
+[NX25-27 Stonetalon, Hillsbrad, Swamp (Hunter)]
 [OC]Matkusta: *Ashenvale*. Vaihda mannerta zeppeliinillä (Orgrimmar - Undercity / Grom'gol). Lennä Splintertree Postiin (Ashenvale)
 [G 73.2,61.6 Ashenvale][P Splintertree Post]Hae flight path (*Vhulgra*)
 [G 74.0,60.6 Ashenvale][S Aseta Hearthstone tähän] (*Innkeeper Kaylisk*)
@@ -948,6 +990,13 @@ Guidelime.registerGuide([[
 [G 47.4,64.2 Stonetalon Mountains]Puhu: *Tsunaman* [QT6393 Elemental War]
 [G 47.5,62.1 Stonetalon Mountains][V Myy harmaat roinat] (*Innkeeper Jayka*)
 [G 71.2,95.0 Stonetalon Mountains]Puhu: *Xen'Zilla* [QT6461 Blood Feeders]
+]], "Dogiex's AI Guide: 1-60 (Forever)")
+
+Guidelime.registerGuide([[
+[D Dogiex's AI Guide: 1-60 (Forever) - Horde Hunter. Quest-data: QuestieDB.]
+[GA Orc,Troll,Tauren,Skyborne,Hunter]
+[N25-27 Stonetalon, Hillsbrad, Swamp (Hunter)]
+[NX27-29 Ashenvale + SFK/BFD (Hunter)]
 [OC]Matkusta: *Undercity*. Vaihda mannerta zeppeliinillä (Orgrimmar - Undercity / Grom'gol) ja lennä perille. Undercity: zeppeliini Orgrimmarin edustalta tai lento Tarren Millistä / Hammerfallista
 [O][A Blacksmithing50][G 61.3,30.6 Undercity]Ammatti Blacksmithing 50+: opettele Journeyman Blacksmithing ja uudet reseptit (*James Van Brunt*) [LE Blacksmithing 150]
 [O][A Blacksmithing125][G 61.3,30.6 Undercity]Ammatti Blacksmithing 125+: opettele Expert Blacksmithing ja uudet reseptit (*James Van Brunt*) [LE Blacksmithing 225]
@@ -1001,13 +1050,6 @@ Guidelime.registerGuide([[
 [G 74.2,73.4 Hillsbrad Foothills]Tapa *Credit* [QC98095,3 Valuable Vantages]
 [G 64.0,53.8 Hillsbrad Foothills]Puhu: *Deathstalker Masoj* [QT98095 Valuable Vantages]
 [G 62.3,20.4 Hillsbrad Foothills]Puhu: *High Executor Darthalia* [QT529 Battle of Hillsbrad]
-]], "Dogiex's AI Guide: 1-60 (Forever)")
-
-Guidelime.registerGuide([[
-[D Dogiex's AI Guide: 1-60 (Forever) - Horde Hunter. Quest-data: QuestieDB.]
-[GA Orc,Troll,Tauren,Skyborne,Hunter]
-[N26-30 Hillsbrad, Ashenvale, Stonetalon + SFK/BFD (Hunter)]
-[NX30-34 Barrens, Stonetalon, Hillsbrad + RFK (Hunter)]
 [G 60.1,18.6 Hillsbrad Foothills]Lennä (*Zarise*): [F Undercity]
 [O][A First Aid50][G 73.2,55.1 Undercity]Ammatti First Aid 50+: opettele Journeyman First Aid ja uudet reseptit (*Mary Edras*) [LE First Aid 150]
 [O][A Cooking50][G 62.1,44.9 Undercity]Ammatti Cooking 50+: opettele Journeyman Cooking ja uudet reseptit (*Eunice Burch*) [LE Cooking 150]
@@ -1024,6 +1066,13 @@ Guidelime.registerGuide([[
 [O][A Engineering125][G 76.1,74.0 Undercity]Ammatti Engineering 125+: opettele Expert Engineering ja uudet reseptit (*Franklin Lloyd*) [LE Engineering 225]
 [O][A Leatherworking50][G 70.2,57.4 Undercity]Ammatti Leatherworking 50+: opettele Journeyman Leatherworking ja uudet reseptit (*Arthur Moore*) [LE Leatherworking 150]
 [G 48.8,69.3 Undercity]Puhu: *Master Apothecary Faranell* [QT513 Elixir of Agony]
+]], "Dogiex's AI Guide: 1-60 (Forever)")
+
+Guidelime.registerGuide([[
+[D Dogiex's AI Guide: 1-60 (Forever) - Horde Hunter. Quest-data: QuestieDB.]
+[GA Orc,Troll,Tauren,Skyborne,Hunter]
+[N27-29 Ashenvale + SFK/BFD (Hunter)]
+[NX29-31 Ashenvale, Stonetalon, Barrens (Hunter)]
 [OC]*Dungeon: Shadowfang Keep* (suositus taso 24+, ryhmä). Seuraavat rivit hakevat puuttuvat dungeon-questit, vievät sisäänkäynnille (Silverpine Forest) ja palauttavat questit. Jos et tee dungeonia, ohita ne.
 [OC]Matkusta: *Silverpine Forest*. Undercitystä lounaaseen Silverpine Forestiin
 [G 44.2,39.8 Silverpine Forest]Puhu: *Dalar Dawnweaver* [QA1014 Arugal Must Die]
@@ -1071,6 +1120,13 @@ Guidelime.registerGuide([[
 [G 11.6,34.3 Ashenvale]Puhu: *Je'neu Sancrea* [QT6564 Allegiance to the Old Gods] [QA6565 Allegiance to the Old Gods] [QT6921 Amongst the Ruins] [QT6922 Baron Aquanis]
 [G 14.5,14.2 Ashenvale]*Mene dungeoniin: Blackfathom Deeps*. Korjaa ja osta vettä ennen sisäänmenoa (Täytä ammukset ja lemmikin ruoka). Tapa *Lorgus Jett* [QC6565,1 Allegiance to the Old Gods]
 [G 11.6,34.3 Ashenvale]Puhu: *Je'neu Sancrea* [QT6565 Allegiance to the Old Gods]
+]], "Dogiex's AI Guide: 1-60 (Forever)")
+
+Guidelime.registerGuide([[
+[D Dogiex's AI Guide: 1-60 (Forever) - Horde Hunter. Quest-data: QuestieDB.]
+[GA Orc,Troll,Tauren,Skyborne,Hunter]
+[N29-31 Ashenvale, Stonetalon, Barrens (Hunter)]
+[NX31-33 1K Needles, Hillsbrad, Alterac + RFK (Hunter)]
 [G 12.2,33.8 Ashenvale]Lennä (*Andruk*): [F Thunder Bluff]
 [G 57.3,89.8 Thunder Bluff][T Hunter-trainer (taso 28)] (*Holt Thunderhorn*): Aspect of the Hawk r3, Frost Trap, Mend Pet r3, Feign Death, Arcane Shot 2, Arcane Shot r3, Arcane Shot r4, Growl r4
 [G 53.2,58.3 Thunder Bluff][V Myy harmaat roinat] ja [R korjaa varusteet] (*Etu Ragetotem*)
@@ -1131,13 +1187,6 @@ Guidelime.registerGuide([[
 [O][A Blacksmithing125][G 51.3,28.9 The Barrens]Ammatti Blacksmithing 125+: opettele Expert Blacksmithing ja uudet reseptit (*Traugh*) [LE Blacksmithing 225]
 [G 51.1,29.6 The Barrens]Puhu: *Korran* [QA1145 The Swarm Grows]
 [G 45.3,28.4 The Barrens]Puhu: *Regthar Deathgate* [QA1362 The Kolkar of Desolace]
-]], "Dogiex's AI Guide: 1-60 (Forever)")
-
-Guidelime.registerGuide([[
-[D Dogiex's AI Guide: 1-60 (Forever) - Horde Hunter. Quest-data: QuestieDB.]
-[GA Orc,Troll,Tauren,Skyborne,Hunter]
-[N30-34 Barrens, Stonetalon, Hillsbrad + RFK (Hunter)]
-[NX34-40 Arathi, 1K Needles, Barrens + Exc. Site (Hunter)]
 [G 35.3,27.9 The Barrens]Puhu: *Seereth Stonebreak* [QA1063 The Elder Crone]
 [G 35.2,27.8 The Barrens]Puhu: *Makaba Flathoof* [QA6629 Kill Grundig Darkcloud]
 [OC]Matkusta: *Stonetalon Mountains*. Kävele suoraan, kohde on lähellä (lento ei säästä aikaa)
@@ -1233,6 +1282,13 @@ Guidelime.registerGuide([[
 [G 44.9,50.7 Thousand Needles][V Myy harmaat roinat] ja [R korjaa varusteet] (*Starn*)
 [G 44.9,48.9 Thousand Needles]Puhu: *Elu* [QT4767 Wind Rider]
 [G 36.6,38.8 Thousand Needles]Kerää *Incendia Agave* (Incendia Agave) [QC5062,1 Sacred Fire]
+]], "Dogiex's AI Guide: 1-60 (Forever)")
+
+Guidelime.registerGuide([[
+[D Dogiex's AI Guide: 1-60 (Forever) - Horde Hunter. Quest-data: QuestieDB.]
+[GA Orc,Troll,Tauren,Skyborne,Hunter]
+[N31-33 1K Needles, Hillsbrad, Alterac + RFK (Hunter)]
+[NX33-35 Hillsbrad, Arathi + Exc. Site (Hunter)]
 [OC]*Dungeon: Razorfen Kraul* (suositus taso 28+, ryhmä). Seuraavat rivit hakevat puuttuvat dungeon-questit, vievät sisäänkäynnille (The Barrens) ja palauttavat questit. Jos et tee dungeonia, ohita ne.
 [G 45.1,49.1 Thousand Needles]Lennä (*Nyse*): [F Thunder Bluff]
 [G 59.1,86.9 Thunder Bluff][T Hunter-trainer (taso 30)] (*Urek Thunderhorn*): Great Stamina r5, Natural Armor r5
@@ -1304,6 +1360,13 @@ Guidelime.registerGuide([[
 [G 61.5,20.9 Hillsbrad Foothills]Puhu: *Keeper Bel'varil* [QT557 Bracers of Binding]
 [G 61.6,20.9 Hillsbrad Foothills]Puhu: *Magus Wordeen Voidglare* [QT545 Dalaran Patrols] [QA92434 Blood in the Streets]
 [G 62.3,20.4 Hillsbrad Foothills]Puhu: *High Executor Darthalia* [QT539 Battle of Hillsbrad]
+]], "Dogiex's AI Guide: 1-60 (Forever)")
+
+Guidelime.registerGuide([[
+[D Dogiex's AI Guide: 1-60 (Forever) - Horde Hunter. Quest-data: QuestieDB.]
+[GA Orc,Troll,Tauren,Skyborne,Hunter]
+[N33-35 Hillsbrad, Arathi + Exc. Site (Hunter)]
+[NX35-37 Mulgore, 1K Needles, Barrens (Hunter)]
 [O][G 62.3,20.4 Hillsbrad Foothills]Puhu: *High Executor Darthalia* [QA541 Battle of Hillsbrad] *Elite-quest (ryhmä): voit ohittaa tämän, jos se tuntuu vaikealta, tai pyytää kavereita avuksi*
 [G 62.6,19.9 Hillsbrad Foothills][V Myy harmaat roinat] (*Kayren Soothallow*)
 [O][G 71.0,78.2 Hillsbrad Foothills]Tapa *Dun Garok Rifleman (elite, ryhmä)*; Tapa *Dun Garok Mountaineer (elite, ryhmä)*; Tapa *Dun Garok Priest (elite, ryhmä)*; Tapa *Captain Ironhill (elite, ryhmä)* [QC541,2 Battle of Hillsbrad] [QC541,1 Battle of Hillsbrad] [QC541,3 Battle of Hillsbrad] [QC541,4 Battle of Hillsbrad] *Elite-quest (ryhmä): voit ohittaa tämän, jos se tuntuu vaikealta, tai pyytää kavereita avuksi*
@@ -1346,13 +1409,6 @@ Guidelime.registerGuide([[
 [G 74.2,33.9 Arathi Highlands]Puhu: *Drum Fel* [QT676 The Hammer May Fall] [QT677 Call to Arms]
 [G 72.6,33.9 Arathi Highlands]Puhu: *Gor'mul* [QT702 Guile of the Raptor] [QA847 Guile of the Raptor]
 [G 74.7,36.3 Arathi Highlands]Puhu: *Tor'gan* [QT847 Guile of the Raptor]
-]], "Dogiex's AI Guide: 1-60 (Forever)")
-
-Guidelime.registerGuide([[
-[D Dogiex's AI Guide: 1-60 (Forever) - Horde Hunter. Quest-data: QuestieDB.]
-[GA Orc,Troll,Tauren,Skyborne,Hunter]
-[N34-40 Arathi, 1K Needles, Barrens + Exc. Site (Hunter)]
-[NX40-42 STV, Hillsbrad, Alterac + Gnomer/Dalaran (Hunter)]
 [OC]*Dungeon: Excavation Site* (suositus taso 31+, ryhmä). Seuraavat rivit hakevat puuttuvat dungeon-questit, vievät sisäänkäynnille (Wetlands) ja palauttavat questit. Jos et tee dungeonia, ohita ne.
 [OC]Matkusta: *Wetlands*. Hammerfallista etelään Thandol Spanin yli Wetlandsiin
 [G 51.5,59.3 Wetlands]Puhu: *Deathstalker Agent* [QT95663 Dragonmaw Rumors] [QA95682 Open the Maw]
@@ -1375,6 +1431,13 @@ Guidelime.registerGuide([[
 [G 45.1,63.9 Orgrimmar]Lennä (*Doras*): [F Thunder Bluff]
 [OC]Matkusta: *Mulgore*. Thunder Bluffista alas Mulgoreen
 [G 33.4,22.6 Mulgore]Puhu: *Muln Earthfury* [QT98823 Earthen Echo]
+]], "Dogiex's AI Guide: 1-60 (Forever)")
+
+Guidelime.registerGuide([[
+[D Dogiex's AI Guide: 1-60 (Forever) - Horde Hunter. Quest-data: QuestieDB.]
+[GA Orc,Troll,Tauren,Skyborne,Hunter]
+[N35-37 Mulgore, 1K Needles, Barrens (Hunter)]
+[NX37-40 Desolace, STV (Hunter)]
 [G 47.0,49.8 Thunder Bluff]Lennä (*Tal*): [F Orgrimmar]
 [O][A Mining200][G 73.1,26.1 Orgrimmar]Ammatti Mining 200+: opettele Artisan Mining ja uudet reseptit (*Makaru*) [LE Mining 300]
 [O][A Herbalism200][G 55.6,39.5 Orgrimmar]Ammatti Herbalism 200+: opettele Artisan Herbalism ja uudet reseptit (*Jandi*) [LE Herbalism 300]
@@ -1493,6 +1556,13 @@ Guidelime.registerGuide([[
 [G 52.6,54.4 Desolace]Puhu: *Takata Steelblade* [QT1434 Befouled by Satyr] [QA1436 Alliance Relations]
 [H Hearthstone: Innkeeper Sikewa] (jos cooldownilla, juokse tai lennä)
 [G 25.8,68.2 Desolace]Puhu: *Taiga Wisemane* [QT5581 Portals of the Legion]
+]], "Dogiex's AI Guide: 1-60 (Forever)")
+
+Guidelime.registerGuide([[
+[D Dogiex's AI Guide: 1-60 (Forever) - Horde Hunter. Quest-data: QuestieDB.]
+[GA Orc,Troll,Tauren,Skyborne,Hunter]
+[N37-40 Desolace, STV (Hunter)]
+[NX40-42 STV, Hillsbrad, Alterac + Gnomer/Dalaran (Hunter)]
 [XP32 Tavoitetaso 32: jos olet alle, toista edellinen dungeon tai grindaa]
 [OC]Matkusta: *Stranglethorn Vale*. Vaihda mannerta zeppeliinillä (Orgrimmar - Undercity / Grom'gol) ja lennä perille. Zeppeliini Orgrimmarin edustalta Grom'gol Base Campiin (Stranglethorn Vale)
 [G 32.5,29.4 Stranglethorn Vale]Lennä (*Thysta*): [F Booty Bay]
@@ -1617,7 +1687,7 @@ Guidelime.registerGuide([[
 [D Dogiex's AI Guide: 1-60 (Forever) - Horde Hunter. Quest-data: QuestieDB.]
 [GA Orc,Troll,Tauren,Skyborne,Hunter]
 [N40-42 STV, Hillsbrad, Alterac + Gnomer/Dalaran (Hunter)]
-[NX42-46 Arathi, Dustwallow, STV + SM/RFD (Hunter)]
+[NX42-44 Arathi, Dustwallow + SM/RFD (Hunter)]
 [O][G 28.3,77.6 Stranglethorn Vale]Puhu: *Drizzlik* [QA628 Excelsior] *Elite-quest (ryhmä): voit ohittaa tämän, jos se tuntuu vaikealta, tai pyytää kavereita avuksi*
 [G 31.2,28.7 Stranglethorn Vale][T Hunter-trainer (taso 40)] (*Kragg*): Freezing Trap r2, Hunter's Mark r3, Mail Armor, Growl r5
 [G 26.9,77.1 Stranglethorn Vale]Lennä (*Gringer*): [F Grom'gol]
@@ -1760,8 +1830,8 @@ Guidelime.registerGuide([[
 Guidelime.registerGuide([[
 [D Dogiex's AI Guide: 1-60 (Forever) - Horde Hunter. Quest-data: QuestieDB.]
 [GA Orc,Troll,Tauren,Skyborne,Hunter]
-[N42-46 Arathi, Dustwallow, STV + SM/RFD (Hunter)]
-[NX46-50 Badlands, 1K Needles, Arathi + SM/Ulda (Hunter)]
+[N42-44 Arathi, Dustwallow + SM/RFD (Hunter)]
+[NX44-46 Barrens, STV, Swamp (Hunter)]
 [OC]*Dungeon: Scarlet Monastery* (suositus taso 35+, ryhmä). Seuraavat rivit hakevat puuttuvat dungeon-questit, vievät sisäänkäynnille (Tirisfal Glades) ja palauttavat questit. Jos et tee dungeonia, ohita ne.
 [G 73.0,32.7 Arathi Highlands]Lennä (*Urda*): [F Undercity]
 [G 56.2,92.2 Undercity]Puhu: *Varimathras* [QA1048 Into The Scarlet Monastery]
@@ -1904,6 +1974,13 @@ Guidelime.registerGuide([[
 [OC]Matkusta: *The Barrens*. Lennä Camp Taurajoon tai Crossroadsiin (The Barrens)
 [G 49.0,93.9 The Barrens]*Mene dungeoniin: Razorfen Downs*. Korjaa ja osta vettä ennen sisäänmenoa (Täytä ammukset ja lemmikin ruoka). Kerää *Ambassador Malcin's Head* (Ambassador Malcin) [QC6521,1 An Unholy Alliance]
 [G 49.0,93.9 The Barrens]Dungeonin sisällä - Klikkaa: *Belnistrasz's Brazier* [QT3525 Extinguishing the Idol]
+]], "Dogiex's AI Guide: 1-60 (Forever)")
+
+Guidelime.registerGuide([[
+[D Dogiex's AI Guide: 1-60 (Forever) - Horde Hunter. Quest-data: QuestieDB.]
+[GA Orc,Troll,Tauren,Skyborne,Hunter]
+[N44-46 Barrens, STV, Swamp (Hunter)]
+[NX46-48 Badlands, 1K Needles, Arathi + SM/Ulda (Hunter)]
 [XP37 Tavoitetaso 37: jos olet alle, toista edellinen dungeon tai grindaa]
 [H Hearthstone: Innkeeper Skindle] (jos cooldownilla, juokse tai lennä)
 [O][A Blacksmithing210][G 28.9,75.4 Stranglethorn Vale]Ammattitehtävä: palauta *McGavan* [QT2757 Booty Bay or Bust!] (jos tavoite valmis)
@@ -2018,8 +2095,8 @@ Guidelime.registerGuide([[
 Guidelime.registerGuide([[
 [D Dogiex's AI Guide: 1-60 (Forever) - Horde Hunter. Quest-data: QuestieDB.]
 [GA Orc,Troll,Tauren,Skyborne,Hunter]
-[N46-50 Badlands, 1K Needles, Arathi + SM/Ulda (Hunter)]
-[NX50-54 Hinterlands, STV, Swamp + ZF/Mara (Hunter)]
+[N46-48 Badlands, 1K Needles, Arathi + SM/Ulda (Hunter)]
+[NX48-50 Tanaris, Feralas, Hinterlands (Hunter)]
 [OC]Matkusta: *Orgrimmar*. Vaihda mannerta zeppeliinillä (Orgrimmar - Undercity / Grom'gol) ja lennä perille. Orgrimmar: lento (Kalimdor) tai zeppeliini Undercitystä / Grom'golista
 [G 45.1,63.9 Orgrimmar]Lennä (*Doras*): [F Gadgetzan]
 [OC]Matkusta: *Thousand Needles*. Camp Taurajosta etelään ja Great Liftillä alas Thousand Needlesiin. Freewind Post on keskellä mesan päällä
@@ -2149,6 +2226,13 @@ Guidelime.registerGuide([[
 [G 50.9,27.0 Tanaris]Puhu: *Alchemist Pestlezugg* [QT110 Insect Part Analysis] [QA113 Insect Part Analysis]
 [G 50.2,27.5 Tanaris]Puhu: *Senior Surveyor Fizzledowser* [QT113 Insect Part Analysis] [QA32 Rise of the Silithid]
 [G 51.1,27.9 Tanaris]Puhu: *Quinn* [QT97534 Gritty Business]
+]], "Dogiex's AI Guide: 1-60 (Forever)")
+
+Guidelime.registerGuide([[
+[D Dogiex's AI Guide: 1-60 (Forever) - Horde Hunter. Quest-data: QuestieDB.]
+[GA Orc,Troll,Tauren,Skyborne,Hunter]
+[N48-50 Tanaris, Feralas, Hinterlands (Hunter)]
+[NX50-52 Hinterlands, STV, Swamp + ZF (Hunter)]
 [G 52.5,28.5 Tanaris]Käytä palkkioesinettä *Model 4711-FTZ Power Source* (laukussa) aloittaaksesi questin [QA654 Tanaris Field Sampling]
 [OC]Matkusta: *Stranglethorn Vale*. Vaihda mannerta zeppeliinillä (Orgrimmar - Undercity / Grom'gol) ja lennä perille. Zeppeliini Orgrimmarin edustalta Grom'gol Base Campiin (Stranglethorn Vale)
 [G 32.5,29.4 Stranglethorn Vale]Lennä (*Thysta*): [F Undercity]
@@ -2280,8 +2364,8 @@ Guidelime.registerGuide([[
 Guidelime.registerGuide([[
 [D Dogiex's AI Guide: 1-60 (Forever) - Horde Hunter. Quest-data: QuestieDB.]
 [GA Orc,Troll,Tauren,Skyborne,Hunter]
-[N50-54 Hinterlands, STV, Swamp + ZF/Mara (Hunter)]
-[NX54-57 Mulgore, Blasted Lands, Swamp + ST (Hunter)]
+[N50-52 Hinterlands, STV, Swamp + ZF (Hunter)]
+[NX52-54 Mulgore, Azshara, Swamp + Mara (Hunter)]
 [XP44 Tavoitetaso 44: jos olet alle, toista edellinen dungeon tai grindaa]
 [G 81.7,81.8 The Hinterlands]Lennä (*Gorkas*): [F Booty Bay]
 [O][A Fishing125][G 27.4,77.2 Stranglethorn Vale]Ammatti Fishing 125+: osta ja lue kirja *Expert Fishing - The Bass and You* (*Old Man Heming*) avataksesi Expert Fishing [LE Fishing 225]
@@ -2396,6 +2480,13 @@ Guidelime.registerGuide([[
 [G 63.1,37.2 The Barrens]Lennä (*Bragok*): [F Thunder Bluff]
 [OC]Matkusta: *Mulgore*. Thunder Bluffista alas Mulgoreen
 [G 32.5,20.7 Mulgore]Puhu: *Mazu'kon* [QT96775 Zum'rah's Head]
+]], "Dogiex's AI Guide: 1-60 (Forever)")
+
+Guidelime.registerGuide([[
+[D Dogiex's AI Guide: 1-60 (Forever) - Horde Hunter. Quest-data: QuestieDB.]
+[GA Orc,Troll,Tauren,Skyborne,Hunter]
+[N52-54 Mulgore, Azshara, Swamp + Mara (Hunter)]
+[NX54-56 Mulgore, Blasted Lands, Swamp + ST (Hunter)]
 [G 46.9,59.6 Mulgore][T Hunter-trainer (taso 52)] (*Yaw Sharpmane*): Mend Pet r6
 [G 45.3,62.2 Mulgore][V Myy harmaat roinat] ja [R korjaa varusteet] (*Harant Ironbrace*)
 [G 47.0,49.8 Thunder Bluff]Lennä (*Tal*): [F Valormok]
@@ -2505,8 +2596,8 @@ Guidelime.registerGuide([[
 Guidelime.registerGuide([[
 [D Dogiex's AI Guide: 1-60 (Forever) - Horde Hunter. Quest-data: QuestieDB.]
 [GA Orc,Troll,Tauren,Skyborne,Hunter]
-[N54-57 Mulgore, Blasted Lands, Swamp + ST (Hunter)]
-[NX57-60 Felwood, Barrens, Winterspring + BRD/LBRS/DM/Scholo (Hunter)]
+[N54-56 Mulgore, Blasted Lands, Swamp + ST (Hunter)]
+[NX56-58 Tanaris, Felwood, Barrens (Hunter)]
 [OC]Matkusta: *Stranglethorn Vale*. Vaihda mannerta zeppeliinillä (Orgrimmar - Undercity / Grom'gol) ja lennä perille. Zeppeliini Orgrimmarin edustalta Grom'gol Base Campiin (Stranglethorn Vale)
 [G 32.5,29.4 Stranglethorn Vale]Lennä (*Thysta*): [F Stonard]
 [OC]Matkusta: *Blasted Lands*. Stonardista etelään Blasted Landsiin
@@ -2670,6 +2761,13 @@ Guidelime.registerGuide([[
 [G 50.9,27.0 Tanaris]Puhu: *Alchemist Pestlezugg* [QT4507 Pawn Captures Queen] [QA4509 Calm Before the Storm]
 [G 51.6,26.8 Tanaris]Puhu: *Tran'rek* [QT4504 Super Sticky]
 [G 67.0,22.4 Tanaris]Puhu: *Yeh'kinya* [QT3528 The God Hakkar]
+]], "Dogiex's AI Guide: 1-60 (Forever)")
+
+Guidelime.registerGuide([[
+[D Dogiex's AI Guide: 1-60 (Forever) - Horde Hunter. Quest-data: QuestieDB.]
+[GA Orc,Troll,Tauren,Skyborne,Hunter]
+[N56-58 Tanaris, Felwood, Barrens (Hunter)]
+[NX58-60 WPL, Burning Steppes, Searing Gorge + BRD (Hunter)]
 [XP51 Tavoitetaso 51: jos olet alle, toista edellinen dungeon tai grindaa]
 [G 51.6,25.4 Tanaris]Lennä (*Bulkrek Ragefist*): [F Zoram'gar Outpost]
 [OC]Matkusta: *Felwood*. Ashenvalen pohjoisosasta tietä Felwoodiin. Bloodvenom Post on keskellä
@@ -2705,12 +2803,6 @@ Guidelime.registerGuide([[
 [G 46.8,83.1 Felwood]Puhu: *Maybess Riverbreeze* [QT4102 Cleansing Felwood] [QA5887 Salve via Hunting]
 [G 44.5,83.9 Felwood]Kerää *Corrupted Soul Shard* (Felpaw Wolf, Felpaw Scavenger, Angerclaw Bear) [QC5887,1 Salve via Hunting]
 [G 46.8,83.1 Felwood]Puhu: *Maybess Riverbreeze* [QT5887 Salve via Hunting]
-]], "Dogiex's AI Guide: 1-60 (Forever)")
-
-Guidelime.registerGuide([[
-[D Dogiex's AI Guide: 1-60 (Forever) - Horde Hunter. Quest-data: QuestieDB.]
-[GA Orc,Troll,Tauren,Skyborne,Hunter]
-[N57-60 Felwood, Barrens, Winterspring + BRD/LBRS/DM/Scholo (Hunter)]
 [G 34.4,54.0 Felwood]Lennä (*Brakkar*): [F Ratchet]
 [G 62.2,38.5 The Barrens][V Myy harmaat roinat] (*Vexspindle*)
 [G 62.0,39.4 The Barrens][V Osta ammuksia (quiver täyteen), vettä (Morning Glory Dew) ja ruokaa itsellesi ja lemmikille] (*Innkeeper Wiley*)
@@ -2793,6 +2885,13 @@ Guidelime.registerGuide([[
 [G 55.1,23.6 Western Plaguelands]Tapa *Cavalier Durgen* [QC6023,2 Unfinished Business]
 [G 57.8,36.1 Western Plaguelands]Tapa *Huntsman Radley* [QC6023,1 Unfinished Business]
 [G 51.9,28.1 Western Plaguelands]Puhu: *Kirsta Deepshadow* [QT6023 Unfinished Business]
+]], "Dogiex's AI Guide: 1-60 (Forever)")
+
+Guidelime.registerGuide([[
+[D Dogiex's AI Guide: 1-60 (Forever) - Horde Hunter. Quest-data: QuestieDB.]
+[GA Orc,Troll,Tauren,Skyborne,Hunter]
+[N58-60 WPL, Burning Steppes, Searing Gorge + BRD (Hunter)]
+[NX60 WPL, EPL, Burning Steppes + BRD/LBRS/DM/Scholo (Hunter)]
 [O][G 51.9,28.1 Western Plaguelands]Puhu: *Kirsta Deepshadow* [QA6025 Unfinished Business] *Elite-quest (ryhmä): voit ohittaa tämän, jos se tuntuu vaikealta, tai pyytää kavereita avuksi*
 [O][G 45.8,18.2 Western Plaguelands]Overlook Hearthglen from a high vantage point [QC6025,1 Unfinished Business] *Elite-quest (ryhmä): voit ohittaa tämän, jos se tuntuu vaikealta, tai pyytää kavereita avuksi*
 [O][G 51.9,28.1 Western Plaguelands]Puhu: *Kirsta Deepshadow* [QT6025 Unfinished Business] *Elite-quest (ryhmä): voit ohittaa tämän, jos se tuntuu vaikealta, tai pyytää kavereita avuksi*
@@ -2979,6 +3078,12 @@ Guidelime.registerGuide([[
 [O][G 45.3,69.2 Western Plaguelands]Kerää *Araj's Scarab* (Araj's Phylactery) [QC5804,1 Araj's Scarab] *Elite-quest (ryhmä): voit ohittaa tämän, jos se tuntuu vaikealta, tai pyytää kavereita avuksi*
 [OC]Matkusta: *Tirisfal Glades*. Undercityn ulkopuolelle Tirisfal Gladesiin
 [O][G 83.3,69.2 Tirisfal Glades]Puhu: *Apothecary Dithers* [QT5804 Araj's Scarab] *Elite-quest (ryhmä): voit ohittaa tämän, jos se tuntuu vaikealta, tai pyytää kavereita avuksi*
+]], "Dogiex's AI Guide: 1-60 (Forever)")
+
+Guidelime.registerGuide([[
+[D Dogiex's AI Guide: 1-60 (Forever) - Horde Hunter. Quest-data: QuestieDB.]
+[GA Orc,Troll,Tauren,Skyborne,Hunter]
+[N60 WPL, EPL, Burning Steppes + BRD/LBRS/DM/Scholo (Hunter)]
 [XP55 Tavoitetaso 55: jos olet alle, toista edellinen dungeon tai grindaa]
 [OC]Matkusta: *Western Plaguelands*. Undercitystä itään Tirisfalin läpi Bulwarkiin ja Western Plaguelandsiin
 [G 36.9,57.4 Western Plaguelands]Kerää *Felstone Field Cauldron Key* (Cauldron Lord Bilemaw) [QC5229,1 Target: Felstone Field]

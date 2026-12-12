@@ -128,6 +128,17 @@ step
     .turnin 792 >>Palauta: Vile Familiars
     .accept 794 >>Ota: Burning Blade Medallion
     .target Zureetha Fargaze
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Horde Shaman
+#name 6-10 Durotar (Shaman)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#defaultfor Orc/Troll
+#next 10-13 Durotar (Shaman)
+
 step
     .goto 1411/1,-4203.87,-623.92
     .trainer >>Shaman-trainer (taso 6): Earthbind Totem, Healing Wave r2
@@ -160,17 +171,6 @@ step
     >>Puhu: |cRXP_FRIENDLY_Canaga Earthcaller|r
     .turnin 1516 >>Palauta: Call of Earth
     .target Canaga Earthcaller
-]])
-
-RXPGuides.RegisterGuide([[
-#forever
-<< Horde Shaman
-#name 6-10 Durotar (Shaman)
-#version 1
-#group Dogiex's AI Guide: 1-60 (Forever)
-#defaultfor Orc/Troll
-#next 10-13 Durotar, Barrens (Shaman)
-
 step
     .goto 1411/1,-4204.40,-630.97
     >>Puhu: |cRXP_FRIENDLY_Canaga Earthcaller|r
@@ -500,6 +500,17 @@ step
     >>Puhu: |cRXP_FRIENDLY_Turroc|r
     .turnin 96822 >>Palauta: For Honor
     .target Turroc
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Horde Shaman
+#name 10-13 Durotar (Shaman)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#defaultfor Orc/Troll
+#next 13-14 Durotar, Barrens (Shaman)
+
 step
     .goto 1411/1,-4839.96,307.04
     .trainer >>Shaman-trainer (taso 10): Flame Shock, Strength of Earth Totem, Flametongue Weapon
@@ -547,17 +558,6 @@ step
     >>Puhu: |cRXP_FRIENDLY_Orgnil Soulscar|r
     .turnin 823 >>Palauta: Report to Orgnil
     .target Orgnil Soulscar
-]])
-
-RXPGuides.RegisterGuide([[
-#forever
-<< Horde Shaman
-#name 10-13 Durotar, Barrens (Shaman)
-#version 1
-#group Dogiex's AI Guide: 1-60 (Forever)
-#defaultfor Orc/Troll
-#next 12-14 Barrens, Durotar (Shaman)
-
 step
     .goto 1411/1,-4722.57,289.06
     >>Puhu: |cRXP_FRIENDLY_Orgnil Soulscar|r
@@ -774,6 +774,17 @@ step
     >>Puhu: |cRXP_FRIENDLY_Orgnil Soulscar|r
     .turnin 99051 >>Palauta: Threat from Below
     .target Orgnil Soulscar
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Horde Shaman
+#name 13-14 Durotar, Barrens (Shaman)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#defaultfor Orc/Troll
+#next 12-14 Barrens, Durotar (Shaman)
+
 step
     .zone Orgrimmar >>Matkusta: Orgrimmar. Orgrimmar: lento (Kalimdor) tai zeppeliini Undercitystä / Grom'golista
 step
@@ -966,7 +977,7 @@ RXPGuides.RegisterGuide([[
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
 #defaultfor Tauren
-#next 6-11 Mulgore (Shaman)
+#next 6-10 Mulgore (Shaman)
 
 step
     .goto 1412/1,-259.44,-2912.45
@@ -1071,6 +1082,17 @@ step
     .complete 3376,1
     .mob Bristleback Shaman
     .mob Chief Sharptusk Thornmantle
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Horde Shaman
+#name 6-10 Mulgore (Shaman)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#defaultfor Tauren
+#next 10-13 Mulgore, Barrens, Durotar (Shaman)
+
 step
     .goto 1412/1,-264.36,-2873.89
     .trainer >>Shaman-trainer (taso 6): Earthbind Totem, Healing Wave r2
@@ -1110,17 +1132,6 @@ step
     >>Puhu: |cRXP_FRIENDLY_Chief Hawkwind|r
     .turnin 757 >>Palauta: Rite of Strength
     .target Chief Hawkwind
-]])
-
-RXPGuides.RegisterGuide([[
-#forever
-<< Horde Shaman
-#name 6-11 Mulgore (Shaman)
-#version 1
-#group Dogiex's AI Guide: 1-60 (Forever)
-#defaultfor Tauren
-#next 11-13 Mulgore, Barrens, Durotar (Shaman)
-
 step
     .xp 6 >>Tavoitetaso 6 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
@@ -1340,6 +1351,17 @@ step
     .goto 1412/1,-284.05,-2264.32
     >>Puhu: |cRXP_FRIENDLY_Pyall Silentstride|r
     .complete 96661,1
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Horde Shaman
+#name 10-13 Mulgore, Barrens, Durotar (Shaman)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#defaultfor Tauren
+#next 12-14 Barrens, Durotar (Shaman)
+
 step
     .goto 1412/1,-437.91,-2298.78
     .trainer >>Shaman-trainer (taso 10): Flame Shock, Strength of Earth Totem, Flametongue Weapon
@@ -1479,17 +1501,6 @@ step
     >>Puhu: |cRXP_FRIENDLY_Morin Cloudstalker|r
     .turnin 751 >>Palauta: The Ravaged Caravan
     .target Morin Cloudstalker
-]])
-
-RXPGuides.RegisterGuide([[
-#forever
-<< Horde Shaman
-#name 11-13 Mulgore, Barrens, Durotar (Shaman)
-#version 1
-#group Dogiex's AI Guide: 1-60 (Forever)
-#defaultfor Tauren
-#next 12-14 Barrens, Durotar (Shaman)
-
 step
     .zone The Barrens >>Matkusta: The Barrens. Lennä Camp Taurajoon tai Crossroadsiin (The Barrens)
 step
@@ -1829,11 +1840,11 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 << Horde Shaman
-#name 1-15 Zephras Isle, Barrens (Shaman)
+#name 1-6 Zephras Isle (Shaman)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
 #defaultfor Skyborne
-#next 12-14 Barrens, Durotar (Shaman)
+#next 6-10 Zephras Isle (Shaman)
 
 step
     .goto 2521,42.80,23.40
@@ -1963,6 +1974,17 @@ step
     >>Puhu: |cRXP_FRIENDLY_Valreaa Valewind|r
     .turnin 92473 >>Palauta: Aggressive Encroachment
     .target Valreaa Valewind
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Horde Shaman
+#name 6-10 Zephras Isle (Shaman)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#defaultfor Skyborne
+#next 10-14 Zephras Isle (Shaman)
+
 step
     .goto 2521,42.79,23.58
     .trainer >>Shaman-trainer (taso 6): Earthbind Totem, Healing Wave r2
@@ -2215,6 +2237,17 @@ step
     >>Tapa |cRXP_ENEMY_"Badwind" Bennic|r
     .complete 92517,2
     .mob "Badwind" Bennic
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Horde Shaman
+#name 10-14 Zephras Isle (Shaman)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#defaultfor Skyborne
+#next 14-15 Zephras Isle, Barrens (Shaman)
+
 step
     .goto 2521,54.00,38.90
     >>Puhu: |cRXP_FRIENDLY_Strange Hermit|r
@@ -2562,6 +2595,17 @@ step
     .complete 93949,1
     .mob Riaani Nightwind
     .mob Skyhopper
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Horde Shaman
+#name 14-15 Zephras Isle, Barrens (Shaman)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#defaultfor Skyborne
+#next 12-14 Barrens, Durotar (Shaman)
+
 step
     .goto 2521,66.10,76.70
     >>Puhu: |cRXP_FRIENDLY_Valennia Stormfist|r
@@ -2937,7 +2981,7 @@ RXPGuides.RegisterGuide([[
 #name 12-14 Barrens, Durotar (Shaman)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
-#next 14-18 Barrens, Silverpine Forest, Stonetalon + RFC/WC (Shaman)
+#next 14-17 Barrens + RFC (Shaman)
 
 step
     .zone Orgrimmar >>Matkusta: Orgrimmar. Orgrimmar: lento (Kalimdor) tai zeppeliini Undercitystä / Grom'golista
@@ -3293,10 +3337,10 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 << Horde Shaman
-#name 14-18 Barrens, Silverpine Forest, Stonetalon + RFC/WC (Shaman)
+#name 14-17 Barrens + RFC (Shaman)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
-#next 18-22 Barrens, Durotar, Zephras Isle (Shaman)
+#next 17-21 Barrens, Silverpine Forest, Stonetalon + WC (Shaman)
 
 step
     .goto 1413/1,-2595.75,-437.35
@@ -3784,6 +3828,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Darsok Swiftdagger|r
     .turnin 875 >>Palauta: Harpy Lieutenants
     .target Darsok Swiftdagger
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Horde Shaman
+#name 17-21 Barrens, Silverpine Forest, Stonetalon + WC (Shaman)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 21-23 Barrens, Durotar, Zephras Isle + RoL (Shaman)
+
 step
     .goto 1413/1,-2595.75,-437.35
     .fly Orgrimmar >>Lennä: Orgrimmar
@@ -4034,16 +4088,6 @@ step
     >>Puhu: |cRXP_FRIENDLY_Mebok Mizzyrix|r
     .turnin 1491 >>Palauta: Smart Drinks
     .target Mebok Mizzyrix
-]])
-
-RXPGuides.RegisterGuide([[
-#forever
-<< Horde Shaman
-#name 18-22 Barrens, Durotar, Zephras Isle (Shaman)
-#version 1
-#group Dogiex's AI Guide: 1-60 (Forever)
-#next 22-27 Barrens, Ashenvale, Stonetalon + RoL (Shaman)
-
 step
     .goto 1413/1,-3700.28,-927.85
     >>Puhu: |cRXP_FRIENDLY_Mebok Mizzyrix|r
@@ -4327,6 +4371,16 @@ step
     >>Kerää |cRXP_LOOT_Olgra's Adornments|r (|cRXP_ENEMY_Razormane Raider|r)
     .complete 95774,1
     .mob Razormane Raider
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Horde Shaman
+#name 21-23 Barrens, Durotar, Zephras Isle + RoL (Shaman)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 23-25 Ashenvale, Barrens, Stonetalon (Shaman)
+
 step
     .goto 1413/1,-1926.95,-2380.44
     >>Puhu: |cRXP_FRIENDLY_Jorn Skyseer|r
@@ -4564,16 +4618,6 @@ step
     >>Puhu: |cRXP_FRIENDLY_Islen Waterseer|r
     .turnin 96 >>Palauta: Call of Water
     .target Islen Waterseer
-]])
-
-RXPGuides.RegisterGuide([[
-#forever
-<< Horde Shaman
-#name 22-27 Barrens, Ashenvale, Stonetalon + RoL (Shaman)
-#version 1
-#group Dogiex's AI Guide: 1-60 (Forever)
-#next 27-30 Hillsbrad, Swamp, Ashenvale + SFK/BFD (Shaman)
-
 step
     .goto 1413/1,-3769.19,-898.12
     .fly Thunder Bluff >>Lennä: Thunder Bluff
@@ -4921,6 +4965,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Master Apothecary Faranell|r
     .turnin 97292 >>Palauta: Unending Torment
     .target Master Apothecary Faranell
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Horde Shaman
+#name 23-25 Ashenvale, Barrens, Stonetalon (Shaman)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 25-27 Stonetalon, Hillsbrad, Swamp (Shaman)
+
 step
     .zone Ashenvale >>Matkusta: Ashenvale. Vaihda mannerta zeppeliinillä (Orgrimmar - Undercity / Grom'gol). Lennä Splintertree Postiin (Ashenvale)
 step
@@ -5239,6 +5293,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Xen'Zilla|r
     .turnin 6461 >>Palauta: Blood Feeders
     .target Xen'Zilla
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Horde Shaman
+#name 25-27 Stonetalon, Hillsbrad, Swamp (Shaman)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 27-29 Hillsbrad, Swamp, Ashenvale + SFK/BFD (Shaman)
+
 step
     .zone Undercity >>Matkusta: Undercity. Vaihda mannerta zeppeliinillä (Orgrimmar - Undercity / Grom'gol) ja lennä perille. Undercity: zeppeliini Orgrimmarin edustalta tai lento Tarren Millistä / Hammerfallista
 step
@@ -5553,10 +5617,10 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 << Horde Shaman
-#name 27-30 Hillsbrad, Swamp, Ashenvale + SFK/BFD (Shaman)
+#name 27-29 Hillsbrad, Swamp, Ashenvale + SFK/BFD (Shaman)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
-#next 30-34 Stonetalon, Ashenvale, Barrens + RFK (Shaman)
+#next 29-32 Ashenvale, Stonetalon, Barrens (Shaman)
 
 step
     .goto 1424/0,-926.93,-35.20
@@ -5932,6 +5996,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Je'neu Sancrea|r
     .turnin 6565 >>Palauta: Allegiance to the Old Gods
     .target Je'neu Sancrea
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Horde Shaman
+#name 29-32 Ashenvale, Stonetalon, Barrens (Shaman)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 32-34 1K Needles, Hillsbrad, Alterac + RFK (Shaman)
+
 step
     .goto 1440/1,994.16,3373.73
     .fly Thunder Bluff >>Lennä: Thunder Bluff
@@ -6012,16 +6086,6 @@ step
     >>Puhu: |cRXP_FRIENDLY_Maggran Earthbinder|r
     .turnin 6282 >>Palauta: Harpies Threaten
     .target Maggran Earthbinder
-]])
-
-RXPGuides.RegisterGuide([[
-#forever
-<< Horde Shaman
-#name 30-34 Stonetalon, Ashenvale, Barrens + RFK (Shaman)
-#version 1
-#group Dogiex's AI Guide: 1-60 (Forever)
-#next 34-39 Arathi, 1K Needles, STV + Exc. Site (Shaman)
-
 step
     .goto 1442/1,940.90,923.84
     >>Puhu: |cRXP_FRIENDLY_Maggran Earthbinder|r
@@ -6758,6 +6822,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Trackmaster Zherin|r
     .turnin 1175 >>Palauta: A Bump in the Road
     .target Trackmaster Zherin
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Horde Shaman
+#name 32-34 1K Needles, Hillsbrad, Alterac + RFK (Shaman)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 34-37 Arathi, 1K Needles, STV + Exc. Site (Shaman)
+
 step
     .goto 1441/1,-2419.49,-5407.23
     .fly Orgrimmar >>Lennä: Orgrimmar
@@ -7259,10 +7333,10 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 << Horde Shaman
-#name 34-39 Arathi, 1K Needles, STV + Exc. Site (Shaman)
+#name 34-37 Arathi, 1K Needles, STV + Exc. Site (Shaman)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
-#next 39-42 STV, Hillsbrad, Alterac + Gnomer/Dalaran (Shaman)
+#next 37-39 Desolace, STV, Swamp (Shaman)
 
 step
     +|cRXP_WARN_Dungeon: Excavation Site|r (suositus taso 31+, ryhmä). Seuraavat askeleet hakevat puuttuvat dungeon-questit, vievät sisäänkäynnille (Wetlands) ja palauttavat questit. Etsi ryhmä jo matkalla. Jos et tee dungeonia, ohita nämä askeleet.
@@ -7877,6 +7951,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Taiga Wisemane|r
     .turnin 5581 >>Palauta: Portals of the Legion
     .target Taiga Wisemane
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Horde Shaman
+#name 37-39 Desolace, STV, Swamp (Shaman)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 39-41 STV, Hillsbrad, Alterac + Gnomer/Dalaran (Shaman)
+
 step
     .xp 32 >>Tavoitetaso 32 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
@@ -8495,10 +8579,10 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 << Horde Shaman
-#name 39-42 STV, Hillsbrad, Alterac + Gnomer/Dalaran (Shaman)
+#name 39-41 STV, Hillsbrad, Alterac + Gnomer/Dalaran (Shaman)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
-#next 42-46 Arathi, Dustwallow, Tanaris + SM/RFD (Shaman)
+#next 41-43 Hillsbrad, Arathi, Badlands + SM (Shaman)
 
 step
     .goto 1434/0,414.94,-14469.98
@@ -8884,6 +8968,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Melisara|r
     .turnin 96986 >>Palauta: The Grave Knight
     .target Melisara
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Horde Shaman
+#name 41-43 Hillsbrad, Arathi, Badlands + SM (Shaman)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 43-45 Dustwallow, Tanaris, STV + RFD (Shaman)
+
 step
     .xp 34 >>Tavoitetaso 34 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
@@ -9287,16 +9381,6 @@ step
     >>|cRXP_WARN_Elite-quest (ryhmä): voit ohittaa tämän, jos se tuntuu vaikealta, tai pyytää kavereita avuksi|r
     .isOnQuest 656
     .turnin 656 >>Palauta: Summoning the Princess
-]])
-
-RXPGuides.RegisterGuide([[
-#forever
-<< Horde Shaman
-#name 42-46 Arathi, Dustwallow, Tanaris + SM/RFD (Shaman)
-#version 1
-#group Dogiex's AI Guide: 1-60 (Forever)
-#next 46-50 Badlands, 1K Needles, Arathi + SM/Ulda (Shaman)
-
 step
     +|cRXP_WARN_Dungeon: Scarlet Monastery|r (suositus taso 35+, ryhmä). Seuraavat askeleet hakevat puuttuvat dungeon-questit, vievät sisäänkäynnille (Tirisfal Glades) ja palauttavat questit. Etsi ryhmä jo matkalla. Jos et tee dungeonia, ohita nämä askeleet.
 step
@@ -9873,6 +9957,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Draz'Zilb|r
     .turnin 1171 >>Palauta: The Brood of Onyxia
     .target Draz'Zilb
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Horde Shaman
+#name 43-45 Dustwallow, Tanaris, STV + RFD (Shaman)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 45-47 STV, Swamp, Badlands + SM/Ulda (Shaman)
+
 step
     .goto 1445/1,-2922.75,-3191.83
     >>Puhu: |cRXP_FRIENDLY_Draz'Zilb|r
@@ -10291,6 +10385,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_"Sea Wolf" MacKinley|r
     .turnin 609 >>Palauta: Voodoo Dues
     .target "Sea Wolf" MacKinley
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Horde Shaman
+#name 45-47 STV, Swamp, Badlands + SM/Ulda (Shaman)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 47-49 Badlands, Tanaris, Feralas (Shaman)
+
 step
     .goto 1434/0,495.34,-14457.65
     .vendor >>Myy roinat. Osta vettä (Morning Glory Dew) ja ruokaa, noin 20+20
@@ -10694,16 +10798,6 @@ step
     >>Puhu: |cRXP_FRIENDLY_Theldurin the Lost|r
     .turnin 709 >>Palauta: Solution to Doom
     .target Theldurin the Lost
-]])
-
-RXPGuides.RegisterGuide([[
-#forever
-<< Horde Shaman
-#name 46-50 Badlands, 1K Needles, Arathi + SM/Ulda (Shaman)
-#version 1
-#group Dogiex's AI Guide: 1-60 (Forever)
-#next 50-54 Hinterlands, STV, Swamp + ZF/Mara (Shaman)
-
 step
     .zone Orgrimmar >>Matkusta: Orgrimmar. Vaihda mannerta zeppeliinillä (Orgrimmar - Undercity / Grom'gol) ja lennä perille. Orgrimmar: lento (Kalimdor) tai zeppeliini Undercitystä / Grom'golista
 step
@@ -11045,6 +11139,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Jarkal Mossmeld|r
     .turnin 2341 >>Palauta: Necklace Recovery, Take 3
     .target Jarkal Mossmeld
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Horde Shaman
+#name 47-49 Badlands, Tanaris, Feralas (Shaman)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 49-51 Feralas, Hinterlands, STV (Shaman)
+
 step
     .xp 42 >>Tavoitetaso 42 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
@@ -11747,6 +11851,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Talo Thornhoof|r
     .turnin 3063 >>Palauta: Vengeance on the Northspring
     .target Talo Thornhoof
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Horde Shaman
+#name 49-51 Feralas, Hinterlands, STV (Shaman)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 51-53 Blasted Lands, Alterac, Arathi + ZF (Shaman)
+
 step
     .goto 1444/1,155.50,-4371.97
     .vendor >>Myy harmaat roinat (Bronk)
@@ -12029,16 +12143,6 @@ step
     >>Puhu: |cRXP_FRIENDLY_Lard|r
     .turnin 7840 >>Palauta: Lard Lost His Lunch
     .target Lard
-]])
-
-RXPGuides.RegisterGuide([[
-#forever
-<< Horde Shaman
-#name 50-54 Hinterlands, STV, Swamp + ZF/Mara (Shaman)
-#version 1
-#group Dogiex's AI Guide: 1-60 (Forever)
-#next 54-57 Mulgore, Blasted Lands, Swamp + ST (Shaman)
-
 step
     .xp 44 >>Tavoitetaso 44 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
@@ -12192,6 +12296,16 @@ step
     .turnin 2583 >>Palauta: A Boar's Vitality
     .turnin 2585 >>Palauta: The Decisive Striker
     .target Bloodmage Drazial
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Horde Shaman
+#name 51-53 Blasted Lands, Alterac, Arathi + ZF (Shaman)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 53-55 Azshara, Blasted Lands, Swamp + Mara/ST (Shaman)
+
 step
     .goto 1435/0,-3279.65,-10459.28
     .fly Tarren Mill >>Lennä: Tarren Mill
@@ -13053,6 +13167,16 @@ step
     .turnin 91568 >>Palauta: Long Walks on the Beach
     .turnin 91569 >>Palauta: Blue Gold
     .target Izvi Gildfizz
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Horde Shaman
+#name 53-55 Azshara, Blasted Lands, Swamp + Mara/ST (Shaman)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 55-57 Alterac, Swamp, Blasted Lands (Shaman)
+
 step
     +|cRXP_WARN_Dungeon: Maraudon|r (suositus taso 48+, ryhmä). Seuraavat askeleet hakevat puuttuvat dungeon-questit, vievät sisäänkäynnille (Desolace) ja palauttavat questit. Etsi ryhmä jo matkalla. Jos et tee dungeonia, ohita nämä askeleet.
 step
@@ -13202,16 +13326,6 @@ step
     >>Puhu: |cRXP_FRIENDLY_Olana Brighthoof|r
     .turnin 96776 >>Palauta: An'she's Radiance
     .target Olana Brighthoof
-]])
-
-RXPGuides.RegisterGuide([[
-#forever
-<< Horde Shaman
-#name 54-57 Mulgore, Blasted Lands, Swamp + ST (Shaman)
-#version 1
-#group Dogiex's AI Guide: 1-60 (Forever)
-#next 57-60 Felwood, Barrens, Winterspring + BRD/LBRS/DM/Scholo (Shaman)
-
 step
     .zone Stranglethorn Vale >>Matkusta: Stranglethorn Vale. Vaihda mannerta zeppeliinillä (Orgrimmar - Undercity / Grom'gol) ja lennä perille. Zeppeliini Orgrimmarin edustalta Grom'gol Base Campiin (Stranglethorn Vale)
 step
@@ -13599,6 +13713,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Bath'rah the Windwatcher|r
     .turnin 8413 >>Palauta: Da Voodoo
     .target Bath'rah the Windwatcher
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Horde Shaman
+#name 55-57 Alterac, Swamp, Blasted Lands (Shaman)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 57-59 Felwood, Barrens, Winterspring + BRD (Shaman)
+
 step
     .goto 1424/0,-857.81,2.77
     .fly Stonard >>Lennä: Stonard
@@ -14289,9 +14413,10 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 << Horde Shaman
-#name 57-60 Felwood, Barrens, Winterspring + BRD/LBRS/DM/Scholo (Shaman)
+#name 57-59 Felwood, Barrens, Winterspring + BRD (Shaman)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
+#next 59-60 Badlands, Winterspring, WPL + BRD/LBRS/DM/Scholo (Shaman)
 
 step
     .goto 1448/1,-338.63,5064.87
@@ -15304,6 +15429,15 @@ step
     >>Puhu: |cRXP_FRIENDLY_Warlord Goretooth|r
     .turnin 4132 >>Palauta: Operation: Death to Angerforge
     .target Warlord Goretooth
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Horde Shaman
+#name 59-60 Badlands, Winterspring, WPL + BRD/LBRS/DM/Scholo (Shaman)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+
 step
     .xp 54 >>Tavoitetaso 54 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step

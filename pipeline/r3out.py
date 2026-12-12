@@ -3,7 +3,12 @@ import prof as PF
 import sys
 OUT='/home/claude/work/out6'
 GROUP='Oma reitti 1-60 (Horde)'
-BOUNDS=[26,30,34,38,42,46,50,54,57,99]
+BOUNDS=[99]   # v4.25: kiinteät rajat vain aloitusalueella (sim7.py glstart [6,99]); muuten luvut CH_MIN/CH_MAX-tasojen mukaan
+# v4.25 (käyttäjän toive 12.12.2026: pienemmät osat, 2-4 tasoa): uusi luku aluekäynnin alussa, kun luvun alusta on kulunut
+# vähintään CH_MIN tasoa, ja kesken käynnin ota/palauta-askeleen kohdalla (ei dungeonissa), kun kulunut on CH_MAX tasoa.
+# CH_FIX: tätä matalammalta alkava luku (aloitusalue 1-6) jatkuu ensimmäiseen kiinteään rajaan asti.
+# Ennen: kiinteät rajat 4 tason välein ([14,18,22,26,...]) ja vain käynnin alussa, joten luku saattoi olla 6 tasoa (esim. 34-40).
+CH_MIN=2; CH_MAX=4; CH_FIX=6
 INN=collections.defaultdict(list); REP=collections.defaultdict(list); VEND=collections.defaultdict(list)
 # v3.2: ei myyjiksi tapahtuma- ja erikois-NPC:itä, joita ei välttämättä ole paikalla (Lunar Festival Vendor, Darkmoon Fairen Flik,
 # Children's Weekin Orphan Matron Nightingale), battleground-questien Horde Warbringer / Alliance Brigadier General, Season of
@@ -408,7 +413,7 @@ def to_ir(simsteps,known_fp,bounds,start_level,done0=()):
         if t=='visit':
             flush(); v=st['v']; lvl=st['level']
             if chap is None: newchap(start_level)
-            elif lvl>=bounds[bi]:
+            elif lvl>=bounds[bi] or (chap['lo']>=CH_FIX and lvl>=chap['lo']+CH_MIN):
                 while lvl>=bounds[bi]: bi+=1
                 newchap(lvl)
             S['block']=v.get('block')
@@ -432,6 +437,11 @@ def to_ir(simsteps,known_fp,bounds,start_level,done0=()):
             elif v.get('min'): add(dict(t='xp',level=v['min']))
             continue
         level=st['level']; S['lv']=level; ez,ep=effz(st['loc']); indung=st['loc'][0] in DUNG
+        if t in('accept','turnin') and not indung and not S['block'] and (level>=bounds[bi] or (chap['lo']>=CH_FIX and level>=chap['lo']+CH_MAX)):
+            # v4.25: pitkä käynti jaetaan kesken (questikohteen kohdalla), ettei luku veny yli CH_MAX tason
+            flush()
+            while level>=bounds[bi]: bi+=1
+            newchap(level)
         sp_=S['sellpend']
         if sp_ and (ez!=sp_['area'] or DY(ez,ep,S['lastp'][1] if S['lastp'] else sp_['at'])>(400 if ez in CITY else 150) or st['type']=='obj'):
             flush(); sell_now()
@@ -527,7 +537,7 @@ def short(z):
 DSH={'Shadowfang Keep':'SFK','Blackfathom Deeps':'BFD','Razorfen Kraul':'RFK','Razorfen Downs':'RFD','Scarlet Monastery':'SM','Gnomeregan':'Gnomer','Excavation Site':'Exc. Site','City of Dalaran':'Dalaran',"Zul'Farrak":'ZF','Maraudon':'Mara','Sunken Temple':'ST','Blackrock Depths':'BRD','Blackrock Spire':'LBRS','Dire Maul':'DM','Scholomance':'Scholo','Stratholme':'Strat','Uldaman':'Ulda','Ragefire Chasm':'RFC','Wailing Caverns':'WC','Ruins of Lordaeron':'RoL','The Deadmines':'VC','The Stockade':'Stocks','The Hall of Thanes':'HoT'}
 def title(c):
     zs=[short(z) for z in c['zones'] if z not in(('Stormwind City','Ironforge','Darnassus') if ALLY else ('Orgrimmar','Undercity','Thunder Bluff','Tirisfal Glades'))] or [short(z) for z in c['zones']]
-    t='%d-%d %s'%(c['lo'],c['hi'],', '.join(zs[:3]))
+    t=('%d %s'%(c['lo'],', '.join(zs[:3]))) if c['lo']>=c['hi'] else '%d-%d %s'%(c['lo'],c['hi'],', '.join(zs[:3]))
     if c['dungeons']: t+=' + '+'/'.join(DSH.get(x,x) for x in c['dungeons'][:4])
     return t
 def _wy(loc):
@@ -743,7 +753,7 @@ def route(vis,level,done,known_fp,bounds,maxchain=99,final=True):
                 if z not in ch[-1][k]: ch[-1][k].append(z)
     for i,c in enumerate(ch):
         c['hi']=ch[i+1]['lo'] if i+1<len(ch) else (60 if final else max(c['lo']+1,s.L))
-        if c['hi']==c['lo']: c['hi']+=1
+        if c['hi']==c['lo'] and not (final and i+1==len(ch) and c['lo']>=60): c['hi']+=1   # v4.25: tason 60 loppuluku (dungeonit) nimetään "60 ..."
         c['title']=title(c)
     assert len({c['title'] for c in ch})==len(ch),[c['title'] for c in ch]
     if final: ch[-1]['steps'].append(dict(t='note',text='Reitti päättyy tähän. Jos et ole vielä 60: toista dungeoneita tai tee Foreverin uusien alueiden questeja.'))

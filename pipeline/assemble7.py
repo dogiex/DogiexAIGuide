@@ -6,7 +6,7 @@ ASM_P / ASM_PA / ASM_OUT / ASM_CLS: kokeiluajot (ASM_FACTIONS=Horde tai Alliance
 import json, os, re, shutil, glob, sys
 sys.path.insert(0,'/home/claude/work7')
 os.environ.setdefault('WOW_CLASS','WARLOCK')
-VERSION='4.24'
+VERSION='4.25'
 OUT=os.environ.get('ASM_OUT','/home/claude/work7/out7')
 ALLCLS=['WARRIOR','PALADIN','HUNTER','ROGUE','PRIEST','SHAMAN','MAGE','WARLOCK','DRUID']
 CLS=os.environ['ASM_CLS'].split(',') if os.environ.get('ASM_CLS') else ALLCLS
@@ -32,8 +32,8 @@ def fixs(steps):
     return out
 def rx_ok(g): assert ']]' not in g and '--' not in g, [x for x in g.split('\n') if '--' in x or ']]' in x][:3]
 def gname(t,lo,hi):
-    rest=t.split(' ',1)[1] if re.match(r'\d+-\d+ ',t) else t
-    return '%d-%d %s'%(lo,hi,rest.replace('[','(').replace(']',')'))
+    rest=t.split(' ',1)[1] if re.match(r'\d+(-\d+)? ',t) else t
+    return ('%d %s'%(lo,rest) if lo>=hi else '%d-%d %s'%(lo,hi,rest)).replace('[','(').replace(']',')')   # v4.25: "60 ..." = tason 60 loppuluku
 shutil.rmtree(OUT,ignore_errors=True)
 DR=OUT+'/RXPGuides_DogiexAIGuide'; DG=OUT+'/Guidelime_DogiexAIGuide'; os.makedirs(DR); os.makedirs(DG)
 rfiles=[]; gfiles=[]

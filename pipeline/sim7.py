@@ -62,7 +62,7 @@ def class_miss(s,d0):
 # ---------- modes ----------
 if mode=='glstart':
     zone=sys.argv[2]; races,vis=STARTS[zone]
-    s,vis2,ch=route(vis,1,set(),set(),[6,10,99],maxchain=12,final=False)
+    s,vis2,ch=route(vis,1,set(),set(),[CH_FIX,99],maxchain=12,final=False)
     e=check_ir(ch,set(),'GLS '+zone)
     for c in ch: c['title']=tagname(c)
     # uusi hahmo syntyy aloitusalueelle: ensimmäisen luvun alun matkustusaskel on turha (käyttäjän palaute 14.11.2026)
@@ -77,7 +77,7 @@ elif mode=='glmain':
     anyst=set.union(*dsets)   # raportointiin: rodun oma aloitus tekee nämä (kattavuusluku ei näytä niitä vajaina)
     # Alliance: aloituksissa haetut lentoreitit tunnetaan pääreitin alussa (kaikkien aloitusten yhteiset)
     kfp=set.intersection(*[set(json.load(open('%s/%s_glstart_%s.json'%(OUTD,CLASSNAME,z))).get('fps',[])) for z in starts]) if ALLY else set()
-    s,vis2,ch=route(pre_main()+main_visits(),12,base,kfp,[14,18,22]+BOUNDS)
+    s,vis2,ch=route(pre_main()+main_visits(),12,base,kfp,BOUNDS)
     e=check_ir(ch,base,'GLM')
     if os.environ.get('STEPDUMP'): json.dump([dict(t=st['type'],q=st.get('q'),loc=st.get('loc'),lv=st.get('level'),v=(dict(name=st['v']['name'],chainb=bool(st['v'].get('chainb')),cblock=bool(st['v'].get('cblock')),block=st['v'].get('block')) if st['type']=='visit' else None)) for st in s.steps],open(os.environ['STEPDUMP'],'w'),default=list)
     # v4.0-analyysi: ketjukierrosten (chainb) juoksu ja palautukset

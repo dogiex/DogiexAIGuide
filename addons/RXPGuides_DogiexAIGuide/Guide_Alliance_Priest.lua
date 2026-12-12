@@ -163,7 +163,7 @@ RXPGuides.RegisterGuide([[
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
 #defaultfor Dwarf/Gnome
-#next 10-14 Dun Morogh, Loch Modan (Priest)
+#next 10-12 Dun Morogh (Priest)
 
 step
     .goto 1426/0,-527.44,-5590.98
@@ -520,6 +520,17 @@ step
     >>Puhu: |cRXP_FRIENDLY_Pilot Bellowfiz|r
     .turnin 320 >>Palauta: Return to Bellowfiz
     .target Pilot Bellowfiz
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Priest
+#name 10-12 Dun Morogh (Priest)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#defaultfor Dwarf/Gnome
+#next 12-14 Dun Morogh, Loch Modan (Priest)
+
 step
     .goto 1426/0,-529.41,-5590.65
     .trainer >>Priest-trainer (taso 10): Desperate Prayer Human Dwarf, Mind Blast, Shadow Word Pain r2, Lesser Heal r3, Touch of Weakness Undead
@@ -573,17 +584,6 @@ step
     >>Puhu: |cRXP_FRIENDLY_Grund Drokda|r
     .turnin 97277 >>Palauta: Grund and Gozwin
     .target Grund Drokda
-]])
-
-RXPGuides.RegisterGuide([[
-#forever
-<< Alliance Priest
-#name 10-14 Dun Morogh, Loch Modan (Priest)
-#version 1
-#group Dogiex's AI Guide: 1-60 (Forever)
-#defaultfor Dwarf/Gnome
-#next 12-15 Dun Morogh, Westfall (Priest)
-
 step
     .zone Stormwind City >>Matkusta: Stormwind City. Stormwind: lento, tai Deeprun Tram Ironforgesta
 step
@@ -814,6 +814,17 @@ step
     >>Puhu: |cRXP_FRIENDLY_Rudra Amberstill|r
     .turnin 95212 >>Palauta: Never Saddle on Quality
     .target Rudra Amberstill
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Priest
+#name 12-14 Dun Morogh, Loch Modan (Priest)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#defaultfor Dwarf/Gnome
+#next 12-15 Dun Morogh, Westfall (Priest)
+
 step
     .goto 1426/0,-529.41,-5590.65
     .trainer >>Priest-trainer (taso 12): Power Word Shield r2, Inner Fire, Power Word
@@ -1641,6 +1652,17 @@ step
     >>Puhu: |cRXP_FRIENDLY_Maybell Maclure|r
     .turnin 114 >>Palauta: The Escape
     .target Maybell Maclure
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Priest
+#name 10-12 Elwynn Forest (Priest)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#defaultfor Human
+#next 12-15 Dun Morogh, Westfall (Priest)
+
 step
     .goto 1429/0,337.98,-9888.46
     >>Puhu: |cRXP_FRIENDLY_"Auntie" Bernice Stonefield|r
@@ -1661,17 +1683,6 @@ step
     >>Puhu: |cRXP_FRIENDLY_Priestess Josetta|r
     .accept 94774 >>Ota: Divine Grace
     .target Priestess Josetta
-]])
-
-RXPGuides.RegisterGuide([[
-#forever
-<< Alliance Priest
-#name 10-12 Elwynn Forest (Priest)
-#version 1
-#group Dogiex's AI Guide: 1-60 (Forever)
-#defaultfor Human
-#next 12-15 Dun Morogh, Westfall (Priest)
-
 step
     .zone Stormwind City >>Matkusta: Stormwind City. Stormwind: lento, tai Deeprun Tram Ironforgesta
 step
@@ -2469,6 +2480,17 @@ step
     >>Puhu: |cRXP_FRIENDLY_Lyreena Duskblade|r
     .turnin 96606 >>Palauta: The Great Outdoors
     .target Lyreena Duskblade
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Priest
+#name 10-13 Teldrassil, Dun Morogh, Darkshore (Priest)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#defaultfor NightElf
+#next 12-15 Dun Morogh, Westfall (Priest)
+
 step
     .goto 1438/1,985.65,9905.30
     .trainer >>Priest-trainer (taso 10): Desperate Prayer Human Dwarf, Mind Blast, Shadow Word Pain r2, Lesser Heal r3, Touch of Weakness Undead
@@ -2538,17 +2560,6 @@ step
     >>Puhu: |cRXP_FRIENDLY_Sentinel Shayla Nightbreeze|r
     .turnin 490 >>Palauta: Bounty: Gnarlpine Furbolg
     .target Sentinel Shayla Nightbreeze
-]])
-
-RXPGuides.RegisterGuide([[
-#forever
-<< Alliance Priest
-#name 10-13 Teldrassil, Dun Morogh, Darkshore (Priest)
-#version 1
-#group Dogiex's AI Guide: 1-60 (Forever)
-#defaultfor NightElf
-#next 12-15 Dun Morogh, Westfall (Priest)
-
 step
     +Matkusta: Dun Morogh. Vaihda mannerta laivalla (Menethil Harbor - Auberdine / Theramore). Ironforgen portista ulos Dun Moroghiin
 step
@@ -3013,7 +3024,7 @@ RXPGuides.RegisterGuide([[
 #name 12-15 Dun Morogh, Westfall (Priest)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
-#next 15-18 Westfall, Loch Modan + HoT (Priest)
+#next 15-17 Westfall, Loch Modan (Priest)
 
 step
     .zone Stormwind City >>Matkusta: Stormwind City. Stormwind: lento, tai Deeprun Tram Ironforgesta
@@ -3399,10 +3410,10 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 << Alliance Priest
-#name 15-18 Westfall, Loch Modan + HoT (Priest)
+#name 15-17 Westfall, Loch Modan (Priest)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
-#next 18-22 Westfall, Redridge, Dun Morogh + VC (Priest)
+#next 17-19 Loch Modan, Westfall, Redridge + HoT (Priest)
 
 step
     .goto 1436/0,1037.42,-10628.27
@@ -3620,6 +3631,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Captain Rugelfuss|r
     .turnin 267 >>Palauta: The Trogg Threat
     .target Captain Rugelfuss
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Priest
+#name 17-19 Loch Modan, Westfall, Redridge + HoT (Priest)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 19-22 Redridge, Dun Morogh, Darkshore + VC (Priest)
+
 step
     .goto 1432/0,-2633.68,-5843.27
     >>Puhu: |cRXP_FRIENDLY_Captain Rugelfuss|r
@@ -3884,16 +3905,6 @@ step
     >>Puhu: |cRXP_FRIENDLY_King Magni Bronzebeard|r
     .turnin 96393 >>Palauta: Old Ironforge Incursion
     .target King Magni Bronzebeard
-]])
-
-RXPGuides.RegisterGuide([[
-#forever
-<< Alliance Priest
-#name 18-22 Westfall, Redridge, Dun Morogh + VC (Priest)
-#version 1
-#group Dogiex's AI Guide: 1-60 (Forever)
-#next 22-26 Darkshore, Redridge, Wetlands + RoL (Priest)
-
 step
     .goto 1455/0,-1152.39,-4821.12
     .fly Sentinel Hill >>Lennä: Sentinel Hill
@@ -4160,6 +4171,16 @@ step
     .turnin 98407 >>Palauta: Show of Force
     .turnin 246 >>Palauta: Assessing the Threat
     .target Deputy Feldon
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Priest
+#name 19-22 Redridge, Dun Morogh, Darkshore + VC (Priest)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 22-24 Darkshore, Redridge, Wetlands + RoL (Priest)
+
 step
     +|cRXP_WARN_Dungeon: The Deadmines|r (suositus taso 18+, ryhmä). Seuraavat askeleet hakevat puuttuvat dungeon-questit, vievät sisäänkäynnille (Westfall) ja palauttavat questit. Etsi ryhmä jo matkalla. Jos et tee dungeonia, ohita nämä askeleet.
 step
@@ -5006,10 +5027,10 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 << Alliance Priest
-#name 22-26 Darkshore, Redridge, Wetlands + RoL (Priest)
+#name 22-24 Darkshore, Redridge, Wetlands + RoL (Priest)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
-#next 26-30 Duskwood, Darkshore, Westfall (Priest)
+#next 24-26 Wetlands, Darkshore, Ashenvale (Priest)
 
 step
     .goto 1439/1,46.57,6748.23
@@ -5325,6 +5346,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Karl Boran|r
     .turnin 279 >>Palauta: Claws from the Deep
     .target Karl Boran
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Priest
+#name 24-26 Wetlands, Darkshore, Ashenvale (Priest)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 26-28 Duskwood, Darkshore (Priest)
+
 step
     .zone Darkshore >>Matkusta: Darkshore. Vaihda mannerta laivalla (Menethil Harbor - Auberdine / Theramore) ja lennä perille. Laiva Menethil Harborista Auberdineen tai lento Rut'theranista. Auberdine on länsirannikolla
 step
@@ -5982,10 +6013,10 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 << Alliance Priest
-#name 26-30 Duskwood, Darkshore, Westfall (Priest)
+#name 26-28 Duskwood, Darkshore (Priest)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
-#next 30-34 Wetlands, Ashenvale, Darkshore + WC/BFD/Stocks (Priest)
+#next 28-30 Duskwood, Westfall, Elwynn Forest (Priest)
 
 step
     .goto 1431/0,-1258.90,-10513.89
@@ -6318,6 +6349,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Jonathan Carevin|r
     .turnin 223 >>Palauta: Worgen in the Woods
     .target Jonathan Carevin
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Priest
+#name 28-30 Duskwood, Westfall, Elwynn Forest (Priest)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 30-32 Wetlands, Ashenvale (Priest)
+
 step
     .goto 1431/0,-1258.90,-10513.89
     .fly Sentinel Hill >>Lennä: Sentinel Hill
@@ -6838,10 +6879,10 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 << Alliance Priest
-#name 30-34 Wetlands, Ashenvale, Darkshore + WC/BFD/Stocks (Priest)
+#name 30-32 Wetlands, Ashenvale (Priest)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
-#next 34-38 Wetlands, Hillsbrad, Alterac + RFK/Gnomer (Priest)
+#next 32-34 Ashenvale, Darkshore, Barrens + WC/BFD/Stocks (Priest)
 
 step
     .xp 23 >>Tavoitetaso 23 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
@@ -7166,6 +7207,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Talen|r
     .turnin 1009 >>Palauta: Ruuzel
     .target Talen
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Priest
+#name 32-34 Ashenvale, Darkshore, Barrens + WC/BFD/Stocks (Priest)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 34-36 Wetlands, Hillsbrad, Alterac + RFK/Gnomer (Priest)
+
 step
     .goto 1440/1,-284.31,2828.30
     .fly Auberdine >>Lennä: Auberdine
@@ -7670,10 +7721,10 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 << Alliance Priest
-#name 34-38 Wetlands, Hillsbrad, Alterac + RFK/Gnomer (Priest)
+#name 34-36 Wetlands, Hillsbrad, Alterac + RFK/Gnomer (Priest)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
-#next 38-42 Desolace, STV, Alterac + Exc. Site/Dalaran (Priest)
+#next 36-38 Dun Morogh, Arathi, 1K Needles (Priest)
 
 step
     .xp 27 >>Tavoitetaso 27 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
@@ -8412,6 +8463,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Ozzie Togglevolt|r
     .turnin 2962 >>Palauta: The Only Cure is More Green Glow
     .target Ozzie Togglevolt
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Priest
+#name 36-38 Dun Morogh, Arathi, 1K Needles (Priest)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 38-40 Desolace, STV (Priest)
+
 step
     .xp 30 >>Tavoitetaso 30 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
@@ -9205,10 +9266,10 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 << Alliance Priest
-#name 38-42 Desolace, STV, Alterac + Exc. Site/Dalaran (Priest)
+#name 38-40 Desolace, STV (Priest)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
-#next 42-46 Alterac, Dustwallow, Swamp + SM/RFD/Ulda (Priest)
+#next 40-42 STV, Alterac, Hillsbrad + Exc. Site/Dalaran (Priest)
 
 step
     .xp 31 >>Tavoitetaso 31 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
@@ -9700,6 +9761,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Drizzlik|r
     .turnin 577 >>Palauta: Some Assembly Required
     .target Drizzlik
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Priest
+#name 40-42 STV, Alterac, Hillsbrad + Exc. Site/Dalaran (Priest)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 42-44 Alterac, Dustwallow, Swamp + SM (Priest)
+
 step
     .goto 1434/0,414.94,-14469.98
     >>Puhu: |cRXP_FRIENDLY_Drizzlik|r
@@ -10166,10 +10237,10 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 << Alliance Priest
-#name 42-46 Alterac, Dustwallow, Swamp + SM/RFD/Ulda (Priest)
+#name 42-44 Alterac, Dustwallow, Swamp + SM (Priest)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
-#next 46-50 Tanaris, Feralas, 1K Needles + ZF (Priest)
+#next 44-46 Swamp, Badlands, Tanaris + RFD/Ulda (Priest)
 
 step
     +|cRXP_WARN_Dungeon: Scarlet Monastery|r (suositus taso 34+, ryhmä). Seuraavat askeleet hakevat puuttuvat dungeon-questit, vievät sisäänkäynnille (Tirisfal Glades) ja palauttavat questit. Etsi ryhmä jo matkalla. Jos et tee dungeonia, ohita nämä askeleet.
@@ -10796,6 +10867,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Magtoor|r
     .turnin 93678 >>Palauta: Abridged Notes on Draenethyst
     .target Magtoor
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Priest
+#name 44-46 Swamp, Badlands, Tanaris + RFD/Ulda (Priest)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 46-48 Tanaris, Feralas, 1K Needles (Priest)
+
 step
     +|cRXP_WARN_Dungeon: Razorfen Downs|r (suositus taso 38+, ryhmä). Seuraavat askeleet hakevat puuttuvat dungeon-questit, vievät sisäänkäynnille (The Barrens) ja palauttavat questit. Etsi ryhmä jo matkalla. Jos et tee dungeonia, ohita nämä askeleet.
 step
@@ -11602,10 +11683,10 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 << Alliance Priest
-#name 46-50 Tanaris, Feralas, 1K Needles + ZF (Priest)
+#name 46-48 Tanaris, Feralas, 1K Needles (Priest)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
-#next 50-54 Dustwallow, Azshara, Swamp + Mara/ST (Priest)
+#next 48-50 Hinterlands, STV, Blasted Lands + ZF (Priest)
 
 step
     .xp 43 >>Tavoitetaso 43 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
@@ -12184,6 +12265,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Tove Redstone|r
     .turnin 86615 >>Palauta: Treaty Obligations
     .target Tove Redstone
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Priest
+#name 48-50 Hinterlands, STV, Blasted Lands + ZF (Priest)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 50-52 Dustwallow, Azshara, Swamp + Mara (Priest)
+
 step
     .xp 44 >>Tavoitetaso 44 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
@@ -12766,10 +12857,10 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 << Alliance Priest
-#name 50-54 Dustwallow, Azshara, Swamp + Mara/ST (Priest)
+#name 50-52 Dustwallow, Azshara, Swamp + Mara (Priest)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
-#next 54-57 Tanaris, Felwood, Barrens + BRD (Priest)
+#next 52-54 Dustwallow, Blasted Lands, Swamp + ST (Priest)
 
 step
     .xp 47 >>Tavoitetaso 47 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
@@ -13178,6 +13269,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Archmage Tervosh|r
     .turnin 7070 >>Palauta: Shadowshard Fragments
     .target Archmage Tervosh
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Priest
+#name 52-54 Dustwallow, Blasted Lands, Swamp + ST (Priest)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 54-56 Tanaris, Felwood, Barrens (Priest)
+
 step
     .goto 1445/1,-4512.97,-3708.43
     .vendor >>Myy harmaat roinat (Piter Verance)
@@ -13988,10 +14089,10 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 << Alliance Priest
-#name 54-57 Tanaris, Felwood, Barrens + BRD (Priest)
+#name 54-56 Tanaris, Felwood, Barrens (Priest)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
-#next 57-60 Searing Gorge, Winterspring, EPL + BRD/LBRS/DM/Scholo (Priest)
+#next 56-58 WPL, Tanaris, Un'Goro + BRD (Priest)
 
 step
     .xp 51 >>Tavoitetaso 51 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
@@ -14646,6 +14747,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Kirsta Deepshadow|r
     .turnin 6023 >>Palauta: Unfinished Business
     .target Kirsta Deepshadow
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Priest
+#name 56-58 WPL, Tanaris, Un'Goro + BRD (Priest)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 58-60 Winterspring, EPL, Azshara + BRD (Priest)
+
 step
     .goto 1422/0,-1815.03,2561.13
     >>Puhu: |cRXP_FRIENDLY_Kirsta Deepshadow|r
@@ -15493,15 +15604,6 @@ step
     .isOnQuest 3463
     .turnin 3463 >>Palauta: Set Them Ablaze!
     .target Squire Maltrake
-]])
-
-RXPGuides.RegisterGuide([[
-#forever
-<< Alliance Priest
-#name 57-60 Searing Gorge, Winterspring, EPL + BRD/LBRS/DM/Scholo (Priest)
-#version 1
-#group Dogiex's AI Guide: 1-60 (Forever)
-
 step
     .xp 54 >>Tavoitetaso 54 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
@@ -15666,6 +15768,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Salfa|r
     .turnin 8464 >>Palauta: Winterfall Activity
     .target Salfa
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Priest
+#name 58-60 Winterspring, EPL, Azshara + BRD (Priest)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 60 Searing Gorge, Silithus, WPL + LBRS/DM/Scholo/Strat (Priest)
+
 step
     .xp 55 >>Tavoitetaso 55 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
@@ -15925,6 +16037,15 @@ step
     >>Dungeonin sisällä - Puhu: |cRXP_FRIENDLY_Lokhtos Darkbargainer|r
     .turnin 7604 >>Palauta: A Binding Contract
     .target Lokhtos Darkbargainer
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Priest
+#name 60 Searing Gorge, Silithus, WPL + LBRS/DM/Scholo/Strat (Priest)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+
 step
     +|cRXP_WARN_Dungeon: Blackrock Spire|r (suositus taso 57+, ryhmä). Seuraavat askeleet hakevat puuttuvat dungeon-questit, vievät sisäänkäynnille (Searing Gorge) ja palauttavat questit. Etsi ryhmä jo matkalla. Jos et tee dungeonia, ohita nämä askeleet.
 step

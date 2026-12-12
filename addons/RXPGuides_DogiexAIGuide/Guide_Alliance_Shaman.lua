@@ -11,7 +11,7 @@ RXPGuides.RegisterGuide([[
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
 #defaultfor Dwarf
-#next 6-10 Dun Morogh (Shaman)
+#next 6-10 Durotar, Dun Morogh (Shaman)
 
 step
     .goto 1426/0,329.51,-6214.82
@@ -171,6 +171,17 @@ step
     .turnin 94374 >>Palauta: Call of Earth
     .accept 94375 >>Ota: Call of Earth
     .target Minor Manifestation of Earth
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Shaman
+#name 6-10 Durotar, Dun Morogh (Shaman)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#defaultfor Dwarf
+#next 10-12 Dun Morogh, Loch Modan (Shaman)
+
 step
     +Matkusta: Dun Morogh. Vaihda mannerta laivalla (Menethil Harbor - Auberdine / Theramore) ja lennä perille. Ironforgen portista ulos Dun Moroghiin
 step
@@ -182,17 +193,6 @@ step
     >>Puhu: |cRXP_FRIENDLY_Teo Hammerstorm|r
     .turnin 94375 >>Palauta: Call of Earth
     .target Teo Hammerstorm
-]])
-
-RXPGuides.RegisterGuide([[
-#forever
-<< Alliance Shaman
-#name 6-10 Dun Morogh (Shaman)
-#version 1
-#group Dogiex's AI Guide: 1-60 (Forever)
-#defaultfor Dwarf
-#next 10-14 Dun Morogh, Loch Modan, Barrens (Shaman)
-
 step
     .xp 6 >>Tavoitetaso 6 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
@@ -515,6 +515,17 @@ step
     >>Puhu: |cRXP_FRIENDLY_Marleth Barleybrew|r
     .turnin 311 >>Palauta: Return to Marleth
     .target Marleth Barleybrew
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Shaman
+#name 10-12 Dun Morogh, Loch Modan (Shaman)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#defaultfor Dwarf
+#next 12-14 Dun Morogh, Loch Modan, Barrens (Shaman)
+
 step
     .goto 1426/0,314.73,-5377.57
     >>Puhu: |cRXP_FRIENDLY_Rejold Barleybrew|r
@@ -606,17 +617,6 @@ step
     .turnin 94449 >>Palauta: Call of Fire
     .accept 94465 >>Ota: Call of Fire
     .target Bruegs Kindleborn
-]])
-
-RXPGuides.RegisterGuide([[
-#forever
-<< Alliance Shaman
-#name 10-14 Dun Morogh, Loch Modan, Barrens (Shaman)
-#version 1
-#group Dogiex's AI Guide: 1-60 (Forever)
-#defaultfor Dwarf
-#next 12-15 Westfall (Shaman)
-
 step
     .zone Loch Modan >>Matkusta: Loch Modan. Dun Moroghin itäpäästä tunnelin läpi Loch Modaniin. Thelsamar on länsiosassa
 step
@@ -782,6 +782,17 @@ step
     >>Puhu: |cRXP_FRIENDLY_Rudra Amberstill|r
     .turnin 95212 >>Palauta: Never Saddle on Quality
     .target Rudra Amberstill
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Shaman
+#name 12-14 Dun Morogh, Loch Modan, Barrens (Shaman)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#defaultfor Dwarf
+#next 12-15 Westfall (Shaman)
+
 step
     .goto 1426/0,-541.23,-5582.77
     .trainer >>Shaman-trainer (taso 12): Fire Nova Totem, Healing Wave r3, Purge
@@ -1172,7 +1183,7 @@ RXPGuides.RegisterGuide([[
 #name 12-15 Westfall (Shaman)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
-#next 15-18 Westfall, Loch Modan + HoT (Shaman)
+#next 15-17 Westfall, Loch Modan + HoT (Shaman)
 
 step
     .xp 11 >>Tavoitetaso 11 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
@@ -1427,10 +1438,10 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 << Alliance Shaman
-#name 15-18 Westfall, Loch Modan + HoT (Shaman)
+#name 15-17 Westfall, Loch Modan + HoT (Shaman)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
-#next 18-22 Westfall, Redridge, Darkshore + VC (Shaman)
+#next 17-19 Westfall, Redridge (Shaman)
 
 step
     .goto 1436/0,1037.42,-10628.27
@@ -1746,6 +1757,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_King Magni Bronzebeard|r
     .turnin 96393 >>Palauta: Old Ironforge Incursion
     .target King Magni Bronzebeard
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Shaman
+#name 17-19 Westfall, Redridge (Shaman)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 19-22 Redridge, Darkshore + VC (Shaman)
+
 step
     .hs >>Hearthstone: Innkeeper Heather
     .cooldown item,6948,>0
@@ -1794,16 +1815,6 @@ step
     >>Puhu: |cRXP_FRIENDLY_Gryan Stoutmantle|r
     .turnin 14 >>Palauta: The People's Militia
     .target Gryan Stoutmantle
-]])
-
-RXPGuides.RegisterGuide([[
-#forever
-<< Alliance Shaman
-#name 18-22 Westfall, Redridge, Darkshore + VC (Shaman)
-#version 1
-#group Dogiex's AI Guide: 1-60 (Forever)
-#next 22-26 Darkshore, Loch Modan, Wetlands + RoL (Shaman)
-
 step
     .goto 1436/0,1037.42,-10628.27
     .fly Ironforge >>Lennä: Ironforge
@@ -2030,6 +2041,16 @@ step
     .turnin 98407 >>Palauta: Show of Force
     .turnin 246 >>Palauta: Assessing the Threat
     .target Deputy Feldon
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Shaman
+#name 19-22 Redridge, Darkshore + VC (Shaman)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 22-24 Darkshore, Loch Modan, Wetlands + RoL (Shaman)
+
 step
     +|cRXP_WARN_Dungeon: The Deadmines|r (suositus taso 18+, ryhmä). Seuraavat askeleet hakevat puuttuvat dungeon-questit, vievät sisäänkäynnille (Westfall) ja palauttavat questit. Etsi ryhmä jo matkalla. Jos et tee dungeonia, ohita nämä askeleet.
 step
@@ -2699,10 +2720,10 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 << Alliance Shaman
-#name 22-26 Darkshore, Loch Modan, Wetlands + RoL (Shaman)
+#name 22-24 Darkshore, Loch Modan, Wetlands + RoL (Shaman)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
-#next 26-30 Duskwood, Darkshore, Westfall (Shaman)
+#next 24-26 Wetlands, Darkshore, Ashenvale (Shaman)
 
 step
     .zone Ironforge >>Matkusta: Ironforge. Vaihda mannerta laivalla (Menethil Harbor - Auberdine / Theramore) ja lennä perille. Ironforge: lento, tai Deeprun Tram Stormwindista
@@ -3132,6 +3153,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Karl Boran|r
     .turnin 279 >>Palauta: Claws from the Deep
     .target Karl Boran
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Shaman
+#name 24-26 Wetlands, Darkshore, Ashenvale (Shaman)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 26-28 Duskwood, Darkshore (Shaman)
+
 step
     .goto 1437/0,-782.03,-3793.12
     .fly Ironforge >>Lennä: Ironforge
@@ -3816,10 +3847,10 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 << Alliance Shaman
-#name 26-30 Duskwood, Darkshore, Westfall (Shaman)
+#name 26-28 Duskwood, Darkshore (Shaman)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
-#next 30-34 Wetlands, Ashenvale, Dun Morogh + WC/BFD/Stocks (Shaman)
+#next 28-30 Duskwood, Westfall, Elwynn Forest (Shaman)
 
 step
     .goto 1431/0,-1258.90,-10513.89
@@ -4185,6 +4216,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Jonathan Carevin|r
     .turnin 223 >>Palauta: Worgen in the Woods
     .target Jonathan Carevin
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Shaman
+#name 28-30 Duskwood, Westfall, Elwynn Forest (Shaman)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 30-32 Wetlands, Ashenvale (Shaman)
+
 step
     .goto 1431/0,-1258.90,-10513.89
     .fly Ironforge >>Lennä: Ironforge
@@ -4693,10 +4734,10 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 << Alliance Shaman
-#name 30-34 Wetlands, Ashenvale, Dun Morogh + WC/BFD/Stocks (Shaman)
+#name 30-32 Wetlands, Ashenvale (Shaman)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
-#next 34-38 Duskwood, Wetlands, Hillsbrad + RFK/Gnomer (Shaman)
+#next 32-34 Ashenvale, Dun Morogh, Darkshore + WC/BFD/Stocks (Shaman)
 
 step
     .goto 1437/0,-782.03,-3793.12
@@ -5127,6 +5168,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Talen|r
     .turnin 1009 >>Palauta: Ruuzel
     .target Talen
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Shaman
+#name 32-34 Ashenvale, Dun Morogh, Darkshore + WC/BFD/Stocks (Shaman)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 34-36 Duskwood, Wetlands, Hillsbrad + RFK/Gnomer (Shaman)
+
 step
     +Matkusta: Dun Morogh. Vaihda mannerta laivalla (Menethil Harbor - Auberdine / Theramore) ja lennä perille. Ironforgen portista ulos Dun Moroghiin
 step
@@ -5669,10 +5720,10 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 << Alliance Shaman
-#name 34-38 Duskwood, Wetlands, Hillsbrad + RFK/Gnomer (Shaman)
+#name 34-36 Duskwood, Wetlands, Hillsbrad + RFK/Gnomer (Shaman)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
-#next 38-42 1K Needles, Dun Morogh, Barrens + Exc. Site (Shaman)
+#next 36-38 Dun Morogh, Arathi, Swamp (Shaman)
 
 step
     .goto 1431/0,-1151.17,-10559.07
@@ -6497,6 +6548,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Ozzie Togglevolt|r
     .turnin 2962 >>Palauta: The Only Cure is More Green Glow
     .target Ozzie Togglevolt
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Shaman
+#name 36-38 Dun Morogh, Arathi, Swamp (Shaman)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 38-41 1K Needles, Dun Morogh, Barrens (Shaman)
+
 step
     .xp 30 >>Tavoitetaso 30 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
@@ -7070,10 +7131,10 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 << Alliance Shaman
-#name 38-42 1K Needles, Dun Morogh, Barrens + Exc. Site (Shaman)
+#name 38-41 1K Needles, Dun Morogh, Barrens (Shaman)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
-#next 42-46 Wetlands, Arathi, Badlands + Dalaran/SM/RFD/Ulda (Shaman)
+#next 41-43 STV, Alterac, Hillsbrad + Exc. Site/Dalaran (Shaman)
 
 step
     .goto 1441/1,-3869.73,-6228.27
@@ -8063,6 +8124,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Drizzlik|r
     .turnin 577 >>Palauta: Some Assembly Required
     .target Drizzlik
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Shaman
+#name 41-43 STV, Alterac, Hillsbrad + Exc. Site/Dalaran (Shaman)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 43-45 Alterac, Dustwallow, Swamp + SM/RFD (Shaman)
+
 step
     .goto 1434/0,414.94,-14469.98
     >>Puhu: |cRXP_FRIENDLY_Drizzlik|r
@@ -8324,16 +8395,6 @@ step
     >>Varaa vettä ja Ankh-reagenssi
     >>Kerää |cRXP_LOOT_Titan Relic|r (|cRXP_ENEMY_Relic Guardian|r)
     .complete 98824,1
-]])
-
-RXPGuides.RegisterGuide([[
-#forever
-<< Alliance Shaman
-#name 42-46 Wetlands, Arathi, Badlands + Dalaran/SM/RFD/Ulda (Shaman)
-#version 1
-#group Dogiex's AI Guide: 1-60 (Forever)
-#next 46-50 Badlands, Tanaris, Feralas (Shaman)
-
 step
     .xp 33 >>Tavoitetaso 33 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
@@ -8544,6 +8605,16 @@ step
     >>Tapa |cRXP_ENEMY_Arcanic Enigma|r
     .complete 92456,1
     .complete 92489,1
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Shaman
+#name 43-45 Alterac, Dustwallow, Swamp + SM/RFD (Shaman)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 45-47 Barrens, Badlands, 1K Needles + Ulda (Shaman)
+
 step
     +|cRXP_WARN_Dungeon: Scarlet Monastery|r (suositus taso 34+, ryhmä). Seuraavat askeleet hakevat puuttuvat dungeon-questit, vievät sisäänkäynnille (Tirisfal Glades) ja palauttavat questit. Etsi ryhmä jo matkalla. Jos et tee dungeonia, ohita nämä askeleet.
 step
@@ -9139,6 +9210,16 @@ step
     .goto 1413/1,-2342.42,-4731.62
     >>Dungeonin sisällä - Klikkaa: |cRXP_PICK_Belnistrasz's Brazier|r
     .turnin 3525 >>Palauta: Extinguishing the Idol
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Shaman
+#name 45-47 Barrens, Badlands, 1K Needles + Ulda (Shaman)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 47-49 Tanaris, Feralas, 1K Needles (Shaman)
+
 step
     .xp 38 >>Tavoitetaso 38 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
@@ -9686,16 +9767,6 @@ step
     >>Varaa vettä ja Ankh-reagenssi
     >>Kerää |cRXP_LOOT_Tablet of Will|r (|cRXP_PICK_Tablet of Will|r)
     .complete 1139,1
-]])
-
-RXPGuides.RegisterGuide([[
-#forever
-<< Alliance Shaman
-#name 46-50 Badlands, Tanaris, Feralas (Shaman)
-#version 1
-#group Dogiex's AI Guide: 1-60 (Forever)
-#next 50-54 Searing Gorge, Swamp, Dustwallow + ZF/Mara/ST (Shaman)
-
 step
     .xp 42 >>Tavoitetaso 42 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
@@ -9972,6 +10043,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Haughty Modiste|r
     .turnin 8365 >>Palauta: Pirate Hats Ahoy!
     .target Haughty Modiste
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Shaman
+#name 47-49 Tanaris, Feralas, 1K Needles (Shaman)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 49-51 Blasted Lands, Searing Gorge, Swamp + ZF (Shaman)
+
 step
     .xp 43 >>Tavoitetaso 43 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
@@ -10685,6 +10766,16 @@ step
     .turnin 2583 >>Palauta: A Boar's Vitality
     .turnin 2585 >>Palauta: The Decisive Striker
     .target Bloodmage Drazial
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Shaman
+#name 49-51 Blasted Lands, Searing Gorge, Swamp + ZF (Shaman)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 51-53 Dustwallow, Azshara, Blasted Lands + Mara/ST (Shaman)
+
 step
     .xp 46 >>Tavoitetaso 46 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
@@ -10824,16 +10915,6 @@ step
     >>Kerää |cRXP_LOOT_Solid Crystal Leg Shaft|r (|cRXP_ENEMY_Glassweb Spider|r)
     .complete 4450,2
     .mob Glassweb Spider
-]])
-
-RXPGuides.RegisterGuide([[
-#forever
-<< Alliance Shaman
-#name 50-54 Searing Gorge, Swamp, Dustwallow + ZF/Mara/ST (Shaman)
-#version 1
-#group Dogiex's AI Guide: 1-60 (Forever)
-#next 54-57 Tanaris, Winterspring, Felwood + BRD (Shaman)
-
 step
     .goto 1427/0,-1169.45,-6559.04
     .fly Nethergarde Keep >>Lennä: Nethergarde Keep
@@ -11078,6 +11159,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Tabetha|r
     .turnin 2846 >>Palauta: Tiara of the Deep
     .target Tabetha
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Shaman
+#name 51-53 Dustwallow, Azshara, Blasted Lands + Mara/ST (Shaman)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 53-55 Un'Goro, Tanaris, Winterspring (Shaman)
+
 step
     .xp 47 >>Tavoitetaso 47 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
@@ -11856,6 +11947,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Muigin|r
     .turnin 4143 >>Palauta: Haze of Evil
     .target Muigin
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Shaman
+#name 53-55 Un'Goro, Tanaris, Winterspring (Shaman)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 55-57 Felwood, Barrens, WPL + BRD (Shaman)
+
 step
     .xp 50 >>Tavoitetaso 50 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
@@ -12158,16 +12259,6 @@ step
     >>Puhu: |cRXP_FRIENDLY_Tran'rek|r
     .turnin 4504 >>Palauta: Super Sticky
     .target Tran'rek
-]])
-
-RXPGuides.RegisterGuide([[
-#forever
-<< Alliance Shaman
-#name 54-57 Tanaris, Winterspring, Felwood + BRD (Shaman)
-#version 1
-#group Dogiex's AI Guide: 1-60 (Forever)
-#next 57-60 Searing Gorge, Winterspring, Un'Goro + BRD/LBRS/DM/Scholo (Shaman)
-
 step
     .goto 1446/1,-3738.44,-7224.64
     .fly Auberdine >>Lennä: Auberdine
@@ -12405,6 +12496,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Arathandris Silversky|r
     .turnin 5882 >>Palauta: Salve via Hunting
     .target Arathandris Silversky
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Shaman
+#name 55-57 Felwood, Barrens, WPL + BRD (Shaman)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 57-59 Searing Gorge, Winterspring, Un'Goro (Shaman)
+
 step
     .goto 1440/1,-284.31,2828.30
     .fly Ratchet >>Lennä: Ratchet
@@ -13620,9 +13721,10 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 << Alliance Shaman
-#name 57-60 Searing Gorge, Winterspring, Un'Goro + BRD/LBRS/DM/Scholo (Shaman)
+#name 57-59 Searing Gorge, Winterspring, Un'Goro (Shaman)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
+#next 59-60 Blasted Lands, Silithus, WPL + BRD/LBRS/DM/Scholo (Shaman)
 
 step
     .xp 54 >>Tavoitetaso 54 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
@@ -14128,6 +14230,15 @@ step
     >>Puhu: |cRXP_FRIENDLY_Bloodmage Lynnore|r
     .turnin 81917 >>Palauta: Chains That Bind
     .target Bloodmage Lynnore
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Shaman
+#name 59-60 Blasted Lands, Silithus, WPL + BRD/LBRS/DM/Scholo (Shaman)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+
 step
     .xp 60 >>Tavoitetaso 60 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step

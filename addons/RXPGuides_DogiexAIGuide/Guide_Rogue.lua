@@ -11,7 +11,7 @@ RXPGuides.RegisterGuide([[
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
 #defaultfor Orc/Troll
-#next 6-12 Durotar (Rogue)
+#next 6-9 Durotar (Rogue)
 
 step
     .goto 1411/1,-4188.54,-599.24
@@ -128,6 +128,17 @@ step
     >>Kerää |cRXP_LOOT_Burning Blade Medallion|r (|cRXP_ENEMY_Yarrog Baneshadow|r)
     .complete 794,1
     .mob Yarrog Baneshadow
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Horde Rogue
+#name 6-9 Durotar (Rogue)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#defaultfor Orc/Troll
+#next 9-12 Durotar (Rogue)
+
 step
     .goto 1411/1,-4145.18,-588.67
     .trainer >>Rogue-trainer (taso 6): Gouge, Sinister Strike r2, Stealth, First Aid, Blacksmithing
@@ -142,17 +153,6 @@ step
     >>Puhu: |cRXP_FRIENDLY_Zureetha Fargaze|r
     .turnin 794 >>Palauta: Burning Blade Medallion
     .target Zureetha Fargaze
-]])
-
-RXPGuides.RegisterGuide([[
-#forever
-<< Horde Rogue
-#name 6-12 Durotar (Rogue)
-#version 1
-#group Dogiex's AI Guide: 1-60 (Forever)
-#defaultfor Orc/Troll
-#next 12-13 Durotar, Barrens (Rogue)
-
 step
     .xp 6 >>Tavoitetaso 6 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
@@ -486,6 +486,17 @@ step
     >>Puhu: |cRXP_FRIENDLY_Orgnil Soulscar|r
     .turnin 823 >>Palauta: Report to Orgnil
     .target Orgnil Soulscar
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Horde Rogue
+#name 9-12 Durotar (Rogue)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#defaultfor Orc/Troll
+#next 12-13 Durotar, Barrens (Rogue)
+
 step
     .goto 1411/1,-4722.57,289.06
     >>Puhu: |cRXP_FRIENDLY_Orgnil Soulscar|r
@@ -905,7 +916,7 @@ RXPGuides.RegisterGuide([[
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
 #defaultfor Undead
-#next 6-11 Tirisfal Glades (Rogue)
+#next 6-10 Tirisfal Glades (Rogue)
 
 step
     .goto 1420/0,1668.67,1677.54
@@ -1033,6 +1044,17 @@ step
     .mob Scarlet Convert
     .mob Scarlet Initiate
     .mob Meven Korgal
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Horde Rogue
+#name 6-10 Tirisfal Glades (Rogue)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#defaultfor Undead
+#next 10-14 Silverpine Forest (Rogue)
+
 step
     .goto 1420/0,1582.81,1849.25
     >>Puhu: |cRXP_FRIENDLY_Executor Arren|r
@@ -1049,17 +1071,6 @@ step
     >>Puhu: |cRXP_FRIENDLY_Executor Arren|r
     .turnin 382 >>Palauta: The Red Messenger
     .target Executor Arren
-]])
-
-RXPGuides.RegisterGuide([[
-#forever
-<< Horde Rogue
-#name 6-11 Tirisfal Glades (Rogue)
-#version 1
-#group Dogiex's AI Guide: 1-60 (Forever)
-#defaultfor Undead
-#next 11-16 Silverpine Forest, Barrens (Rogue)
-
 step
     .xp 6 >>Tavoitetaso 6 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
@@ -1350,6 +1361,17 @@ step
     >>Puhu: |cRXP_FRIENDLY_Magistrate Sevren|r
     .turnin 358 >>Palauta: Graverobbers
     .target Magistrate Sevren
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Horde Rogue
+#name 10-14 Silverpine Forest (Rogue)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#defaultfor Undead
+#next 14-16 Silverpine Forest, Barrens (Rogue)
+
 step
     .goto 1420/0,243.01,2271.00
     .trainer >>Rogue-trainer (taso 10): Evasion, Dual Wield, Sprint, H Swords, Mining, Anti-venom(fa)
@@ -1454,17 +1476,6 @@ step
     >>Puhu: |cRXP_FRIENDLY_Deathguard Burgess|r
     .turnin 374 >>Palauta: Proof of Demise
     .target Deathguard Burgess
-]])
-
-RXPGuides.RegisterGuide([[
-#forever
-<< Horde Rogue
-#name 11-16 Silverpine Forest, Barrens (Rogue)
-#version 1
-#group Dogiex's AI Guide: 1-60 (Forever)
-#defaultfor Undead
-#next 12-14 Silverpine Forest, Barrens (Rogue)
-
 step
     .zone Undercity >>Matkusta: Undercity. Undercity: Tirisfal Gladesin kautta, tai lennä Undercityyn Tarren Millistä / Hammerfallista
 step
@@ -1836,6 +1847,17 @@ step
     .complete 371,2
     .mob Captain Vachon
     .mob Scarlet Friar
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Horde Rogue
+#name 14-16 Silverpine Forest, Barrens (Rogue)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#defaultfor Undead
+#next 12-14 Silverpine Forest, Barrens (Rogue)
+
 step
     .goto 1420/0,243.01,2271.00
     .trainer >>Rogue-trainer (taso 14): Parry, Sinister Strike r3, Kick, Slice And Dice, Heavy Linen Bandage, Journeyman First Aid, Garrote
@@ -2308,11 +2330,11 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 << Horde Rogue
-#name 1-15 Zephras Isle (Rogue)
+#name 1-6 Zephras Isle (Rogue)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
 #defaultfor Skyborne
-#next 12-14 Silverpine Forest, Barrens (Rogue)
+#next 6-10 Zephras Isle (Rogue)
 
 step
     .goto 2521,42.80,23.40
@@ -2470,6 +2492,17 @@ step
     .complete 92470,2
     .mob Ursera Scavenger
     .mob Urs'anah
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Horde Rogue
+#name 6-10 Zephras Isle (Rogue)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#defaultfor Skyborne
+#next 10-14 Zephras Isle (Rogue)
+
 step
     .goto 2521,42.80,23.70
     >>Puhu: |cRXP_FRIENDLY_Aetheen of the Gales|r
@@ -2665,6 +2698,17 @@ step
     >>Tapa |cRXP_ENEMY_"Badwind" Bennic|r
     .complete 92517,2
     .mob "Badwind" Bennic
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Horde Rogue
+#name 10-14 Zephras Isle (Rogue)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#defaultfor Skyborne
+#next 14-15 Zephras Isle (Rogue)
+
 step
     .goto 2521,43.15,43.26
     .trainer >>Rogue-trainer (taso 10): Evasion, Dual Wield, Sprint, H Swords, Mining, Anti-venom(fa)
@@ -3031,6 +3075,17 @@ step
     >>Kerää |cRXP_LOOT_Flutterfly Dust|r (|cRXP_PICK_Flutterfly Dust|r)
     .complete 92682,1
     .complete 92683,1
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Horde Rogue
+#name 14-15 Zephras Isle (Rogue)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#defaultfor Skyborne
+#next 12-14 Silverpine Forest, Barrens (Rogue)
+
 step
     .goto 2521,46.70,82.00
     >>Puhu: |cRXP_FRIENDLY_Aamelia Windfield|r
@@ -3247,7 +3302,7 @@ RXPGuides.RegisterGuide([[
 #name 12-14 Silverpine Forest, Barrens (Rogue)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
-#next 14-18 Barrens, Silverpine Forest + RFC (Rogue)
+#next 14-17 Barrens + RFC (Rogue)
 
 step
     .zone Undercity >>Matkusta: Undercity. Undercity: Tirisfal Gladesin kautta, tai lennä Undercityyn Tarren Millistä / Hammerfallista
@@ -3639,10 +3694,10 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 << Horde Rogue
-#name 14-18 Barrens, Silverpine Forest + RFC (Rogue)
+#name 14-17 Barrens + RFC (Rogue)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
-#next 18-22 Barrens, Durotar, Stonetalon + WC (Rogue)
+#next 17-19 Barrens, Silverpine Forest, Durotar + WC (Rogue)
 
 step
     .goto 1413/1,-2595.75,-437.35
@@ -4122,6 +4177,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Darsok Swiftdagger|r
     .turnin 875 >>Palauta: Harpy Lieutenants
     .target Darsok Swiftdagger
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Horde Rogue
+#name 17-19 Barrens, Silverpine Forest, Durotar + WC (Rogue)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 19-21 Barrens (Rogue)
+
 step
     .zone Silverpine Forest >>Matkusta: Silverpine Forest. Vaihda mannerta zeppeliinillä (Orgrimmar - Undercity / Grom'gol) ja lennä perille. Undercitystä lounaaseen Silverpine Forestiin
 step
@@ -4262,16 +4327,6 @@ step
     >>Puhu: |cRXP_FRIENDLY_Wrenix the Wretched|r
     .turnin 2381 >>Palauta: Plundering the Plunderers
     .target Wrenix the Wretched
-]])
-
-RXPGuides.RegisterGuide([[
-#forever
-<< Horde Rogue
-#name 18-22 Barrens, Durotar, Stonetalon + WC (Rogue)
-#version 1
-#group Dogiex's AI Guide: 1-60 (Forever)
-#next 22-27 Ashenvale, Barrens, Stonetalon + RoL (Rogue)
-
 step
     .zone Durotar >>Matkusta: Durotar. Kävele suoraan, kohde on lähellä (lento ei säästä aikaa)
 step
@@ -4450,6 +4505,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Mebok Mizzyrix|r
     .turnin 1491 >>Palauta: Smart Drinks
     .target Mebok Mizzyrix
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Horde Rogue
+#name 19-21 Barrens (Rogue)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 21-23 Barrens + RoL (Rogue)
+
 step
     .goto 1413/1,-3700.28,-927.85
     >>Puhu: |cRXP_FRIENDLY_Mebok Mizzyrix|r
@@ -4806,6 +4871,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Sputtervalve|r
     .turnin 863 >>Palauta: The Escape
     .target Sputtervalve
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Horde Rogue
+#name 21-23 Barrens + RoL (Rogue)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 23-25 Ashenvale, Barrens, Stonetalon (Rogue)
+
 step
     .goto 1413/1,-3769.19,-898.12
     .fly Orgrimmar >>Lennä: Orgrimmar
@@ -4953,16 +5028,6 @@ step
     >>Puhu: |cRXP_FRIENDLY_Nara Wildmane|r
     .turnin 914 >>Palauta: Leaders of the Fang
     .target Nara Wildmane
-]])
-
-RXPGuides.RegisterGuide([[
-#forever
-<< Horde Rogue
-#name 22-27 Ashenvale, Barrens, Stonetalon + RoL (Rogue)
-#version 1
-#group Dogiex's AI Guide: 1-60 (Forever)
-#next 27-30 Hillsbrad, Ashenvale, Stonetalon + SFK/BFD (Rogue)
-
 step
     +|cRXP_WARN_Dungeon: Ruins of Lordaeron|r (suositus taso 19+, ryhmä). Seuraavat askeleet hakevat puuttuvat dungeon-questit, vievät sisäänkäynnille (Undercity) ja palauttavat questit. Etsi ryhmä jo matkalla. Jos et tee dungeonia, ohita nämä askeleet.
 step
@@ -5204,6 +5269,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Master Apothecary Faranell|r
     .turnin 97292 >>Palauta: Unending Torment
     .target Master Apothecary Faranell
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Horde Rogue
+#name 23-25 Ashenvale, Barrens, Stonetalon (Rogue)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 25-27 Stonetalon, Hillsbrad, Alterac (Rogue)
+
 step
     .zone Ashenvale >>Matkusta: Ashenvale. Vaihda mannerta zeppeliinillä (Orgrimmar - Undercity / Grom'gol). Lennä Splintertree Postiin (Ashenvale)
 step
@@ -5487,6 +5562,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Xen'Zilla|r
     .turnin 6461 >>Palauta: Blood Feeders
     .target Xen'Zilla
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Horde Rogue
+#name 25-27 Stonetalon, Hillsbrad, Alterac (Rogue)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 27-29 Hillsbrad, Ashenvale + SFK/BFD (Rogue)
+
 step
     .zone Undercity >>Matkusta: Undercity. Vaihda mannerta zeppeliinillä (Orgrimmar - Undercity / Grom'gol) ja lennä perille. Undercity: zeppeliini Orgrimmarin edustalta tai lento Tarren Millistä / Hammerfallista
 step
@@ -5894,10 +5979,10 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 << Horde Rogue
-#name 27-30 Hillsbrad, Ashenvale, Stonetalon + SFK/BFD (Rogue)
+#name 27-29 Hillsbrad, Ashenvale + SFK/BFD (Rogue)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
-#next 30-34 Stonetalon, Barrens, Hillsbrad + RFK (Rogue)
+#next 29-32 Ashenvale, Stonetalon, Barrens (Rogue)
 
 step
     .goto 1424/0,-926.93,-35.20
@@ -6202,6 +6287,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Je'neu Sancrea|r
     .turnin 6565 >>Palauta: Allegiance to the Old Gods
     .target Je'neu Sancrea
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Horde Rogue
+#name 29-32 Ashenvale, Stonetalon, Barrens (Rogue)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 32-34 1K Needles, Hillsbrad, Alterac + RFK (Rogue)
+
 step
     .goto 1440/1,994.16,3373.73
     .fly Thunder Bluff >>Lennä: Thunder Bluff
@@ -6364,16 +6459,6 @@ step
     >>|cRXP_WARN_Elite-quest (ryhmä): voit ohittaa tämän, jos se tuntuu vaikealta, tai pyytää kavereita avuksi|r
     .isOnQuest 1089
     .turnin 1089 >>Palauta: The Den
-]])
-
-RXPGuides.RegisterGuide([[
-#forever
-<< Horde Rogue
-#name 30-34 Stonetalon, Barrens, Hillsbrad + RFK (Rogue)
-#version 1
-#group Dogiex's AI Guide: 1-60 (Forever)
-#next 34-40 Arathi, 1K Needles, Barrens + Exc. Site (Rogue)
-
 step
     .goto 1442/1,1042.47,968.13
     .fly Crossroads >>Lennä: Crossroads
@@ -7052,6 +7137,16 @@ step
     .goto 1441/1,-2043.73,-5104.80
     >>Kerää |cRXP_LOOT_Incendia Agave|r (|cRXP_PICK_Incendia Agave|r)
     .complete 5062,1
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Horde Rogue
+#name 32-34 1K Needles, Hillsbrad, Alterac + RFK (Rogue)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 34-37 Arathi, 1K Needles, Barrens + Exc. Site (Rogue)
+
 step
     +|cRXP_WARN_Dungeon: Razorfen Kraul|r (suositus taso 28+, ryhmä). Seuraavat askeleet hakevat puuttuvat dungeon-questit, vievät sisäänkäynnille (The Barrens) ja palauttavat questit. Etsi ryhmä jo matkalla. Jos et tee dungeonia, ohita nämä askeleet.
 step
@@ -7518,10 +7613,10 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 << Horde Rogue
-#name 34-40 Arathi, 1K Needles, Barrens + Exc. Site (Rogue)
+#name 34-37 Arathi, 1K Needles, Barrens + Exc. Site (Rogue)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
-#next 40-42 STV, Hillsbrad, Alterac + Gnomer/Dalaran (Rogue)
+#next 37-40 Desolace, STV (Rogue)
 
 step
     +|cRXP_WARN_Dungeon: Excavation Site|r (suositus taso 31+, ryhmä). Seuraavat askeleet hakevat puuttuvat dungeon-questit, vievät sisäänkäynnille (Wetlands) ja palauttavat questit. Etsi ryhmä jo matkalla. Jos et tee dungeonia, ohita nämä askeleet.
@@ -8248,6 +8343,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Taiga Wisemane|r
     .turnin 5581 >>Palauta: Portals of the Legion
     .target Taiga Wisemane
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Horde Rogue
+#name 37-40 Desolace, STV (Rogue)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 40-42 STV, Hillsbrad, Alterac + Gnomer/Dalaran (Rogue)
+
 step
     .xp 32 >>Tavoitetaso 32 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
@@ -8886,7 +8991,7 @@ RXPGuides.RegisterGuide([[
 #name 40-42 STV, Hillsbrad, Alterac + Gnomer/Dalaran (Rogue)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
-#next 42-46 Arathi, Dustwallow, STV + SM/RFD (Rogue)
+#next 42-44 Arathi, Dustwallow + SM/RFD (Rogue)
 
 step
     .goto 1434/0,414.94,-14469.98
@@ -9637,10 +9742,10 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 << Horde Rogue
-#name 42-46 Arathi, Dustwallow, STV + SM/RFD (Rogue)
+#name 42-44 Arathi, Dustwallow + SM/RFD (Rogue)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
-#next 46-50 Badlands, 1K Needles, Arathi + SM/Ulda (Rogue)
+#next 44-46 Barrens, STV, Swamp (Rogue)
 
 step
     +|cRXP_WARN_Dungeon: Scarlet Monastery|r (suositus taso 35+, ryhmä). Seuraavat askeleet hakevat puuttuvat dungeon-questit, vievät sisäänkäynnille (Tirisfal Glades) ja palauttavat questit. Etsi ryhmä jo matkalla. Jos et tee dungeonia, ohita nämä askeleet.
@@ -10365,6 +10470,16 @@ step
     .goto 1413/1,-2342.42,-4731.62
     >>Dungeonin sisällä - Klikkaa: |cRXP_PICK_Belnistrasz's Brazier|r
     .turnin 3525 >>Palauta: Extinguishing the Idol
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Horde Rogue
+#name 44-46 Barrens, STV, Swamp (Rogue)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 46-48 Badlands, 1K Needles, Arathi + SM/Ulda (Rogue)
+
 step
     .xp 37 >>Tavoitetaso 37 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
@@ -10970,10 +11085,10 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 << Horde Rogue
-#name 46-50 Badlands, 1K Needles, Arathi + SM/Ulda (Rogue)
+#name 46-48 Badlands, 1K Needles, Arathi + SM/Ulda (Rogue)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
-#next 50-54 Hinterlands, STV, Swamp + ZF/Mara (Rogue)
+#next 48-50 Tanaris, Feralas, Hinterlands (Rogue)
 
 step
     .zone Orgrimmar >>Matkusta: Orgrimmar. Vaihda mannerta zeppeliinillä (Orgrimmar - Undercity / Grom'gol) ja lennä perille. Orgrimmar: lento (Kalimdor) tai zeppeliini Undercitystä / Grom'golista
@@ -11666,6 +11781,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Quinn|r
     .turnin 97534 >>Palauta: Gritty Business
     .target Quinn
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Horde Rogue
+#name 48-50 Tanaris, Feralas, Hinterlands (Rogue)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 50-52 Hinterlands, STV, Swamp + ZF (Rogue)
+
 step
     .goto 1446/1,-3841.25,-7186.00
     >>Käytä palkkioesinettä |cRXP_LOOT_Model 4711-FTZ Power Source|r (laukussa) aloittaaksesi questin
@@ -12358,10 +12483,10 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 << Horde Rogue
-#name 50-54 Hinterlands, STV, Swamp + ZF/Mara (Rogue)
+#name 50-52 Hinterlands, STV, Swamp + ZF (Rogue)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
-#next 54-57 Mulgore, Blasted Lands, Swamp + ST (Rogue)
+#next 52-54 Mulgore, Feralas, Hinterlands + Mara (Rogue)
 
 step
     .xp 44 >>Tavoitetaso 44 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
@@ -12919,6 +13044,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Mazu'kon|r
     .turnin 96775 >>Palauta: Zum'rah's Head
     .target Mazu'kon
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Horde Rogue
+#name 52-54 Mulgore, Feralas, Hinterlands + Mara (Rogue)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 54-56 Mulgore, Blasted Lands, Swamp + ST (Rogue)
+
 step
     .goto 1456/1,26.10,-1196.73
     .fly Orgrimmar >>Lennä: Orgrimmar
@@ -13485,10 +13620,10 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 << Horde Rogue
-#name 54-57 Mulgore, Blasted Lands, Swamp + ST (Rogue)
+#name 54-56 Mulgore, Blasted Lands, Swamp + ST (Rogue)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
-#next 57-60 Felwood, Barrens, Winterspring + BRD/LBRS/DM/Scholo (Rogue)
+#next 56-58 Tanaris, Felwood, Barrens (Rogue)
 
 step
     .zone Stranglethorn Vale >>Matkusta: Stranglethorn Vale. Vaihda mannerta zeppeliinillä (Orgrimmar - Undercity / Grom'gol) ja lennä perille. Zeppeliini Orgrimmarin edustalta Grom'gol Base Campiin (Stranglethorn Vale)
@@ -14345,6 +14480,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Yeh'kinya|r
     .turnin 3528 >>Palauta: The God Hakkar
     .target Yeh'kinya
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Horde Rogue
+#name 56-58 Tanaris, Felwood, Barrens (Rogue)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 58-60 WPL, Burning Steppes, Searing Gorge + BRD (Rogue)
+
 step
     .xp 51 >>Tavoitetaso 51 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
@@ -14541,15 +14686,6 @@ step
     >>Puhu: |cRXP_FRIENDLY_Maybess Riverbreeze|r
     .turnin 5887 >>Palauta: Salve via Hunting
     .target Maybess Riverbreeze
-]])
-
-RXPGuides.RegisterGuide([[
-#forever
-<< Horde Rogue
-#name 57-60 Felwood, Barrens, Winterspring + BRD/LBRS/DM/Scholo (Rogue)
-#version 1
-#group Dogiex's AI Guide: 1-60 (Forever)
-
 step
     .goto 1448/1,-338.63,5064.87
     .fly Ratchet >>Lennä: Ratchet
@@ -14946,6 +15082,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Kirsta Deepshadow|r
     .turnin 6023 >>Palauta: Unfinished Business
     .target Kirsta Deepshadow
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Horde Rogue
+#name 58-60 WPL, Burning Steppes, Searing Gorge + BRD (Rogue)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 60 WPL, EPL, Burning Steppes + BRD/LBRS/DM/Scholo (Rogue)
+
 step
     .goto 1422/0,-1815.03,2561.13
     >>Puhu: |cRXP_FRIENDLY_Kirsta Deepshadow|r
@@ -15961,6 +16107,15 @@ step
     .isOnQuest 5804
     .turnin 5804 >>Palauta: Araj's Scarab
     .target Apothecary Dithers
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Horde Rogue
+#name 60 WPL, EPL, Burning Steppes + BRD/LBRS/DM/Scholo (Rogue)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+
 step
     .xp 55 >>Tavoitetaso 55 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step

@@ -1,4 +1,4 @@
-Dogiex's AI Guide: 1-60 (Forever) - Horde ja Alliance, kaikki rodut ja luokat - RestedXP Guides -lisäosa, WoW Forever (v4.24)
+Dogiex's AI Guide: 1-60 (Forever) - Horde ja Alliance, kaikki rodut ja luokat - RestedXP Guides -lisäosa, WoW Forever (v4.25)
 
 ASENNUS
 1. Asenna ilmainen RestedXP Guides -addon (Forever-versio). Poista vanha kansio RXPGuides_DogiexAIGuide ennen uuden
@@ -9,7 +9,8 @@ ASENNUS
    aloitusalueesi luku, esim. "1-6 Durotar (Warlock)", "1-6 Elwynn Forest (Warrior)", "1-6 Teldrassil (Druid)" tai
    "1-... Zephras Isle (Druid)". Uudella hahmolla oikea aloitus valitaan yleensä itsestään. Luvut vaihtuvat
    automaattisesti 60:een asti. Näet vain oman factionisi ja luokkasi luvut.
-   Jos sinulla on jo hahmo kesken, valitse tasoasi vastaava luku (esim. "30-34 ... (Warlock)").
+   Jos sinulla on jo hahmo kesken, valitse tasoasi vastaava luku (esim. "31-33 ... (Warlock)").
+   v4.25 jakoi luvut pienemmiksi (yleensä 2-4 tasoa), joten lukujen nimet muuttuivat: valitse tasoasi vastaava luku kerran uudelleen.
    v2.3 vaihtoi ryhmän nimen (ei enää "Horde"), joten RestedXP ei muista valittua lukua: valitse luku uudelleen kerran.
    Alliance-testiversion (pilot, 0.x) käyttäjät: poista kansio RXPGuides_DogiexAIGuide_Alliance ja valitse luku uudelleen.
 

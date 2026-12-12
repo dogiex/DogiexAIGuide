@@ -142,7 +142,7 @@ RXPGuides.RegisterGuide([[
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
 #defaultfor Dwarf
-#next 10-14 Dun Morogh, Duskwood, Durotar (Paladin)
+#next 10-12 Dun Morogh, Duskwood (Paladin)
 
 step
     .goto 1426/0,388.61,-6093.33
@@ -464,6 +464,17 @@ step
     >>Puhu: |cRXP_FRIENDLY_Marleth Barleybrew|r
     .turnin 311 >>Palauta: Return to Marleth
     .target Marleth Barleybrew
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Paladin
+#name 10-12 Dun Morogh, Duskwood (Paladin)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#defaultfor Dwarf
+#next 12-14 Dun Morogh, Durotar, Loch Modan (Paladin)
+
 step
     .goto 1426/0,314.73,-5377.57
     >>Puhu: |cRXP_FRIENDLY_Rejold Barleybrew|r
@@ -540,17 +551,6 @@ step
     >>Puhu: |cRXP_FRIENDLY_Hegnar Rumbleshot|r
     .turnin 5541 >>Palauta: Ammo for Rumbleshot
     .target Hegnar Rumbleshot
-]])
-
-RXPGuides.RegisterGuide([[
-#forever
-<< Alliance Paladin
-#name 10-14 Dun Morogh, Duskwood, Durotar (Paladin)
-#version 1
-#group Dogiex's AI Guide: 1-60 (Forever)
-#defaultfor Dwarf
-#next 12-15 Westfall (Paladin)
-
 step
     .zone Duskwood >>Matkusta: Duskwood. Elwynnin kaakkoiskulmasta etelään Duskwoodiin. Darkshire on itäosassa
 step
@@ -733,6 +733,17 @@ step
     .turnin 413 >>Palauta: Shimmer Stout
     .accept 414 >>Ota: Stout to Kadrell
     .target Mountaineer Barleybrew
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Paladin
+#name 12-14 Dun Morogh, Durotar, Loch Modan (Paladin)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#defaultfor Dwarf
+#next 12-15 Westfall (Paladin)
+
 step
     .zone Ironforge >>Matkusta: Ironforge. Ironforge: lento, tai Deeprun Tram Stormwindista
 step
@@ -1680,11 +1691,6 @@ step
     >>Puhu: |cRXP_FRIENDLY_Maybell Maclure|r
     .turnin 114 >>Palauta: The Escape
     .target Maybell Maclure
-step
-    .goto 1429/0,337.98,-9888.46
-    >>Puhu: |cRXP_FRIENDLY_"Auntie" Bernice Stonefield|r
-    .turnin 87 >>Palauta: Goldtooth
-    .target "Auntie" Bernice Stonefield
 ]])
 
 RXPGuides.RegisterGuide([[
@@ -1696,6 +1702,11 @@ RXPGuides.RegisterGuide([[
 #defaultfor Human
 #next 12-15 Westfall (Paladin)
 
+step
+    .goto 1429/0,337.98,-9888.46
+    >>Puhu: |cRXP_FRIENDLY_"Auntie" Bernice Stonefield|r
+    .turnin 87 >>Palauta: Goldtooth
+    .target "Auntie" Bernice Stonefield
 step
     .zone Stormwind City >>Matkusta: Stormwind City. Stormwind: lento, tai Deeprun Tram Ironforgesta
 step
@@ -2139,7 +2150,7 @@ RXPGuides.RegisterGuide([[
 #name 12-15 Westfall (Paladin)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
-#next 15-18 Westfall, Durotar, Dun Morogh (Paladin)
+#next 15-17 Westfall, Durotar, Dun Morogh (Paladin)
 
 step
     .xp 11 >>Tavoitetaso 11 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
@@ -2396,10 +2407,10 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 << Alliance Paladin
-#name 15-18 Westfall, Durotar, Dun Morogh (Paladin)
+#name 15-17 Westfall, Durotar, Dun Morogh (Paladin)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
-#next 18-22 Loch Modan, Westfall, Redridge + HoT/VC (Paladin)
+#next 17-19 Loch Modan, Westfall + HoT (Paladin)
 
 step
     .zone Ironforge >>Matkusta: Ironforge. Ironforge: lento, tai Deeprun Tram Stormwindista
@@ -2896,6 +2907,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Captain Rugelfuss|r
     .turnin 267 >>Palauta: The Trogg Threat
     .target Captain Rugelfuss
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Paladin
+#name 17-19 Loch Modan, Westfall + HoT (Paladin)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 19-21 Westfall, Redridge + VC (Paladin)
+
 step
     .goto 1432/0,-2633.68,-5843.27
     >>Puhu: |cRXP_FRIENDLY_Captain Rugelfuss|r
@@ -2917,16 +2938,6 @@ step
     >>Puhu: |cRXP_FRIENDLY_Captain Rugelfuss|r
     .turnin 217 >>Palauta: In Defense of the King's Lands
     .target Captain Rugelfuss
-]])
-
-RXPGuides.RegisterGuide([[
-#forever
-<< Alliance Paladin
-#name 18-22 Loch Modan, Westfall, Redridge + HoT/VC (Paladin)
-#version 1
-#group Dogiex's AI Guide: 1-60 (Forever)
-#next 22-26 Darkshore, Dustwallow, Redridge + RoL (Paladin)
-
 step
     .goto 1432/0,-2929.93,-5424.77
     .fly Ironforge >>Lennä: Ironforge
@@ -3187,6 +3198,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Gryan Stoutmantle|r
     .turnin 14 >>Palauta: The People's Militia
     .target Gryan Stoutmantle
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Paladin
+#name 19-21 Westfall, Redridge + VC (Paladin)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 21-23 Westfall, Dun Morogh, Darkshore (Paladin)
+
 step
     .goto 1436/0,1037.42,-10628.27
     .fly Stormwind >>Lennä: Stormwind
@@ -3618,6 +3639,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Alba Fairmoon|r
     .turnin 92753 >>Palauta: Destruction in Deadmines
     .target Alba Fairmoon
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Paladin
+#name 21-23 Westfall, Dun Morogh, Darkshore (Paladin)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 23-25 Redridge, Wetlands, Darkshore + RoL (Paladin)
+
 step
     .goto 1436/0,1037.42,-10628.27
     .fly Stormwind >>Lennä: Stormwind
@@ -4122,16 +4153,6 @@ step
     .turnin 4763 >>Palauta: The Blackwood Corrupted
     .turnin 98042 >>Palauta: It's All Fun and Games Until...
     .target Thundris Windweaver
-]])
-
-RXPGuides.RegisterGuide([[
-#forever
-<< Alliance Paladin
-#name 22-26 Darkshore, Dustwallow, Redridge + RoL (Paladin)
-#version 1
-#group Dogiex's AI Guide: 1-60 (Forever)
-#next 26-30 Ashenvale, Stonetalon, Duskwood (Paladin)
-
 step
     .zone Dustwallow Marsh >>Matkusta: Dustwallow Marsh. Lennä Theramoreen tai laiva Menethil Harborista Theramoreen
 step
@@ -4248,6 +4269,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Marshal Marris|r
     .turnin 98387 >>Palauta: Blackrock Blockade
     .target Marshal Marris
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Paladin
+#name 23-25 Redridge, Wetlands, Darkshore + RoL (Paladin)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 25-28 Darkshore, Ashenvale, Stonetalon (Paladin)
+
 step
     .goto 1433/0,-2297.77,-9284.48
     >>Puhu: |cRXP_FRIENDLY_Marshal Marris|r
@@ -4587,6 +4618,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Gelkak Gyromast|r
     .turnin 2098 >>Palauta: Gyromast's Retrieval
     .target Gelkak Gyromast
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Paladin
+#name 25-28 Darkshore, Ashenvale, Stonetalon (Paladin)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 28-30 Duskwood, Westfall, Elwynn Forest (Paladin)
+
 step
     .goto 1439/1,-772.18,7743.83
     >>Puhu: |cRXP_FRIENDLY_Gelkak Gyromast|r
@@ -4765,16 +4806,6 @@ step
     >>Puhu: |cRXP_FRIENDLY_Therysil|r
     .turnin 945 >>Palauta: Therylune's Escape
     .target Therysil
-]])
-
-RXPGuides.RegisterGuide([[
-#forever
-<< Alliance Paladin
-#name 26-30 Ashenvale, Stonetalon, Duskwood (Paladin)
-#version 1
-#group Dogiex's AI Guide: 1-60 (Forever)
-#next 30-34 Wetlands, Ashenvale, Darkshore + WC/BFD/Stocks (Paladin)
-
 step
     .zone Stonetalon Mountains >>Matkusta: Stonetalon Mountains. Lennä Stonetalon Peakiin. Ensimmäisellä kerralla: Ashenvalen lounaiskulmasta Stonetalon Mountainsiin
 step
@@ -5388,6 +5419,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Jonathan Carevin|r
     .turnin 223 >>Palauta: Worgen in the Woods
     .target Jonathan Carevin
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Paladin
+#name 28-30 Duskwood, Westfall, Elwynn Forest (Paladin)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 30-32 Wetlands, Ashenvale (Paladin)
+
 step
     .goto 1431/0,-1258.90,-10513.89
     .fly Sentinel Hill >>Lennä: Sentinel Hill
@@ -5956,10 +5997,10 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 << Alliance Paladin
-#name 30-34 Wetlands, Ashenvale, Darkshore + WC/BFD/Stocks (Paladin)
+#name 30-32 Wetlands, Ashenvale (Paladin)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
-#next 34-38 Wetlands, Duskwood, Hillsbrad + RFK/Gnomer (Paladin)
+#next 32-34 Ashenvale, Darkshore, Barrens + WC/BFD/Stocks (Paladin)
 
 step
     .xp 23 >>Tavoitetaso 23 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
@@ -6296,6 +6337,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Talen|r
     .turnin 1009 >>Palauta: Ruuzel
     .target Talen
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Paladin
+#name 32-34 Ashenvale, Darkshore, Barrens + WC/BFD/Stocks (Paladin)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 34-36 Wetlands, Duskwood, Hillsbrad + RFK (Paladin)
+
 step
     .goto 1440/1,-284.31,2828.30
     .fly Auberdine >>Lennä: Auberdine
@@ -6770,10 +6821,10 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 << Alliance Paladin
-#name 34-38 Wetlands, Duskwood, Hillsbrad + RFK/Gnomer (Paladin)
+#name 34-36 Wetlands, Duskwood, Hillsbrad + RFK (Paladin)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
-#next 38-42 1K Needles, Barrens, STV + Exc. Site (Paladin)
+#next 36-38 Arathi, 1K Needles + Gnomer (Paladin)
 
 step
     .xp 25 >>Tavoitetaso 25 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
@@ -7459,6 +7510,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Lady Katrana Prestor|r
     .turnin 396 >>Palauta: An Audience with the King
     .target Lady Katrana Prestor
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Paladin
+#name 36-38 Arathi, 1K Needles + Gnomer (Paladin)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 38-41 1K Needles, Barrens, STV (Paladin)
+
 step
     +|cRXP_WARN_Dungeon: Gnomeregan|r (suositus taso 29+, ryhmä). Seuraavat askeleet hakevat puuttuvat dungeon-questit, vievät sisäänkäynnille (Dun Morogh) ja palauttavat questit. Etsi ryhmä jo matkalla. Jos et tee dungeonia, ohita nämä askeleet.
 step
@@ -8118,10 +8179,10 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 << Alliance Paladin
-#name 38-42 1K Needles, Barrens, STV + Exc. Site (Paladin)
+#name 38-41 1K Needles, Barrens, STV (Paladin)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
-#next 42-46 Wetlands, Arathi, Badlands + Dalaran/SM/RFD/Ulda (Paladin)
+#next 41-43 STV, Alterac, Hillsbrad + Exc. Site/Dalaran/SM (Paladin)
 
 step
     .goto 1441/1,-3869.73,-6228.27
@@ -9117,6 +9178,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Drizzlik|r
     .turnin 577 >>Palauta: Some Assembly Required
     .target Drizzlik
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Paladin
+#name 41-43 STV, Alterac, Hillsbrad + Exc. Site/Dalaran/SM (Paladin)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 43-45 Alterac, Dustwallow, Swamp + RFD (Paladin)
+
 step
     .goto 1434/0,414.94,-14469.98
     >>Puhu: |cRXP_FRIENDLY_Drizzlik|r
@@ -9449,16 +9520,6 @@ step
     >>Varaa vettä
     >>Kerää |cRXP_LOOT_Titan Relic|r (|cRXP_ENEMY_Relic Guardian|r)
     .complete 98824,1
-]])
-
-RXPGuides.RegisterGuide([[
-#forever
-<< Alliance Paladin
-#name 42-46 Wetlands, Arathi, Badlands + Dalaran/SM/RFD/Ulda (Paladin)
-#version 1
-#group Dogiex's AI Guide: 1-60 (Forever)
-#next 46-50 Badlands, Tanaris, Feralas (Paladin)
-
 step
     .xp 33 >>Tavoitetaso 33 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
@@ -9689,6 +9750,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Magus Olvek|r
     .turnin 96800 >>Palauta: Past Due
     .target Magus Olvek
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Paladin
+#name 43-45 Alterac, Dustwallow, Swamp + RFD (Paladin)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 45-47 Badlands, 1K Needles, Tanaris + Ulda (Paladin)
+
 step
     .goto 1424/0,-512.21,-715.09
     .fly Ironforge >>Lennä: Ironforge
@@ -10334,6 +10405,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Garek|r
     .turnin 732 >>Palauta: Tremors of the Earth
     .target Garek
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Paladin
+#name 45-47 Badlands, 1K Needles, Tanaris + Ulda (Paladin)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 47-49 Tanaris, Feralas, Badlands (Paladin)
+
 step
     .zone Darkshore >>Matkusta: Darkshore. Vaihda mannerta laivalla (Menethil Harbor - Auberdine / Theramore) ja lennä perille. Laiva Menethil Harborista Auberdineen tai lento Rut'theranista. Auberdine on länsirannikolla
 step
@@ -10713,16 +10794,6 @@ step
     >>Varaa vettä
     >>Kerää |cRXP_LOOT_Tablet of Will|r (|cRXP_PICK_Tablet of Will|r)
     .complete 1139,1
-]])
-
-RXPGuides.RegisterGuide([[
-#forever
-<< Alliance Paladin
-#name 46-50 Badlands, Tanaris, Feralas (Paladin)
-#version 1
-#group Dogiex's AI Guide: 1-60 (Forever)
-#next 50-54 Tanaris, Azshara, WPL + ZF/Mara/ST (Paladin)
-
 step
     .xp 42 >>Tavoitetaso 42 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
@@ -10996,6 +11067,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Haughty Modiste|r
     .turnin 8365 >>Palauta: Pirate Hats Ahoy!
     .target Haughty Modiste
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Paladin
+#name 47-49 Tanaris, Feralas, Badlands (Paladin)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 49-51 Blasted Lands, Searing Gorge, Swamp + ZF (Paladin)
+
 step
     .xp 43 >>Tavoitetaso 43 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
@@ -11663,6 +11744,16 @@ step
     .turnin 2583 >>Palauta: A Boar's Vitality
     .turnin 2585 >>Palauta: The Decisive Striker
     .target Bloodmage Drazial
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Paladin
+#name 49-51 Blasted Lands, Searing Gorge, Swamp + ZF (Paladin)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 51-53 Azshara, WPL, Swamp + Mara/ST (Paladin)
+
 step
     .xp 46 >>Tavoitetaso 46 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
@@ -11927,16 +12018,6 @@ step
     >>Puhu: |cRXP_FRIENDLY_Tymor|r
     .turnin 3461 >>Palauta: Return to Tymor
     .target Tymor
-]])
-
-RXPGuides.RegisterGuide([[
-#forever
-<< Alliance Paladin
-#name 50-54 Tanaris, Azshara, WPL + ZF/Mara/ST (Paladin)
-#version 1
-#group Dogiex's AI Guide: 1-60 (Forever)
-#next 54-57 Tanaris, Felwood, Barrens + BRD (Paladin)
-
 step
     .xp 46 >>Tavoitetaso 46 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
@@ -12260,6 +12341,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Commander Truesong|r
     .turnin 88809 >>Palauta: Preserving Eldarath
     .target Commander Truesong
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Paladin
+#name 51-53 Azshara, WPL, Swamp + Mara/ST (Paladin)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 53-55 Hinterlands, Tanaris, Un'Goro (Paladin)
+
 step
     .zone Wetlands >>Matkusta: Wetlands. Vaihda mannerta laivalla (Menethil Harbor - Auberdine / Theramore) ja lennä perille. Loch Modanin luoteiskulmasta Dun Algazin solan läpi Wetlandsiin. Menethil Harbor on länsirannikolla
 step
@@ -12926,6 +13017,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Atal'ai Exile|r
     .turnin 1446 >>Palauta: Jammal'an the Prophet
     .target Atal'ai Exile
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Paladin
+#name 53-55 Hinterlands, Tanaris, Un'Goro (Paladin)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 55-57 Felwood, Barrens, EPL + BRD (Paladin)
+
 step
     .goto 1417/0,-2512.95,-1239.73
     .fly Stormwind >>Lennä: Stormwind
@@ -13268,16 +13369,6 @@ step
     >>Puhu: |cRXP_FRIENDLY_Tran'rek|r
     .turnin 4504 >>Palauta: Super Sticky
     .target Tran'rek
-]])
-
-RXPGuides.RegisterGuide([[
-#forever
-<< Alliance Paladin
-#name 54-57 Tanaris, Felwood, Barrens + BRD (Paladin)
-#version 1
-#group Dogiex's AI Guide: 1-60 (Forever)
-#next 57-60 Searing Gorge, Winterspring, WPL + BRD/LBRS/DM/Scholo (Paladin)
-
 step
     .xp 51 >>Tavoitetaso 51 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
@@ -13494,6 +13585,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Arathandris Silversky|r
     .turnin 5882 >>Palauta: Salve via Hunting
     .target Arathandris Silversky
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Paladin
+#name 55-57 Felwood, Barrens, EPL + BRD (Paladin)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 57-59 Searing Gorge, Winterspring, WPL (Paladin)
+
 step
     .goto 1440/1,-284.31,2828.30
     .fly Ratchet >>Lennä: Ratchet
@@ -14845,9 +14946,10 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 << Alliance Paladin
-#name 57-60 Searing Gorge, Winterspring, WPL + BRD/LBRS/DM/Scholo (Paladin)
+#name 57-59 Searing Gorge, Winterspring, WPL (Paladin)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
+#next 59-60 Blasted Lands, Silithus, WPL + BRD/LBRS/DM/Scholo (Paladin)
 
 step
     .xp 54 >>Tavoitetaso 54 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
@@ -15317,6 +15419,15 @@ step
     >>Puhu: |cRXP_FRIENDLY_Bloodmage Lynnore|r
     .turnin 81917 >>Palauta: Chains That Bind
     .target Bloodmage Lynnore
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Paladin
+#name 59-60 Blasted Lands, Silithus, WPL + BRD/LBRS/DM/Scholo (Paladin)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+
 step
     .xp 60 >>Tavoitetaso 60 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step

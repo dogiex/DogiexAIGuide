@@ -469,6 +469,17 @@ step
     >>Puhu: |cRXP_FRIENDLY_Dirania Silvershine|r
     .turnin 3521 >>Palauta: Iverron's Antidote
     .target Dirania Silvershine
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Druid
+#name 10-13 Teldrassil, Moonglade, Darkshore (Druid)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#defaultfor NightElf
+#next 12-15 Moonglade, Alterac, Westfall (Druid)
+
 step
     .goto 1438/1,829.34,10463.91
     .trainer >>Druid-trainer (taso 10): Demoralizing Roar, Rejuvenation r2, Mark of the Wild r2, Moonfire r2
@@ -565,17 +576,6 @@ step
     >>Puhu: |cRXP_FRIENDLY_Sentinel Shayla Nightbreeze|r
     .turnin 490 >>Palauta: Bounty: Gnarlpine Furbolg
     .target Sentinel Shayla Nightbreeze
-]])
-
-RXPGuides.RegisterGuide([[
-#forever
-<< Alliance Druid
-#name 10-13 Teldrassil, Moonglade, Darkshore (Druid)
-#version 1
-#group Dogiex's AI Guide: 1-60 (Forever)
-#defaultfor NightElf
-#next 12-15 Moonglade, Alterac, Westfall (Druid)
-
 step
     .zone Darnassus >>Matkusta: Darnassus. Darnassus: lennä Rut'theran Villageen ja kulje portaalista Darnassukseen
 step
@@ -1007,11 +1007,11 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 << Alliance Druid
-#name 1-15 Zephras Isle, Moonglade, Alterac (Druid)
+#name 1-6 Zephras Isle (Druid)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
 #defaultfor Skyborne
-#next 12-15 Moonglade, Alterac, Westfall (Druid)
+#next 6-10 Zephras Isle (Druid)
 
 step
     .goto 2521,42.80,23.40
@@ -1173,6 +1173,17 @@ step
     .complete 92470,2
     .mob Ursera Scavenger
     .mob Urs'anah
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Druid
+#name 6-10 Zephras Isle (Druid)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#defaultfor Skyborne
+#next 10-14 Zephras Isle (Druid)
+
 step
     .goto 2521,42.80,23.70
     >>Puhu: |cRXP_FRIENDLY_Aetheen of the Gales|r
@@ -1366,6 +1377,17 @@ step
     >>Tapa |cRXP_ENEMY_"Badwind" Bennic|r
     .complete 92517,2
     .mob "Badwind" Bennic
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Druid
+#name 10-14 Zephras Isle (Druid)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#defaultfor Skyborne
+#next 14-15 Zephras Isle, Moonglade, Alterac (Druid)
+
 step
     .goto 2521,45.16,44.22
     .trainer >>Druid-trainer (taso 10): Demoralizing Roar, Rejuvenation r2, Mark of the Wild r2, Moonfire r2
@@ -1714,6 +1736,17 @@ step
     >>Kerää |cRXP_LOOT_Blood-Stained Bandit Mask|r (|cRXP_ENEMY_Bandit Highwayman|r)
     .complete 92685,1
     .mob Bandit Highwayman
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Druid
+#name 14-15 Zephras Isle, Moonglade, Alterac (Druid)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#defaultfor Skyborne
+#next 12-15 Moonglade, Alterac, Westfall (Druid)
+
 step
     .goto 2521,46.70,82.00
     >>Puhu: |cRXP_FRIENDLY_Aamelia Windfield|r
@@ -2072,7 +2105,7 @@ RXPGuides.RegisterGuide([[
 #name 12-15 Moonglade, Alterac, Westfall (Druid)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
-#next 15-18 Westfall, Moonglade, Darkshore + HoT (Druid)
+#next 15-17 Westfall, Moonglade, Darkshore (Druid)
 
 step
     .zone Stormwind City >>Matkusta: Stormwind City. Stormwind: lento, tai Deeprun Tram Ironforgesta
@@ -2490,10 +2523,10 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 << Alliance Druid
-#name 15-18 Westfall, Moonglade, Darkshore + HoT (Druid)
+#name 15-17 Westfall, Moonglade, Darkshore (Druid)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
-#next 18-22 Westfall, Redridge, Moonglade + VC (Druid)
+#next 17-19 Loch Modan, Moonglade, Westfall + HoT (Druid)
 
 step
     .zone Darnassus >>Matkusta: Darnassus. Vaihda mannerta laivalla (Menethil Harbor - Auberdine / Theramore) ja lennä perille. Darnassus: lennä Rut'theran Villageen ja kulje portaalista Darnassukseen
@@ -2763,6 +2796,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Captain Rugelfuss|r
     .turnin 267 >>Palauta: The Trogg Threat
     .target Captain Rugelfuss
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Druid
+#name 17-19 Loch Modan, Moonglade, Westfall + HoT (Druid)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 19-21 Redridge, Moonglade + VC (Druid)
+
 step
     .goto 1432/0,-2633.68,-5843.27
     >>Puhu: |cRXP_FRIENDLY_Captain Rugelfuss|r
@@ -3000,16 +3043,6 @@ step
     >>Puhu: |cRXP_FRIENDLY_King Magni Bronzebeard|r
     .turnin 96393 >>Palauta: Old Ironforge Incursion
     .target King Magni Bronzebeard
-]])
-
-RXPGuides.RegisterGuide([[
-#forever
-<< Alliance Druid
-#name 18-22 Westfall, Redridge, Moonglade + VC (Druid)
-#version 1
-#group Dogiex's AI Guide: 1-60 (Forever)
-#next 22-26 Darkshore, Redridge, Wetlands + RoL (Druid)
-
 step
     .goto 1455/0,-1152.39,-4821.12
     .fly Sentinel Hill >>Lennä: Sentinel Hill
@@ -3129,6 +3162,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Elaine Trias|r
     .turnin 97222 >>Palauta: Gatehouse Goods
     .target Elaine Trias
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Druid
+#name 19-21 Redridge, Moonglade + VC (Druid)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 21-23 Darkshore, Redridge (Druid)
+
 step
     .goto 1453/0,607.27,-8790.45
     .vendor >>Myy harmaat roinat ja korjaa varusteet (Gunther Weller)
@@ -3606,6 +3649,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Mathrengyl Bearwalker|r
     .turnin 98397 >>Palauta: To Darnassus
     .target Mathrengyl Bearwalker
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Druid
+#name 21-23 Darkshore, Redridge (Druid)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 23-25 Redridge, Wetlands, Darkshore + RoL (Druid)
+
 step
     .goto 1457/1,2564.03,10179.04
     .vendor >>Myy harmaat roinat (Mathrengyl Bearwalker)
@@ -4011,16 +4064,6 @@ step
     .turnin 4763 >>Palauta: The Blackwood Corrupted
     .turnin 98042 >>Palauta: It's All Fun and Games Until...
     .target Thundris Windweaver
-]])
-
-RXPGuides.RegisterGuide([[
-#forever
-<< Alliance Druid
-#name 22-26 Darkshore, Redridge, Wetlands + RoL (Druid)
-#version 1
-#group Dogiex's AI Guide: 1-60 (Forever)
-#next 26-30 Ashenvale, Duskwood, Darkshore (Druid)
-
 step
     .goto 1439/1,561.40,6343.01
     .fly Rut'theran Village >>Lennä: Rut'theran Village
@@ -4126,6 +4169,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Marshal Marris|r
     .turnin 98387 >>Palauta: Blackrock Blockade
     .target Marshal Marris
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Druid
+#name 23-25 Redridge, Wetlands, Darkshore + RoL (Druid)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 25-28 Darkshore, Wetlands, Ashenvale (Druid)
+
 step
     .goto 1433/0,-2297.77,-9284.48
     >>Puhu: |cRXP_FRIENDLY_Marshal Marris|r
@@ -4470,6 +4523,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Gelkak Gyromast|r
     .turnin 2098 >>Palauta: Gyromast's Retrieval
     .target Gelkak Gyromast
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Druid
+#name 25-28 Darkshore, Wetlands, Ashenvale (Druid)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 28-30 Duskwood, Westfall, Elwynn Forest (Druid)
+
 step
     .goto 1439/1,-772.18,7743.83
     >>Puhu: |cRXP_FRIENDLY_Gelkak Gyromast|r
@@ -4747,16 +4810,6 @@ step
     >>Puhu: |cRXP_FRIENDLY_Shindrell Swiftfire|r
     .turnin 1134 >>Palauta: Pridewings of Stonetalon
     .target Shindrell Swiftfire
-]])
-
-RXPGuides.RegisterGuide([[
-#forever
-<< Alliance Druid
-#name 26-30 Ashenvale, Duskwood, Darkshore (Druid)
-#version 1
-#group Dogiex's AI Guide: 1-60 (Forever)
-#next 30-34 Wetlands, Ashenvale, Darkshore + WC/BFD/Stocks (Druid)
-
 step
     .zone Wetlands >>Matkusta: Wetlands. Vaihda mannerta laivalla (Menethil Harbor - Auberdine / Theramore) ja lennä perille. Loch Modanin luoteiskulmasta Dun Algazin solan läpi Wetlandsiin. Menethil Harbor on länsirannikolla
 step
@@ -5309,6 +5362,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Jonathan Carevin|r
     .turnin 223 >>Palauta: Worgen in the Woods
     .target Jonathan Carevin
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Druid
+#name 28-30 Duskwood, Westfall, Elwynn Forest (Druid)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 30-32 Wetlands, Ashenvale (Druid)
+
 step
     .goto 1431/0,-1258.90,-10513.89
     .fly Sentinel Hill >>Lennä: Sentinel Hill
@@ -5834,10 +5897,10 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 << Alliance Druid
-#name 30-34 Wetlands, Ashenvale, Darkshore + WC/BFD/Stocks (Druid)
+#name 30-32 Wetlands, Ashenvale (Druid)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
-#next 34-38 Duskwood, Wetlands, Hillsbrad + RFK/Gnomer (Druid)
+#next 32-34 Ashenvale, Darkshore, Barrens + WC/BFD/Stocks (Druid)
 
 step
     .xp 23 >>Tavoitetaso 23 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
@@ -6162,6 +6225,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Talen|r
     .turnin 1009 >>Palauta: Ruuzel
     .target Talen
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Druid
+#name 32-34 Ashenvale, Darkshore, Barrens + WC/BFD/Stocks (Druid)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 34-36 Duskwood, Wetlands, Hillsbrad + RFK/Gnomer (Druid)
+
 step
     .goto 1440/1,-284.31,2828.30
     .fly Auberdine >>Lennä: Auberdine
@@ -6662,10 +6735,10 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 << Alliance Druid
-#name 34-38 Duskwood, Wetlands, Hillsbrad + RFK/Gnomer (Druid)
+#name 34-36 Duskwood, Wetlands, Hillsbrad + RFK/Gnomer (Druid)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
-#next 38-42 1K Needles, Desolace, STV + Exc. Site/Dalaran (Druid)
+#next 36-38 Dun Morogh, Arathi, 1K Needles (Druid)
 
 step
     .goto 1431/0,-1151.17,-10559.07
@@ -7481,6 +7554,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Ozzie Togglevolt|r
     .turnin 2962 >>Palauta: The Only Cure is More Green Glow
     .target Ozzie Togglevolt
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Druid
+#name 36-38 Dun Morogh, Arathi, 1K Needles (Druid)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 38-40 1K Needles, Desolace, STV (Druid)
+
 step
     .xp 30 >>Tavoitetaso 30 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
@@ -8018,10 +8101,10 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 << Alliance Druid
-#name 38-42 1K Needles, Desolace, STV + Exc. Site/Dalaran (Druid)
+#name 38-40 1K Needles, Desolace, STV (Druid)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
-#next 42-46 Alterac, Dustwallow, Swamp + SM/RFD/Ulda (Druid)
+#next 40-42 STV, Alterac, Hillsbrad + Exc. Site/Dalaran (Druid)
 
 step
     .xp 30 >>Tavoitetaso 30 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
@@ -8772,6 +8855,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Drizzlik|r
     .turnin 577 >>Palauta: Some Assembly Required
     .target Drizzlik
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Druid
+#name 40-42 STV, Alterac, Hillsbrad + Exc. Site/Dalaran (Druid)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 42-44 Alterac, Dustwallow, Swamp + SM (Druid)
+
 step
     .goto 1434/0,414.94,-14469.98
     >>Puhu: |cRXP_FRIENDLY_Drizzlik|r
@@ -9233,10 +9326,10 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 << Alliance Druid
-#name 42-46 Alterac, Dustwallow, Swamp + SM/RFD/Ulda (Druid)
+#name 42-44 Alterac, Dustwallow, Swamp + SM (Druid)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
-#next 46-50 Tanaris, Feralas, Badlands + ZF (Druid)
+#next 44-46 Swamp, Desolace, Badlands + RFD/Ulda (Druid)
 
 step
     +|cRXP_WARN_Dungeon: Scarlet Monastery|r (suositus taso 34+, ryhmä). Seuraavat askeleet hakevat puuttuvat dungeon-questit, vievät sisäänkäynnille (Tirisfal Glades) ja palauttavat questit. Etsi ryhmä jo matkalla. Jos et tee dungeonia, ohita nämä askeleet.
@@ -9829,6 +9922,16 @@ step
     .turnin 1398 >>Palauta: Driftwood
     .accept 1425 >>Ota: Deliver the Shipment
     .target Watcher Biggs
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Druid
+#name 44-46 Swamp, Desolace, Badlands + RFD/Ulda (Druid)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 46-48 Tanaris, Feralas, Badlands (Druid)
+
 step
     .zone Darkshore >>Matkusta: Darkshore. Vaihda mannerta laivalla (Menethil Harbor - Auberdine / Theramore) ja lennä perille. Laiva Menethil Harborista Auberdineen tai lento Rut'theranista. Auberdine on länsirannikolla
 step
@@ -10665,10 +10768,10 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 << Alliance Druid
-#name 46-50 Tanaris, Feralas, Badlands + ZF (Druid)
+#name 46-48 Tanaris, Feralas, Badlands (Druid)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
-#next 50-54 Dustwallow, Azshara, Un'Goro + Mara/ST (Druid)
+#next 48-50 Hinterlands, STV, Blasted Lands + ZF (Druid)
 
 step
     .xp 43 >>Tavoitetaso 43 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
@@ -11221,6 +11324,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Tove Redstone|r
     .turnin 86615 >>Palauta: Treaty Obligations
     .target Tove Redstone
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Druid
+#name 48-50 Hinterlands, STV, Blasted Lands + ZF (Druid)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 50-52 Dustwallow, Azshara, Un'Goro + Mara (Druid)
+
 step
     .xp 44 >>Tavoitetaso 44 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
@@ -11816,10 +11929,10 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 << Alliance Druid
-#name 50-54 Dustwallow, Azshara, Un'Goro + Mara/ST (Druid)
+#name 50-52 Dustwallow, Azshara, Un'Goro + Mara (Druid)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
-#next 54-57 Tanaris, Felwood, Barrens + BRD (Druid)
+#next 52-54 Dustwallow, Blasted Lands, Swamp + ST (Druid)
 
 step
     .xp 47 >>Tavoitetaso 47 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
@@ -12236,6 +12349,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Archmage Tervosh|r
     .turnin 7070 >>Palauta: Shadowshard Fragments
     .target Archmage Tervosh
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Druid
+#name 52-54 Dustwallow, Blasted Lands, Swamp + ST (Druid)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 54-56 Tanaris, Felwood, Barrens (Druid)
+
 step
     .zone Wetlands >>Matkusta: Wetlands. Vaihda mannerta laivalla (Menethil Harbor - Auberdine / Theramore) ja lennä perille. Loch Modanin luoteiskulmasta Dun Algazin solan läpi Wetlandsiin. Menethil Harbor on länsirannikolla
 step
@@ -13042,10 +13165,10 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 << Alliance Druid
-#name 54-57 Tanaris, Felwood, Barrens + BRD (Druid)
+#name 54-56 Tanaris, Felwood, Barrens (Druid)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
-#next 57-60 Searing Gorge, Winterspring, WPL + BRD/LBRS/DM/Scholo (Druid)
+#next 56-58 WPL, Tanaris, Un'Goro + BRD (Druid)
 
 step
     .xp 51 >>Tavoitetaso 51 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
@@ -13734,6 +13857,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Kirsta Deepshadow|r
     .turnin 6023 >>Palauta: Unfinished Business
     .target Kirsta Deepshadow
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Druid
+#name 56-58 WPL, Tanaris, Un'Goro + BRD (Druid)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 58-60 Winterspring, WPL, EPL + BRD (Druid)
+
 step
     .goto 1422/0,-1815.03,2561.13
     >>Puhu: |cRXP_FRIENDLY_Kirsta Deepshadow|r
@@ -14547,15 +14680,6 @@ step
     .isOnQuest 3463
     .turnin 3463 >>Palauta: Set Them Ablaze!
     .target Squire Maltrake
-]])
-
-RXPGuides.RegisterGuide([[
-#forever
-<< Alliance Druid
-#name 57-60 Searing Gorge, Winterspring, WPL + BRD/LBRS/DM/Scholo (Druid)
-#version 1
-#group Dogiex's AI Guide: 1-60 (Forever)
-
 step
     .xp 54 >>Tavoitetaso 54 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
@@ -14720,6 +14844,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Salfa|r
     .turnin 8464 >>Palauta: Winterfall Activity
     .target Salfa
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Druid
+#name 58-60 Winterspring, WPL, EPL + BRD (Druid)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 60 Searing Gorge, Silithus, WPL + LBRS/DM/Scholo/Strat (Druid)
+
 step
     .zone Wetlands >>Matkusta: Wetlands. Vaihda mannerta laivalla (Menethil Harbor - Auberdine / Theramore) ja lennä perille. Loch Modanin luoteiskulmasta Dun Algazin solan läpi Wetlandsiin. Menethil Harbor on länsirannikolla
 step
@@ -15052,6 +15186,15 @@ step
     >>Dungeonin sisällä - Puhu: |cRXP_FRIENDLY_Lokhtos Darkbargainer|r
     .turnin 7604 >>Palauta: A Binding Contract
     .target Lokhtos Darkbargainer
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Druid
+#name 60 Searing Gorge, Silithus, WPL + LBRS/DM/Scholo/Strat (Druid)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+
 step
     +|cRXP_WARN_Dungeon: Blackrock Spire|r (suositus taso 57+, ryhmä). Seuraavat askeleet hakevat puuttuvat dungeon-questit, vievät sisäänkäynnille (Searing Gorge) ja palauttavat questit. Etsi ryhmä jo matkalla. Jos et tee dungeonia, ohita nämä askeleet.
 step
