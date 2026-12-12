@@ -554,15 +554,15 @@ RXPGuides.RegisterGuide([[
 step
     .zone Duskwood >>Matkusta: Duskwood. Elwynnin kaakkoiskulmasta etelään Duskwoodiin. Darkshire on itäosassa
 step
-    .goto 1431/0,714.53,-10227.87
+    .goto 1431/0,714.53,-10226.07
     >>Puhu: |cRXP_FRIENDLY_Ada Gelhardt|r
     .accept 95771 >>Ota: A Taste of Darkness
     .target Ada Gelhardt
 step
-    .goto 1431/0,714.53,-10227.87
+    .goto 1431/0,714.53,-10226.07
     >>Suorita questin tavoite
 step
-    .goto 1431/0,714.53,-10227.87
+    .goto 1431/0,714.53,-10226.07
     >>Puhu: |cRXP_FRIENDLY_Ada Gelhardt|r
     .turnin 95771 >>Palauta: A Taste of Darkness
     .target Ada Gelhardt
@@ -1808,15 +1808,15 @@ step
 step
     .zone Duskwood >>Matkusta: Duskwood. Elwynnin kaakkoiskulmasta etelään Duskwoodiin. Darkshire on itäosassa
 step
-    .goto 1431/0,714.53,-10227.87
+    .goto 1431/0,714.53,-10226.07
     >>Puhu: |cRXP_FRIENDLY_Ada Gelhardt|r
     .accept 95771 >>Ota: A Taste of Darkness
     .target Ada Gelhardt
 step
-    .goto 1431/0,714.53,-10227.87
+    .goto 1431/0,714.53,-10226.07
     >>Suorita questin tavoite
 step
-    .goto 1431/0,714.53,-10227.87
+    .goto 1431/0,714.53,-10226.07
     >>Puhu: |cRXP_FRIENDLY_Ada Gelhardt|r
     .turnin 95771 >>Palauta: A Taste of Darkness
     .target Ada Gelhardt
@@ -3848,12 +3848,14 @@ step
     .goto 1439/1,387.17,5647.83
     >>Tapa |cRXP_ENEMY_Rabid Thistle Bear|r
     >>Kerää |cRXP_LOOT_Anaya's Pendant|r (|cRXP_ENEMY_Anaya Dawnrunner|r)
-    >>Kerää |cRXP_LOOT_Feather of Jai'vhanel|r (|cRXP_ENEMY_Jai'vhanel|r)
     .complete 2138,1
     .complete 963,1
-    .complete 98025,1
     .mob Rabid Thistle Bear
     .mob Anaya Dawnrunner
+step
+    .goto 1439/1,46.57,5669.67
+    >>Kerää |cRXP_LOOT_Feather of Jai'vhanel|r (|cRXP_ENEMY_Jai'vhanel|r)
+    .complete 98025,1
     .mob Jai'vhanel
 step
     .goto 1439/1,583.67,5237.37
@@ -3919,16 +3921,16 @@ step
     .goto 1439/1,472.32,6438.20
     >>Puhu: |cRXP_FRIENDLY_Sentinel Glynda Nal'Shea|r
     .turnin 4740 >>Palauta: WANTED: Murkdeep!
+    .target Sentinel Glynda Nal'Shea
+step
+    .goto 1439/1,472.32,6438.20
+    >>Puhu: |cRXP_FRIENDLY_Sentinel Glynda Nal'Shea|r
     .turnin 98025 >>Palauta: WANTED: Jai'vhanel
     .target Sentinel Glynda Nal'Shea
 step
     .goto 1439/1,400.27,6438.20
     >>Puhu: |cRXP_FRIENDLY_Tharnariun Treetender|r
     .turnin 2138 >>Palauta: Cleansing of the Infected
-    .target Tharnariun Treetender
-step
-    .goto 1439/1,400.27,6438.20
-    >>Puhu: |cRXP_FRIENDLY_Tharnariun Treetender|r
     .accept 2139 >>Ota: Tharnariun's Hope
     .target Tharnariun Treetender
 step
@@ -4047,6 +4049,16 @@ step
     .goto 1439/1,498.52,6429.47
     >>Puhu: |cRXP_FRIENDLY_Barithras Moonshade|r
     .turnin 947 >>Palauta: Cave Mushrooms
+    .target Barithras Moonshade
+step
+    .goto 1439/1,436.29,6542.56
+    .trainer >>|cRXP_WARN_Ammatti: Mining 125+|r. Opettele Expert Mining (max 225) ja uudet reseptit: |cRXP_FRIENDLY_Kurdram Stonehammer|r
+    .skill mining,<125,1
+    .skill mining,225,1,1
+    .target Kurdram Stonehammer
+step
+    .goto 1439/1,498.52,6429.47
+    >>Puhu: |cRXP_FRIENDLY_Barithras Moonshade|r
     .accept 948 >>Ota: Onu
     .target Barithras Moonshade
 step
@@ -4104,12 +4116,6 @@ step
 step
     .hs >>Hearthstone: Innkeeper Shaussiy
     .cooldown item,6948,>0
-step
-    .goto 1439/1,436.29,6542.56
-    .trainer >>|cRXP_WARN_Ammatti: Mining 125+|r. Opettele Expert Mining (max 225) ja uudet reseptit: |cRXP_FRIENDLY_Kurdram Stonehammer|r
-    .skill mining,<125,1
-    .skill mining,225,1,1
-    .target Kurdram Stonehammer
 step
     .goto 1439/1,491.97,6582.30
     >>Puhu: |cRXP_FRIENDLY_Thundris Windweaver|r
@@ -7664,7 +7670,7 @@ step
     .accept 92872 >>Ota: Dutiful Steps
     .target Caretaker Alaric
 step
-    .goto 1417/0,-1406.67,-1760.53
+    .goto 1417/0,-1403.07,-1760.53
     >>Pouch of Tomb Dust thrown into the sea behind Stromgarde
     .complete 92872,1
 step
@@ -8875,7 +8881,7 @@ step
     .accept 205 >>Ota: Troll Witchery
     .target Brother Nimetz
 step
-    .goto 1434/0,-497.58,-11964.28
+    .goto 1434/0,-491.20,-11964.28
     >>Kerää |cRXP_LOOT_Drum of Crude Oil|r (|cRXP_ENEMY_Venture Co. Mechanic|r, |cRXP_PICK_Drum of Crude Oil|r)
     .complete 97420,1
     .mob Venture Co. Mechanic
@@ -12232,7 +12238,7 @@ step
     .complete 89013,1
     .mob Honey Wasp
 step
-    .goto 1447/1,-5011.31,3383.92
+    .goto 1447/1,-5016.38,3383.92
     >>Kerää |cRXP_LOOT_Lord Sarthiss' Head|r (|cRXP_ENEMY_Lord Sarthiss|r)
     >>Kerää |cRXP_LOOT_Eldarath Relic|r (|cRXP_ENEMY_Spitelash Siren|r, |cRXP_ENEMY_Spitelash Myrmidon|r, |cRXP_ENEMY_Spitelash Serpent Guard|r)
     .complete 88809,2
@@ -12333,7 +12339,7 @@ step
     .accept 81885 >>Ota: The Ritual
     .target Aeonas the Vindicated
 step
-    .goto 1448/1,-945.83,5140.00
+    .goto 1448/1,-945.83,5136.17
     >>Complete the Ritual
     .complete 81885,1
 step

@@ -794,7 +794,7 @@ step
     .turnin 433 >>Palauta: The Public Servant
     .target Senator Mehr Stonehallow
 step
-    .goto 1426/0,-1719.29,-5673.07
+    .goto 1426/0,-1719.29,-5669.78
     >>Kerää |cRXP_LOOT_Pristine Leopard Pelt|r (|cRXP_ENEMY_Elder Snow Leopard|r)
     .complete 95212,1
     .mob Elder Snow Leopard
@@ -1972,21 +1972,21 @@ step
     .accept 92462 >>Ota: Infestation Investigation
     .target Elatrell Featherlight
 step
-    .goto 2521,43.90,26.20
+    .goto 2521,44.90,24.90
     >>Tapa |cRXP_ENEMY_Pesky Cirrusfly|r
     .complete 92462,1
     .mob Pesky Cirrusfly
+step
+    .goto 2521,43.80,24.10
+    >>Puhu: |cRXP_FRIENDLY_Halaan Hawk-Eye|r
+    .accept 94414 >>Ota: The Anchors of Zephras
+    .target Halaan Hawk-Eye
 step
     .goto 2521,43.40,24.80
     >>Puhu: |cRXP_FRIENDLY_Elatrell Featherlight|r
     .turnin 92462 >>Palauta: Infestation Investigation
     .accept 92463 >>Ota: The Cirrusfly Queen
     .target Elatrell Featherlight
-step
-    .goto 2521,43.80,24.10
-    >>Puhu: |cRXP_FRIENDLY_Halaan Hawk-Eye|r
-    .accept 94414 >>Ota: The Anchors of Zephras
-    .target Halaan Hawk-Eye
 step
     .goto 2521,42.00,23.50
     >>Puhu: |cRXP_FRIENDLY_Rorian the Dayseeker|r
@@ -1999,12 +1999,9 @@ step
     .accept 92465 >>Ota: Agitators
     .target Yala Windwatcher
 step
-    .goto 2521,47.00,22.30
-    >>Tapa |cRXP_ENEMY_Roiling Winds|r
+    .goto 2521,47.10,21.90
     >>Tapa |cRXP_ENEMY_Juvenile Vuldren|r
-    .complete 92465,2
     .complete 92461,1
-    .mob Roiling Winds
     .mob Juvenile Vuldren
 step
     .goto 2521,42.00,23.50
@@ -2063,7 +2060,7 @@ step
     .accept 92544 >>Ota: Al'Aketh Thugs
     .target Hanaa Nightwind
 step
-    .goto 2521,38.10,30.70
+    .goto 2521,38.10,30.60
     >>Tapa |cRXP_ENEMY_Al'Aketh Neophyte|r
     >>Tapa |cRXP_ENEMY_Al'Aketh Brute|r
     >>Kerää |cRXP_LOOT_Scrawny Ursera Claw|r (|cRXP_ENEMY_Scrawny Ursera|r)
@@ -2088,14 +2085,13 @@ step
     .turnin 93552 >>Palauta: Harvesting Windstones
     .target Dalia the Collector
 step
-    .goto 2521,46.40,21.60
+    .goto 2521,44.50,21.60
+    >>Tapa |cRXP_ENEMY_Roiling Winds|r
     >>Tapa |cRXP_ENEMY_Al'Aketh Convert|r
+    .complete 92465,2
     .complete 92465,1
+    .mob Roiling Winds
     .mob Al'Aketh Convert
-step
-    .goto 2521,41.55,23.68
-    .trainer >>Mage-trainer (taso 6): Fire Blast, Fireball r2
-    .target Dorii Brightwhisper
 step
     .goto 2521,47.20,22.00
     >>Puhu: |cRXP_FRIENDLY_Yala Windwatcher|r
@@ -2107,6 +2103,10 @@ step
     >>Puhu: |cRXP_FRIENDLY_Rorian the Dayseeker|r
     .turnin 92469 >>Palauta: Return to Rorian
     .target Rorian the Dayseeker
+step
+    .goto 2521,41.55,23.68
+    .trainer >>Mage-trainer (taso 6): Fire Blast, Fireball r2
+    .target Dorii Brightwhisper
 step
     .goto 2521,39.80,27.20
     >>Tapa |cRXP_ENEMY_Ursera Scavenger|r
@@ -2253,13 +2253,13 @@ step
     .target Zerril Softbreeze
 step
     .goto 2521,44.00,42.60
-    >>Kerää |cRXP_LOOT_Small Egg|r (|cRXP_ENEMY_Galestrider|r, |cRXP_ENEMY_Shadowgale Ursera|r, |cRXP_ENEMY_Highlands Ursera|r)
+    >>Kerää |cRXP_LOOT_Small Egg|r (|cRXP_ENEMY_Galestrider|r, |cRXP_ENEMY_Cloudrunner|r, |cRXP_ENEMY_Shadowgale Ursera|r)
     >>Kerää |cRXP_LOOT_Strider Meat|r (|cRXP_ENEMY_Galestrider|r)
     .complete 92553,1
     .complete 92553,2
     .mob Galestrider
+    .mob Cloudrunner
     .mob Shadowgale Ursera
-    .mob Highlands Ursera
 step
     .goto 2521,43.90,43.80
     >>Puhu: |cRXP_FRIENDLY_Zerril Softbreeze|r
@@ -2331,7 +2331,7 @@ step
     .accept 92528 >>Ota: Among the Faithful
     .target Missionary Jasaan
 step
-    .goto 2521,48.50,53.90
+    .goto 2521,48.60,54.20
     >>Learn about the cultists' plans
     >>Tapa |cRXP_ENEMY_Wardrobe|r
     .complete 92528,2
@@ -2688,7 +2688,7 @@ step
     .turnin 94489 >>Palauta: The Wounds of Betrayal
     .target Elegael Thornpaw
 step
-    .goto 2521,62.10,46.60
+    .goto 2521,64.00,46.50
     >>Kerää |cRXP_LOOT_Al'Aketh Cultist's Ear|r (|cRXP_ENEMY_Al'Aketh Guardian|r, |cRXP_ENEMY_Al'Aketh Spiritcaller|r, |cRXP_ENEMY_Al'Aketh Blademaster|r)
     .complete 93165,1
     .mob Al'Aketh Guardian
@@ -4540,19 +4540,20 @@ step
     >>Tapa |cRXP_ENEMY_Rabid Thistle Bear|r
     >>Kerää |cRXP_LOOT_Anaya's Pendant|r (|cRXP_ENEMY_Anaya Dawnrunner|r)
     >>Kerää |cRXP_LOOT_Highborne Relic|r (|cRXP_ENEMY_Writhing Highborne|r, |cRXP_ENEMY_Wailing Highborne|r, |cRXP_ENEMY_Cursed Highborne|r)
-    >>Kerää |cRXP_LOOT_Feather of Jai'vhanel|r (|cRXP_ENEMY_Jai'vhanel|r)
     .complete 2138,1
     .complete 963,1
     .complete 958,1
-    .complete 98025,1
     .mob Rabid Thistle Bear
     .mob Anaya Dawnrunner
     .mob Writhing Highborne
     .mob Wailing Highborne
 step
-    .goto 1439/1,164.47,5634.73
+    .goto 1439/1,46.57,5669.67
+    >>Kerää |cRXP_LOOT_Feather of Jai'vhanel|r (|cRXP_ENEMY_Jai'vhanel|r)
     >>Käytä / kerää: |cRXP_PICK_Ancient Flame|r
+    .complete 98025,1
     .complete 957,1
+    .mob Jai'vhanel
 step
     .goto 1439/1,583.67,5237.37
     >>Klikkaa: |cRXP_PICK_Beached Sea Creature|r
@@ -8456,7 +8457,7 @@ step
     .accept 92872 >>Ota: Dutiful Steps
     .target Caretaker Alaric
 step
-    .goto 1417/0,-1406.67,-1760.53
+    .goto 1417/0,-1403.07,-1760.53
     >>Pouch of Tomb Dust thrown into the sea behind Stromgarde
     .complete 92872,1
 step
@@ -9628,7 +9629,7 @@ step
     .accept 205 >>Ota: Troll Witchery
     .target Brother Nimetz
 step
-    .goto 1434/0,-497.58,-11964.28
+    .goto 1434/0,-491.20,-11964.28
     >>Kerää |cRXP_LOOT_Drum of Crude Oil|r (|cRXP_ENEMY_Venture Co. Mechanic|r, |cRXP_PICK_Drum of Crude Oil|r)
     .complete 97420,1
     .mob Venture Co. Mechanic
@@ -13097,7 +13098,7 @@ step
     .complete 89013,1
     .mob Honey Wasp
 step
-    .goto 1447/1,-5011.31,3383.92
+    .goto 1447/1,-5016.38,3383.92
     >>Kerää |cRXP_LOOT_Lord Sarthiss' Head|r (|cRXP_ENEMY_Lord Sarthiss|r)
     >>Kerää |cRXP_LOOT_Eldarath Relic|r (|cRXP_ENEMY_Spitelash Siren|r, |cRXP_ENEMY_Spitelash Myrmidon|r, |cRXP_ENEMY_Spitelash Serpent Guard|r)
     .complete 88809,2
@@ -13134,37 +13135,31 @@ step
     .accept 3461 >>Ota: Return to Tymor
     .target Pilot Xiggs Fuselighter
 step
-    .goto 1447/1,-6852.02,4273.19
-    >>Kerää |cRXP_LOOT_Glittering Dust|r (|cRXP_ENEMY_Blood Elf Arcanist|r, |cRXP_ENEMY_Blood Elf Reclaimer|r, |cRXP_ENEMY_Blood Elf Surveyor|r)
+    .goto 1447/1,-6228.31,4286.72
+    >>Kerää |cRXP_LOOT_Glittering Dust|r (|cRXP_ENEMY_Blood Elf Reclaimer|r, |cRXP_ENEMY_Blood Elf Surveyor|r, |cRXP_ENEMY_Blood Elf Arcanist|r)
     .complete 8251,1
-    .mob Blood Elf Arcanist
     .mob Blood Elf Reclaimer
     .mob Blood Elf Surveyor
-step
-    .goto 1447/1,-6461.57,4479.45
-    >>Tapa |cRXP_ENEMY_Legashi Rogue|r
-    >>Tapa |cRXP_ENEMY_Legashi Hellcaller|r
-    >>Tapa |cRXP_ENEMY_Legashi Satyr|r
-    .complete 86746,2
-    .complete 86746,3
-    .complete 86746,1
-    .mob Legashi Rogue
-    .mob Legashi Hellcaller
-    .mob Legashi Satyr
+    .mob Blood Elf Arcanist
 step
     .goto 1447/1,-5989.98,4604.55
     >>Puhu: |cRXP_FRIENDLY_Kim'jael|r
     .accept 3601 >>Ota: Kim'jael Indeed!
     .target Kim'jael
 step
-    .goto 1447/1,-6238.45,4496.35
+    .goto 1447/1,-6319.58,4520.02
+    >>Tapa |cRXP_ENEMY_Legashi Satyr|r
     >>Kerää |cRXP_LOOT_Kim'Jael's Compass|r (|cRXP_PICK_Kim'jael's Equipment|r)
     >>Kerää |cRXP_LOOT_Kim'Jael's Scope|r (|cRXP_PICK_Kim'jael's Equipment|r)
     >>Kerää |cRXP_LOOT_Kim'Jael's Stuffed Chicken|r (|cRXP_PICK_Kim'jael's Equipment|r)
-    >>Kerää |cRXP_LOOT_Kim'Jael's Wizzlegoober|r (|cRXP_PICK_Kim'jael's Equipment|r)
+    .complete 86746,1
     .complete 3601,1
     .complete 3601,2
     .complete 3601,3
+    .mob Legashi Satyr
+step
+    .goto 1447/1,-6238.45,4496.35
+    >>Kerää |cRXP_LOOT_Kim'Jael's Wizzlegoober|r (|cRXP_PICK_Kim'jael's Equipment|r)
     .complete 3601,4
 step
     .goto 1447/1,-5989.98,4604.55
@@ -13173,17 +13168,13 @@ step
     .accept 5534 >>Ota: Kim'jael's "Missing" Equipment
     .target Kim'jael
 step
-    .goto 1447/1,-5548.82,3870.82
-    >>Kerää |cRXP_LOOT_Some Rune|r (|cRXP_ENEMY_Spitelash Siren|r, |cRXP_ENEMY_Spitelash Myrmidon|r, |cRXP_ENEMY_Spitelash Battlemaster|r)
-    .complete 5534,1
-    .mob Spitelash Siren
-    .mob Spitelash Myrmidon
-    .mob Spitelash Battlemaster
-step
-    .goto 1447/1,-5406.83,4026.36
-    >>Puhu: |cRXP_FRIENDLY_Ekkal|r
-    .turnin 86746 >>Palauta: The Legashi Threat
-    .target Ekkal
+    .goto 1447/1,-5903.77,4641.75
+    >>Tapa |cRXP_ENEMY_Legashi Rogue|r
+    >>Tapa |cRXP_ENEMY_Legashi Hellcaller|r
+    .complete 86746,2
+    .complete 86746,3
+    .mob Legashi Rogue
+    .mob Legashi Hellcaller
 step
     .goto 1447/1,-4757.77,3982.40
     >>Puhu: |cRXP_FRIENDLY_Archmage Xylem|r
@@ -13201,6 +13192,18 @@ step
     .turnin 8252 >>Palauta: The Siren's Coral
     .accept 8253 >>Ota: Destroy Morphaz
     .target Archmage Xylem
+step
+    .goto 1447/1,-5406.83,4026.36
+    >>Puhu: |cRXP_FRIENDLY_Ekkal|r
+    .turnin 86746 >>Palauta: The Legashi Threat
+    .target Ekkal
+step
+    .goto 1447/1,-5548.82,3870.82
+    >>Kerää |cRXP_LOOT_Some Rune|r (|cRXP_ENEMY_Spitelash Siren|r, |cRXP_ENEMY_Spitelash Myrmidon|r, |cRXP_ENEMY_Spitelash Battlemaster|r)
+    .complete 5534,1
+    .mob Spitelash Siren
+    .mob Spitelash Myrmidon
+    .mob Spitelash Battlemaster
 step
     .goto 1447/1,-5989.98,4604.55
     >>Puhu: |cRXP_FRIENDLY_Kim'jael|r

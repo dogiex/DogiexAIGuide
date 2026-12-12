@@ -747,7 +747,7 @@ step
     .turnin 433 >>Palauta: The Public Servant
     .target Senator Mehr Stonehallow
 step
-    .goto 1426/0,-1719.29,-5673.07
+    .goto 1426/0,-1719.29,-5669.78
     >>Kerää |cRXP_LOOT_Pristine Leopard Pelt|r (|cRXP_ENEMY_Elder Snow Leopard|r)
     .complete 95212,1
     .mob Elder Snow Leopard
@@ -2407,19 +2407,20 @@ step
     >>Tapa |cRXP_ENEMY_Rabid Thistle Bear|r
     >>Kerää |cRXP_LOOT_Anaya's Pendant|r (|cRXP_ENEMY_Anaya Dawnrunner|r)
     >>Kerää |cRXP_LOOT_Highborne Relic|r (|cRXP_ENEMY_Writhing Highborne|r, |cRXP_ENEMY_Wailing Highborne|r, |cRXP_ENEMY_Cursed Highborne|r)
-    >>Kerää |cRXP_LOOT_Feather of Jai'vhanel|r (|cRXP_ENEMY_Jai'vhanel|r)
     .complete 2138,1
     .complete 963,1
     .complete 958,1
-    .complete 98025,1
     .mob Rabid Thistle Bear
     .mob Anaya Dawnrunner
     .mob Writhing Highborne
     .mob Wailing Highborne
 step
-    .goto 1439/1,164.47,5634.73
+    .goto 1439/1,46.57,5669.67
+    >>Kerää |cRXP_LOOT_Feather of Jai'vhanel|r (|cRXP_ENEMY_Jai'vhanel|r)
     >>Käytä / kerää: |cRXP_PICK_Ancient Flame|r
+    .complete 98025,1
     .complete 957,1
+    .mob Jai'vhanel
 step
     .goto 1439/1,583.67,5237.37
     >>Klikkaa: |cRXP_PICK_Beached Sea Creature|r
@@ -6535,7 +6536,7 @@ step
     .accept 92872 >>Ota: Dutiful Steps
     .target Caretaker Alaric
 step
-    .goto 1417/0,-1406.67,-1760.53
+    .goto 1417/0,-1403.07,-1760.53
     >>Pouch of Tomb Dust thrown into the sea behind Stromgarde
     .complete 92872,1
 step
@@ -6927,7 +6928,7 @@ step
 step
     .zone Thousand Needles >>Matkusta: Thousand Needles. Feralasin Thalanaarista itään tai Tanarisista pohjoiseen Thousand Needlesiin
 step
-    .goto 1441/1,-2039.33,-5134.13
+    .goto 1441/1,-2039.33,-5140.00
     >>Kerää |cRXP_LOOT_Eye of the Tempest|r (|cRXP_ENEMY_Ravaging Tempest (elite, ryhmä)|r)
     .complete 96135,1
 step
@@ -7905,7 +7906,7 @@ step
     .accept 205 >>Ota: Troll Witchery
     .target Brother Nimetz
 step
-    .goto 1434/0,-497.58,-11964.28
+    .goto 1434/0,-491.20,-11964.28
     >>Kerää |cRXP_LOOT_Drum of Crude Oil|r (|cRXP_ENEMY_Venture Co. Mechanic|r, |cRXP_PICK_Drum of Crude Oil|r)
     .complete 97420,1
     .mob Venture Co. Mechanic
@@ -8876,7 +8877,7 @@ step
     .accept 95753 >>Ota: Challenge of the Desert Wolf
     .target Odd Totem
 step
-    .goto 1446/1,-3372.05,-7613.80
+    .goto 1446/1,-3378.95,-7613.80
     >>Reach Old Totem
     .complete 95753,1
 step
@@ -11227,7 +11228,7 @@ step
     .complete 89013,1
     .mob Honey Wasp
 step
-    .goto 1447/1,-5011.31,3383.92
+    .goto 1447/1,-5016.38,3383.92
     >>Kerää |cRXP_LOOT_Lord Sarthiss' Head|r (|cRXP_ENEMY_Lord Sarthiss|r)
     >>Kerää |cRXP_LOOT_Eldarath Relic|r (|cRXP_ENEMY_Spitelash Siren|r, |cRXP_ENEMY_Spitelash Myrmidon|r, |cRXP_ENEMY_Spitelash Serpent Guard|r)
     .complete 88809,2
