@@ -1,19 +1,20 @@
-Dogiex's AI Guide: 1-60 (Forever) v4.26
+Dogiex's AI Guide: 1-60 (Forever) v4.27
 
-Tason 60 loppuosa pienempiin lukuihin (käyttäjän valinta).
+Päivittäinen päivitys uuteen quest-dataan (QuestieDB 1.1.14).
 
-- Reitin loppuosa tasolla 60 (Blackrock Depths, Blackrock Spire, Dire Maul, Scholomance, Stratholme ja niiden questit) oli ennen yksi valtava luku (simuloituna noin 13 tuntia, Alliancella jopa 23). Nyt se on jaettu 2-3 lukuun: "60 (1/3) ...", "60 (2/3) ..." jne., kukin noin 35-160 askelta.
-- Lukujen tasot olettavat, että teet reitin dungeonit (dungeonin tapot antavat paljon XP:tä). Jos ohitat dungeonit, olet loppupuolella jopa 4-5 tasoa luvun nimeä alempana. Jatka silti seuraavaan lukuun. Tämä on kerrottu myös LUEMINUT-tiedostossa.
-- Reitti, askeleet ja niiden järjestys ovat täsmälleen samat kuin v4.25:ssä. Questit, class- ja dungeon-kattavuus ja simuloitu aika ennallaan.
-
-HUOM: jos olet jo tason 60 luvussa, valitse "60 (1/n) ..." -luku ja jatka siitä, koska vanhan loppuluvun nimi muuttui.
+- In Demand - Blackrock Legal Records (96075, Blackrock Spire) jää pois kaikilta luokilta: QuestieDB merkitsi In Demand -questit viikoittaisiksi (toistettavia) ja toistensa vaihtoehdoiksi. Blackrock Spiren dungeon-questeja on siksi yksi vähemmän.
+- Alliance Priest: Divine Grace (94775/94776) on nyt vain Humanille ja Confounding Flash (94823) vain Gnomelle, joten ne jäävät pois Coldridgen (Dwarf) ja Shadowglenin (Night Elf) aloituksista.
+- Horde, kaikki luokat: Winter Frontier Fishery (91610) ja Deadliest Catch (91611) tulivat reitille kalastusta osaaville (ehdollisia ammattiaskelia; data lisäsi Fishing-vaatimuksen).
+- Reittisiirtymät (data muutti reittiä hieman, kattavuus ennallaan): Alliance Druidilta pois Hungry! (1177), Alliance Shamanilta pois ammattiquest Could I get a Fishing Flier? (8229, kalastus), Horde Warriorilla Assisting Arch Druid Runetotem vaihtui toiseen versioon (3762 -> 3784).
+- Questien nimiä päivittyi datasta (esim. A Lack of Fear -> Chastise).
+- Simuloitu aika tasolle 60 ennallaan (Horde -0,0 %, Alliance -0,1 %).
 
 Validointi 0 virhettä ja Lua-latauskoe kaikille faction- ja luokkayhdistelmille.
 
 Korjatut issuet: ei.
 
-Quest-data: QuestieDB (Forever), commit cca5535 (1.1.13), ennallaan. Opasta ei ole pelitestattu kokonaisuutena.
+Quest-data: QuestieDB (Forever), commit 1fe38c7 (1.1.14). Opasta ei ole pelitestattu kokonaisuutena.
 
 Asennus: poista vanhat kansiot ja pura zip kansioon `World of Warcraft\_forever_\Interface\AddOns\`.
-- RestedXP: `RXPGuides_DogiexAIGuide_v4.26.zip` -> `Interface/AddOns/RXPGuides_DogiexAIGuide`
-- Guidelime: `Guidelime_DogiexAIGuide_v4.26.zip` -> `Interface/AddOns/Guidelime_DogiexAIGuide`
+- RestedXP: `RXPGuides_DogiexAIGuide_v4.27.zip` -> `Interface/AddOns/RXPGuides_DogiexAIGuide`
+- Guidelime: `Guidelime_DogiexAIGuide_v4.27.zip` -> `Interface/AddOns/Guidelime_DogiexAIGuide`
