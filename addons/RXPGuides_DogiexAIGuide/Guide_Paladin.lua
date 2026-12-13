@@ -5681,11 +5681,6 @@ step
     .accept 655 >>Ota: Hammerfall
     .target Gor'mul
 step
-    .goto 1417/0,-3537.87,-946.93
-    >>Puhu: |cRXP_FRIENDLY_Drum Fel|r
-    .accept 677 >>Ota: Call to Arms
-    .target Drum Fel
-step
     .goto 1417/0,-3548.67,-987.73
     >>Puhu: |cRXP_FRIENDLY_Zaruk|r
     .accept 95663 >>Ota: Dragonmaw Rumors
@@ -5739,19 +5734,6 @@ step
     .accept 92519 >>Ota: Ward Restocking
     .target Doctor Gregory Victor
 step
-    .goto 1417/0,-3458.67,-1551.73
-    >>Tapa |cRXP_ENEMY_Witherbark Axe Thrower|r
-    >>Tapa |cRXP_ENEMY_Witherbark Witch Doctor|r
-    .complete 677,1
-    .complete 677,3
-    .mob Witherbark Axe Thrower
-    .mob Witherbark Witch Doctor
-step
-    .goto 1417/0,-3386.67,-1782.13
-    >>Tapa |cRXP_ENEMY_Witherbark Headhunter|r
-    .complete 677,2
-    .mob Witherbark Headhunter
-step
     .goto 1417/0,-3033.87,-1546.93
     >>Kerää |cRXP_LOOT_Packaged Tonics|r (|cRXP_PICK_Packaged Tonics|r)
     .complete 92519,1
@@ -5776,11 +5758,6 @@ step
     .mob Syndicate Mercenary
     .mob Syndicate Pathstalker
 step
-    .goto 1417/0,-3509.07,-1018.93
-    >>Puhu: |cRXP_FRIENDLY_Doctor Gregory Victor|r
-    .turnin 92519 >>Palauta: Ward Restocking
-    .target Doctor Gregory Victor
-step
     .goto 1417/0,-3555.87,-1004.53
     >>Puhu: |cRXP_FRIENDLY_Tor'gan|r
     .turnin 671 >>Palauta: Foul Magics
@@ -5791,7 +5768,32 @@ step
     .goto 1417/0,-3537.87,-946.93
     >>Puhu: |cRXP_FRIENDLY_Drum Fel|r
     .turnin 676 >>Palauta: The Hammer May Fall
+    .accept 677 >>Ota: Call to Arms
     .target Drum Fel
+step
+    .goto 1417/0,-3480.27,-946.93
+    >>Puhu: |cRXP_FRIENDLY_Gor'mul|r
+    .turnin 702 >>Palauta: Guile of the Raptor
+    .accept 847 >>Ota: Guile of the Raptor
+    .target Gor'mul
+step
+    .goto 1417/0,-3458.67,-1551.73
+    >>Tapa |cRXP_ENEMY_Witherbark Axe Thrower|r
+    >>Tapa |cRXP_ENEMY_Witherbark Witch Doctor|r
+    .complete 677,1
+    .complete 677,3
+    .mob Witherbark Axe Thrower
+    .mob Witherbark Witch Doctor
+step
+    .goto 1417/0,-3386.67,-1782.13
+    >>Tapa |cRXP_ENEMY_Witherbark Headhunter|r
+    .complete 677,2
+    .mob Witherbark Headhunter
+step
+    .goto 1417/0,-3555.87,-1004.53
+    >>Puhu: |cRXP_FRIENDLY_Tor'gan|r
+    .turnin 847 >>Palauta: Guile of the Raptor
+    .target Tor'gan
 step
     .goto 1417/0,-3524.91,-912.37
     .home >>Aseta Hearthstone tähän (Innkeeper Adegwa)
@@ -5802,12 +5804,6 @@ step
     .turnin 677 >>Palauta: Call to Arms
     .accept 678 >>Ota: Call to Arms
     .target Drum Fel
-step
-    .goto 1417/0,-3480.27,-946.93
-    >>Puhu: |cRXP_FRIENDLY_Gor'mul|r
-    .turnin 702 >>Palauta: Guile of the Raptor
-    .accept 847 >>Ota: Guile of the Raptor
-    .target Gor'mul
 step
     .goto 1417/0,-3477.39,-933.73
     .vendor >>Myy harmaat roinat ja korjaa varusteet (Mu'uta)
@@ -5867,10 +5863,10 @@ step
     .turnin 678 >>Palauta: Call to Arms
     .target Drum Fel
 step
-    .goto 1417/0,-3555.87,-1004.53
-    >>Puhu: |cRXP_FRIENDLY_Tor'gan|r
-    .turnin 847 >>Palauta: Guile of the Raptor
-    .target Tor'gan
+    .goto 1417/0,-3509.07,-1018.93
+    >>Puhu: |cRXP_FRIENDLY_Doctor Gregory Victor|r
+    .turnin 92519 >>Palauta: Ward Restocking
+    .target Doctor Gregory Victor
 ]])
 
 RXPGuides.RegisterGuide([[
@@ -6045,7 +6041,26 @@ step
     .goto 1454/1,-4735.36,1953.96
     >>Puhu: |cRXP_FRIENDLY_Belgrom Rockmaul|r
     .turnin 1145 >>Palauta: The Swarm Grows
+    .accept 1146 >>Ota: The Swarm Grows
     .target Belgrom Rockmaul
+step
+    .goto 1454/1,-4792.02,2064.34
+    >>|cRXP_WARN_Ammattitehtävä (Blacksmithing)|r: palauta jos tavoite on valmis, muuten ohita
+    .turnin 2751 >>Palauta: Barbaric Battlements
+    .isOnQuest 2751
+    .target Orokk Omosh
+step
+    .goto 1454/1,-4792.02,2064.34
+    >>|cRXP_WARN_Ammattitehtävä (Blacksmithing 1+)|r: puhu |cRXP_FRIENDLY_Orokk Omosh|r
+    .accept 2752 >>Ota: On Iron Pauldrons
+    >>Tavoite: Bring four Bronze Battleaxes and four Bronze Warhammers to Orokk Omosh in Orgrimmar.
+    .skill blacksmithing,<1,1
+    .target Orokk Omosh
+step
+    .goto 1454/1,-4753.59,2045.64
+    >>Puhu: |cRXP_FRIENDLY_Rilli Greasygob|r
+    .turnin 3923 >>Palauta: Rilli Greasygob
+    .target Rilli Greasygob
 step
     .goto 1454/1,-4797.07,2055.83
     .trainer >>|cRXP_WARN_Ammatti: Blacksmithing 125+|r. Opettele Expert Blacksmithing (max 225) ja uudet reseptit: |cRXP_FRIENDLY_Snarl|r
@@ -6065,39 +6080,16 @@ step
     .skill tailoring,225,1,1
     .target Magar
 step
-    .goto 1454/1,-4735.36,1953.96
-    >>Puhu: |cRXP_FRIENDLY_Belgrom Rockmaul|r
-    .accept 1146 >>Ota: The Swarm Grows
-    .target Belgrom Rockmaul
-step
-    .goto 1454/1,-4792.02,2064.34
-    >>|cRXP_WARN_Ammattitehtävä (Blacksmithing)|r: palauta jos tavoite on valmis, muuten ohita
-    .turnin 2751 >>Palauta: Barbaric Battlements
-    .isOnQuest 2751
-    .target Orokk Omosh
-step
-    .goto 1454/1,-4792.02,2064.34
-    >>|cRXP_WARN_Ammattitehtävä (Blacksmithing 1+)|r: puhu |cRXP_FRIENDLY_Orokk Omosh|r
-    .accept 2752 >>Ota: On Iron Pauldrons
-    >>Tavoite: Bring four Bronze Battleaxes and four Bronze Warhammers to Orokk Omosh in Orgrimmar.
-    .skill blacksmithing,<1,1
-    .target Orokk Omosh
-step
-    .goto 1454/1,-4748.96,2038.43
-    .trainer >>|cRXP_WARN_Ammatti: Engineering 125+|r. Opettele Expert Engineering (max 225) ja uudet reseptit: |cRXP_FRIENDLY_Roxxik|r
-    .skill engineering,<125,1
-    .skill engineering,225,1,1
-    .target Roxxik
-step
-    .goto 1454/1,-4753.59,2045.64
-    >>Puhu: |cRXP_FRIENDLY_Rilli Greasygob|r
-    .turnin 3923 >>Palauta: Rilli Greasygob
-    .target Rilli Greasygob
-step
     .goto 1454/1,-4739.57,2036.28
     >>Puhu: |cRXP_FRIENDLY_Sovik|r
     .accept 2842 >>Ota: Chief Engineer Scooty
     .target Sovik
+step
+    .goto 1454/1,-4746.44,2036.19
+    .trainer >>|cRXP_WARN_Ammatti: Engineering 125+|r. Opettele Expert Engineering (max 225) ja uudet reseptit: |cRXP_FRIENDLY_Nogg|r
+    .skill engineering,<125,1
+    .skill engineering,225,1,1
+    .target Nogg
 step
     .goto 1454/1,-4400.14,1844.52
     >>Puhu: |cRXP_FRIENDLY_Craven Drok|r

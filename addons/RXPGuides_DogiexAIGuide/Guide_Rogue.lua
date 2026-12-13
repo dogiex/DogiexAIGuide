@@ -7472,11 +7472,6 @@ step
     .accept 655 >>Ota: Hammerfall
     .target Gor'mul
 step
-    .goto 1417/0,-3537.87,-946.93
-    >>Puhu: |cRXP_FRIENDLY_Drum Fel|r
-    .accept 677 >>Ota: Call to Arms
-    .target Drum Fel
-step
     .goto 1417/0,-3548.67,-987.73
     >>Puhu: |cRXP_FRIENDLY_Zaruk|r
     .accept 95663 >>Ota: Dragonmaw Rumors
@@ -7545,19 +7540,6 @@ step
     >>Klikkaa: |cRXP_PICK_Iridescent Shards|r
     .turnin 642 >>Palauta: The Princess Trapped
 step
-    .goto 1417/0,-3458.67,-1551.73
-    >>Tapa |cRXP_ENEMY_Witherbark Axe Thrower|r
-    >>Tapa |cRXP_ENEMY_Witherbark Witch Doctor|r
-    .complete 677,1
-    .complete 677,3
-    .mob Witherbark Axe Thrower
-    .mob Witherbark Witch Doctor
-step
-    .goto 1417/0,-3386.67,-1782.13
-    >>Tapa |cRXP_ENEMY_Witherbark Headhunter|r
-    .complete 677,2
-    .mob Witherbark Headhunter
-step
     .goto 1417/0,-3033.87,-1546.93
     >>Kerää |cRXP_LOOT_Packaged Tonics|r (|cRXP_PICK_Packaged Tonics|r)
     .complete 92519,1
@@ -7582,11 +7564,6 @@ step
     .mob Syndicate Mercenary
     .mob Syndicate Pathstalker
 step
-    .goto 1417/0,-3509.07,-1018.93
-    >>Puhu: |cRXP_FRIENDLY_Doctor Gregory Victor|r
-    .turnin 92519 >>Palauta: Ward Restocking
-    .target Doctor Gregory Victor
-step
     .goto 1417/0,-3555.87,-1004.53
     >>Puhu: |cRXP_FRIENDLY_Tor'gan|r
     .turnin 671 >>Palauta: Foul Magics
@@ -7597,13 +7574,37 @@ step
     .goto 1417/0,-3537.87,-946.93
     >>Puhu: |cRXP_FRIENDLY_Drum Fel|r
     .turnin 676 >>Palauta: The Hammer May Fall
-    .turnin 677 >>Palauta: Call to Arms
+    .accept 677 >>Ota: Call to Arms
     .target Drum Fel
 step
     .goto 1417/0,-3480.27,-946.93
     >>Puhu: |cRXP_FRIENDLY_Gor'mul|r
     .turnin 702 >>Palauta: Guile of the Raptor
+    .accept 847 >>Ota: Guile of the Raptor
     .target Gor'mul
+step
+    .goto 1417/0,-3458.67,-1551.73
+    >>Tapa |cRXP_ENEMY_Witherbark Axe Thrower|r
+    >>Tapa |cRXP_ENEMY_Witherbark Witch Doctor|r
+    .complete 677,1
+    .complete 677,3
+    .mob Witherbark Axe Thrower
+    .mob Witherbark Witch Doctor
+step
+    .goto 1417/0,-3386.67,-1782.13
+    >>Tapa |cRXP_ENEMY_Witherbark Headhunter|r
+    .complete 677,2
+    .mob Witherbark Headhunter
+step
+    .goto 1417/0,-3509.07,-1018.93
+    >>Puhu: |cRXP_FRIENDLY_Doctor Gregory Victor|r
+    .turnin 92519 >>Palauta: Ward Restocking
+    .target Doctor Gregory Victor
+step
+    .goto 1417/0,-3537.87,-946.93
+    >>Puhu: |cRXP_FRIENDLY_Drum Fel|r
+    .turnin 677 >>Palauta: Call to Arms
+    .target Drum Fel
 step
     .goto 1417/0,-3477.39,-933.73
     .vendor >>Myy harmaat roinat ja korjaa varusteet (Mu'uta)
@@ -7612,11 +7613,6 @@ step
     .goto 1417/0,-3524.91,-912.37
     .vendor >>Osta ruokaa, noin 20
     .target Innkeeper Adegwa
-step
-    .goto 1417/0,-3480.27,-946.93
-    >>Puhu: |cRXP_FRIENDLY_Gor'mul|r
-    .accept 847 >>Ota: Guile of the Raptor
-    .target Gor'mul
 step
     .goto 1417/0,-3555.87,-1004.53
     >>Puhu: |cRXP_FRIENDLY_Tor'gan|r

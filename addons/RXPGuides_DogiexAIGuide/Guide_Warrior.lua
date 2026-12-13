@@ -8479,11 +8479,6 @@ step
     .accept 655 >>Ota: Hammerfall
     .target Gor'mul
 step
-    .goto 1417/0,-3537.87,-946.93
-    >>Puhu: |cRXP_FRIENDLY_Drum Fel|r
-    .accept 677 >>Ota: Call to Arms
-    .target Drum Fel
-step
     .goto 1417/0,-3548.67,-987.73
     >>Puhu: |cRXP_FRIENDLY_Zaruk|r
     .accept 95663 >>Ota: Dragonmaw Rumors
@@ -8537,19 +8532,6 @@ step
     .accept 92519 >>Ota: Ward Restocking
     .target Doctor Gregory Victor
 step
-    .goto 1417/0,-3458.67,-1551.73
-    >>Tapa |cRXP_ENEMY_Witherbark Axe Thrower|r
-    >>Tapa |cRXP_ENEMY_Witherbark Witch Doctor|r
-    .complete 677,1
-    .complete 677,3
-    .mob Witherbark Axe Thrower
-    .mob Witherbark Witch Doctor
-step
-    .goto 1417/0,-3386.67,-1782.13
-    >>Tapa |cRXP_ENEMY_Witherbark Headhunter|r
-    .complete 677,2
-    .mob Witherbark Headhunter
-step
     .goto 1417/0,-3033.87,-1546.93
     >>Kerää |cRXP_LOOT_Packaged Tonics|r (|cRXP_PICK_Packaged Tonics|r)
     .complete 92519,1
@@ -8574,11 +8556,6 @@ step
     .mob Syndicate Mercenary
     .mob Syndicate Pathstalker
 step
-    .goto 1417/0,-3509.07,-1018.93
-    >>Puhu: |cRXP_FRIENDLY_Doctor Gregory Victor|r
-    .turnin 92519 >>Palauta: Ward Restocking
-    .target Doctor Gregory Victor
-step
     .goto 1417/0,-3555.87,-1004.53
     >>Puhu: |cRXP_FRIENDLY_Tor'gan|r
     .turnin 671 >>Palauta: Foul Magics
@@ -8589,16 +8566,7 @@ step
     .goto 1417/0,-3537.87,-946.93
     >>Puhu: |cRXP_FRIENDLY_Drum Fel|r
     .turnin 676 >>Palauta: The Hammer May Fall
-    .target Drum Fel
-step
-    .goto 1417/0,-3524.91,-912.37
-    .home >>Aseta Hearthstone tähän (Innkeeper Adegwa)
-    .target Innkeeper Adegwa
-step
-    .goto 1417/0,-3537.87,-946.93
-    >>Puhu: |cRXP_FRIENDLY_Drum Fel|r
-    .turnin 677 >>Palauta: Call to Arms
-    .accept 678 >>Ota: Call to Arms
+    .accept 677 >>Ota: Call to Arms
     .target Drum Fel
 step
     .goto 1417/0,-3480.27,-946.93
@@ -8606,14 +8574,6 @@ step
     .turnin 702 >>Palauta: Guile of the Raptor
     .accept 847 >>Ota: Guile of the Raptor
     .target Gor'mul
-step
-    .goto 1417/0,-3477.39,-933.73
-    .vendor >>Myy harmaat roinat ja korjaa varusteet (Mu'uta)
-    .target Mu'uta
-step
-    .goto 1417/0,-3524.91,-912.37
-    .vendor >>Osta ruokaa, noin 20
-    .target Innkeeper Adegwa
 step
     .goto 1417/0,-3656.67,-970.93
     >>Kerää |cRXP_LOOT_Mote of Myzrael|r (|cRXP_ENEMY_Drywhisker Kobold|r, |cRXP_ENEMY_Drywhisker Digger|r, |cRXP_ENEMY_Drywhisker Surveyor|r)
@@ -8627,6 +8587,42 @@ step
     .turnin 642 >>Palauta: The Princess Trapped
     .accept 651 >>Ota: Stones of Binding
 step
+    .goto 1417/0,-3386.67,-1782.13
+    >>Tapa |cRXP_ENEMY_Witherbark Headhunter|r
+    .complete 677,2
+    .mob Witherbark Headhunter
+step
+    .goto 1417/0,-3257.07,-1664.53
+    >>Tapa |cRXP_ENEMY_Witherbark Witch Doctor|r
+    >>Tapa |cRXP_ENEMY_Witherbark Axe Thrower|r
+    .complete 677,3
+    .complete 677,1
+    .mob Witherbark Witch Doctor
+    .mob Witherbark Axe Thrower
+step
+    .goto 1417/0,-3477.39,-933.73
+    .vendor >>Myy harmaat roinat ja korjaa varusteet (Mu'uta)
+    .target Mu'uta
+step
+    .goto 1417/0,-3524.91,-912.37
+    .vendor >>Osta ruokaa, noin 20
+    .target Innkeeper Adegwa
+step
+    .goto 1417/0,-3509.07,-1018.93
+    >>Puhu: |cRXP_FRIENDLY_Doctor Gregory Victor|r
+    .turnin 92519 >>Palauta: Ward Restocking
+    .target Doctor Gregory Victor
+step
+    .goto 1417/0,-3524.91,-912.37
+    .home >>Aseta Hearthstone tähän (Innkeeper Adegwa)
+    .target Innkeeper Adegwa
+step
+    .goto 1417/0,-3537.87,-946.93
+    >>Puhu: |cRXP_FRIENDLY_Drum Fel|r
+    .turnin 677 >>Palauta: Call to Arms
+    .accept 678 >>Ota: Call to Arms
+    .target Drum Fel
+step
     .goto 1417/0,-3267.87,-846.13
     >>Kerää |cRXP_LOOT_Cresting Key|r (|cRXP_PICK_Stone of East Binding|r)
     .complete 651,2
@@ -8635,13 +8631,13 @@ step
     >>Kerää |cRXP_LOOT_Thundering Key|r (|cRXP_PICK_Stone of Outer Binding|r)
     .complete 651,3
 step
-    .goto 1417/0,-2810.67,-1856.53
-    >>Tapa |cRXP_ENEMY_Boulderfist Magus|r
+    .goto 1417/0,-2850.27,-1878.13
     >>Tapa |cRXP_ENEMY_Boulderfist Brute|r
-    .complete 678,2
+    >>Tapa |cRXP_ENEMY_Boulderfist Magus|r
     .complete 678,1
-    .mob Boulderfist Magus
+    .complete 678,2
     .mob Boulderfist Brute
+    .mob Boulderfist Magus
 step
     .goto 1417/0,-2011.47,-2118.13
     >>Puhu: |cRXP_FRIENDLY_Lolo the Lookout|r

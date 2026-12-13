@@ -4,6 +4,16 @@ def load(n):
     j=json.load(open(f'{D}/{n}.json'))
     return j['keys'], {int(k):v for k,v in j['entities'].items()}
 QK,Q=load('Quest'); NK,N=load('Npc'); OK,O=load('Object'); IK,I=load('Item')
+# Esiquestikorjaukset, joissa peli on todettu QuestieDB:stä poikkeavaksi (pelaajan havainto + Foreverin jäljitysdata).
+# Call to Arms 677 tulee Drum Felille vasta, kun The Hammer May Fall 676 on palautettu (issue #6); QuestieDB poistaa
+# esiquestin Era-korjauksella (#1162), mutta foreverQuestRelationTraces.lua: "turning it in led straight to 677 (handoff, absence)".
+PREFIX={677:{'preQuestSingle':[676]}}
+for _id,_f in PREFIX.items():
+    for _k,_v in _f.items():
+        _r=Q[_id]; _i=QK[_k]
+        if isinstance(_r,list):
+            _r.extend([None]*(_i-len(_r))); _r[_i-1]=_v
+        else: _r[str(_i)]=_v
 def g(row,keys,name):
     i=keys[name]
     if isinstance(row,list): return row[i-1] if i-1<len(row) else None
