@@ -2048,6 +2048,11 @@ step
     .accept 22 >>Ota: Goretusk Liver Pie
     .target Salma Saldean
 step
+    .goto 1436/0,1189.67,-10156.00
+    >>Tapa |cRXP_ENEMY_Harvest Watcher|r
+    .complete 9,1
+    .mob Harvest Watcher
+step
     .goto 1436/0,1214.17,-10153.67
     >>Puhu: |cRXP_FRIENDLY_Ozwin Ironsprocket|r
     .accept 92909 >>Ota: Harvesting the Harvesters
@@ -2156,34 +2161,23 @@ step
     >>Kerää |cRXP_LOOT_Harvester Gyrostabilizer|r (|cRXP_ENEMY_Harvest Watcher|r, |cRXP_ENEMY_Harvest Golem|r, |cRXP_ENEMY_Harvest Reaper|r)
     >>Kerää |cRXP_LOOT_Golem Isospring|r (|cRXP_ENEMY_Harvest Watcher|r, |cRXP_ENEMY_Harvest Golem|r, |cRXP_ENEMY_Rusty Harvest Golem|r)
     >>Kerää |cRXP_LOOT_Okra|r (|cRXP_ENEMY_Harvest Watcher|r, |cRXP_ENEMY_Harvest Golem|r, |cRXP_ENEMY_Rusty Harvest Golem|r)
-    >>Tapa |cRXP_ENEMY_Harvest Watcher|r
+    >>Kerää |cRXP_LOOT_Stringy Vulture Meat|r (|cRXP_ENEMY_Fleshripper|r, |cRXP_ENEMY_Young Fleshripper|r, |cRXP_ENEMY_Greater Fleshripper|r)
     .complete 92909,2
     .complete 92909,1
     .complete 38,4
-    .complete 9,1
+    .complete 38,1
     .mob Harvest Watcher
     .mob Harvest Golem
     .mob Harvest Reaper
     .mob Rusty Harvest Golem
 step
-    .goto 1436/0,1214.17,-10153.67
-    >>Puhu: |cRXP_FRIENDLY_Ozwin Ironsprocket|r
-    .turnin 92909 >>Palauta: Harvesting the Harvesters
-    .target Ozwin Ironsprocket
-step
-    .goto 1436/0,1200.17,-10046.33
-    >>Kerää |cRXP_LOOT_Stringy Vulture Meat|r (|cRXP_ENEMY_Fleshripper|r, |cRXP_ENEMY_Young Fleshripper|r, |cRXP_ENEMY_Greater Fleshripper|r)
+    .goto 1436/0,1273.67,-9948.33
     >>Kerää |cRXP_LOOT_Goretusk Snout|r (|cRXP_ENEMY_Goretusk|r, |cRXP_ENEMY_Young Goretusk|r)
-    .complete 38,1
-    .complete 38,3
-    .mob Fleshripper
-    .mob Young Fleshripper
-    .mob Greater Fleshripper
-    .mob Goretusk
-step
-    .goto 1436/0,1291.17,-9850.33
     >>Kerää |cRXP_LOOT_Furlbrow's Pocket Watch|r (|cRXP_PICK_Furlbrow's Wardrobe|r)
+    .complete 38,3
     .complete 64,1
+    .mob Goretusk
+    .mob Young Goretusk
 step
     .goto 1436/0,1035.67,-9836.33
     >>Kerää |cRXP_LOOT_Jansen Stead Water Sample|r (|cRXP_PICK_Jansen Stead Water Well|r)
@@ -2229,20 +2223,20 @@ step
     .vendor >>Osta vettä (Melon Juice) ja ruokaa, noin 20+20
     .target Innkeeper Heather
 step
-    .goto 1436/0,1347.17,-10412.67
-    >>Tapa |cRXP_ENEMY_Defias Smuggler|r, |cRXP_ENEMY_Defias Trapper|r, |cRXP_ENEMY_Kobold Digger|r
-    .complete 92745,2
-    .mob Defias Smuggler
-    .mob Defias Trapper
-    .mob Kobold Digger
-step
-    .goto 1436/0,1952.67,-10459.33
+    .goto 1436/0,1973.67,-10522.33
     >>Tapa |cRXP_ENEMY_Riverpaw Miner|r
-    .complete 92745,1
+    .complete 92745,2
     .mob Riverpaw Miner
 step
-    .hs >>Hearthstone: Innkeeper Heather
-    .cooldown item,6948,>0
+    .goto 1436/0,1448.67,-9939.00
+    >>Tapa |cRXP_ENEMY_Kobold Digger|r
+    .complete 92745,1
+    .mob Kobold Digger
+step
+    .goto 1436/0,1214.17,-10153.67
+    >>Puhu: |cRXP_FRIENDLY_Ozwin Ironsprocket|r
+    .turnin 92909 >>Palauta: Harvesting the Harvesters
+    .target Ozwin Ironsprocket
 step
     .goto 1436/0,1179.17,-10636.67
     >>Puhu: |cRXP_FRIENDLY_Alba Fairmoon|r

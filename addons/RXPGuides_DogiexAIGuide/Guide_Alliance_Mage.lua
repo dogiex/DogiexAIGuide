@@ -3184,6 +3184,11 @@ step
     .accept 22 >>Ota: Goretusk Liver Pie
     .target Salma Saldean
 step
+    .goto 1436/0,1189.67,-10156.00
+    >>Tapa |cRXP_ENEMY_Harvest Watcher|r
+    .complete 9,1
+    .mob Harvest Watcher
+step
     .goto 1436/0,1214.17,-10153.67
     >>Puhu: |cRXP_FRIENDLY_Ozwin Ironsprocket|r
     .accept 92909 >>Ota: Harvesting the Harvesters
@@ -3233,6 +3238,36 @@ step
     .accept 13 >>Ota: The People's Militia
     .target Gryan Stoutmantle
 step
+    .goto 1436/0,1126.67,-10636.67
+    >>Puhu: |cRXP_FRIENDLY_Scout Galiaan|r
+    .turnin 153 >>Palauta: Red Leather Bandanas
+    .target Scout Galiaan
+step
+    .goto 1436/0,1459.17,-10933.00
+    >>Tapa |cRXP_ENEMY_Defias Looter|r
+    >>Tapa |cRXP_ENEMY_Defias Pillager|r
+    .complete 13,2
+    .complete 13,1
+    .mob Defias Looter
+    .mob Defias Pillager
+step
+    .goto 1436/0,1011.17,-11045.00
+    >>Kerää |cRXP_LOOT_Gnoll Paw|r (|cRXP_ENEMY_Riverpaw Taskmaster|r, |cRXP_ENEMY_Riverpaw Mongrel|r, |cRXP_ENEMY_Riverpaw Bandit|r)
+    .complete 102,1
+    .mob Riverpaw Taskmaster
+    .mob Riverpaw Mongrel
+    .mob Riverpaw Bandit
+step
+    .goto 1436/0,1042.67,-10510.67
+    >>Puhu: |cRXP_FRIENDLY_Captain Danuvin|r
+    .turnin 102 >>Palauta: Patrolling Westfall
+    .target Captain Danuvin
+step
+    .goto 1436/0,1046.17,-10508.33
+    >>Puhu: |cRXP_FRIENDLY_Gryan Stoutmantle|r
+    .turnin 13 >>Palauta: The People's Militia
+    .target Gryan Stoutmantle
+step
     .goto 1436/0,1018.17,-10314.67
     >>Kerää |cRXP_LOOT_Goretusk Liver|r (|cRXP_ENEMY_Goretusk|r, |cRXP_ENEMY_Young Goretusk|r, |cRXP_ENEMY_Great Goretusk|r)
     .complete 22,1
@@ -3262,34 +3297,23 @@ step
     >>Kerää |cRXP_LOOT_Harvester Gyrostabilizer|r (|cRXP_ENEMY_Harvest Watcher|r, |cRXP_ENEMY_Harvest Golem|r, |cRXP_ENEMY_Harvest Reaper|r)
     >>Kerää |cRXP_LOOT_Golem Isospring|r (|cRXP_ENEMY_Harvest Watcher|r, |cRXP_ENEMY_Harvest Golem|r, |cRXP_ENEMY_Rusty Harvest Golem|r)
     >>Kerää |cRXP_LOOT_Okra|r (|cRXP_ENEMY_Harvest Watcher|r, |cRXP_ENEMY_Harvest Golem|r, |cRXP_ENEMY_Rusty Harvest Golem|r)
-    >>Tapa |cRXP_ENEMY_Harvest Watcher|r
+    >>Kerää |cRXP_LOOT_Stringy Vulture Meat|r (|cRXP_ENEMY_Fleshripper|r, |cRXP_ENEMY_Young Fleshripper|r, |cRXP_ENEMY_Greater Fleshripper|r)
     .complete 92909,2
     .complete 92909,1
     .complete 38,4
-    .complete 9,1
+    .complete 38,1
     .mob Harvest Watcher
     .mob Harvest Golem
     .mob Harvest Reaper
     .mob Rusty Harvest Golem
 step
-    .goto 1436/0,1214.17,-10153.67
-    >>Puhu: |cRXP_FRIENDLY_Ozwin Ironsprocket|r
-    .turnin 92909 >>Palauta: Harvesting the Harvesters
-    .target Ozwin Ironsprocket
-step
-    .goto 1436/0,1200.17,-10046.33
-    >>Kerää |cRXP_LOOT_Stringy Vulture Meat|r (|cRXP_ENEMY_Fleshripper|r, |cRXP_ENEMY_Young Fleshripper|r, |cRXP_ENEMY_Greater Fleshripper|r)
+    .goto 1436/0,1273.67,-9948.33
     >>Kerää |cRXP_LOOT_Goretusk Snout|r (|cRXP_ENEMY_Goretusk|r, |cRXP_ENEMY_Young Goretusk|r)
-    .complete 38,1
-    .complete 38,3
-    .mob Fleshripper
-    .mob Young Fleshripper
-    .mob Greater Fleshripper
-    .mob Goretusk
-step
-    .goto 1436/0,1291.17,-9850.33
     >>Kerää |cRXP_LOOT_Furlbrow's Pocket Watch|r (|cRXP_PICK_Furlbrow's Wardrobe|r)
+    .complete 38,3
     .complete 64,1
+    .mob Goretusk
+    .mob Young Goretusk
 step
     .goto 1436/0,1035.67,-9836.33
     >>Kerää |cRXP_LOOT_Jansen Stead Water Sample|r (|cRXP_PICK_Jansen Stead Water Well|r)
@@ -3335,20 +3359,20 @@ step
     .vendor >>Osta ruokaa ja vettä vain tarvittaessa (Conjure Food/Water riittää yleensä)
     .target Innkeeper Heather
 step
-    .goto 1436/0,1347.17,-10412.67
-    >>Tapa |cRXP_ENEMY_Defias Smuggler|r, |cRXP_ENEMY_Defias Trapper|r, |cRXP_ENEMY_Kobold Digger|r
-    .complete 92745,2
-    .mob Defias Smuggler
-    .mob Defias Trapper
-    .mob Kobold Digger
-step
-    .goto 1436/0,1952.67,-10459.33
+    .goto 1436/0,1973.67,-10522.33
     >>Tapa |cRXP_ENEMY_Riverpaw Miner|r
-    .complete 92745,1
+    .complete 92745,2
     .mob Riverpaw Miner
 step
-    .hs >>Hearthstone: Innkeeper Heather
-    .cooldown item,6948,>0
+    .goto 1436/0,1448.67,-9939.00
+    >>Tapa |cRXP_ENEMY_Kobold Digger|r
+    .complete 92745,1
+    .mob Kobold Digger
+step
+    .goto 1436/0,1214.17,-10153.67
+    >>Puhu: |cRXP_FRIENDLY_Ozwin Ironsprocket|r
+    .turnin 92909 >>Palauta: Harvesting the Harvesters
+    .target Ozwin Ironsprocket
 step
     .goto 1436/0,1179.17,-10636.67
     >>Puhu: |cRXP_FRIENDLY_Alba Fairmoon|r
@@ -3356,42 +3380,14 @@ step
     .accept 92747 >>Ota: Moonbrook Espionage
     .target Alba Fairmoon
 step
-    .goto 1436/0,1011.17,-11045.00
-    >>Kerää |cRXP_LOOT_Gnoll Paw|r (|cRXP_ENEMY_Riverpaw Taskmaster|r, |cRXP_ENEMY_Riverpaw Mongrel|r, |cRXP_ENEMY_Riverpaw Bandit|r)
-    .complete 102,1
-    .mob Riverpaw Taskmaster
-    .mob Riverpaw Mongrel
-    .mob Riverpaw Bandit
-step
-    .goto 1436/0,1459.17,-10933.00
-    >>Tapa |cRXP_ENEMY_Defias Looter|r
-    >>Tapa |cRXP_ENEMY_Defias Pillager|r
+    .goto 1436/0,1560.67,-10963.33
     >>Kerää |cRXP_LOOT_Suspicious Industrial Supplies|r (|cRXP_PICK_Suspicious Crate|r)
-    .complete 13,2
-    .complete 13,1
     .complete 92747,1
-    .mob Defias Looter
-    .mob Defias Pillager
 step
     .goto 1436/0,1179.17,-10636.67
     >>Puhu: |cRXP_FRIENDLY_Alba Fairmoon|r
     .turnin 92747 >>Palauta: Moonbrook Espionage
     .target Alba Fairmoon
-step
-    .goto 1436/0,1126.67,-10636.67
-    >>Puhu: |cRXP_FRIENDLY_Scout Galiaan|r
-    .turnin 153 >>Palauta: Red Leather Bandanas
-    .target Scout Galiaan
-step
-    .goto 1436/0,1042.67,-10510.67
-    >>Puhu: |cRXP_FRIENDLY_Captain Danuvin|r
-    .turnin 102 >>Palauta: Patrolling Westfall
-    .target Captain Danuvin
-step
-    .goto 1436/0,1046.17,-10508.33
-    >>Puhu: |cRXP_FRIENDLY_Gryan Stoutmantle|r
-    .turnin 13 >>Palauta: The People's Militia
-    .target Gryan Stoutmantle
 step
     .goto 1436/0,1056.67,-10128.00
     >>Puhu: |cRXP_FRIENDLY_Farmer Saldean|r
@@ -3721,11 +3717,6 @@ step
     .target Gryth Thurden
     .zoneskip Loch Modan
 step
-    .goto 1432/0,-3019.85,-5359.46
-    >>Puhu: |cRXP_FRIENDLY_Jern Hornhelm|r
-    .turnin 302 >>Palauta: Powder to Ironband
-    .target Jern Hornhelm
-step
     .goto 1432/0,-3014.88,-5367.00
     .trainer >>|cRXP_WARN_Ammatti: Mining 50+|r. Opettele Journeyman Mining (max 150) ja uudet reseptit: |cRXP_FRIENDLY_Brock Stoneseeker|r
     .skill mining,<50,1
@@ -3740,6 +3731,7 @@ step
 step
     .goto 1432/0,-3019.85,-5359.46
     >>Puhu: |cRXP_FRIENDLY_Jern Hornhelm|r
+    .turnin 302 >>Palauta: Powder to Ironband
     .accept 273 >>Ota: Resupplying the Excavation
     .target Jern Hornhelm
 step << Gnome
@@ -3909,10 +3901,6 @@ step
     .accept 14 >>Ota: The People's Militia
     .target Gryan Stoutmantle
 step
-    .goto 1436/0,996.82,-10658.60
-    .vendor >>Myy harmaat roinat (William MacGregor)
-    .target William MacGregor
-step
     .goto 1436/0,1179.17,-10636.67
     >>Puhu: |cRXP_FRIENDLY_Alba Fairmoon|r
     .accept 92748 >>Ota: Explosive Consultation
@@ -3947,6 +3935,10 @@ step
     >>Puhu: |cRXP_FRIENDLY_Captain Grayson|r
     .turnin 103 >>Palauta: Keeper of the Flame
     .target Captain Grayson
+step
+    .goto 1436/0,996.82,-10658.60
+    .vendor >>Myy harmaat roinat (William MacGregor)
+    .target William MacGregor
 step
     .goto 1436/0,1046.17,-10508.33
     >>Puhu: |cRXP_FRIENDLY_Gryan Stoutmantle|r
@@ -4106,14 +4098,6 @@ step
     .accept 98407 >>Ota: Show of Force
     .target Deputy Feldon
 step
-    .goto 1433/0,-2158.62,-9234.53
-    .vendor >>Myy harmaat roinat ja korjaa varusteet (Kimberly Hiett)
-    .target Kimberly Hiett
-step
-    .goto 1433/0,-2157.10,-9223.96
-    .vendor >>Osta ruokaa ja vettä vain tarvittaessa (Conjure Food/Water riittää yleensä)
-    .target Innkeeper Brianna
-step
     .goto 1433/0,-2045.95,-9245.39
     >>Puhu: |cRXP_FRIENDLY_Martie Jainrose|r
     .turnin 130 >>Palauta: Visit the Herbalist
@@ -4144,6 +4128,14 @@ step
     >>Puhu: |cRXP_FRIENDLY_Darcy|r
     .turnin 131 >>Palauta: Delivering Daffodils
     .target Darcy
+step
+    .goto 1433/0,-2158.62,-9234.53
+    .vendor >>Myy harmaat roinat ja korjaa varusteet (Kimberly Hiett)
+    .target Kimberly Hiett
+step
+    .goto 1433/0,-2157.10,-9223.96
+    .vendor >>Osta ruokaa ja vettä vain tarvittaessa (Conjure Food/Water riittää yleensä)
+    .target Innkeeper Brianna
 step
     .goto 1433/0,-2063.32,-9209.19
     >>Puhu: |cRXP_FRIENDLY_Chef Breanna|r
@@ -4221,10 +4213,6 @@ step
     .turnin 135 >>Palauta: The Defias Brotherhood
     .accept 141 >>Ota: The Defias Brotherhood
     .target Master Mathias Shaw
-step
-    .goto 1453/0,356.72,-8816.63
-    .vendor >>Myy harmaat roinat (Sloan McCoy)
-    .target Sloan McCoy
 step
     .goto 1453/0,647.41,-8350.28
     >>Puhu: |cRXP_FRIENDLY_Sprite Jumpsprocket|r
@@ -4445,10 +4433,6 @@ step
     .skill fishing,<30,1
     .target Wizbang Cranktoggle
 step
-    .goto 1439/1,515.55,6406.32
-    .home >>Aseta Hearthstone tähän (Innkeeper Shaussiy)
-    .target Innkeeper Shaussiy
-step
     .goto 1439/1,472.32,6438.20
     >>Puhu: |cRXP_FRIENDLY_Sentinel Glynda Nal'Shea|r
     .accept 4811 >>Ota: The Red Crystal
@@ -4458,6 +4442,10 @@ step
     >>Puhu: |cRXP_FRIENDLY_Barithras Moonshade|r
     .accept 947 >>Ota: Cave Mushrooms
     .target Barithras Moonshade
+step
+    .goto 1439/1,515.55,6406.32
+    .home >>Aseta Hearthstone tähän (Innkeeper Shaussiy)
+    .target Innkeeper Shaussiy
 step
     .goto 1439/1,505.07,6403.27
     >>Klikkaa: |cRXP_PICK_WANTED: Murkdeep!|r
@@ -4653,6 +4641,10 @@ step
     .goto 1439/1,544.37,6342.13
     >>Puhu: |cRXP_FRIENDLY_Gwennyth Bly'Leggonde|r
     .turnin 4723 >>Palauta: Beached Sea Creature
+    .target Gwennyth Bly'Leggonde
+step
+    .goto 1439/1,544.37,6342.13
+    >>Puhu: |cRXP_FRIENDLY_Gwennyth Bly'Leggonde|r
     .turnin 4722 >>Palauta: Beached Sea Turtle
     .turnin 4728 >>Palauta: Beached Sea Creature
     .turnin 4730 >>Palauta: Beached Sea Creature
