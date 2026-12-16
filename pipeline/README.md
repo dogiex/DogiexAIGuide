@@ -28,6 +28,7 @@ Tämä kansio sisältää kaiken, millä opas rakennetaan uudelleen tyhjästä y
 
 ## Esiquestikorjaukset (`lib.py` `PREFIX`, v4.28)
 - Kun peli on todettu QuestieDB-datasta poikkeavaksi (pelaajan havainto ja Foreverin jäljitysdata), esiquest korjataan `PREFIX`-taulukossa, joka muuttaa ladattua dataa ennen reititystä. Nykyiset: Call to Arms 677 vaatii The Hammer May Fall 676:n (issue #6). Poista rivi, kun QuestieDB korjaa datan.
+- Questin aluekoodi dungeoniksi (r3.py `QZ_DUNG`, v4.30): QuestieDB d9967fe siirsi Ruins of Lordaeron -dungeonin questit `zoneOrSort`-arvosta 16611 Tirisfalin alialueeseen 153; `dungeon_of` lukee 153:n dungeoniksi 16611.
 
 ## Aikasimulaatio (`timesim.py`)
 - Arvioi, kuinka kauan oppaan noudattaminen vie tiettyyn tasoon. Vaatii vaiheen 2 (lähteet ja `/home/claude/work/db`) ja putken kopion kansiossa `/home/claude/work7`.

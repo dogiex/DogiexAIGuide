@@ -55,6 +55,9 @@ def elig_d(qid):
     st=[(k,x) for k,x in starters(qid) if k!='item']
     if not any(ok_ent(k,x) for k,x in st) and not item_start(qid): return False
     return any(ok_ent(k,x) for k,x in finishers(qid))
+# QuestieDB d9967fe (14.12.2026) siirsi Ruins of Lordaeron -dungeonin questit zoneOrSortista 16611 samannimiseen
+# Tirisfalin alialueeseen 153; questit tehdään yhä dungeonissa, joten 153 luetaan dungeoniksi (v4.30)
+QZ_DUNG={153:16611}
 def dungeon_of(qid):
     zs=collections.Counter(); allin=False
     for ob in objectives(qid):
@@ -63,7 +66,7 @@ def dungeon_of(qid):
         for z in oz:
             if z in DUNG: zs[z]+=1
         if oz and all(z in DUNG for z in oz): allin=True
-    zo=q(qid,'zoneOrSort') or 0; zo=DALT.get(zo,zo)
+    zo=q(qid,'zoneOrSort') or 0; zo=QZ_DUNG.get(zo,DALT.get(zo,zo))
     if zs and (allin or TAGS.get(qid)=='Dungeon' or zo in DUNG): return zs.most_common(1)[0][0]
     if zo in DUNG and (TAGS.get(qid)=='Dungeon' or qid>90000): return zo
     return None

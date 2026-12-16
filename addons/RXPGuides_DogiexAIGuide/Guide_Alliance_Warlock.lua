@@ -294,11 +294,7 @@ step
     .accept 99159 >>Ota: Finding Warmth
     .target Father Gavin
 step
-    .goto 1426/0,-528.92,-5639.90
-    .trainer >>Warlock-trainer (taso 8): Bane of Agony, Fear. Osta myös uudet demonin grimoiret
-    .target Gimrizz Shadowcog
-step
-    .goto 1426/0,-950.99,-5472.78
+    .goto 1426/0,-1024.87,-5400.55
     >>Kerää |cRXP_LOOT_Mostly Dry Firewood|r (|cRXP_PICK_Fallen Log|r)
     .complete 99159,1
 step
@@ -324,6 +320,10 @@ step
     >>Kerää |cRXP_LOOT_Avala's Core|r (|cRXP_ENEMY_Avala|r)
     .complete 99161,1
     .mob Avala
+step
+    .goto 1426/0,-528.92,-5639.90
+    .trainer >>Warlock-trainer (taso 8): Bane of Agony, Fear. Osta myös uudet demonin grimoiret
+    .target Gimrizz Shadowcog
 step
     .goto 1426/0,-763.84,-5321.75
     >>Kerää |cRXP_LOOT_Coalbeard's Rifle|r (|cRXP_PICK_Coalbeard's Rifle|r)
@@ -1395,7 +1395,7 @@ step
     .turnin 96626 >>Palauta: Camping 101: Cooking
     .target Tomas
 step
-    .goto 1429/0,-95.88,-9464.89
+    .goto 1429/0,-92.40,-9464.89
     >>Kerää |cRXP_LOOT_Half-Eaten Fish|r (|cRXP_PICK_Fishing Trap|r)
     .complete 99127,1
 step
@@ -1416,7 +1416,7 @@ step
     .complete 99128,2
     .mob Murloc Streamrunner
 step
-    .goto 1429/0,-408.25,-9483.41
+    .goto 1429/0,-404.78,-9485.72
     >>Kerää |cRXP_LOOT_Shiny Junk|r (|cRXP_PICK_Junk Pile|r)
     .complete 99143,1
 step
@@ -1480,7 +1480,7 @@ step
     .accept 84 >>Ota: Back to Billy
     .target "Auntie" Bernice Stonefield
 step
-    .goto 1429/0,428.22,-9895.41
+    .goto 1429/0,428.22,-9897.72
     >>Kerää |cRXP_LOOT_Duskweed Petal|r (|cRXP_PICK_Overgrown Duskweed|r)
     .complete 99130,2
 step
@@ -1897,7 +1897,7 @@ step
     .complete 91733,3
     .complete 91733,1
 step
-    .goto 1429/0,-1039.94,-9707.92
+    .goto 1429/0,-1039.94,-9705.61
     >>Kerää |cRXP_LOOT_Waterlogged Saw|r (|cRXP_PICK_Waterlogged Saw|r)
     .complete 91733,2
 step
@@ -3389,7 +3389,7 @@ step
 step
     .zone Orgrimmar >>Matkusta: Orgrimmar. Vaihda mannerta laivalla (Menethil Harbor - Auberdine / Theramore). 
 step
-    .goto 1454/1,-4376.29,1801.49
+    .goto 1454/1,-4376.29,1802.43
     >>Tapa |cRXP_ENEMY_Summoned Incubus|r
     .complete 65603,1
     .mob Summoned Incubus
@@ -4181,7 +4181,7 @@ step
     .mob Raging Reef Crawler
     .mob Encrusted Tide Crawler
 step
-    .goto 1439/1,-294.03,7761.30
+    .goto 1439/1,-294.03,7756.93
     >>Kerää |cRXP_LOOT_Rod of Deep Dominion|r (|cRXP_ENEMY_Stormscale Beastmistress|r)
     .complete 87760,1
     .mob Stormscale Beastmistress
@@ -5353,7 +5353,7 @@ step
     .accept 277 >>Ota: Fire Taboo
     .target Rethiel the Greenwarden
 step
-    .goto 1437/0,-2825.34,-3390.99
+    .goto 1437/0,-2821.21,-3393.74
     >>Klikkaa: |cRXP_PICK_Dragonmaw Armaments|r
     .accept 98293 >>Ota: Forced Disarmament
 step
@@ -5663,8 +5663,10 @@ step
     .accept 98417 >>Ota: Vengeful Trail
     .target Maseara Autumnmoon
 step
-    .goto 1440/1,-2976.77,2770.26
+    .goto 1440/1,-3005.60,2804.85
+    >>Käytä / kerää: |cRXP_PICK_Circle of Imprisonment|r
     >>Kerää |cRXP_LOOT_Vine-Wrapped Scroll|r (|cRXP_PICK_Kurothel's Knapsack|r)
+    .complete 1140,2
     .complete 98417,1
 step
     .goto 1440/1,-3270.87,2908.64
@@ -5689,9 +5691,7 @@ step
 step
     .goto 1440/1,-2872.97,2850.98
     >>Tapa |cRXP_ENEMY_Xavian Felsworn|r
-    >>Käytä / kerää: |cRXP_PICK_Circle of Imprisonment|r
     .complete 98418,2
-    .complete 1140,2
     .mob Xavian Felsworn
 step
     .goto 1440/1,-3345.83,2612.67
@@ -8626,15 +8626,10 @@ step
     .accept 205 >>Ota: Troll Witchery
     .target Brother Nimetz
 step
-    .goto 1434/0,-491.20,-11964.28
+    .goto 1434/0,-472.05,-11960.02
     >>Kerää |cRXP_LOOT_Drum of Crude Oil|r (|cRXP_ENEMY_Venture Co. Mechanic|r, |cRXP_PICK_Drum of Crude Oil|r)
     .complete 97420,1
     .mob Venture Co. Mechanic
-step
-    .goto 1434/0,-644.35,-12172.73
-    >>Kerää |cRXP_LOOT_Tumbled Crystal|r (|cRXP_ENEMY_Venture Co. Geologist|r)
-    .complete 213,1
-    .mob Venture Co. Geologist
 step
     .goto 1434/0,-778.35,-12551.35
     >>Kerää |cRXP_LOOT_Skullsplitter Fetish|r (|cRXP_ENEMY_Skullsplitter Mystic|r, |cRXP_ENEMY_Skullsplitter Witch Doctor|r)
@@ -8646,6 +8641,11 @@ step
     >>Puhu: |cRXP_FRIENDLY_Gnaz Blunderflame|r
     .turnin 97420 >>Palauta: Reduce, Reuse, Reconcile
     .target Gnaz Blunderflame
+step
+    .goto 1434/0,-644.35,-12172.73
+    >>Kerää |cRXP_LOOT_Tumbled Crystal|r (|cRXP_ENEMY_Venture Co. Geologist|r)
+    .complete 213,1
+    .mob Venture Co. Geologist
 step
     .goto 1434/0,-191.28,-11321.90
     >>Puhu: |cRXP_FRIENDLY_Brother Nimetz|r
@@ -12797,7 +12797,7 @@ step
     .accept 87492 >>Ota: Uncanny Crystal
     .target Torwa Pathfinder
 step
-    .goto 1449/1,-1916.07,-7819.13
+    .goto 1449/1,-1919.77,-7821.60
     >>Kerää |cRXP_LOOT_Damaged Blue Crystal|r (|cRXP_PICK_Damaged Blue Crystal|r)
     .complete 87492,1
 step
@@ -13037,7 +13037,7 @@ step
 step
     .xp 51 >>Tavoitetaso 51 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
-    .goto 1448/1,-779.08,5320.17
+    .goto 1448/1,-773.33,5320.17
     >>Klikkaa: |cRXP_PICK_Statue of Malorne|r
     .accept 86611 >>Ota: Stag Lord's Bauble
 step
