@@ -12938,11 +12938,14 @@ step
     .mob Spitelash Myrmidon
     .mob Spitelash Battlemaster
 step
-    .goto 1447/1,-5817.57,4678.94
+    .goto 1447/1,-6253.66,4614.70
+    >>Tapa |cRXP_ENEMY_Legashi Satyr|r
     >>Tapa |cRXP_ENEMY_Legashi Hellcaller|r
     >>Tapa |cRXP_ENEMY_Legashi Rogue|r
+    .complete 86746,1
     .complete 86746,3
     .complete 86746,2
+    .mob Legashi Satyr
     .mob Legashi Hellcaller
     .mob Legashi Rogue
 step
@@ -12950,11 +12953,6 @@ step
     >>Puhu: |cRXP_FRIENDLY_Kim'jael|r
     .turnin 5534 >>Palauta: Kim'jael's "Missing" Equipment
     .target Kim'jael
-step
-    .goto 1447/1,-6319.58,4520.02
-    >>Tapa |cRXP_ENEMY_Legashi Satyr|r
-    .complete 86746,1
-    .mob Legashi Satyr
 step
     .goto 1447/1,-5406.83,4026.36
     >>Puhu: |cRXP_FRIENDLY_Ekkal|r
@@ -13238,10 +13236,6 @@ RXPGuides.RegisterGuide([[
 #next 54-56 Tanaris, Felwood, Barrens (Priest)
 
 step
-    .goto 1445/1,-4512.97,-3708.43
-    .vendor >>Myy harmaat roinat (Piter Verance)
-    .target Piter Verance
-step
     .zone Wetlands >>Matkusta: Wetlands. Vaihda mannerta laivalla (Menethil Harbor - Auberdine / Theramore) ja lennä perille. Loch Modanin luoteiskulmasta Dun Algazin solan läpi Wetlandsiin. Menethil Harbor on länsirannikolla
 step
     .goto 1437/0,-782.03,-3793.12
@@ -13254,6 +13248,10 @@ step
     .turnin 2991 >>Palauta: Nekrum's Medallion
     .accept 2992 >>Ota: The Divination
     .target Thadius Grimshade
+step
+    .goto 1419/0,-3455.35,-10949.91
+    .vendor >>Myy harmaat roinat (Strumner Flintheel)
+    .target Strumner Flintheel
 step
     .goto 1419/0,-3482.82,-11002.17
     >>Puhu: |cRXP_FRIENDLY_Thadius Grimshade|r
@@ -16090,7 +16088,7 @@ step
     >>|cRXP_WARN_Mene dungeoniin: Blackrock Spire|r. Korjaa varusteet ja osta vettä ennen sisäänmenoa
     >>Varaa vettä, olet todennäköisesti healer
     >>Tapa |cRXP_ENEMY_Halycon|r
-    >>Kerää |cRXP_LOOT_Caged Worg Pup|r
+    >>Kerää |cRXP_LOOT_Caged Worg Pup|r (|cRXP_ENEMY_Bloodaxe Worg Pup|r)
     >>Kerää |cRXP_LOOT_Gemstone of Spirestone|r (|cRXP_ENEMY_Highlord Omokk|r)
     >>Kerää |cRXP_LOOT_Gemstone of Smolderthorn|r (|cRXP_ENEMY_War Master Voone|r)
     >>Kerää |cRXP_LOOT_Gemstone of Bloodaxe|r (|cRXP_ENEMY_Overlord Wyrmthalak|r)

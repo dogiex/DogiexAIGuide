@@ -11981,7 +11981,7 @@ step
     .accept 3461 >>Ota: Return to Tymor
     .target Pilot Xiggs Fuselighter
 step
-    .goto 1447/1,-6415.93,4435.49
+    .goto 1447/1,-6253.66,4614.70
     >>Tapa |cRXP_ENEMY_Legashi Satyr|r
     >>Tapa |cRXP_ENEMY_Legashi Hellcaller|r
     >>Tapa |cRXP_ENEMY_Legashi Rogue|r
@@ -12992,7 +12992,7 @@ step
     .target Mishellena
     .zoneskip Azshara
 step
-    .goto 1447/1,-6603.55,4729.66
+    .goto 1447/1,-6598.48,4733.04
     >>Kerää |cRXP_LOOT_Flawless Fel Essence (Azshara)|r (|cRXP_ENEMY_Legashi Hellraiser|r, |cRXP_ENEMY_Legashi Soulstealer|r, |cRXP_ENEMY_Legashi Blackguard|r)
     .complete 7602,1
     .mob Legashi Hellraiser
@@ -15159,7 +15159,7 @@ step
     >>|cRXP_WARN_Mene dungeoniin: Blackrock Spire|r. Korjaa varusteet ja osta vettä ennen sisäänmenoa
     >>Tee Healthstone ja Soulstone, varaa 5+ Soul Shardia
     >>Tapa |cRXP_ENEMY_Halycon|r
-    >>Kerää |cRXP_LOOT_Caged Worg Pup|r
+    >>Kerää |cRXP_LOOT_Caged Worg Pup|r (|cRXP_ENEMY_Bloodaxe Worg Pup|r)
     >>Kerää |cRXP_LOOT_Gemstone of Spirestone|r (|cRXP_ENEMY_Highlord Omokk|r)
     >>Kerää |cRXP_LOOT_Gemstone of Smolderthorn|r (|cRXP_ENEMY_War Master Voone|r)
     >>Kerää |cRXP_LOOT_Gemstone of Bloodaxe|r (|cRXP_ENEMY_Overlord Wyrmthalak|r)

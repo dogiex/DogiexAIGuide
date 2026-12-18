@@ -13362,12 +13362,23 @@ step
     .accept 3601 >>Ota: Kim'jael Indeed!
     .target Kim'jael
 step
-    .goto 1447/1,-6238.45,4496.35
+    .goto 1447/1,-6192.81,4611.32
+    >>Tapa |cRXP_ENEMY_Legashi Rogue|r
+    >>Tapa |cRXP_ENEMY_Legashi Hellcaller|r
+    >>Tapa |cRXP_ENEMY_Legashi Satyr|r
     >>Kerää |cRXP_LOOT_Kim'Jael's Compass|r (|cRXP_PICK_Kim'jael's Equipment|r)
+    .complete 86746,2
+    .complete 86746,3
+    .complete 86746,1
+    .complete 3601,1
+    .mob Legashi Rogue
+    .mob Legashi Hellcaller
+    .mob Legashi Satyr
+step
+    .goto 1447/1,-6238.45,4496.35
     >>Kerää |cRXP_LOOT_Kim'Jael's Scope|r (|cRXP_PICK_Kim'jael's Equipment|r)
     >>Kerää |cRXP_LOOT_Kim'Jael's Stuffed Chicken|r (|cRXP_PICK_Kim'jael's Equipment|r)
     >>Kerää |cRXP_LOOT_Kim'Jael's Wizzlegoober|r (|cRXP_PICK_Kim'jael's Equipment|r)
-    .complete 3601,1
     .complete 3601,2
     .complete 3601,3
     .complete 3601,4
@@ -13377,14 +13388,6 @@ step
     .turnin 3601 >>Palauta: Kim'jael Indeed!
     .accept 5534 >>Ota: Kim'jael's "Missing" Equipment
     .target Kim'jael
-step
-    .goto 1447/1,-5903.77,4641.75
-    >>Tapa |cRXP_ENEMY_Legashi Rogue|r
-    >>Tapa |cRXP_ENEMY_Legashi Hellcaller|r
-    .complete 86746,2
-    .complete 86746,3
-    .mob Legashi Rogue
-    .mob Legashi Hellcaller
 step
     .goto 1447/1,-5548.82,3870.82
     >>Kerää |cRXP_LOOT_Some Rune|r (|cRXP_ENEMY_Spitelash Siren|r, |cRXP_ENEMY_Spitelash Myrmidon|r, |cRXP_ENEMY_Spitelash Battlemaster|r)
@@ -13398,8 +13401,12 @@ step
     .complete 3505,3
 step
     .goto 1447/1,-6294.23,4283.34
-    >>Klikkaa: |cRXP_PICK_Kaldorei Tome of Summoning|r
+    >>Puhu: |cRXP_FRIENDLY_Sin'dorei Tome of Summoning|r
     .turnin 3505 >>Palauta: Betrayed
+    .target Sin'dorei Tome of Summoning
+step
+    .goto 1447/1,-6294.23,4283.34
+    >>Klikkaa: |cRXP_PICK_Kaldorei Tome of Summoning|r
     .accept 3506 >>Ota: Betrayed
 step
     .goto 1447/1,-6294.23,4283.34
@@ -13407,25 +13414,22 @@ step
     .accept 91497 >>Ota: Seals of the Sin'dorei
     .target Sin'dorei Tome of Summoning
 step
-    .goto 1447/1,-6147.17,4391.54
+    .goto 1447/1,-6152.25,4421.97
     >>Kerää |cRXP_LOOT_Seal of the Warrior|r (|cRXP_ENEMY_Magister Hawkhelm|r)
     .complete 91497,2
     .mob Magister Hawkhelm
 step
-    .goto 1447/1,-6319.58,4520.02
-    >>Tapa |cRXP_ENEMY_Legashi Satyr|r
-    .complete 86746,1
-    .mob Legashi Satyr
-step
     .goto 1447/1,-6583.27,4435.49
     >>Kerää |cRXP_LOOT_Mana-Siphoning Wand|r (|cRXP_ENEMY_Blood Elf Arcanist|r)
     >>Kerää |cRXP_LOOT_Seal of the Warden|r (|cRXP_ENEMY_Lieutenant Suncrest|r)
-    >>Kerää |cRXP_LOOT_Seal of the Ranger|r (|cRXP_ENEMY_Ranger Lydrea|r)
     .complete 91569,1
     .complete 91497,1
-    .complete 91497,3
     .mob Blood Elf Arcanist
     .mob Lieutenant Suncrest
+step
+    .goto 1447/1,-6816.52,4317.15
+    >>Kerää |cRXP_LOOT_Seal of the Ranger|r (|cRXP_ENEMY_Ranger Lydrea|r)
+    .complete 91497,3
     .mob Ranger Lydrea
 step
     .goto 1447/1,-6294.23,4283.34
@@ -14784,21 +14788,6 @@ step
     .turnin 3563 >>Palauta: Jes'rimon's Payment to Jediga
     .target Jediga
 step
-    .goto 1447/1,-5406.83,4026.36
-    >>Puhu: |cRXP_FRIENDLY_Ekkal|r
-    .accept 97327 >>Ota: Blackmaw Pouches
-    .target Ekkal
-step
-    .goto 1447/1,-5127.94,4364.49
-    >>Kerää |cRXP_LOOT_Blackmaw Pouch|r (|cRXP_ENEMY_Swarming Imp|r)
-    .complete 97327,1
-    .mob Swarming Imp
-step
-    .goto 1447/1,-5406.83,4026.36
-    >>Puhu: |cRXP_FRIENDLY_Ekkal|r
-    .turnin 97327 >>Palauta: Blackmaw Pouches
-    .target Ekkal
-step
     .goto 1447/1,-4390.64,3663.89
     .fly Orgrimmar >>Lennä: Orgrimmar
     .target Kroum
@@ -16116,16 +16105,6 @@ step
     .isOnQuest 5804
     .turnin 5804 >>Palauta: Araj's Scarab
     .target Apothecary Dithers
-]])
-
-RXPGuides.RegisterGuide([[
-#forever
-<< Horde Rogue
-#name 60 (1/3) WPL, EPL, Burning Steppes + BRD/LBRS (Rogue)
-#version 1
-#group Dogiex's AI Guide: 1-60 (Forever)
-#next 60 (2/3) Silithus, WPL, EPL + DM (Rogue)
-
 step
     .xp 55 >>Tavoitetaso 55 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
@@ -16145,6 +16124,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Janice Felstone|r
     .turnin 5050 >>Palauta: Good Luck Charm
     .target Janice Felstone
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Horde Rogue
+#name 60 (1/3) WPL, EPL, Burning Steppes + BRD/LBRS (Rogue)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 60 (2/3) Silithus, WPL, EPL + DM (Rogue)
+
 step
     .xp 55 >>Tavoitetaso 55 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
@@ -16484,7 +16473,7 @@ step
     >>|cRXP_WARN_Mene dungeoniin: Blackrock Spire|r. Korjaa varusteet ja osta vettä ennen sisäänmenoa
     >>Varaa ruokaa ja myrkyt aseisiin
     >>Tapa |cRXP_ENEMY_Halycon|r
-    >>Kerää |cRXP_LOOT_Caged Worg Pup|r
+    >>Kerää |cRXP_LOOT_Caged Worg Pup|r (|cRXP_ENEMY_Bloodaxe Worg Pup|r)
     >>Kerää |cRXP_LOOT_Gemstone of Spirestone|r (|cRXP_ENEMY_Highlord Omokk|r)
     >>Kerää |cRXP_LOOT_Gemstone of Smolderthorn|r (|cRXP_ENEMY_War Master Voone|r)
     >>Kerää |cRXP_LOOT_Gemstone of Bloodaxe|r (|cRXP_ENEMY_Overlord Wyrmthalak|r)

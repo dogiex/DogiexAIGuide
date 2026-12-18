@@ -13236,28 +13236,28 @@ step
     .mob Blood Elf Reclaimer
     .mob Blood Elf Surveyor
 step
-    .goto 1447/1,-6461.57,4479.45
-    >>Tapa |cRXP_ENEMY_Legashi Rogue|r
-    >>Tapa |cRXP_ENEMY_Legashi Hellcaller|r
-    >>Tapa |cRXP_ENEMY_Legashi Satyr|r
-    .complete 86746,2
-    .complete 86746,3
-    .complete 86746,1
-    .mob Legashi Rogue
-    .mob Legashi Hellcaller
-    .mob Legashi Satyr
-step
     .goto 1447/1,-5989.98,4604.55
     >>Puhu: |cRXP_FRIENDLY_Kim'jael|r
     .accept 3601 >>Ota: Kim'jael Indeed!
     .target Kim'jael
 step
-    .goto 1447/1,-6238.45,4496.35
+    .goto 1447/1,-6192.81,4611.32
+    >>Tapa |cRXP_ENEMY_Legashi Rogue|r
+    >>Tapa |cRXP_ENEMY_Legashi Hellcaller|r
+    >>Tapa |cRXP_ENEMY_Legashi Satyr|r
     >>Kerää |cRXP_LOOT_Kim'Jael's Compass|r (|cRXP_PICK_Kim'jael's Equipment|r)
+    .complete 86746,2
+    .complete 86746,3
+    .complete 86746,1
+    .complete 3601,1
+    .mob Legashi Rogue
+    .mob Legashi Hellcaller
+    .mob Legashi Satyr
+step
+    .goto 1447/1,-6238.45,4496.35
     >>Kerää |cRXP_LOOT_Kim'Jael's Scope|r (|cRXP_PICK_Kim'jael's Equipment|r)
     >>Kerää |cRXP_LOOT_Kim'Jael's Stuffed Chicken|r (|cRXP_PICK_Kim'jael's Equipment|r)
     >>Kerää |cRXP_LOOT_Kim'Jael's Wizzlegoober|r (|cRXP_PICK_Kim'jael's Equipment|r)
-    .complete 3601,1
     .complete 3601,2
     .complete 3601,3
     .complete 3601,4
@@ -16352,7 +16352,7 @@ step
     >>|cRXP_WARN_Mene dungeoniin: Blackrock Spire|r. Korjaa varusteet ja osta vettä ennen sisäänmenoa
     >>Tee vettä ja ruokaa koko ryhmälle
     >>Tapa |cRXP_ENEMY_Halycon|r
-    >>Kerää |cRXP_LOOT_Caged Worg Pup|r
+    >>Kerää |cRXP_LOOT_Caged Worg Pup|r (|cRXP_ENEMY_Bloodaxe Worg Pup|r)
     >>Kerää |cRXP_LOOT_Gemstone of Spirestone|r (|cRXP_ENEMY_Highlord Omokk|r)
     >>Kerää |cRXP_LOOT_Gemstone of Smolderthorn|r (|cRXP_ENEMY_War Master Voone|r)
     >>Kerää |cRXP_LOOT_Gemstone of Bloodaxe|r (|cRXP_ENEMY_Overlord Wyrmthalak|r)
