@@ -30,9 +30,11 @@ if 'cov' in st:
     kattavuus=heik
 else: kattavuus='ei vertailupohjaa (aja --cov-init tai --update)'
 print(json.dumps(dict(muutokset=out,alle60=bad,kattavuus_heikkeni=kattavuus),indent=1,ensure_ascii=False))
-if '--cov-init' in sys.argv:
+if '--cov-init' in sys.argv and cov:
     st['cov']=cov; json.dump(st,open(sys.argv[1],'w'),separators=(',',':'))
 if '--update' in sys.argv:
     i=sys.argv.index('--update'); st['commits']['QuestieDB']=sys.argv[i+1]; st['version']=sys.argv[i+2]
-    st['turnins']=new; st['final']=fin; st['miss']=miss; st['cov']=cov
+    # Ilman rakennettuja osia (PAIVITYS.md vaihe 9) päivitetään vain commit ja versio; reittidata säilyy.
+    if new: st['turnins']=new; st['final']=fin; st['miss']=miss; st['cov']=cov
+    else: print('Ei rakennettuja osia: vain QuestieDB-commit ja versio päivitetty, reittidata ennallaan.')
     json.dump(st,open(sys.argv[1],'w'),separators=(',',':'))
