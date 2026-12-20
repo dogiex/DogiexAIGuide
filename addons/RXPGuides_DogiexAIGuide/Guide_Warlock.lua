@@ -1500,7 +1500,7 @@ step
     .turnin 99144 >>Palauta: Seeking Refuge
     .target Shari Stilwell
 step
-    .goto 1420/0,2332.93,1915.52
+    .goto 1420/0,2287.74,1885.40
     >>Kerää |cRXP_LOOT_Scarlet Insignia Ring|r (|cRXP_ENEMY_Tarnished Zealot|r, |cRXP_ENEMY_Scarlet Zealot|r, |cRXP_ENEMY_Scarlet Warrior|r)
     .complete 374,1
     .mob Tarnished Zealot
@@ -7775,7 +7775,7 @@ step
     .accept 638 >>Ota: Trollbane
     .target Nimboya
 step
-    .goto 1434/0,178.83,-12266.32
+    .goto 1434/0,185.21,-12266.32
     >>Tapa |cRXP_ENEMY_Carnivorous Weed|r
     >>Tapa |cRXP_ENEMY_Lashtail Raptor|r
     .complete 97453,1
@@ -8962,7 +8962,7 @@ step
     .isQuestTurnedIn 652
     .accept 688 >>Ota: Myzrael's Allies
 step
-    .goto 1417/0,-1928.67,-1659.73
+    .goto 1417/0,-1928.67,-1640.53
     >>Kerää |cRXP_LOOT_Befouled Bloodstone Orb|r (|cRXP_ENEMY_Marez Cowl (elite, ryhmä)|r)
     >>Kerää |cRXP_LOOT_Sigil of Strom|r (|cRXP_ENEMY_Syndicate Prowler (elite, ryhmä)|r, |cRXP_ENEMY_Syndicate Conjuror (elite, ryhmä)|r, |cRXP_ENEMY_Syndicate Magus (elite, ryhmä)|r)
     >>|cRXP_WARN_Elite-quest (ryhmä): voit ohittaa tämän, jos se tuntuu vaikealta, tai pyytää kavereita avuksi|r
@@ -12743,7 +12743,7 @@ step
     .complete 91497,2
     .mob Magister Hawkhelm
 step
-    .goto 1447/1,-6583.27,4435.49
+    .goto 1447/1,-6603.55,4432.11
     >>Kerää |cRXP_LOOT_Mana-Siphoning Wand|r (|cRXP_ENEMY_Blood Elf Arcanist|r)
     >>Kerää |cRXP_LOOT_Seal of the Warden|r (|cRXP_ENEMY_Lieutenant Suncrest|r)
     .complete 91569,1
@@ -13884,7 +13884,7 @@ step
     .target Brakkar
     .zoneskip Azshara
 step
-    .goto 1447/1,-6598.48,4733.04
+    .goto 1447/1,-6593.41,4733.04
     >>Kerää |cRXP_LOOT_Flawless Fel Essence (Azshara)|r (|cRXP_ENEMY_Legashi Hellraiser|r, |cRXP_ENEMY_Legashi Soulstealer|r, |cRXP_ENEMY_Legashi Blackguard|r)
     .complete 7602,1
     .mob Legashi Hellraiser
@@ -14412,8 +14412,8 @@ step
     .turnin 5021 >>Palauta: Better Late Than Never
     .accept 5023 >>Ota: Better Late Than Never
 step
-    .goto 1422/0,-1333.43,1876.00
-    >>Destroy the command tent and plant the Scourge banner in the camp
+    .goto 1422/0,-1333.43,1855.93
+    >>Käytä / kerää: |cRXP_PICK_Command Tent|r
     .complete 5096,1
 step
     .goto 1422/0,-1621.53,1944.80
@@ -15285,26 +15285,26 @@ step
     .accept 97404 >>Ota: Too Bad to Bear
     .target Sarna Brownhorn
 step
-    .goto 1452/1,-4463.07,7776.00
-    >>Tapa |cRXP_ENEMY_Chillwind Ravager|r
+    .goto 1452/1,-4541.17,7989.00
     >>Kerää |cRXP_LOOT_Kuroma's Head|r (|cRXP_ENEMY_Kuroma|r)
     >>Kerää |cRXP_LOOT_Kamuro's Head|r (|cRXP_ENEMY_Kamuro|r)
-    .complete 97403,1
+    >>Tapa |cRXP_ENEMY_Chillwind Ravager|r
     .complete 97404,1
     .complete 97404,2
-    .mob Chillwind Ravager
+    .complete 97403,1
     .mob Kuroma
     .mob Kamuro
-step
-    .goto 1452/1,-4455.97,7927.47
-    >>Puhu: |cRXP_FRIENDLY_Sarna Brownhorn|r
-    .turnin 97404 >>Palauta: Too Bad to Bear
-    .target Sarna Brownhorn
+    .mob Chillwind Ravager
 step
     .goto 1452/1,-4455.97,7922.73
     >>Puhu: |cRXP_FRIENDLY_Rilan Howard|r
     .turnin 97403 >>Palauta: Two-Headed Ravagers
     .target Rilan Howard
+step
+    .goto 1452/1,-4455.97,7927.47
+    >>Puhu: |cRXP_FRIENDLY_Sarna Brownhorn|r
+    .turnin 97404 >>Palauta: Too Bad to Bear
+    .target Sarna Brownhorn
 step
     .goto 1452/1,-2283.37,6900.33
     >>Puhu: |cRXP_FRIENDLY_Salfa|r

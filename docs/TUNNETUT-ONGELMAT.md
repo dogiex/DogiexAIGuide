@@ -14,12 +14,11 @@ Opasta ei ole pelitestattu kokonaisuutena. Quest-data tulee QuestieDB:n Forever-
 - **22 questia**, joiden tavoite-esineelle datassa ei ole lähdettä (esim. Elixir of Agony, Coolant Heads Prevail), ja 3 maineeseen sidottua questia.
 
 ## Class-questit, jotka eivät ole reitillä
-- **Season of Discovery -rune-questit**, jotka ovat QuestieDB:n Forever-datassa, mutta joiden olemassaolo Foreverissa on epävarma: Elemental Aid (Shaman), The Talisman of Kazdor ja The Eye of Bhossca (Rogue), Oi! (Paladin).
+- **Season of Discovery -rune-questit**, jotka ovat QuestieDB:n Forever-datassa, mutta joiden olemassaolo Foreverissa on epävarma: Elemental Aid (Shaman), The Eye of Bhossca -ketjun toinen osa (Rogue), Oi! (Paladin). Roguen The Horn of Xelthos, The Eye of Bhossca (1. osa), The Talisman of Kazdor ja Best Laid Plans -ketju ovat oppaassa v4.32:sta alkaen; ohita ne, jos niitä ei löydy pelistä, ja kerro siitä.
 - **Seeking the Kor Gem** (Undead Paladin, v4.5): datassa se on A Moon-Kissed Bladen osa, joten se ei ole oppaassa omana questinaan. A Moon-Kissed Blade itse on oppaassa v4.16:sta alkaen.
 - **Master of Disguise** (Rogue): antajalla ja palauttajalla ei ole sijaintia datassa.
-- **The Horn of Xelthos, Goblin Lockpicks ja The Eye of Bhossca** (Rogue, v4.15): QuestieDB-datassa The Horn of Xelthos vaatii nyt arkun Shadowfang Keepistä, mutta arkun sijaintia ei ole datassa, joten ketju puuttuu oppaasta. (v4.7-v4.14 opas ohjasi The Horn of Xelthosiin ilman tavoitetta.)
+- **Goblin Lockpicks ja The Eye of Bhossca -ketjun toinen osa** (Rogue): eivät ole reitillä (v4.32).
 
-- **Best Laid Plans, One Last Drop ja Biding Our Time** (Rogue, v4.19): QuestieDB-datassa ketju vaatii nyt The Talisman of Kazdorin (Season of Discovery -quest), joten se puuttuu oppaasta.
 - **Mor'zul Bloodbringer, Rage of Blood, Wildeyes ja Doomsday Candle** (Horde Warlock, v4.21): Dreadsteed-ketjun alku vaatii tason 60, ja reitti ei enää ehdi sen kohdalle tasolla 60, joten se puuttuu oppaasta. Voit tehdä ketjun itse tason 60 jälkeen (alkaa Orgrimmarin warlock-trainerilta).
 
 ### Alliance (v3.0)

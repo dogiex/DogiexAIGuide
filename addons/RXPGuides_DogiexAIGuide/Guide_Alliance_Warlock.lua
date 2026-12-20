@@ -294,7 +294,11 @@ step
     .accept 99159 >>Ota: Finding Warmth
     .target Father Gavin
 step
-    .goto 1426/0,-1024.87,-5400.55
+    .goto 1426/0,-528.92,-5639.90
+    .trainer >>Warlock-trainer (taso 8): Bane of Agony, Fear. Osta myös uudet demonin grimoiret
+    .target Gimrizz Shadowcog
+step
+    .goto 1426/0,-950.99,-5472.78
     >>Kerää |cRXP_LOOT_Mostly Dry Firewood|r (|cRXP_PICK_Fallen Log|r)
     .complete 99159,1
 step
@@ -305,7 +309,7 @@ step
     .accept 99162 >>Ota: Treacherous Cold
     .target Father Gavin
 step
-    .goto 1426/0,-1029.79,-5403.83
+    .goto 1426/0,-1044.57,-5380.85
     >>Tapa |cRXP_ENEMY_Minor Ice Elemental|r
     .complete 99160,1
     .mob Minor Ice Elemental
@@ -320,10 +324,6 @@ step
     >>Kerää |cRXP_LOOT_Avala's Core|r (|cRXP_ENEMY_Avala|r)
     .complete 99161,1
     .mob Avala
-step
-    .goto 1426/0,-528.92,-5639.90
-    .trainer >>Warlock-trainer (taso 8): Bane of Agony, Fear. Osta myös uudet demonin grimoiret
-    .target Gimrizz Shadowcog
 step
     .goto 1426/0,-763.84,-5321.75
     >>Kerää |cRXP_LOOT_Coalbeard's Rifle|r (|cRXP_PICK_Coalbeard's Rifle|r)
@@ -3549,7 +3549,7 @@ step
     .mob Rabid Thistle Bear
     .mob Anaya Dawnrunner
 step
-    .goto 1439/1,46.57,5669.67
+    .goto 1439/1,53.12,5678.40
     >>Kerää |cRXP_LOOT_Feather of Jai'vhanel|r (|cRXP_ENEMY_Jai'vhanel|r)
     .complete 98025,1
     .mob Jai'vhanel
@@ -4181,7 +4181,7 @@ step
     .mob Raging Reef Crawler
     .mob Encrusted Tide Crawler
 step
-    .goto 1439/1,-294.03,7756.93
+    .goto 1439/1,-372.63,7997.10
     >>Kerää |cRXP_LOOT_Rod of Deep Dominion|r (|cRXP_ENEMY_Stormscale Beastmistress|r)
     .complete 87760,1
     .mob Stormscale Beastmistress
@@ -5663,10 +5663,8 @@ step
     .accept 98417 >>Ota: Vengeful Trail
     .target Maseara Autumnmoon
 step
-    .goto 1440/1,-3005.60,2804.85
-    >>Käytä / kerää: |cRXP_PICK_Circle of Imprisonment|r
+    .goto 1440/1,-2976.77,2774.10
     >>Kerää |cRXP_LOOT_Vine-Wrapped Scroll|r (|cRXP_PICK_Kurothel's Knapsack|r)
-    .complete 1140,2
     .complete 98417,1
 step
     .goto 1440/1,-3270.87,2908.64
@@ -5691,7 +5689,9 @@ step
 step
     .goto 1440/1,-2872.97,2850.98
     >>Tapa |cRXP_ENEMY_Xavian Felsworn|r
+    >>Käytä / kerää: |cRXP_PICK_Circle of Imprisonment|r
     .complete 98418,2
+    .complete 1140,2
     .mob Xavian Felsworn
 step
     .goto 1440/1,-3345.83,2612.67
@@ -7477,7 +7477,7 @@ step
     .accept 92872 >>Ota: Dutiful Steps
     .target Caretaker Alaric
 step
-    .goto 1417/0,-1403.07,-1760.53
+    .goto 1417/0,-1406.67,-1758.13
     >>Pouch of Tomb Dust thrown into the sea behind Stromgarde
     .complete 92872,1
 step
@@ -11944,7 +11944,7 @@ step
     .complete 89013,1
     .mob Honey Wasp
 step
-    .goto 1447/1,-5016.38,3383.92
+    .goto 1447/1,-5031.59,3400.83
     >>Kerää |cRXP_LOOT_Lord Sarthiss' Head|r (|cRXP_ENEMY_Lord Sarthiss|r)
     >>Kerää |cRXP_LOOT_Eldarath Relic|r (|cRXP_ENEMY_Spitelash Siren|r, |cRXP_ENEMY_Spitelash Myrmidon|r, |cRXP_ENEMY_Spitelash Serpent Guard|r)
     .complete 88809,2
@@ -12992,7 +12992,7 @@ step
     .target Mishellena
     .zoneskip Azshara
 step
-    .goto 1447/1,-6598.48,4733.04
+    .goto 1447/1,-6593.41,4733.04
     >>Kerää |cRXP_LOOT_Flawless Fel Essence (Azshara)|r (|cRXP_ENEMY_Legashi Hellraiser|r, |cRXP_ENEMY_Legashi Soulstealer|r, |cRXP_ENEMY_Legashi Blackguard|r)
     .complete 7602,1
     .mob Legashi Hellraiser
@@ -15082,7 +15082,7 @@ step
     .target Bera Stonehammer
     .zoneskip Winterspring
 step
-    .goto 1452/1,-4292.67,7903.80
+    .goto 1452/1,-4235.87,7903.80
     >>Kerää |cRXP_LOOT_Winterspring Blood Sample|r (|cRXP_ENEMY_Shardtooth Mauler|r, |cRXP_ENEMY_Elder Shardtooth|r, |cRXP_ENEMY_Frostsaber Stalker|r)
     .complete 84153,1
     .mob Shardtooth Mauler

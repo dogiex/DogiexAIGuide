@@ -563,22 +563,20 @@ step
     .accept 91316 >>Ota: Making Repairs
     .target Jorin Croge
 step
-    .goto 1420/0,2482.05,2066.15
+    .goto 1420/0,2441.38,2063.14
+    >>Tapa |cRXP_ENEMY_Tarnished Drudge|r
     >>Tapa |cRXP_ENEMY_Tarnished Zealot|r
+    .complete 91317,2
     .complete 91317,3
+    .mob Tarnished Drudge
     .mob Tarnished Zealot
 step
-    .goto 1420/0,2599.53,1924.56
-    >>Kerää |cRXP_LOOT_Sturdy Lumber|r (|cRXP_PICK_Lumber Pile|r)
+    .goto 1420/0,2513.68,1903.47
     >>Kerää |cRXP_LOOT_Rudolph Gelhardt's Head|r (|cRXP_ENEMY_Rudolph Gelhardt|r)
-    .complete 91316,1
+    >>Kerää |cRXP_LOOT_Sturdy Lumber|r (|cRXP_PICK_Lumber Pile|r)
     .complete 91317,1
+    .complete 91316,1
     .mob Rudolph Gelhardt
-step
-    .goto 1420/0,2445.90,2060.12
-    >>Tapa |cRXP_ENEMY_Tarnished Drudge|r
-    .complete 91317,2
-    .mob Tarnished Drudge
 step
     .goto 1420/0,2041.02,2414.09
     .trainer >>Paladin-trainer (taso 12): Seal of Righteousness R2, Blessing of Might R2
@@ -671,7 +669,7 @@ step
     .turnin 426 >>Palauta: The Mills Overrun
     .target Deathguard Dillinger
 step
-    .goto 1420/0,2332.93,1915.52
+    .goto 1420/0,2287.74,1885.40
     >>Kerää |cRXP_LOOT_Scarlet Insignia Ring|r (|cRXP_ENEMY_Tarnished Zealot|r, |cRXP_ENEMY_Scarlet Zealot|r, |cRXP_ENEMY_Scarlet Warrior|r)
     .complete 374,1
     .mob Tarnished Zealot
@@ -861,7 +859,7 @@ step
     .accept 94440 >>Ota: A Lesson in Divinity
     .target Deathguard Falgan
 step
-    .goto 1420/0,2332.93,1915.52
+    .goto 1420/0,2287.74,1885.40
     >>Kerää |cRXP_LOOT_Scarlet Crusade Attack Plans|r (|cRXP_ENEMY_Tarnished Zealot|r, |cRXP_ENEMY_Scarlet Zealot|r, |cRXP_ENEMY_Scarlet Friar|r)
     .complete 94440,1
     .mob Tarnished Zealot
@@ -1824,7 +1822,7 @@ RXPGuides.RegisterGuide([[
 step
     .zone Thunder Bluff >>Matkusta: Thunder Bluff. Lennä Thunder Bluffiin
 step
-    .goto 1456/1,251.87,-951.87
+    .goto 1456/1,251.87,-951.94
     .trainer >>Paladin-trainer (taso 14): Blessing of Wisdom, Holy Light R3, Seal of the Crusader r1, Seal of the Crusader r2
     .target Alodan the Hopeful
 step
@@ -2179,10 +2177,6 @@ step
     .accept 97253 >>Ota: Parts and Pieces
     .target Wrenix the Wretched
 step
-    .goto 1413/1,-3675.96,-985.28
-    .vendor >>Myy harmaat roinat (Vexspindle)
-    .target Vexspindle
-step
     .goto 1413/1,-3720.55,-921.09
     >>Klikkaa: |cRXP_PICK_WANTED|r
     .accept 895 >>Ota: WANTED: Baron Longshore
@@ -2204,9 +2198,6 @@ step
     .complete 880,1
     .mob Oasis Snapjaw
     .mob Oasis Snapjaw Hatchling
-step
-    #softcore
-    .deathskip >>Deathskip: kuole ja herää |cRXP_FRIENDLY_Spirit Healer|r:llä (The Barrens). Säästää juoksun takaisin. Hardcore: ohita ja kävele
 step
     .goto 1413/1,-2585.62,-421.13
     >>Puhu: |cRXP_FRIENDLY_Apothecary Helbrim|r
@@ -2259,6 +2250,14 @@ step
     .accept 3921 >>Ota: Wenikee Boltbucket
     .target Sputtervalve
 step
+    .goto 1413/1,-3684.07,-919.74
+    .vendor >>Myy harmaat roinat (Ironzar)
+    .target Ironzar
+step
+    .goto 1413/1,-3664.82,-1050.14
+    .vendor >>Osta vettä (Melon Juice) ja ruokaa, noin 20+20
+    .target Innkeeper Wiley
+step
     .goto 1413/1,-3801.62,-1671.04
     >>Kerää |cRXP_LOOT_Baron Longshore's Head|r (|cRXP_ENEMY_Baron Longshore|r)
     >>Kerää |cRXP_LOOT_Telescopic Lens|r (|cRXP_PICK_Fragile - Do Not Drop|r)
@@ -2302,14 +2301,6 @@ step
     >>Puhu: |cRXP_FRIENDLY_Sergra Darkthorn|r
     .turnin 905 >>Palauta: The Angry Scytheclaws
     .target Sergra Darkthorn
-step
-    .goto 1413/1,-2671.75,-540.04
-    .vendor >>Myy harmaat roinat (Halija Whitestrider)
-    .target Halija Whitestrider
-step
-    .goto 1413/1,-2645.40,-406.94
-    .vendor >>Osta vettä (Melon Juice) ja ruokaa, noin 20+20
-    .target Innkeeper Boorand Plainswind
 step
     .goto 1413/1,-2342.42,855.80
     >>Puhu: |cRXP_FRIENDLY_Wenikee Boltbucket|r
@@ -2356,7 +2347,7 @@ step
     .target Devrak
     .zoneskip Thunder Bluff
 step
-    .goto 1456/1,251.87,-951.87
+    .goto 1456/1,251.87,-951.94
     .trainer >>Paladin-trainer (taso 16): Retribution Aura
     .target Alodan the Hopeful
 step
@@ -2445,7 +2436,7 @@ step
     .target Tharm
     .zoneskip Thunder Bluff
 step
-    .goto 1456/1,251.87,-951.87
+    .goto 1456/1,251.87,-951.94
     .trainer >>Paladin-trainer (taso 18): Divine Protection R2, Seal of Rightousness
     .target Alodan the Hopeful
 step
@@ -2487,6 +2478,10 @@ step
     .goto 1456/1,-63.14,-1247.11
     .vendor >>Myy harmaat roinat ja korjaa varusteet (Hogor Thunderhoof)
     .target Hogor Thunderhoof
+step
+    .goto 1456/1,38.52,-1300.27
+    .vendor >>Osta vettä (Melon Juice) ja ruokaa, noin 20+20
+    .target Innkeeper Pala
 step
     .goto 1456/1,26.10,-1196.73
     .fly Ratchet >>Lennä: Ratchet
@@ -2988,7 +2983,7 @@ step
     .target Doras
     .zoneskip Thunder Bluff
 step
-    .goto 1456/1,251.87,-951.87
+    .goto 1456/1,251.87,-951.94
     .trainer >>Paladin-trainer (taso 22): Holy Light R4, Blessing of Might r3, Seal of the Crusader r3
     .target Alodan the Hopeful
 step
@@ -4947,7 +4942,7 @@ step
     .accept 1064 >>Ota: Forsaken Aid
     .target Magatha Grimtotem
 step
-    .goto 1456/1,251.87,-951.87
+    .goto 1456/1,251.87,-951.94
     .trainer >>Paladin-trainer (taso 30): Consecration r2, Holy Light r5, Devotion Aura r4, Lay of Hands r2, Seal of Command r2
     .target Alodan the Hopeful
 step
@@ -5311,7 +5306,7 @@ step
     .target Nyse
     .zoneskip Thunder Bluff
 step
-    .goto 1456/1,251.87,-951.87
+    .goto 1456/1,251.87,-951.94
     .trainer >>Paladin-trainer (taso 32): Blessing of Might r4, Seal of the Crusader r4
     .target Alodan the Hopeful
 step
@@ -6148,7 +6143,7 @@ step
     .target Nyse
     .zoneskip Thunder Bluff
 step
-    .goto 1456/1,251.87,-951.87
+    .goto 1456/1,251.87,-951.94
     .trainer >>Paladin-trainer (taso 36): Exorcism r3, Retribution Aura r3
     .target Alodan the Hopeful
 step
@@ -6726,7 +6721,7 @@ step
     .accept 638 >>Ota: Trollbane
     .target Nimboya
 step
-    .goto 1434/0,178.83,-12266.32
+    .goto 1434/0,185.21,-12266.32
     >>Tapa |cRXP_ENEMY_Carnivorous Weed|r
     >>Tapa |cRXP_ENEMY_Lashtail Raptor|r
     .complete 97453,1
@@ -7771,7 +7766,7 @@ step
     .isQuestTurnedIn 652
     .accept 688 >>Ota: Myzrael's Allies
 step
-    .goto 1417/0,-1928.67,-1659.73
+    .goto 1417/0,-1928.67,-1640.53
     >>Kerää |cRXP_LOOT_Befouled Bloodstone Orb|r (|cRXP_ENEMY_Marez Cowl (elite, ryhmä)|r)
     >>Kerää |cRXP_LOOT_Sigil of Strom|r (|cRXP_ENEMY_Syndicate Prowler (elite, ryhmä)|r, |cRXP_ENEMY_Syndicate Conjuror (elite, ryhmä)|r, |cRXP_ENEMY_Syndicate Magus (elite, ryhmä)|r)
     >>|cRXP_WARN_Elite-quest (ryhmä): voit ohittaa tämän, jos se tuntuu vaikealta, tai pyytää kavereita avuksi|r
@@ -8670,7 +8665,7 @@ step
     .target Nyse
     .zoneskip Thunder Bluff
 step
-    .goto 1456/1,251.87,-951.87
+    .goto 1456/1,251.87,-951.94
     .trainer >>Paladin-trainer (taso 44): Hammer of Wrath, Exorcism r4, Blessing of Wisdom r4
     .target Alodan the Hopeful
 step
@@ -11225,7 +11220,7 @@ step
     .target Bragok
     .zoneskip Thunder Bluff
 step
-    .goto 1456/1,251.87,-951.87
+    .goto 1456/1,251.87,-951.94
     .trainer >>Paladin-trainer (taso 52): Blessing of Might r6, Hammer of Wrath r2, Exorcism r5, Seal of the Crusader r6, Greater Blessing of Might
     .target Alodan the Hopeful
 step
@@ -11592,7 +11587,7 @@ step
     .complete 91497,2
     .mob Magister Hawkhelm
 step
-    .goto 1447/1,-6583.27,4435.49
+    .goto 1447/1,-6603.55,4432.11
     >>Kerää |cRXP_LOOT_Mana-Siphoning Wand|r (|cRXP_ENEMY_Blood Elf Arcanist|r)
     >>Kerää |cRXP_LOOT_Seal of the Warden|r (|cRXP_ENEMY_Lieutenant Suncrest|r)
     .complete 91569,1
@@ -11826,7 +11821,7 @@ step
     .target Kroum
     .zoneskip Thunder Bluff
 step
-    .goto 1456/1,251.87,-951.87
+    .goto 1456/1,251.87,-951.94
     .trainer >>Paladin-trainer (taso 54): Hammer of Justice r4, Holy Light r8, Blessing of Wisdom r5, Greater Blessing of Wisdom
     .target Alodan the Hopeful
 step
@@ -12284,7 +12279,7 @@ step
     .fp Light's Hope Chapel >>Hae flight path: Light's Hope Chapel
     .target Georgia
 step
-    .goto 1423/0,-4557.86,2014.67
+    .goto 1423/0,-4553.56,2014.67
     >>Puhu: |cRXP_FRIENDLY_Orthas|r
     .accept 84318 >>Ota: Oi!
     .target Orthas
@@ -12293,7 +12288,7 @@ step
     >>Kerää |cRXP_LOOT_Ornate Warhammer|r (|cRXP_PICK_Orthas's Hammer|r)
     .complete 84318,1
 step
-    .goto 1423/0,-4557.86,2014.67
+    .goto 1423/0,-4553.56,2014.67
     >>Puhu: |cRXP_FRIENDLY_Orthas|r
     .turnin 84318 >>Palauta: Oi!
     .accept 84319 >>Ota: Oh No Ye Don't!
@@ -12305,7 +12300,7 @@ step
     .mob Stitched Horror
     .mob Abomination
 step
-    .goto 1423/0,-4557.86,2014.67
+    .goto 1423/0,-4553.56,2014.67
     >>Puhu: |cRXP_FRIENDLY_Orthas|r
     .turnin 84319 >>Palauta: Oh No Ye Don't!
     .target Orthas
@@ -13158,8 +13153,8 @@ step
     .turnin 5021 >>Palauta: Better Late Than Never
     .accept 5023 >>Ota: Better Late Than Never
 step
-    .goto 1422/0,-1333.43,1876.00
-    >>Destroy the command tent and plant the Scourge banner in the camp
+    .goto 1422/0,-1333.43,1855.93
+    >>Käytä / kerää: |cRXP_PICK_Command Tent|r
     .complete 5096,1
 step
     .goto 1422/0,-1621.53,1944.80
@@ -14023,26 +14018,26 @@ step
     .accept 97404 >>Ota: Too Bad to Bear
     .target Sarna Brownhorn
 step
-    .goto 1452/1,-4463.07,7776.00
-    >>Tapa |cRXP_ENEMY_Chillwind Ravager|r
+    .goto 1452/1,-4541.17,7989.00
     >>Kerää |cRXP_LOOT_Kuroma's Head|r (|cRXP_ENEMY_Kuroma|r)
     >>Kerää |cRXP_LOOT_Kamuro's Head|r (|cRXP_ENEMY_Kamuro|r)
-    .complete 97403,1
+    >>Tapa |cRXP_ENEMY_Chillwind Ravager|r
     .complete 97404,1
     .complete 97404,2
-    .mob Chillwind Ravager
+    .complete 97403,1
     .mob Kuroma
     .mob Kamuro
-step
-    .goto 1452/1,-4455.97,7927.47
-    >>Puhu: |cRXP_FRIENDLY_Sarna Brownhorn|r
-    .turnin 97404 >>Palauta: Too Bad to Bear
-    .target Sarna Brownhorn
+    .mob Chillwind Ravager
 step
     .goto 1452/1,-4455.97,7922.73
     >>Puhu: |cRXP_FRIENDLY_Rilan Howard|r
     .turnin 97403 >>Palauta: Two-Headed Ravagers
     .target Rilan Howard
+step
+    .goto 1452/1,-4455.97,7927.47
+    >>Puhu: |cRXP_FRIENDLY_Sarna Brownhorn|r
+    .turnin 97404 >>Palauta: Too Bad to Bear
+    .target Sarna Brownhorn
 step
     .goto 1452/1,-2283.37,6900.33
     >>Puhu: |cRXP_FRIENDLY_Salfa|r
@@ -15028,7 +15023,7 @@ step
     .target Doras
     .zoneskip Thunder Bluff
 step
-    .goto 1456/1,251.87,-951.87
+    .goto 1456/1,251.87,-951.94
     .trainer >>Paladin-trainer (taso 60): Consecration r5, Blessing of Might r7, Exorcism r6, Holy Light r9, Holy Wrath r2, Devotion Aura r7, Blessing of Wisdom r6, Hammer of Wrath r3, Seal of Command r5
     .target Alodan the Hopeful
 step
@@ -15036,7 +15031,7 @@ step
     .vendor >>Myy harmaat roinat ja korjaa varusteet (Grod)
     .target Grod
 step
-    .goto 1456/1,251.55,-951.59
+    .goto 1456/1,251.55,-952.29
     >>Puhu: |cRXP_FRIENDLY_Alodan the Hopeful|r
     .accept 97174 >>Ota: A Worthy Endeavor
     .target Alodan the Hopeful

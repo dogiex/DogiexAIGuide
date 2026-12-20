@@ -248,7 +248,7 @@ step
     .accept 99159 >>Ota: Finding Warmth
     .target Father Gavin
 step
-    .goto 1426/0,-1024.87,-5400.55
+    .goto 1426/0,-950.99,-5472.78
     >>Kerää |cRXP_LOOT_Mostly Dry Firewood|r (|cRXP_PICK_Fallen Log|r)
     .complete 99159,1
 step
@@ -259,7 +259,7 @@ step
     .accept 99162 >>Ota: Treacherous Cold
     .target Father Gavin
 step
-    .goto 1426/0,-1029.79,-5403.83
+    .goto 1426/0,-1044.57,-5380.85
     >>Tapa |cRXP_ENEMY_Minor Ice Elemental|r
     .complete 99160,1
     .mob Minor Ice Elemental
@@ -4657,7 +4657,7 @@ step
     .mob Writhing Highborne
     .mob Wailing Highborne
 step
-    .goto 1439/1,46.57,5669.67
+    .goto 1439/1,53.12,5678.40
     >>Kerää |cRXP_LOOT_Feather of Jai'vhanel|r (|cRXP_ENEMY_Jai'vhanel|r)
     .complete 98025,1
     .mob Jai'vhanel
@@ -5400,7 +5400,7 @@ step
     .mob Raging Reef Crawler
     .mob Encrusted Tide Crawler
 step
-    .goto 1439/1,-294.03,7756.93
+    .goto 1439/1,-294.03,7765.67
     >>Kerää |cRXP_LOOT_Rod of Deep Dominion|r (|cRXP_ENEMY_Stormscale Beastmistress|r)
     .complete 87760,1
     .mob Stormscale Beastmistress
@@ -6997,10 +6997,8 @@ step
     .accept 98417 >>Ota: Vengeful Trail
     .target Maseara Autumnmoon
 step
-    .goto 1440/1,-3005.60,2804.85
-    >>Käytä / kerää: |cRXP_PICK_Circle of Imprisonment|r
+    .goto 1440/1,-2976.77,2774.10
     >>Kerää |cRXP_LOOT_Vine-Wrapped Scroll|r (|cRXP_PICK_Kurothel's Knapsack|r)
-    .complete 1140,2
     .complete 98417,1
 step
     .goto 1440/1,-3270.87,2908.64
@@ -7025,7 +7023,9 @@ step
 step
     .goto 1440/1,-2872.97,2850.98
     >>Tapa |cRXP_ENEMY_Xavian Felsworn|r
+    >>Käytä / kerää: |cRXP_PICK_Circle of Imprisonment|r
     .complete 98418,2
+    .complete 1140,2
     .mob Xavian Felsworn
 step
     .goto 1440/1,-3345.83,2612.67
@@ -8472,7 +8472,7 @@ step
     .accept 92872 >>Ota: Dutiful Steps
     .target Caretaker Alaric
 step
-    .goto 1417/0,-1403.07,-1760.53
+    .goto 1417/0,-1406.67,-1758.13
     >>Pouch of Tomb Dust thrown into the sea behind Stromgarde
     .complete 92872,1
 step
@@ -12971,13 +12971,6 @@ step
     .mob Mosshoof Runner
     .mob Mosshoof Stag
 step
-    .goto 1447/1,-4179.69,3052.56
-    >>Kerää |cRXP_LOOT_Ichor of Undeath|r (|cRXP_ENEMY_Highborne Apparition|r, |cRXP_ENEMY_Highborne Lichling|r, |cRXP_ENEMY_Lingering Highborne|r)
-    .complete 8256,1
-    .mob Highborne Apparition
-    .mob Highborne Lichling
-    .mob Lingering Highborne
-step
     .goto 1447/1,-3961.65,2866.59
     >>Tapa |cRXP_ENEMY_Highborne Lichling|r
     .complete 5535,2
@@ -13009,20 +13002,27 @@ step
     .vendor >>Osta vettä (Morning Glory Dew) ja ruokaa, noin 20+20
     .target Berdun Cliffbrew
 step
-    .goto 1447/1,-5016.38,3383.92
+    .goto 1447/1,-4179.69,3052.56
+    >>Kerää |cRXP_LOOT_Ichor of Undeath|r (|cRXP_ENEMY_Highborne Apparition|r, |cRXP_ENEMY_Highborne Lichling|r, |cRXP_ENEMY_Lingering Highborne|r)
+    .complete 8256,1
+    .mob Highborne Apparition
+    .mob Highborne Lichling
+    .mob Lingering Highborne
+step
+    .goto 1447/1,-5031.59,3400.83
     >>Kerää |cRXP_LOOT_Lord Sarthiss' Head|r (|cRXP_ENEMY_Lord Sarthiss|r)
     >>Kerää |cRXP_LOOT_Eldarath Relic|r (|cRXP_ENEMY_Spitelash Siren|r, |cRXP_ENEMY_Spitelash Myrmidon|r, |cRXP_ENEMY_Spitelash Serpent Guard|r)
+    >>Kerää |cRXP_LOOT_Rubbing: Rune of Beth'Amara|r (|cRXP_PICK_Rune of Beth'Amara|r)
     .complete 88809,2
     .complete 88809,1
+    .complete 3449,1
     .mob Lord Sarthiss
     .mob Spitelash Siren
     .mob Spitelash Myrmidon
     .mob Spitelash Serpent Guard
 step
-    .goto 1447/1,-5148.22,3542.84
-    >>Kerää |cRXP_LOOT_Rubbing: Rune of Beth'Amara|r (|cRXP_PICK_Rune of Beth'Amara|r)
+    .goto 1447/1,-5285.13,3644.28
     >>Kerää |cRXP_LOOT_Rubbing: Rune of Jin'yael|r (|cRXP_PICK_Rune of Jin'yael|r)
-    .complete 3449,1
     .complete 3449,2
 step
     .goto 1447/1,-5427.12,3901.25
@@ -16881,7 +16881,7 @@ step
     .target Caylais Moonfeather
     .zoneskip Winterspring
 step
-    .goto 1452/1,-4292.67,7903.80
+    .goto 1452/1,-4235.87,7903.80
     >>Kerää |cRXP_LOOT_Winterspring Blood Sample|r (|cRXP_ENEMY_Shardtooth Mauler|r, |cRXP_ENEMY_Elder Shardtooth|r, |cRXP_ENEMY_Frostsaber Stalker|r)
     .complete 84151,1
     .mob Shardtooth Mauler
