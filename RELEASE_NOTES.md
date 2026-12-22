@@ -1,19 +1,20 @@
-Dogiex's AI Guide: 1-60 (Forever) v4.32
+Dogiex's AI Guide: 1-60 (Forever) v4.33
 
-Päivitetty uusimpaan QuestieDB-dataan (15 committia, mm. Tier-questit, yleiset questikorjaukset, dungeon-koordinaatit ja NPC-korjaukset).
+Päivitetty uusimpaan QuestieDB-dataan (6 committia, pieniä questikorjauksia).
 
-- Rogue, molemmat factionit: class-questit palasivat oppaaseen, koska Dead Drop (Silverpine) sai sijainnin ja Horn of Xelthos -esine lähteen Shadowfang Keepistä: The Horn of Xelthos (78261, 78307), The Eye of Bhossca (78676), The Talisman of Kazdor (80411) sekä Best Laid Plans, One Last Drop ja Biding Our Time (80453-80455). Nämä ovat alun perin Season of Discovery -questeja; jos niitä ei löydy pelistä, ohita ne ja kerro siitä issuena.
-- Alliance Rogue, reittisiirtymä: uusien class-questien aika muuttaa reittiä, ja seuraavat normaalit questit jäävät pois: MacKreel's Moonshine (647), Hungry! (1177), Swamp of Sorrowsin Draenethyst-ketju (1389, 93464, 93465, 93678, 93679, 93684, 93685) sekä 93429 ja 93430.
-- Muut luokat: NPC- ja objektidatan päivityksestä koordinaatti- ja järjestysmuutoksia (eniten Zephras Isle, Stranglethorn, Arathi, Azshara, Winterspring). Scarlet Diversions (5096) ohjaa nyt Command Tentille.
+- Horde, muut luokat paitsi Mage ja Shaman: Rig Wars (2841, Gnomeregan) otetaan Noggilta aiemmin, koska Chief Engineer Scooty (2842) ei datan mukaan enää estä sitä. Orgrimmarin käynti ennen Arathia jää samalla pois (Warlockilla se siirtyy), joten trainer- ja ammattiaskelten paikat ja järjestys muuttuvat.
+- Horde Druid, Hunter, Paladin, Priest, Rogue ja Warrior, reittisiirtymä: ammattiquest Horde Trauma (6623, First Aid 225) jää pois, koska reitti ei enää kulje Orgrimmarin kautta ennen Arathia. Se on vain ohjausquest: Triage (6622) alkaa Doctor Gregory Victorilta Hammerfallissa.
+- Horde, kaikki luokat: Corrupted Sabers (4506, Felwood) sanoo nyt "Puhu: Common Kitten". Tavoite on oma kissanpentu, jota ei pidä tappaa. Vapauta pentu ensin Jadefire-satyyrien turmeltuneella kuukaivolla.
+- Molemmat factionit: U'cha (The Mighty U'cha 4301, Un'Goro) uudessa sijainnissa.
 - Class- ja dungeon-questien kattavuus ei heikentynyt, kaikki luokat tasolle 60.
-- Simuloitu aika tasolle 60: Horde +0,2 % (Rogue noin +1 h class-questien vuoksi), Alliance +0,1 %.
+- Simuloitu aika tasolle 60: keskimäärin ennallaan (Horde Druid noin -24 min, Horde Warrior noin +7 min).
 
 Validointi 0 virhettä ja Lua-latauskoe kaikille faction- ja luokkayhdistelmille.
 
 Korjatut issuet: ei uusia.
 
-Quest-data: QuestieDB (Forever), commit 05524ae (1.1.15). Opasta ei ole pelitestattu kokonaisuutena.
+Quest-data: QuestieDB (Forever), commit 8599550 (1.1.15). Opasta ei ole pelitestattu kokonaisuutena.
 
 Asennus: poista vanhat kansiot ja pura zip kansioon `World of Warcraft\_forever_\Interface\AddOns\`.
-- RestedXP: `RXPGuides_DogiexAIGuide_v4.32.zip` -> `Interface/AddOns/RXPGuides_DogiexAIGuide`
-- Guidelime: `Guidelime_DogiexAIGuide_v4.32.zip` -> `Interface/AddOns/Guidelime_DogiexAIGuide`
+- RestedXP: `RXPGuides_DogiexAIGuide_v4.33.zip` -> `Interface/AddOns/RXPGuides_DogiexAIGuide`
+- Guidelime: `Guidelime_DogiexAIGuide_v4.33.zip` -> `Interface/AddOns/Guidelime_DogiexAIGuide`

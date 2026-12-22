@@ -14850,7 +14850,7 @@ step
     .turnin 4288 >>Palauta: The Western Pylon
     .target J.D. Collie
 step
-    .goto 1449/1,-1986.37,-6277.47
+    .goto 1449/1,-1993.77,-6267.60
     >>Kerää |cRXP_LOOT_U'cha's Pelt|r (|cRXP_ENEMY_U'cha|r)
     .complete 4301,1
     .mob U'cha

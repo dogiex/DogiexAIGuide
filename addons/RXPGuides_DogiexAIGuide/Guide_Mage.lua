@@ -13794,7 +13794,7 @@ step
     .turnin 4288 >>Palauta: The Western Pylon
     .target J.D. Collie
 step
-    .goto 1449/1,-1986.37,-6277.47
+    .goto 1449/1,-1993.77,-6267.60
     >>Kerää |cRXP_LOOT_U'cha's Pelt|r (|cRXP_ENEMY_U'cha|r)
     .complete 4301,1
     .mob U'cha
@@ -13956,8 +13956,8 @@ step
     .vendor >>Myy harmaat roinat (Altsoba Ragetotem)
     .target Altsoba Ragetotem
 step
-    .goto 1448/1,-330.58,5128.50
-    >>Return the corrupted cat to Winna Hazzard
+    .goto 1448/1,-330.58,5140.00
+    >>Puhu: |cRXP_FRIENDLY_Common Kitten|r
     .complete 4506,1
 step
     .goto 1448/1,-324.83,5128.50

@@ -791,6 +791,7 @@ def check_ir(chs,done0,label):
                     if o_['idx']>len(objectives(qid)): errs.append('objidx %d'%qid)
     print('%-10s chapters=%d accepts=%d turnins=%d objectives=%d maxlog=%d leftlog=%d errors=%d'%(label,len(chs),na,nt,nc,mx,len(inlog),len(errs)),errs[:8])
     return errs
+TALKQ={4506}   # v4.33: QuestieDB merkitsee tavoitteen puhuttavaksi (ICON_TYPE_TALK), mutta NPC:ltä puuttuu npcFlags (Corrupted Sabers: oma Common Kitten, ei tapettava)
 def obj_texts(items):
     texts=[]; mobs=[]
     for qid,o_ in items:
@@ -799,6 +800,7 @@ def obj_texts(items):
         t=ob['type']
         if ob.get('elite'): npcs=[x+' (elite, ryhmä)' for x in npcs]
         talk=t in('monster','killcredit') and ob['ids'] and all(i in N and friendly(i) and (n(i,'npcFlags') or 0)>0 for i in ob['ids'])   # puhuttava NPC (ystävällinen + NPC-toiminto), ei neutraali mobi
+        talk=talk or qid in TALKQ
         if talk: tx=('talk',tuple(npcs) or tuple(clean(n(i,'name')) for i in ob['ids'] if i in N)); npcs=[]
         elif t in('monster','killcredit'): tx=('kill',tuple(npcs) or (clean(ob.get('text') or q(qid,'name')),))
         elif t=='item': tx=('item',clean(it(ob['ids'][0],'name')) if ob['ids'][0] in I else 'quest-esine',tuple(npcs),tuple(objs))

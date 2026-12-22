@@ -38,6 +38,7 @@ Opasta ei ole pelitestattu kokonaisuutena. Quest-data tulee QuestieDB:n Forever-
 - **Guidelime** näyttää ammattitehtävän palautusrivin, vaikka tehtävää ei olisi otettu.
 - **Artisan-tason** tehtävävaatimukset ja erikoistumiset (Gnome/Goblin Engineering, Armorsmith/Weaponsmith) ovat mukana vain tehtävinä, ilman tarkempaa opastusta. Ammattitehtävät yli taidon 250 puuttuvat.
 - Ammattitehtävä on oppaassa vain, jos reitti kulkee sen antajan ja palauttajan kautta. Siksi **A Yeti of Your Own** (Engineering) puuttuu osalta luokista (v4.5:ssä kaikilta paitsi Horden Druidilta ja Roguelta) ja **Wild Leather** -tehtävät (Leatherworking) sekä **My First Alchemy Set** (Alchemy) osalta tai kaikilta Alliancen luokista.
+- **Horde Trauma** (First Aid, Horde, v4.33) puuttuu Druidilta, Hunterilta, Paladinilta, Priestiltä, Roguelta ja Warriorilta. Se on vain ohjausquest: voit aloittaa Triagen suoraan Doctor Gregory Victorilta Hammerfallissa.
 
 ## Dungeonit
 - **Just Compensation** (Alliance Shaman ja Horde Priest, Blackrock Spire, v4.17): QuestieDB-datassa quest vaatii nyt Return to Delianan / Mokvarin, joka tulee vasta Ectoplasm-ketjun lopussa, joten se puuttuu näiden luokkien oppaasta. Jos sinulla on Tier 0 -vyö ja -hanskat, voit tehdä sen itse ketjun jälkeen.
@@ -48,6 +49,7 @@ Opasta ei ole pelitestattu kokonaisuutena. Quest-data tulee QuestieDB:n Forever-
 - **RestedXP:n dungeon-asetukset** eivät piilota oppaan dungeon-askeleita (opas ei käytä `.dungeon`-merkintöjä). Jos et tee dungeonia, ohita sen askeleet käsin.
 
 ## Reitti
+- **Corrupted Sabers** (Horde, Felwood): oppaasta puuttuu välivaihe. Vie kissanpentu ensin Jadefire-satyyrien turmeltuneelle kuukaivolle ja vapauta se siellä. Palaa sitten sen kanssa Winna Hazzardin luo ja puhu pennulle.
 - **Questiketjut** (v4.0): aloitettu ketju tehdään loppuun, mutta osa ketjuista jää kesken, koska jatkon tiedot puuttuvat QuestieDB:stä (sijainti tai esineen lähde) tai jatko vaatii muita questeja. Nämä tulevat oppaaseen, kun data korjautuu.
 - **Ketjujen elite-questit** (v4.0) ovat vapaaehtoisia ryhmäquesteja. Jos ohitat sellaisen, RestedXP ohittaa sen palautus- ja jatkoaskeleet itsestään; Guidelimessä ne ovat valinnaisia rivejä.
 - **Osa questeista jätetään tarkoituksella pois** (v2.0): normaali quest, jonka juoksu ja tapot vievät yli kaksi kertaa niin kauan kuin saman XP:n grindaaminen, ei ole reitillä. Ketjut (v4.0) arvioidaan kokonaisuutena raja-arvolla kolme kertaa, ja liian kallis ketju jätetään kokonaan aloittamatta. Class- ja dungeon-questit ovat aina mukana. Jos karsinta veisi class- tai dungeon-questin, karsinta jätetään sillä luokalla tekemättä: v4.9:ssä näin käy Horden Warriorilla, jonka reitillä on siksi noin 45 questia enemmän ja simuloitu aika on noin 3 % pidempi.
