@@ -12460,6 +12460,16 @@ step
     .goto 1419/0,-2983.67,-11361.73
     >>Puhu: |cRXP_FRIENDLY_Kum'isha the Collector|r
     .turnin 93685 >>Palauta: To Serve Kum'isha
+    .accept 93572 >>Ota: To Serve The Draenei
+    .target Kum'isha the Collector
+step
+    .goto 1419/0,-2983.67,-11361.73
+    >>Protect the draenei refugees as they pass through Kum'isha's rift
+    .complete 93572,1
+step
+    .goto 1419/0,-2983.67,-11361.73
+    >>Puhu: |cRXP_FRIENDLY_Kum'isha the Collector|r
+    .turnin 93572 >>Palauta: To Serve The Draenei
     .target Kum'isha the Collector
 step
     .goto 1419/0,-3482.82,-11002.17

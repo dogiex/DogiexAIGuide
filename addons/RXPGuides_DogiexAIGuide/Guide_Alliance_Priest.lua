@@ -13318,6 +13318,16 @@ step
     .goto 1419/0,-2983.67,-11361.73
     >>Puhu: |cRXP_FRIENDLY_Kum'isha the Collector|r
     .turnin 93685 >>Palauta: To Serve Kum'isha
+    .accept 93572 >>Ota: To Serve The Draenei
+    .target Kum'isha the Collector
+step
+    .goto 1419/0,-2983.67,-11361.73
+    >>Protect the draenei refugees as they pass through Kum'isha's rift
+    .complete 93572,1
+step
+    .goto 1419/0,-2983.67,-11361.73
+    >>Puhu: |cRXP_FRIENDLY_Kum'isha the Collector|r
+    .turnin 93572 >>Palauta: To Serve The Draenei
     .target Kum'isha the Collector
 step
     .goto 1419/0,-3482.82,-11002.17
@@ -15615,6 +15625,10 @@ step
     .target Wixxrak
 step
     .goto 1452/1,-4673.23,6695.38
+    .vendor >>Osta vettä (Morning Glory Dew) ja ruokaa, noin 20+20
+    .target Innkeeper Vizzie
+step
+    .goto 1452/1,-4673.23,6695.38
     .home >>Aseta Hearthstone tähän (Innkeeper Vizzie)
     .target Innkeeper Vizzie
 step
@@ -15867,7 +15881,7 @@ step
     .target Augustus the Touched
 step
     .goto 1423/0,-5345.15,2300.76
-    .vendor >>Myy roinat. Osta vettä (Morning Glory Dew) ja ruokaa, noin 20+20
+    .vendor >>Myy harmaat roinat (Jessica Chambers)
     .target Jessica Chambers
 step
     .goto 1423/0,-5263.41,2152.27
