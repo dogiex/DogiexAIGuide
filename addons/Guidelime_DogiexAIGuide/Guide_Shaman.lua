@@ -392,7 +392,7 @@ Guidelime.registerGuide([[
 [G 42.8,23.6 Zephras Isle]Puhu: *Windshaper Boro* [QT92484 Embracing the Elements]
 [G 43.4,24.0 Zephras Isle]Puhu: *Dalia the Collector* [QA93552 Harvesting Windstones]
 [G 47.2,22.0 Zephras Isle]Puhu: *Yala Windwatcher* [QT92464 Elemental Unrest] [QA92465 Agitators]
-[G 47.2,21.8 Zephras Isle]Tapa *Al'Aketh Convert* [QC92465,1 Agitators]
+[G 46.5,22.2 Zephras Isle]Tapa *Roiling Winds* [QC92465,2 Agitators]
 [G 42.8,23.6 Zephras Isle]Puhu: *Windshaper Boro* [QA92466 Call of Earth]
 [G 42.8,23.6 Zephras Isle][T Shaman-trainer (taso 4)] (*Windshaper Boro*): Earth Shock
 [G 43.8,24.1 Zephras Isle]Tapa *Halaan Hawk-Eye* [QC94414,1 The Anchors of Zephras]
@@ -418,7 +418,7 @@ Guidelime.registerGuide([[
 [G 42.8,23.6 Zephras Isle]Puhu: *Windshaper Boro* [QT92468 Call of Earth]
 [G 45.0,24.9 Zephras Isle]Tapa *Pesky Cirrusfly* [QC92462,1 Infestation Investigation]
 [G 43.4,24.8 Zephras Isle]Puhu: *Elatrell Featherlight* [QT92462 Infestation Investigation] [QA92463 The Cirrusfly Queen]
-[G 44.5,21.6 Zephras Isle]Tapa *Roiling Winds* [QC92465,2 Agitators]
+[G 46.3,21.6 Zephras Isle]Tapa *Al'Aketh Convert* [QC92465,1 Agitators]
 [G 47.2,22.0 Zephras Isle]Puhu: *Yala Windwatcher* [QT92465 Agitators] [QA92469 Return to Rorian]
 [G 42.0,23.5 Zephras Isle]Puhu: *Rorian the Dayseeker* [QT92469 Return to Rorian]
 [G 39.8,27.2 Zephras Isle]Tapa *Ursera Scavenger*; Kerää *Head of Urs'anah* (Urs'anah) [QC92470,1 Foul Matriarch] [QC92470,2 Foul Matriarch]
@@ -524,10 +524,9 @@ Guidelime.registerGuide([[
 [G 51.2,86.2 Zephras Isle]Puhu: *Olariaan Swiftburn* [QT97244 Call of Fire] [QA97245 Call of Fire]
 [G 51.1,83.5 Zephras Isle]Kerää *Flutterfly Dust* (Flutterfly Dust) [QC92683,1 Flutterfly Dust]
 [G 46.7,82.0 Zephras Isle]Puhu: *Aamelia Windfield* [QT92683 Flutterfly Dust]
+[G 46.7,81.7 Zephras Isle]Kerää *Lowlands Galestrider Tenderloin* (Ornery Galestrider) [QC92684,1 Ornery Ornery Galestriders]
+[G 46.7,82.0 Zephras Isle]Puhu: *Aamelia Windfield* [QT92684 Ornery Ornery Galestriders]
 [G 47.3,81.3 Zephras Isle]Kerää *Ripe Stormapple* (Ripe Stormapple); Tapa *Hungry Bandit* [QC92682,1 Make Yourself Useful] [QC92682,2 Make Yourself Useful]
-[G 46.7,82.0 Zephras Isle]Puhu: *Aamelia Windfield* [QT92682 Make Yourself Useful]
-[G 58.3,78.5 Zephras Isle][T Shaman-trainer (taso 14)] (*Sessaria Skystride*): Earth Shock r3, Lightning Bolt r3
-[G 48.5,82.2 Zephras Isle]Kerää *Lowlands Galestrider Tenderloin* (Ornery Galestrider) [QC92684,1 Ornery Ornery Galestriders]
 ]], "Dogiex's AI Guide: 1-60 (Forever)")
 
 Guidelime.registerGuide([[
@@ -535,10 +534,12 @@ Guidelime.registerGuide([[
 [GA Skyborne,Shaman]
 [N14-15 Zephras Isle, Barrens (Shaman)]
 [NX12-14 Barrens, Durotar (Shaman)]
-[G 46.7,82.0 Zephras Isle]Puhu: *Aamelia Windfield* [QT92684 Ornery Ornery Galestriders] [QA92685 The Hills Have Eyes]
+[G 46.7,82.0 Zephras Isle]Puhu: *Aamelia Windfield* [QT92682 Make Yourself Useful] [QA92685 The Hills Have Eyes]
 [G 45.7,79.2 Zephras Isle]Kerää *Blood-Stained Bandit Mask* (Bandit Highwayman) [QC92685,1 The Hills Have Eyes]
 [G 46.7,82.0 Zephras Isle]Puhu: *Aamelia Windfield* [QT92685 The Hills Have Eyes] [QA92693 Standing Our Ground]
-[G 46.7,82.0 Zephras Isle]Tapa *Aamelia Windfield*; Tapa *Ferauu the Bludgeon* [QC92693,1 Standing Our Ground] [QC92693,2 Standing Our Ground]
+[G 46.7,82.0 Zephras Isle]Tapa *Aamelia Windfield* [QC92693,1 Standing Our Ground]
+[G 58.3,78.5 Zephras Isle][T Shaman-trainer (taso 14)] (*Sessaria Skystride*): Earth Shock r3, Lightning Bolt r3
+[G 47.8,77.8 Zephras Isle]Tapa *Ferauu the Bludgeon* [QC92693,2 Standing Our Ground]
 [G 46.7,82.0 Zephras Isle]Puhu: *Aamelia Windfield* [QT92693 Standing Our Ground] [QA92703 Deliver the News]
 [G 62.1,73.3 Zephras Isle]Puhu: *Alvarion Windfield* [QT92703 Deliver the News]
 [G 66.0,74.3 Zephras Isle]Puhu: *Ealaane Nimbuswalker* [QT94896 Aid For The Refugees] [QT94897 The Fate of a Loved One]
@@ -552,13 +553,13 @@ Guidelime.registerGuide([[
 [H Hearthstone: Coriella Calmbreeze] (jos cooldownilla, juokse tai lennä)
 [G 45.7,45.5 Zephras Isle]Puhu: *Constable Aonda* [QT93927 A Last Request] [QA92579 To Valanaar] [QA93948 Deliver the Signet]
 [G 66.2,76.5 Zephras Isle]Puhu: *Talaanis Shadowsong* [QT93948 Deliver the Signet]
-[G 66.1,76.7 Zephras Isle]Puhu: *Valennia Stormfist* [QT92579 To Valanaar] [QA92700 The Grand Skyseer] [QA93949 Bugged]
+[G 66.1,76.7 Zephras Isle]Puhu: *Valennia Stormfist* [QT92579 To Valanaar]
+[G 66.1,76.7 Zephras Isle]Puhu: *Valennia Stormfist* [QA92700 The Grand Skyseer] [QA93949 Bugged]
 [G 65.5,75.8 Zephras Isle]Tapa *Skyhopper* [QC93949,1 Bugged]
 [G 66.1,76.7 Zephras Isle]Puhu: *Valennia Stormfist* [QT93949 Bugged]
 [G 59.1,79.8 Zephras Isle]Puhu: *Ayessa Dawnsinger* [QT92700 The Grand Skyseer] [QA93735 The Broken Construct]
 [G 58.1,78.3 Zephras Isle]Puhu: *Endaria Mistgaze* [QA93736 Unwelcome Spirits]
 [G 59.1,73.0 Zephras Isle]Puhu: *Riaani Nightwind* [QT93735 The Broken Construct] [QA93737 The Broken Construct]
-[G 59.0,75.5 Zephras Isle][V Myy harmaat roinat] (*Railee Thriceforged*)
 [G 59.1,73.0 Zephras Isle]Tapa *Riaani Nightwind* [QC93737,1 The Broken Construct]
 [G 52.1,66.5 Zephras Isle]Kerää *Crystallized Lightning* (Construct Parts) [QC93737,2 The Broken Construct]
 [G 44.2,75.0 Zephras Isle]Kerää *Air Construct Core* (Construct Parts) [QC93737,4 The Broken Construct]
@@ -583,6 +584,7 @@ Guidelime.registerGuide([[
 [G 66.2,76.5 Zephras Isle]Tapa *Talaanis Shadowsong* [QC94568,1 The Cult's True Plans]
 [G 66.2,76.5 Zephras Isle]Puhu: *Talaanis Shadowsong* [QT94568 The Cult's True Plans]
 [G 56.7,35.3 Zephras Isle]Kerää *Wind Hollow Essence* (Wind Hollow) [QC93736,1 Unwelcome Spirits]
+[G 59.7,76.0 Zephras Isle][V Myy harmaat roinat] (*Ergaan Eastwind*)
 [G 58.1,78.3 Zephras Isle]Puhu: *Endaria Mistgaze* [QT93736 Unwelcome Spirits]
 [OC]Matkusta: *Orgrimmar*. Orgrimmar: lento (Kalimdor) tai zeppeliini Undercitystä / Grom'golista
 [G 45.1,63.9 Orgrimmar][P Orgrimmar]Hae flight path (*Doras*)
@@ -2576,7 +2578,7 @@ Guidelime.registerGuide([[
 [G 20.5,54.2 Azshara]Kerää *Mosshoof Hide* (Mosshoof Courser, Mosshoof Runner, Mosshoof Stag) [QC91488,1 Home on the Range]
 [O][A Fishing1][G 21.8,52.1 Azshara]Ammattitehtävä (Fishing 1+): puhu *Kurll* [QA91610 Winter Frontier Fishery] Tavoite: Fish up 10 Winter Squid for Kurll at Valormok.
 [G 21.8,52.1 Azshara]Puhu: *Kurll* [QT91488 Home on the Range] [QA91608 Gettin' Buzzed]
-[G 20.4,52.4 Azshara]Kerää *Wild Honey* (Honey Wasp) [QC91608,1 Gettin' Buzzed]
+[G 20.0,52.0 Azshara]Kerää *Wild Honey* (Honey Wasp) [QC91608,1 Gettin' Buzzed]
 [G 21.8,52.1 Azshara]Puhu: *Kurll* [QT91608 Gettin' Buzzed]
 [G 34.1,50.5 Azshara]Kerää *Tablet of Beth'Amara* (Tablet of Beth'Amara); Kerää *Tablet of Jin'yael* (Tablet of Jin'yael); Kerää *Tablet of Sael'hai* (Tablet of Sael'hai); Kerää *Tablet of Markri* (Tablet of Markri) [QC3517,1 Stealing Knowledge] [QC3517,2 Stealing Knowledge] [QC3517,4 Stealing Knowledge] [QC3517,3 Stealing Knowledge]
 [G 42.0,38.9 Azshara]Puhu: *Ekkal* [QA86746 The Legashi Threat]
@@ -3481,7 +3483,7 @@ Guidelime.registerGuide([[
 [O][G 56.2,92.2 Undercity]Puhu: *Varimathras* [QT6144 The Call to Command] *Elite-quest (ryhmä): voit ohittaa tämän, jos se tuntuu vaikealta, tai pyytää kavereita avuksi*
 [O][G 56.2,92.2 Undercity]Puhu: *Varimathras* [QA6145 The Crimson Courier] *Elite-quest (ryhmä): voit ohittaa tämän, jos se tuntuu vaikealta, tai pyytää kavereita avuksi*
 [G 63.2,48.6 Undercity]Lennä (*Michael Garrett*): [F Light's Hope Chapel]
-[O][G 51.4,30.6 Eastern Plaguelands]Kerää *The Grand Crusader's Command* (Crimson Courier (elite, ryhmä)) [QC6145,1 The Crimson Courier] *Elite-quest (ryhmä): voit ohittaa tämän, jos se tuntuu vaikealta, tai pyytää kavereita avuksi*
+[O][G 51.6,30.9 Eastern Plaguelands]Kerää *The Grand Crusader's Command* (Crimson Courier (elite, ryhmä)) [QC6145,1 The Crimson Courier] *Elite-quest (ryhmä): voit ohittaa tämän, jos se tuntuu vaikealta, tai pyytää kavereita avuksi*
 [O][G 22.2,63.5 Eastern Plaguelands]Puhu: *Nathanos Blightcaller* [QT6145 The Crimson Courier] *Elite-quest (ryhmä): voit ohittaa tämän, jos se tuntuu vaikealta, tai pyytää kavereita avuksi*
 [OC]Reitti päättyy tähän. Jos et ole vielä 60: toista dungeoneita tai tee Foreverin uusien alueiden questeja.
 ]], "Dogiex's AI Guide: 1-60 (Forever)")

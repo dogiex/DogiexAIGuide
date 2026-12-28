@@ -2833,7 +2833,7 @@ step
     .turnin 96899 >>Palauta: Bandarion Keep
     .target Leonid Barthalomew the Revered
 step
-    .goto 1420/0,2215.44,2289.07
+    .goto 1420/0,2238.03,2277.02
     >>Kerää |cRXP_LOOT_Vile Fin Scale|r (|cRXP_ENEMY_Vile Fin Seer|r, |cRXP_ENEMY_Vile Fin Attacker|r, |cRXP_ENEMY_Vile Fin Muckdweller|r)
     .complete 368,1
     .mob Vile Fin Seer
@@ -3315,13 +3315,13 @@ step
     .accept 92465 >>Ota: Agitators
     .target Yala Windwatcher
 step
-    .goto 2521,47.20,21.80
-    >>Tapa |cRXP_ENEMY_Al'Aketh Convert|r
+    .goto 2521,46.50,22.20
     >>Tapa |cRXP_ENEMY_Roiling Winds|r
-    .complete 92465,1
+    >>Tapa |cRXP_ENEMY_Al'Aketh Convert|r
     .complete 92465,2
-    .mob Al'Aketh Convert
+    .complete 92465,1
     .mob Roiling Winds
+    .mob Al'Aketh Convert
 step
     .goto 2521,43.65,24.11
     .trainer >>Warrior-trainer (taso 4): Charge, Rend
@@ -3808,6 +3808,16 @@ step
     .turnin 92698 >>Palauta: What Is My Purpose?
     .target Aamelia Windfield
 step
+    .goto 2521,46.70,81.70
+    >>Kerää |cRXP_LOOT_Lowlands Galestrider Tenderloin|r (|cRXP_ENEMY_Ornery Galestrider|r)
+    .complete 92684,1
+    .mob Ornery Galestrider
+step
+    .goto 2521,46.70,82.00
+    >>Puhu: |cRXP_FRIENDLY_Aamelia Windfield|r
+    .turnin 92684 >>Palauta: Ornery Ornery Galestriders
+    .target Aamelia Windfield
+step
     .goto 2521,47.30,81.30
     >>Kerää |cRXP_LOOT_Ripe Stormapple|r (|cRXP_PICK_Ripe Stormapple|r)
     >>Tapa |cRXP_ENEMY_Hungry Bandit|r
@@ -3818,16 +3828,6 @@ step
     .goto 2521,46.70,82.00
     >>Puhu: |cRXP_FRIENDLY_Aamelia Windfield|r
     .turnin 92682 >>Palauta: Make Yourself Useful
-    .target Aamelia Windfield
-step
-    .goto 2521,48.50,82.20
-    >>Kerää |cRXP_LOOT_Lowlands Galestrider Tenderloin|r (|cRXP_ENEMY_Ornery Galestrider|r)
-    .complete 92684,1
-    .mob Ornery Galestrider
-step
-    .goto 2521,46.70,82.00
-    >>Puhu: |cRXP_FRIENDLY_Aamelia Windfield|r
-    .turnin 92684 >>Palauta: Ornery Ornery Galestriders
     .target Aamelia Windfield
 step
     .goto 2521,48.90,82.00
@@ -14207,7 +14207,7 @@ step
     .accept 91608 >>Ota: Gettin' Buzzed
     .target Kurll
 step
-    .goto 1447/1,-4311.53,3569.89
+    .goto 1447/1,-4291.25,3583.42
     >>Kerää |cRXP_LOOT_Wild Honey|r (|cRXP_ENEMY_Honey Wasp|r)
     .complete 91608,1
     .mob Honey Wasp
@@ -18713,7 +18713,7 @@ step
     .target Thysta
     .zoneskip Eastern Plaguelands
 step
-    .goto 1423/0,-3379.09,3367.73
+    .goto 1423/0,-3379.09,3356.27
     >>Puhu: |cRXP_FRIENDLY_Anthion Harmon|r
     .turnin 8930 >>Palauta: In Search of Anthion
     .accept 8945 >>Ota: Dead Man's Plea
@@ -18764,7 +18764,7 @@ step
     .target Michael Garrett
     .zoneskip Eastern Plaguelands
 step
-    .goto 1423/0,-4467.52,2814.47
+    .goto 1423/0,-4476.13,2805.87
     >>Kerää |cRXP_LOOT_The Grand Crusader's Command|r (|cRXP_ENEMY_Crimson Courier (elite, ryhmä)|r)
     >>|cRXP_WARN_Elite-quest (ryhmä): voit ohittaa tämän, jos se tuntuu vaikealta, tai pyytää kavereita avuksi|r
     .isOnQuest 6145

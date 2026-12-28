@@ -1117,7 +1117,7 @@ step
     .turnin 96899 >>Palauta: Bandarion Keep
     .target Leonid Barthalomew the Revered
 step
-    .goto 1420/0,2215.44,2289.07
+    .goto 1420/0,2238.03,2277.02
     >>Kerää |cRXP_LOOT_Vile Fin Scale|r (|cRXP_ENEMY_Vile Fin Seer|r, |cRXP_ENEMY_Vile Fin Attacker|r, |cRXP_ENEMY_Vile Fin Muckdweller|r)
     .complete 368,1
     .mob Vile Fin Seer
@@ -2177,6 +2177,10 @@ step
     .accept 97253 >>Ota: Parts and Pieces
     .target Wrenix the Wretched
 step
+    .goto 1413/1,-3675.96,-985.28
+    .vendor >>Myy harmaat roinat (Vexspindle)
+    .target Vexspindle
+step
     .goto 1413/1,-3720.55,-921.09
     >>Klikkaa: |cRXP_PICK_WANTED|r
     .accept 895 >>Ota: WANTED: Baron Longshore
@@ -2198,6 +2202,9 @@ step
     .complete 880,1
     .mob Oasis Snapjaw
     .mob Oasis Snapjaw Hatchling
+step
+    #softcore
+    .deathskip >>Deathskip: kuole ja herää |cRXP_FRIENDLY_Spirit Healer|r:llä (The Barrens). Säästää juoksun takaisin. Hardcore: ohita ja kävele
 step
     .goto 1413/1,-2585.62,-421.13
     >>Puhu: |cRXP_FRIENDLY_Apothecary Helbrim|r
@@ -2250,14 +2257,6 @@ step
     .accept 3921 >>Ota: Wenikee Boltbucket
     .target Sputtervalve
 step
-    .goto 1413/1,-3684.07,-919.74
-    .vendor >>Myy harmaat roinat (Ironzar)
-    .target Ironzar
-step
-    .goto 1413/1,-3664.82,-1050.14
-    .vendor >>Osta vettä (Melon Juice) ja ruokaa, noin 20+20
-    .target Innkeeper Wiley
-step
     .goto 1413/1,-3801.62,-1671.04
     >>Kerää |cRXP_LOOT_Baron Longshore's Head|r (|cRXP_ENEMY_Baron Longshore|r)
     >>Kerää |cRXP_LOOT_Telescopic Lens|r (|cRXP_PICK_Fragile - Do Not Drop|r)
@@ -2301,6 +2300,14 @@ step
     >>Puhu: |cRXP_FRIENDLY_Sergra Darkthorn|r
     .turnin 905 >>Palauta: The Angry Scytheclaws
     .target Sergra Darkthorn
+step
+    .goto 1413/1,-2671.75,-540.04
+    .vendor >>Myy harmaat roinat (Halija Whitestrider)
+    .target Halija Whitestrider
+step
+    .goto 1413/1,-2645.40,-406.94
+    .vendor >>Osta vettä (Melon Juice) ja ruokaa, noin 20+20
+    .target Innkeeper Boorand Plainswind
 step
     .goto 1413/1,-2342.42,855.80
     >>Puhu: |cRXP_FRIENDLY_Wenikee Boltbucket|r
@@ -2478,10 +2485,6 @@ step
     .goto 1456/1,-63.14,-1247.11
     .vendor >>Myy harmaat roinat ja korjaa varusteet (Hogor Thunderhoof)
     .target Hogor Thunderhoof
-step
-    .goto 1456/1,38.52,-1300.27
-    .vendor >>Osta vettä (Melon Juice) ja ruokaa, noin 20+20
-    .target Innkeeper Pala
 step
     .goto 1456/1,26.10,-1196.73
     .fly Ratchet >>Lennä: Ratchet
@@ -11406,7 +11409,7 @@ step
     .accept 91608 >>Ota: Gettin' Buzzed
     .target Kurll
 step
-    .goto 1447/1,-4311.53,3569.89
+    .goto 1447/1,-4291.25,3583.42
     >>Kerää |cRXP_LOOT_Wild Honey|r (|cRXP_ENEMY_Honey Wasp|r)
     .complete 91608,1
     .mob Honey Wasp
@@ -15984,7 +15987,7 @@ step
     .target Thysta
     .zoneskip Eastern Plaguelands
 step
-    .goto 1423/0,-3379.09,3367.73
+    .goto 1423/0,-3379.09,3356.27
     >>Puhu: |cRXP_FRIENDLY_Anthion Harmon|r
     .turnin 8930 >>Palauta: In Search of Anthion
     .accept 8945 >>Ota: Dead Man's Plea
@@ -16002,7 +16005,7 @@ step
     .accept 8946 >>Ota: Proof of Life
     .target Ysida Harmon
 step
-    .goto 1423/0,-3379.09,3367.73
+    .goto 1423/0,-3379.09,3356.27
     >>Puhu: |cRXP_FRIENDLY_Anthion Harmon|r
     .turnin 8946 >>Palauta: Proof of Life
     .accept 8947 >>Ota: Anthion's Strange Request
@@ -16020,7 +16023,7 @@ step
     .complete 8947,3
     .complete 8947,4
 step
-    .goto 1423/0,-3379.09,3367.73
+    .goto 1423/0,-3379.09,3356.27
     >>Puhu: |cRXP_FRIENDLY_Anthion Harmon|r
     .turnin 8947 >>Palauta: Anthion's Strange Request
     .target Anthion Harmon
@@ -16059,7 +16062,7 @@ step
     .target Michael Garrett
     .zoneskip Eastern Plaguelands
 step
-    .goto 1423/0,-4467.52,2814.47
+    .goto 1423/0,-4476.13,2805.87
     >>Kerää |cRXP_LOOT_The Grand Crusader's Command|r (|cRXP_ENEMY_Crimson Courier (elite, ryhmä)|r)
     >>|cRXP_WARN_Elite-quest (ryhmä): voit ohittaa tämän, jos se tuntuu vaikealta, tai pyytää kavereita avuksi|r
     .isOnQuest 6145

@@ -296,7 +296,7 @@ step
     .accept 99162 >>Ota: Treacherous Cold
     .target Father Gavin
 step
-    .goto 1426/0,-1044.57,-5380.85
+    .goto 1426/0,-1000.24,-5295.48
     >>Tapa |cRXP_ENEMY_Minor Ice Elemental|r
     .complete 99160,1
     .mob Minor Ice Elemental
@@ -3407,13 +3407,13 @@ step
     .accept 92465 >>Ota: Agitators
     .target Yala Windwatcher
 step
-    .goto 2521,47.20,21.80
-    >>Tapa |cRXP_ENEMY_Al'Aketh Convert|r
+    .goto 2521,46.50,22.20
     >>Tapa |cRXP_ENEMY_Roiling Winds|r
-    .complete 92465,1
+    >>Tapa |cRXP_ENEMY_Al'Aketh Convert|r
     .complete 92465,2
-    .mob Al'Aketh Convert
+    .complete 92465,1
     .mob Roiling Winds
+    .mob Al'Aketh Convert
 step
     .goto 2521,43.65,24.11
     .trainer >>Warrior-trainer (taso 4): Charge, Rend
@@ -3898,6 +3898,16 @@ step
     .turnin 92698 >>Palauta: What Is My Purpose?
     .target Aamelia Windfield
 step
+    .goto 2521,46.70,81.70
+    >>Kerää |cRXP_LOOT_Lowlands Galestrider Tenderloin|r (|cRXP_ENEMY_Ornery Galestrider|r)
+    .complete 92684,1
+    .mob Ornery Galestrider
+step
+    .goto 2521,46.70,82.00
+    >>Puhu: |cRXP_FRIENDLY_Aamelia Windfield|r
+    .turnin 92684 >>Palauta: Ornery Ornery Galestriders
+    .target Aamelia Windfield
+step
     .goto 2521,47.30,81.30
     >>Kerää |cRXP_LOOT_Ripe Stormapple|r (|cRXP_PICK_Ripe Stormapple|r)
     >>Tapa |cRXP_ENEMY_Hungry Bandit|r
@@ -3908,16 +3918,6 @@ step
     .goto 2521,46.70,82.00
     >>Puhu: |cRXP_FRIENDLY_Aamelia Windfield|r
     .turnin 92682 >>Palauta: Make Yourself Useful
-    .target Aamelia Windfield
-step
-    .goto 2521,48.50,82.20
-    >>Kerää |cRXP_LOOT_Lowlands Galestrider Tenderloin|r (|cRXP_ENEMY_Ornery Galestrider|r)
-    .complete 92684,1
-    .mob Ornery Galestrider
-step
-    .goto 2521,46.70,82.00
-    >>Puhu: |cRXP_FRIENDLY_Aamelia Windfield|r
-    .turnin 92684 >>Palauta: Ornery Ornery Galestriders
     .target Aamelia Windfield
 step
     .goto 2521,48.90,82.00
@@ -6778,7 +6778,7 @@ step
     .mob Raging Reef Crawler
     .mob Encrusted Tide Crawler
 step
-    .goto 1439/1,-372.63,7997.10
+    .goto 1439/1,-294.03,7761.30
     >>Kerää |cRXP_LOOT_Rod of Deep Dominion|r (|cRXP_ENEMY_Stormscale Beastmistress|r)
     .complete 87760,1
     .mob Stormscale Beastmistress
@@ -11488,9 +11488,9 @@ step
     .accept 576 >>Ota: Keep An Eye Out
     .target Dizzy One-Eye
 step
-    .goto 1434/0,408.56,-14376.39
-    .vendor >>Myy harmaat roinat (Bubbles)
-    .target Bubbles
+    .goto 1434/0,401.54,-14392.13
+    .vendor >>Myy harmaat roinat (Rix Xizzix)
+    .target Rix Xizzix
 step
     .goto 1434/0,495.34,-14457.65
     .vendor >>Osta ruokaa, noin 20
@@ -19033,7 +19033,7 @@ step
     .target Gryth Thurden
     .zoneskip Eastern Plaguelands
 step
-    .goto 1423/0,-3379.09,3367.73
+    .goto 1423/0,-3379.09,3356.27
     >>Puhu: |cRXP_FRIENDLY_Anthion Harmon|r
     .turnin 8929 >>Palauta: In Search of Anthion
     .accept 8945 >>Ota: Dead Man's Plea

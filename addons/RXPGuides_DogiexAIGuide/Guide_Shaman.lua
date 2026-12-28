@@ -1911,10 +1911,10 @@ step
     .accept 92465 >>Ota: Agitators
     .target Yala Windwatcher
 step
-    .goto 2521,47.20,21.80
-    >>Tapa |cRXP_ENEMY_Al'Aketh Convert|r
-    .complete 92465,1
-    .mob Al'Aketh Convert
+    .goto 2521,46.50,22.20
+    >>Tapa |cRXP_ENEMY_Roiling Winds|r
+    .complete 92465,2
+    .mob Roiling Winds
 step
     .goto 2521,42.80,23.60
     >>Puhu: |cRXP_FRIENDLY_Windshaper Boro|r
@@ -2027,10 +2027,10 @@ step
     .accept 92463 >>Ota: The Cirrusfly Queen
     .target Elatrell Featherlight
 step
-    .goto 2521,44.50,21.60
-    >>Tapa |cRXP_ENEMY_Roiling Winds|r
-    .complete 92465,2
-    .mob Roiling Winds
+    .goto 2521,46.30,21.60
+    >>Tapa |cRXP_ENEMY_Al'Aketh Convert|r
+    .complete 92465,1
+    .mob Al'Aketh Convert
 step
     .goto 2521,47.20,22.00
     >>Puhu: |cRXP_FRIENDLY_Yala Windwatcher|r
@@ -2588,26 +2588,22 @@ step
     .turnin 92683 >>Palauta: Flutterfly Dust
     .target Aamelia Windfield
 step
+    .goto 2521,46.70,81.70
+    >>Kerää |cRXP_LOOT_Lowlands Galestrider Tenderloin|r (|cRXP_ENEMY_Ornery Galestrider|r)
+    .complete 92684,1
+    .mob Ornery Galestrider
+step
+    .goto 2521,46.70,82.00
+    >>Puhu: |cRXP_FRIENDLY_Aamelia Windfield|r
+    .turnin 92684 >>Palauta: Ornery Ornery Galestriders
+    .target Aamelia Windfield
+step
     .goto 2521,47.30,81.30
     >>Kerää |cRXP_LOOT_Ripe Stormapple|r (|cRXP_PICK_Ripe Stormapple|r)
     >>Tapa |cRXP_ENEMY_Hungry Bandit|r
     .complete 92682,1
     .complete 92682,2
     .mob Hungry Bandit
-step
-    .goto 2521,46.70,82.00
-    >>Puhu: |cRXP_FRIENDLY_Aamelia Windfield|r
-    .turnin 92682 >>Palauta: Make Yourself Useful
-    .target Aamelia Windfield
-step
-    .goto 2521,58.31,78.51
-    .trainer >>Shaman-trainer (taso 14): Earth Shock r3, Lightning Bolt r3
-    .target Sessaria Skystride
-step
-    .goto 2521,48.50,82.20
-    >>Kerää |cRXP_LOOT_Lowlands Galestrider Tenderloin|r (|cRXP_ENEMY_Ornery Galestrider|r)
-    .complete 92684,1
-    .mob Ornery Galestrider
 ]])
 
 RXPGuides.RegisterGuide([[
@@ -2622,7 +2618,7 @@ RXPGuides.RegisterGuide([[
 step
     .goto 2521,46.70,82.00
     >>Puhu: |cRXP_FRIENDLY_Aamelia Windfield|r
-    .turnin 92684 >>Palauta: Ornery Ornery Galestriders
+    .turnin 92682 >>Palauta: Make Yourself Useful
     .accept 92685 >>Ota: The Hills Have Eyes
     .target Aamelia Windfield
 step
@@ -2639,10 +2635,16 @@ step
 step
     .goto 2521,46.70,82.00
     >>Tapa |cRXP_ENEMY_Aamelia Windfield|r
-    >>Tapa |cRXP_ENEMY_Ferauu the Bludgeon|r
     .complete 92693,1
-    .complete 92693,2
     .mob Aamelia Windfield
+step
+    .goto 2521,58.31,78.51
+    .trainer >>Shaman-trainer (taso 14): Earth Shock r3, Lightning Bolt r3
+    .target Sessaria Skystride
+step
+    .goto 2521,47.80,77.80
+    >>Tapa |cRXP_ENEMY_Ferauu the Bludgeon|r
+    .complete 92693,2
     .mob Ferauu the Bludgeon
 step
     .goto 2521,46.70,82.00
@@ -2714,6 +2716,10 @@ step
     .goto 2521,66.10,76.70
     >>Puhu: |cRXP_FRIENDLY_Valennia Stormfist|r
     .turnin 92579 >>Palauta: To Valanaar
+    .target Valennia Stormfist
+step
+    .goto 2521,66.10,76.70
+    >>Puhu: |cRXP_FRIENDLY_Valennia Stormfist|r
     .accept 92700 >>Ota: The Grand Skyseer
     .accept 93949 >>Ota: Bugged
     .target Valennia Stormfist
@@ -2744,10 +2750,6 @@ step
     .turnin 93735 >>Palauta: The Broken Construct
     .accept 93737 >>Ota: The Broken Construct
     .target Riaani Nightwind
-step
-    .goto 2521,58.98,75.46
-    .vendor >>Myy harmaat roinat (Railee Thriceforged)
-    .target Railee Thriceforged
 step
     .goto 2521,59.10,73.00
     >>Tapa |cRXP_ENEMY_Riaani Nightwind|r
@@ -2887,6 +2889,10 @@ step
     >>Kerää |cRXP_LOOT_Wind Hollow Essence|r (|cRXP_ENEMY_Wind Hollow|r)
     .complete 93736,1
     .mob Wind Hollow
+step
+    .goto 2521,59.72,75.95
+    .vendor >>Myy harmaat roinat (Ergaan Eastwind)
+    .target Ergaan Eastwind
 step
     .goto 2521,58.10,78.30
     >>Puhu: |cRXP_FRIENDLY_Endaria Mistgaze|r
@@ -12962,7 +12968,7 @@ step
     .accept 91608 >>Ota: Gettin' Buzzed
     .target Kurll
 step
-    .goto 1447/1,-4311.53,3569.89
+    .goto 1447/1,-4291.25,3583.42
     >>Kerää |cRXP_LOOT_Wild Honey|r (|cRXP_ENEMY_Honey Wasp|r)
     .complete 91608,1
     .mob Honey Wasp
@@ -17494,7 +17500,7 @@ step
     .target Michael Garrett
     .zoneskip Eastern Plaguelands
 step
-    .goto 1423/0,-4467.52,2814.47
+    .goto 1423/0,-4476.13,2805.87
     >>Kerää |cRXP_LOOT_The Grand Crusader's Command|r (|cRXP_ENEMY_Crimson Courier (elite, ryhmä)|r)
     >>|cRXP_WARN_Elite-quest (ryhmä): voit ohittaa tämän, jos se tuntuu vaikealta, tai pyytää kavereita avuksi|r
     .isOnQuest 6145

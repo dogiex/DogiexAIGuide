@@ -309,7 +309,7 @@ step
     .accept 99162 >>Ota: Treacherous Cold
     .target Father Gavin
 step
-    .goto 1426/0,-1044.57,-5380.85
+    .goto 1426/0,-1000.24,-5295.48
     >>Tapa |cRXP_ENEMY_Minor Ice Elemental|r
     .complete 99160,1
     .mob Minor Ice Elemental
@@ -4181,7 +4181,7 @@ step
     .mob Raging Reef Crawler
     .mob Encrusted Tide Crawler
 step
-    .goto 1439/1,-372.63,7997.10
+    .goto 1439/1,-294.03,7761.30
     >>Kerää |cRXP_LOOT_Rod of Deep Dominion|r (|cRXP_ENEMY_Stormscale Beastmistress|r)
     .complete 87760,1
     .mob Stormscale Beastmistress
@@ -8737,9 +8737,9 @@ step
     .accept 576 >>Ota: Keep An Eye Out
     .target Dizzy One-Eye
 step
-    .goto 1434/0,408.56,-14376.39
-    .vendor >>Myy harmaat roinat (Bubbles)
-    .target Bubbles
+    .goto 1434/0,401.54,-14392.13
+    .vendor >>Myy harmaat roinat (Rix Xizzix)
+    .target Rix Xizzix
 step
     .goto 1434/0,495.34,-14457.65
     .vendor >>Osta vettä (Moonberry Juice) ja ruokaa, noin 20+20
@@ -12992,7 +12992,7 @@ step
     .target Mishellena
     .zoneskip Azshara
 step
-    .goto 1447/1,-6593.41,4733.04
+    .goto 1447/1,-6598.48,4736.42
     >>Kerää |cRXP_LOOT_Flawless Fel Essence (Azshara)|r (|cRXP_ENEMY_Legashi Hellraiser|r, |cRXP_ENEMY_Legashi Soulstealer|r, |cRXP_ENEMY_Legashi Blackguard|r)
     .complete 7602,1
     .mob Legashi Hellraiser
@@ -16115,7 +16115,7 @@ step
     .target Gryth Thurden
     .zoneskip Eastern Plaguelands
 step
-    .goto 1423/0,-3379.09,3367.73
+    .goto 1423/0,-3379.09,3356.27
     >>Puhu: |cRXP_FRIENDLY_Anthion Harmon|r
     .turnin 8929 >>Palauta: In Search of Anthion
     .accept 8945 >>Ota: Dead Man's Plea
@@ -16174,7 +16174,7 @@ step
     .accept 8946 >>Ota: Proof of Life
     .target Ysida Harmon
 step
-    .goto 1423/0,-3379.09,3367.73
+    .goto 1423/0,-3379.09,3356.27
     >>Puhu: |cRXP_FRIENDLY_Anthion Harmon|r
     .turnin 8946 >>Palauta: Proof of Life
     .accept 8947 >>Ota: Anthion's Strange Request
@@ -16267,7 +16267,7 @@ step
     .complete 8947,3
     .complete 8947,4
 step
-    .goto 1423/0,-3379.09,3367.73
+    .goto 1423/0,-3379.09,3356.27
     >>Puhu: |cRXP_FRIENDLY_Anthion Harmon|r
     .turnin 8947 >>Palauta: Anthion's Strange Request
     .target Anthion Harmon
