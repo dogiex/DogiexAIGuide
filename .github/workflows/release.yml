@@ -20,13 +20,16 @@ jobs:
           VER=$(grep -m1 '^## Version:' addons/RXPGuides_DogiexAIGuide/RXPGuides_DogiexAIGuide.toc | awk '{print $3}' | tr -d '\r')
           [ -n "$VER" ] || { echo "Versio puuttuu TOC-tiedostosta"; exit 1; }
           echo "tag=v$VER" >> "$GITHUB_OUTPUT"
-      # Testiportti (17.11.2026): jos jompikumpi tarkistus epäonnistuu, julkaisua ei luoda.
+      # Testiportti (17.11.2026): jos jokin tarkistus epäonnistuu, julkaisua ei luoda.
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
       - name: Lua-latauskoe
         run: |
           pip install -q lupa
           python3 pipeline/luatest.py addons/RXPGuides_DogiexAIGuide addons/Guidelime_DogiexAIGuide
+      # Käyttäjän päätös 29.12.2026: vain pipeline/tarkista.py:n hyväksymä opas julkaistaan (state.json, tarkistettu)
+      - name: Opas on tarkistettu
+        run: python3 pipeline/tarkista.py --tiiviste pipeline/state.json addons
       - name: Versiot täsmäävät
         run: |
           R=$(grep -m1 '^## Version:' addons/RXPGuides_DogiexAIGuide/RXPGuides_DogiexAIGuide.toc | awk '{print $3}' | tr -d '\r')

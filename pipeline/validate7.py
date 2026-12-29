@@ -97,3 +97,4 @@ for f in sorted(glob.glob(GLDIR+'/Guide_*.lua')):
                 elif c=='O' and tag: e2.append('O '+code)
                 elif c in('QA','QT') and not (re.match(r'(\d+) ',tag) and int(re.match(r'(\d+) ',tag).group(1)) in Q): e2.append('Q '+code)
 print('Guidelime guides',gn,'lines',ln,'errors',len(e2)); print(e2[:12])
+if errs or e2 or not tot or not gn: sys.exit(1)   # tarkista.py: virhe estää julkaisun

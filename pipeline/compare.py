@@ -34,6 +34,9 @@ if '--cov-init' in sys.argv and cov:
     st['cov']=cov; json.dump(st,open(sys.argv[1],'w'),separators=(',',':'))
 if '--update' in sys.argv:
     i=sys.argv.index('--update'); st['commits']['QuestieDB']=sys.argv[i+1]; st['version']=sys.argv[i+2]
+    # Muut lähteet: daily.sh kirjaa käyttämänsä commitit lahteet.json:iin
+    L='/home/claude/work7/lahteet.json'
+    if os.path.exists(L): st['commits'].update(json.load(open(L)))
     # Ilman rakennettuja osia (PAIVITYS.md vaihe 9) päivitetään vain commit ja versio; reittidata säilyy.
     if new: st['turnins']=new; st['final']=fin; st['miss']=miss; st['cov']=cov
     else: print('Ei rakennettuja osia: vain QuestieDB-commit ja versio päivitetty, reittidata ennallaan.')

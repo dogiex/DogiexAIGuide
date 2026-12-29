@@ -11,11 +11,13 @@ run_class() {
     rs=""
     for r in ${S[$z]//,/ }; do [[ ",$races," == *",$r,"* ]] && rs="$rs,$r"; done
     rs=${rs#,}
-    [ -n "$rs" ] && WOW_CLASS=$c WOW_RACES=$rs python3 sim7.py glstart $z > logs_alliance/${c}_gls_$z.log 2>&1
+    [ -n "$rs" ] && WOW_CLASS=$c WOW_RACES=$rs python3 sim7.py glstart $z > logs_alliance/${c}_gls_$z.log 2>&1 || echo "$c $z" >> logs_alliance/VIRHEET
   done
-  WOW_CLASS=$c WOW_RACES=$races python3 sim7.py glmain > logs_alliance/${c}_glm.log 2>&1
+  WOW_CLASS=$c WOW_RACES=$races python3 sim7.py glmain > logs_alliance/${c}_glm.log 2>&1 || echo "$c glmain" >> logs_alliance/VIRHEET
   echo "done $c"
 }
 export -f run_class; export R_DEF="$(declare -p R S)"
 mkdir -p logs_alliance parts_alliance
+rm -f parts_alliance/*.json logs_alliance/*   # vanha osa ei saa jäädä uuden tilalle, jos laskenta kaatuu
 for c in WARRIOR PALADIN HUNTER ROGUE PRIEST SHAMAN MAGE WARLOCK DRUID; do echo $c; done | { while read c; do bash -c "$R_DEF; $(declare -f run_class); run_class $c" & while [ $(jobs -r | wc -l) -ge ${JOBS:-$(nproc)} ]; do sleep 1; done; done; wait; }
+[ ! -s logs_alliance/VIRHEET ] || { echo "VIRHE: laskenta kaatui (lokit logs_alliance/):"; cat logs_alliance/VIRHEET; exit 1; }

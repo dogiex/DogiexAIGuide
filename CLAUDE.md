@@ -2,7 +2,8 @@
 
 Lue ennen mitään muutoksia:
 - `docs/OHJEET.md`: käyttäytymisohjeet (noudata niitä)
-- `docs/PELIN-PERUSTIEDOT.md`: peli, addonit, oppaan nykytila, avoimet ja korjatut asiat
+- `docs/PELIN-PERUSTIEDOT.md`: peli, addonit, oppaan nykytila, avoimet asiat
+- `docs/HISTORIA.md`: vanhat versiot ja korjatut asiat; vain hakua varten, ei lueta kokonaan
 - `pipeline/README.md`: rakennusputken ajo-ohje
 - `docs/ISSUET.md`: käyttäjien issueiden käsittely
 - `docs/PAIVITYS.md`: päivittäisen ajastetun tehtävän työvaiheet ja raportti

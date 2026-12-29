@@ -1,4 +1,5 @@
 import re, json, math, collections
+import os as _os
 from lib import *
 R='/home/claude/ref'
 def parse_map(path):
@@ -53,6 +54,14 @@ def _bl_on(v):
     try: return lua_cond(v)
     except Exception: return False
 BLACK={i for i,v in BL if _bl_on(v)}
+# Sisältövaiheet: Questie piilottaa Foreverissa nykyistä vaihetta (ContentPhases.lua, Forever = N) myöhempien vaiheiden questit.
+# Vanhassa Questiessa (ennen 8.12.2026) tiedostoa ei ole.
+_CP=R+'/Questie/Database/Corrections/ContentPhases/'
+if _os.path.exists(_CP+'Forever.lua'):
+    PHASE=int(re.search(r'^\s*Forever = (\d+),',open(_CP+'ContentPhases.lua').read(),re.M).group(1))
+    _ph=re.split(r'^    \[(\d+)\] = \{',open(_CP+'Forever.lua').read(),flags=re.M)
+    assert len(_ph)>2,'ContentPhases/Forever.lua: tuntematon muoto'
+    BLACK|={int(x) for k,b in zip(_ph[1::2],_ph[2::2]) if int(k)>PHASE for x in re.findall(r'^\s*\[(\d+)\]\s*=\s*true',b,re.M)}
 TAGS={}
 for m in re.finditer(r'^\s*\[(\d+)\]\s*=\s*(.*?\{(\d+),\s*l10n\("([^"]+)"\)\}.*?),\s*(?:--.*)?$', open(R+'/Questie/Database/Corrections/questTagInfoCorrections.lua').read(), re.M):
     body=m.group(2).strip()
@@ -64,7 +73,6 @@ for m in re.finditer(r'^\s*\[(\d+)\]\s*=\s*(.*?\{(\d+),\s*l10n\("([^"]+)"\)\}.*?
     else:
         alt=re.search(r'\bor\s*\{\d+,\s*l10n\("([^"]+)"\)\}',rest)
         if alt: TAGS[int(m.group(1))]=alt.group(1)
-import os as _os
 CLASSES={'WARRIOR':(1,-81),'PALADIN':(2,-141),'HUNTER':(4,-261),'ROGUE':(8,-162),'PRIEST':(16,-262),'SHAMAN':(64,-82),'MAGE':(128,-161),'WARLOCK':(256,-61),'DRUID':(1024,-263)}
 from faction import ALLY, FCODE, FACTION
 # 1<<32 = SKYBORNE_ALLIANCE, 1<<33 = SKYBORNE_HORDE (Questie Database/QuestieDB.lua)

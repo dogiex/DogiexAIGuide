@@ -1,8 +1,8 @@
 #!/bin/bash
-# Kulkuverkko ja C-haku valmiiksi (v4.40). bash setup.sh TWINMAP_REPO ; vaatii node 22+ ja gcc. Uusi Twinmap-commit -> verkko ja välimuisti uusiksi.
+# Kulkuverkko ja C-haku valmiiksi (v4.40). -ffp-contract=off: sama tulos kaikilla prosessoreilla. bash setup.sh TWINMAP_REPO ; vaatii node 22+ ja gcc. Uusi Twinmap-commit -> verkko ja välimuisti uusiksi.
 set -e
 cd "$(dirname "$0")"; TW=$(cd "$1" && pwd); C=$(git -C "$TW" rev-parse HEAD)
-gcc -O3 -march=native -shared -fPIC -o walk.so walk.c -lm
+gcc -O3 -march=native -ffp-contract=off -shared -fPIC -o walk.so walk.c -lm
 [ -f grid/commit ] && [ "$(cat grid/commit)" = "$C" ] && { echo "Kulkuverkko ajan tasalla ($C)"; exit 0; }
 mkdir -p grid cache "$TW-export"; find cache -name '*.pkl' -delete
 cp -r "$TW/app" "$TW-export/"

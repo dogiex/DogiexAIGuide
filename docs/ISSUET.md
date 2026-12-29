@@ -16,7 +16,7 @@ Turvallisuussäännöt ovat ajastetun tehtävän omassa ohjeessa, ja ne menevät
 
 ## Ennen tarkempaa tutkimista
 - Vanha versio: jos issue koskee vanhempaa versiota kuin uusin julkaisu, tarkista ensin, onko kohta muuttunut tai korjattu uusimmassa versiossa (vertaa `addons/`-tiedostoja ja `RELEASE_NOTES.md`:tä / git-historiaa). Jos on, kommentoi missä versiossa asia korjattiin ja pyydä päivittämään. Muuten tutki nykyistä versiota vasten.
-- Päällekkäisyys: jos sama asia on jo toisessa issuessa (avoimessa tai suljetussa) tai `docs/PELIN-PERUSTIEDOT.md`:n avoimissa asioissa tai `docs/TUNNETUT-ONGELMAT.md`:ssä, älä tutki uudelleen. Kommentoi viittaus aiempaan issueen (esim. "Sama kuin #7"), avoimeen asiaan tai tunnettujen ongelmien listaan ja kerro sen tila. Jos uudessa issuessa on uutta tietoa, ota se huomioon aiemman asian käsittelyssä.
+- Päällekkäisyys: jos sama asia on jo toisessa issuessa (avoimessa tai suljetussa) tai `docs/PELIN-PERUSTIEDOT.md`:n avoimissa asioissa, `docs/HISTORIA.md`:n korjatuissa tai `docs/TUNNETUT-ONGELMAT.md`:ssä, älä tutki uudelleen. Kommentoi viittaus aiempaan issueen (esim. "Sama kuin #7"), avoimeen asiaan tai tunnettujen ongelmien listaan ja kerro sen tila. Jos uudessa issuessa on uutta tietoa, ota se huomioon aiemman asian käsittelyssä.
 
 ## Virhe oppaassa ([Opas])
 1. Etsi kohta `addons/`-tiedostoista (luokka, luku, askeleen numero tai teksti).
@@ -61,7 +61,7 @@ Suljen issuen. Jos sinulla on lisätietoa, joka muuttaa arviota, voit silti komm
 
 Kun käyttäjä valitsee hylkäyksen keskustelussa, kommentti lähetetään ja issue suljetaan syyllä "not planned":
 `gh api -X PATCH repos/dogiex/DogiexAIGuide/issues/<nro> -f state=closed -f state_reason=not_planned`
-Ajastettu tehtävä ei itse sulje issueita; sulkeminen tehdään vain käyttäjän päätöksestä. Merkitse ehdotus `docs/PELIN-PERUSTIEDOT.md`:ssä hylätyksi (siirrä Avoimista asioista, lyhyt syy).
+Ajastettu tehtävä ei itse sulje issueita; sulkeminen tehdään vain käyttäjän päätöksestä. Merkitse ehdotus `docs/PELIN-PERUSTIEDOT.md`:ssä hylätyksi (siirrä Avoimista asioista `docs/HISTORIA.md`:n Korjatut-osioon, lyhyt syy).
 
 Kirjaa ehdotus `docs/PELIN-PERUSTIEDOT.md`:n Avoimet asiat -osioon ("Ehdotus #N, odottaa päätöstä"), jos sitä ei siellä vielä ole. Päätös tulee käyttäjältä keskustelussa, ei issuen kommenteista.
 
@@ -77,7 +77,7 @@ Kommentoi jokaiseen käsiteltyyn issueen kerran (REST, ks. yllä).
 Älä lupaa aikatauluja. Älä sulje issueita, älä muuta niiden otsikkoa, labeleita tai sisältöä, äläkä kommentoi muita kuin käsittelemiäsi issueita. Kommentti ei saa sisältää yksityisiä tietoja.
 
 ## Kirjaus
-Vahvistetut mutta korjaamattomat viat (c ja keskeneräiset a) `docs/PELIN-PERUSTIEDOT.md`:n Avoimet asiat -osioon issuen numerolla, korjatut Korjatut-osioon.
+Vahvistetut mutta korjaamattomat viat (c ja keskeneräiset a) `docs/PELIN-PERUSTIEDOT.md`:n Avoimet asiat -osioon issuen numerolla, korjatut `docs/HISTORIA.md`:n Korjatut-osioon.
 
 `docs/TUNNETUT-ONGELMAT.md` on pelaajille tarkoitettu lista. Kun pelaajalle näkyvä avoin asia lisätään, korjataan tai muuttuu, päivitä lista samassa commitissa (selkokielellä, ei sisäisiä teknisiä yksityiskohtia). Kiinnitetty issue vain linkittää listaan, joten issueta ei tarvitse muokata.
 

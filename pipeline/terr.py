@@ -18,7 +18,8 @@ def _one(a,b):
 def _fill(D,a,bs):
     bs=[b for b in bs if (a,b) not in D]
     if bs:
-        for b,v in zip(bs,walklib.far(a[0],(a[2],a[1]),[(b[2],b[1]) for b in bs],SIDE)): D[(a,b)]=_one(a,b) if v is None else v
+        # yksi kohde kahdesti: w_far käyttäisi yhdelle kohteelle A*:a, jonka yhtä halpa reitti voi olla eri pituinen kuin Dijkstran, ja tulos riippuisi välimuistista
+        for b,v in zip(bs,walklib.far(a[0],(a[2],a[1]),[(b[2],b[1]) for b in (bs if len(bs)>1 else bs*2)],SIDE)): D[(a,b)]=_one(a,b) if v is None else v
 def prefetch(pts,ends=()):
     """pts: käynnin pisteet keskenään; ends: edellinen ja seuraava kohta, yksi haku kummastakin (END[(pää, piste)])"""
     U={}; CUR.clear()

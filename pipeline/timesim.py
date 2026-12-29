@@ -19,7 +19,7 @@ Aikamalli (wow-leveling-route-skillin aika-arvio):
   Tavoitteet: tapot questin määrän mukaan, pudotukset määrä / 0,5 (yksittäinen esine 1 tappo).
   XP: engine.py (mob_xp, quest_xp) ja data.py (xp_to_level, Foreverin quest-XP).
   Tavoitteiden määrät: RestedXP-oppaiden kommentit (.complete q,i --Nimi (N)), muuten questin tehtäväteksti.
-Rajoitukset: ei reitinhakua maaston ympäri, ei kuolemia, ei rested XP:tä; kokonaisajat ovat
+Rajoitukset: ei vihollisia väistävää reitinhakua, ei kuolemia, ei rested XP:tä; kokonaisajat ovat
 todennäköisesti yläkanttiin, erotukset samalla mallilla lasketuista reiteistä ovat luotettavampia.
 Polut: /home/claude/work7 (putki), /home/claude/ref/RXPGuides, /home/claude/work/db (pipeline/README.md).
 """
