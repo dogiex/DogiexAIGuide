@@ -7,7 +7,7 @@ Tämä kansio sisältää kaiken, millä opas rakennetaan uudelleen tyhjästä y
 - `state.json`: viimeisimmän julkaistun version tila: versio, lähdekoodien commitit (QuestieDB, Questie, RXPGuides, Guidelime), palautetut questit jokaisesta reitin osasta, lopputasot ja puuttuvat class-questit.
 
 ## Kiinteät polut (skriptit olettavat nämä)
-- Lähteet: `/home/claude/ref/{QuestieDB,Questie,RXPGuides,Guidelime}` (git clone GitHubista)
+- Lähteet: `/home/claude/ref/{QuestieDB,Questie,RXPGuides,Guidelime,Twinmap}` (git clone GitHubista)
 - QuestieDB:n vienti JSONiksi: `/home/claude/work/db`
 - Työkansio: `/home/claude/work7` (Horden osat `parts/` ja lokit `logs/`, Alliancen `parts_alliance/` ja `logs_alliance/`, valmis opas `out7/`)
 - Paketit: `/home/claude/work/out`
@@ -19,7 +19,7 @@ Tämä kansio sisältää kaiken, millä opas rakennetaan uudelleen tyhjästä y
    - vie vanhan ja uuden QuestieDB-datan JSONiksi (Lua 5.1 lupa-kirjaston kautta)
    - tulostaa `NOCHANGE`, jos QuestieDB:ssä ei ole uusia committeja
    - muuten: tulostaa uuden commitin QuestieDB-version (`QuestieDB-versio (TOC): X`), `/tmp/dbdiff.json` (muuttuneet questit, myös oppaan questit ja puuttuvat class-questit) ja `/tmp/qdb_log.txt` (commitit)
-3. `cd /home/claude/work7 && bash runall.sh && bash runall_ally.sh` (Horde ja Alliance, yhteensä noin 5 min neljällä ytimellä; ennen 29.12.2026 noin 75 min; kaikki luokat ja aloitukset; rinnakkaiset työt `JOBS`, oletus ytimien määrä). v3.0:sta alkaen molemmat factionit julkaistaan, joten kumpikin ajetaan aina.
+3. `cd /home/claude/work7 && bash runall.sh && bash runall_ally.sh` (Horde ja Alliance, yhteensä noin 15-20 min neljällä ytimellä, toinen ajo samassa ympäristössä noin 6 min (maastomatkat välimuistissa); ennen 29.12.2026 noin 75 min; kaikki luokat ja aloitukset; rinnakkaiset työt `JOBS`, oletus ytimien määrä). v3.0:sta alkaen molemmat factionit julkaistaan, joten kumpikin ajetaan aina.
 4. `python3 compare.py state.json` (molemmat factionit: Alliancen osien avaimet alkavat `A_`; muuttuneet questit osittain, tasoa 60 alle jäävät ja `kattavuus_heikkeni`: dungeonit (`dq`) ja class-ketjut (`chains`), joissa tehtyjen questien määrä laski tai kohde puuttuu; tyhjä `{}` = ei heikkenemistä). Vertailupohja on state.json:n `cov`-kentässä, ja `--update` päivittää sen. Jos osia ei ole rakennettu (`parts/`, `parts_alliance/` puuttuvat), `--update` päivittää vain QuestieDB-commitin ja version ja jättää reittidatan ennalleen.
 5. `python3 assemble7.py` (kokoaa Horden `parts/`- ja Alliancen `parts_alliance/`-osat samoihin addoneihin: Horde `Guide_<Luokka>.lua`, Alliance `Guide_Alliance_<Luokka>.lua`), sitten `cp keep/rxp_new.txt out7/RXPGuides_DogiexAIGuide/LUEMINUT.txt` ja `cp keep/gl_new.txt out7/Guidelime_DogiexAIGuide/LUEMINUT.txt` (assemble tyhjentää out7:n)
 6. `python3 validate7.py` (0 virhettä vaaditaan; lentopaikat tarkistetaan tiedoston factionin mukaan) ja Lua-latauskoe `python3 luatest.py` (lataa addonien kaikki tiedostot jokaiselle faction- ja luokkayhdistelmälle: jokainen latautuu, vain oman factionin ja luokan oppaat rekisteröityvät, RestedXP- ja Guidelime-oppaita yhtä monta; lopussa "kaikki ok"). Yksittäisen tiedoston virheenetsintään `check7.lua` (lupa.lua51; argumentit LUOKKA ja tiedostot, faction ympäristömuuttujasta `CHECK_FACTION`, oletus Horde). v2.0:sta alkaen RestedXP-opas on kokonaan oma reitti: assemble7.py kokoaa sen samoista osista (`*_glstart_*.json`, `*_glmain.json`, kenttä `rxp`) kuin Guidelime-oppaan.
@@ -30,6 +30,14 @@ Tämä kansio sisältää kaiken, millä opas rakennetaan uudelleen tyhjästä y
 - `engine.py` `_SPOTS`: tavoitteen tiheimmät kohdat lasketaan kerran samoille pisteille. Ennen samat pisteet laskettiin uudelleen jokaisella kyselyllä, ja siihen kului noin 95 % ajasta.
 - `r3out.py` `reorder_visits`: järjestyshaku laskee ensin vain muuttuvat välit; lupaava järjestys lasketaan yhä kokonaan.
 - Todennettu: kaikkien luokkien opas on tavulleen sama kuin julkaistu v4.39.
+
+## Maastomatkat (v4.40, käyttäjän päätös 29.12.2026)
+- Lähde: Twinmap (https://github.com/catubba/twinmap-forever, GPL-3.0), jonka kulkuverkko on addonista Shortest Path Forever (cjber, GPL-3.0-or-later). Commit on `state.json`:n `commits.Twinmap`; `daily.sh` lataa sen, eikä sen koodia tai dataa kopioida tähän repoon. Päivitä commit vain erikseen (pelin maasto muuttunut tai vienti ei toimi).
+- `terrain/setup.sh` (daily.sh ajaa): kääntää `walk.c`:n ja vie verkon `terrain/grid/`-kansioon (`export.mjs`, noin 650 Mt, ei repoon). Vaatii node 22+ ja gcc.
+- `terr.py`: matkat r3out.py:lle ja timesim.py:lle. `near` = järjestyshaku käynnin pisteiden välillä, `d` = yksittäinen matka, joka kiertää vastapuolen kaupungit, `via` = laiva tai zeppeliini matkaohjeeseen. Välimuisti `terrain/cache/`; tulos ei riipu siitä (todennettu: ajo ilman välimuistia antaa tavulleen saman).
+- Käyttö: askelten järjestys (`_dy`), lentojen valinta (`fly_alt`, `fly_cost`) ja karsinta (`prune_candidates`). `TERR=0` palauttaa linnuntiemallin (vertailuajot; myös timesim.py).
+- Todennus: haku vastaa Twinmapin omaa hakua (2283 matkaa, mediaanisuhde 1,000).
+- Verkko ei tunne vihollisia eikä dungeonien sisäosia.
 
 ## Esiquestikorjaukset (`lib.py` `PREFIX`, v4.28)
 - Kun peli on todettu QuestieDB-datasta poikkeavaksi (pelaajan havainto ja Foreverin jäljitysdata), esiquest korjataan `PREFIX`-taulukossa, joka muuttaa ladattua dataa ennen reititystä. Nykyiset: Call to Arms 677 vaatii The Hammer May Fall 676:n (issue #6), ja Al'Aketh Thugs 92544:n kolmas tavoite on Malduko Cloudcrush (v4.37). Poista rivi, kun QuestieDB korjaa datan.

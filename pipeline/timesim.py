@@ -12,7 +12,7 @@ Tilat:
       aika tasolle 10 ja pienimpään yhteiseen lopputasoon, trainer-käynnit.
 
 Aikamalli (wow-leveling-route-skillin aika-arvio):
-  juoksu = etäisyys jaardeina x 1,2 / 7 yd/s, tappo 18 s (nopea) tai 28 s (lepo mukaan),
+  juoksu = maastomatka / 7 yd/s (v4.40, terr.py; ennen ja TERR=0: etäisyys jaardeina x 1,2 / 7 yd/s), tappo 18 s (nopea) tai 28 s (lepo mukaan),
   NPC-käynti 8 s, vendor/trainer/flight path 30 s, keräys 6 s, escort/tapahtuma 90 s,
   hearthstone 15 s, .deathskip 40 s, lento 90 s (.fly / [F]; v2.2: sijainti lennon jälkeen kohdelentopaikalla),
   mantereen vaihto 180 s (v2.2: saapuminen kohdetta lähimpään satamaan / zeppeliinitorniin, ennen sijainti tuntematon).
@@ -30,7 +30,8 @@ sys.path.insert(0, W7); os.chdir(W7)
 os.environ.setdefault('WOW_CLASS', 'WARLOCK'); os.environ.setdefault('WOW_RACES', 'Orc')
 from engine import mob_xp, quest_xp, objectives, obj_sources, xp_to_level, q, n, N, aslist, lst
 import elig
-from r3out import wc, TB_, FPK, FP, ARRIVE
+from r3out import wc, TB_, FPK, FP, ARRIVE, TERR
+if TERR: import terr   # v4.40: juoksu maastossa (terr.py); TERR=0 = linnuntie x 1,2
 FPPOS = {FP[i]: v[2] for i, v in FPK.items()}   # v2.2: lennon jälkeen sijainti on kohdelentopaikalla (ennen tuntematon)
 def fly_pos(name):
     p = FPPOS.get(name.strip())
@@ -90,7 +91,7 @@ class Run:
             # mantereen vaihto: v2.2:sta alkaen saavutaan satamaan / zeppeliinitorniin (lähin kohteeseen), josta kävellään tai lennetään
             s.add('muu', T_BOAT); arr = [FPK[i][2] for i in ARRIVE.get(p[0], ()) if i in FPK]
             s.pos = min(arr, key=lambda a: math.dist(a[1:], p[1:])) if arr else None
-        if s.pos is not None: s.add('juoksu', math.dist(s.pos[1:], p[1:]) * WIND / SPEED)
+        if s.pos is not None: s.add('juoksu', (terr.yards(s.pos, p) if TERR else math.dist(s.pos[1:], p[1:]) * WIND) / SPEED)
         s.pos = p
     def kill(s, lv, part='tapot'):
         s.add(part, s.kt); s.kills += 1; s.last_moblvl = lv; s.gain(mob_xp(s.L, lv), 'k')

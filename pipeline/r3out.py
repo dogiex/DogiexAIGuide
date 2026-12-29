@@ -300,18 +300,24 @@ def to_ir(simsteps,known_fp,bounds,start_level,done0=()):
         K=[i for i in have if i in FPK and FPK[i][2][0]==P0[0]]
         if len(K)<2: return None
         dd=lambda A,B:math.hypot(A[1]-B[1],A[2]-B[2])
-        a=min(K,key=lambda i:dd(FPK[i][2],P0)); b=min(K,key=lambda i:dd(FPK[i][2],P1))
+        td=terr.d if TERR else dd   # v4.40: kävelyosuudet maastossa, lähin lentopaikka kolmesta linnuntietä lähimmästä
+        n3=lambda P:sorted(K,key=lambda i:dd(FPK[i][2],P))[:3 if TERR else 1]
+        a=min(n3(P0),key=lambda i:td(P0,FPK[i][2])); b=min(n3(P1),key=lambda i:td(FPK[i][2],P1))
         if a==b: return None
-        walk=dd(P0,P1)/WS; alt=(dd(P0,FPK[a][2])+dd(FPK[b][2],P1))/WS+30+1.3*dd(FPK[a][2],FPK[b][2])/25.0
+        walk=td(P0,P1)/WS; alt=(td(P0,FPK[a][2])+td(FPK[b][2],P1))/WS+30+1.3*dd(FPK[a][2],FPK[b][2])/25.0
         return (a,b) if walk-alt>=FLY_MIN else None
     def fly_cost(z0,p0,a,b,z1,p1):
         """v3.0: lennon a->b kokonaisaika (kävely lentomestarille + lento + kävely kohteeseen), s; None jos ei laskettavissa"""
         P0=W(z0,p0); P1=W(z1,p1)
         if not P0 or not P1 or a not in FPK or b not in FPK: return None
         dd=lambda A,B:math.hypot(A[1]-B[1],A[2]-B[2])
-        return (dd(P0,FPK[a][2])+dd(FPK[b][2],P1))/WS+30+1.3*dd(FPK[a][2],FPK[b][2])/25.0
+        td=terr.d if TERR and P0[0]==FPK[a][2][0] and P1[0]==FPK[b][2][0] else dd
+        return (td(P0,FPK[a][2])+td(FPK[b][2],P1))/WS+30+1.3*dd(FPK[a][2],FPK[b][2])/25.0
     def add_fly(a,b,ez):
         nonlocal pos
+        lp_=S.get('lp'); P0=W(lp_[0],lp_[1]) if TERR and lp_ else None
+        if P0 and FPK[a][0]!=lp_[0] and P0[0]==FPK[a][2][0] and math.hypot(P0[1]-FPK[a][2][1],P0[2]-FPK[a][2][2])>2500:
+            add(dict(t='zone',area=FPK[a][0],xc=False,fpknown=False,frm=lp_[0],tofm=(n(a,'name'),terr.via(P0,FPK[a][2]))))   # v4.40: matkaohje kaukaiselle lentomestarille (ennen vain lentoaskel)
         add(dict(t='fly',area=FPK[a][0],pos=FPK[a][1],npc=a,to=FP[b],toarea=FPK[b][0]))
         if FPK[b][0]!=ez: add(dict(t='zone',area=ez,xc=False,fpknown=False)); pos=None
         else: pos=FPK[b][1]
@@ -391,7 +397,7 @@ def to_ir(simsteps,known_fp,bounds,start_level,done0=()):
                 a=min(src,key=lambda f:D(f[2],pos) if (pos and sa==cur) else 0); bb=min(dst,key=lambda f:D(f[2],ep) if da==ez else 0)
                 ce=fly_cost(lp[0],lp[1],a[0],bb[0],ez,ep); P0=W(lp[0],lp[1]); P1=W(ez,ep)
                 if ce is not None and P0 and P1 and P0[0]==P1[0] and not isle(lp[0],lp[1]) and frozenset((lp[0],ez)) in WALK_ADJ \
-                   and WALK_F*math.hypot(P0[1]-P1[1],P0[2]-P1[2])/WS<ce-30: ok_ex=False; walkd=True
+                   and (terr.d(P0,P1) if TERR else WALK_F*math.hypot(P0[1]-P1[1],P0[2]-P1[2]))/WS<ce-30: ok_ex=False; walkd=True
             if ok_ex:
                 a=min(src,key=lambda f:D(f[2],pos) if (pos and sa==cur) else 0); bb=min(dst,key=lambda f:D(f[2],ep) if da==ez else 0)
                 add(dict(t='fly',area=sa,pos=a[2],npc=a[0],to=bb[1],toarea=da)); pos=bb[2]
@@ -478,7 +484,7 @@ def to_ir(simsteps,known_fp,bounds,start_level,done0=()):
                 flush(); add(dict(t='hs',name=b[3])); S['hs']=S['cnt']; pos=b[1]
             elif pos and ALLY and isle(ez,pos)!=isle(ez,ep) and feather_travel(ez,pos,ep):
                 pass   # v3.0: Feathermoon (saari)
-            elif pos and DY(ez,pos,ep)>1500 and (alt:=fly_alt(ez,pos,ez,ep)):
+            elif pos and (terr.d(W(ez,pos),W(ez,ep)) if TERR and W(ez,pos) and W(ez,ep) else DY(ez,pos,ep))>1500 and (alt:=fly_alt(ez,pos,ez,ep)):
                 # v2.2: saman alueen sisällä lento haettujen lentopaikkojen välillä (ennen aina kävely)
                 # v3.0: myös matka saman alueen dungeonin sisäänkäynnille (ennen ehto 'not indung' esti, esim. Ratchet -> Razorfen Kraul);
                 # dungeonin sisällä kaikki askeleet ovat sisäänkäynnin kohdalla, joten etäisyys on 0 eikä lentoa synny
@@ -550,9 +556,12 @@ def _wy(loc):
     else: p=loc[1]
     if z not in TB_: return None
     _,m,x,y=wc(z,p); return (m,x,y)
+TERR=os.environ.get('TERR','1')=='1'   # v4.40: maastomatkat (terr.py) askelten järjestykseen, lentoihin ja karsintaan; TERR=0 = linnuntie kuten ennen
+if TERR: import terr
 def _dy(a,b):
     if a is None or b is None: return 0.0
     if a[0]!=b[0]: return 1e5
+    if TERR: return terr.near(a,b)
     return math.hypot(a[1]-b[1],a[2]-b[2])
 def reorder_visits(steps):
     """v2.0 (ehdotus A): normaalin aluekäynnin tavoite- ja palautusaskelten järjestys paikallishaulla (or-opt) lyhyemmäksi.
@@ -584,11 +593,20 @@ def reorder_visits(steps):
         nxt=next((_wy(x['loc']) for x in steps[j:] if x['type']!='visit'),None)
         P=[_wy(x['loc']) for x in seg]
         full_=all(p_ is not None for p_ in P); MX={}
+        if TERR: terr.prefetch(P,(prev,nxt))
         def dk(x,y):   # 29.12.2026: väli askelten x ja y välillä; -1 = edeltävä käynti, -2 = seuraava
             v=MX.get((x,y))
-            if v is None: v=MX[(x,y)]=_dy(prev if x==-1 else P[x],nxt if y==-2 else P[y])
+            if v is None:
+                if TERR and x==-1 and y>=0 and prev and prev[0]==P[y][0]: v=terr.endd(prev,P[y])
+                elif TERR and y==-2 and x>=0 and nxt and nxt[0]==P[x][0]: v=terr.endd(nxt,P[x])
+                else: v=_dy(prev if x==-1 else P[x],nxt if y==-2 else P[y])
+                MX[(x,y)]=v
             return v
         def cost(order):
+            if TERR and full_:
+                t=dk(-1,order[0])+dk(order[-1],-2)
+                for x_,y_ in zip(order,order[1:]): t+=dk(x_,y_)
+                return t
             t=0.0; c=prev
             for k in order:
                 if P[k] is not None: t+=_dy(c,P[k]); c=P[k]
@@ -642,7 +660,7 @@ def prune_candidates(steps):
     SP=7.0/1.2; BOAT=180*SP
     def dd(a,b):
         if a is None or b is None: return 0.0
-        return BOAT if a[0]!=b[0] else math.hypot(a[1]-b[1],a[2]-b[2])
+        return BOAT if a[0]!=b[0] else (terr.d(a,b) if TERR else math.hypot(a[1]-b[1],a[2]-b[2]))
     seq=[]; vt=None; boxq=set(); blockq=set()
     for st in steps:
         if st['type']=='visit': vt=st['v']; continue
@@ -844,6 +862,8 @@ def trav_text(st):
         return zn,'Käytä loitsua Teleport: Moonglade (paluu hearthstonella tai lentäen)'
     if st.get('xc') and ALLY: tx="Vaihda mannerta laivalla (Menethil Harbor - Auberdine / Theramore)"+(' ja lennä perille' if st.get('fpknown') else '')+'. '+tx
     elif st.get('xc'): tx="Vaihda mannerta zeppeliinillä (Orgrimmar - Undercity / Grom'gol)"+(' ja lennä perille' if st.get('fpknown') else '')+'. '+tx
+    elif st.get('tofm'):
+        nm_,via_=st['tofm']; tx='Lähin haettu lentopaikka on täällä: kulje %slentomestarin luo (%s)'%(via_+' ja sieltä ' if via_ else 'maata pitkin ',nm_)   # v4.40
     elif not ALLY and ZKEY.get(st['area']) in TRAVEL_SAME: tx=TRAVEL_SAME[ZKEY.get(st['area'])]   # v2.2: samalla mantereella ei zeppeliiniä
     elif st.get('walk'):
         tx='Kävele suoraan, kohde on lähellä (lento ei säästä aikaa)'   # v3.0

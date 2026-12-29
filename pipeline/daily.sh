@@ -7,8 +7,9 @@ python3 -m pip install --break-system-packages -q lupa >/dev/null 2>&1 || true
 python3 -c "import lupa" || { echo "VIRHE: lupa puuttuu (python3)"; exit 1; }
 py(){ python3 -c "import json;print(json.load(open('$STATE'))['commits']['$1'])"; }
 clone(){ [ -d /home/claude/ref/$1/.git ] || git clone -q https://github.com/$2.git /home/claude/ref/$1; git -C /home/claude/ref/$1 fetch -q origin; }
-clone QuestieDB Questie/QuestieDB; clone Questie Questie/Questie; clone RXPGuides RestedXP/RXPGuides; clone Guidelime max-ri/Guidelime
-for r in Questie RXPGuides Guidelime; do git -C /home/claude/ref/$r checkout -q $(py $r); done
+clone QuestieDB Questie/QuestieDB; clone Questie Questie/Questie; clone RXPGuides RestedXP/RXPGuides; clone Guidelime max-ri/Guidelime; clone Twinmap catubba/twinmap-forever   # v4.40: kulkuverkko
+for r in Questie RXPGuides Guidelime Twinmap; do git -C /home/claude/ref/$r checkout -q $(py $r); done
+bash /home/claude/work7/terrain/setup.sh /home/claude/ref/Twinmap || { echo "VIRHE: kulkuverkko (terrain/setup.sh)"; exit 1; }
 OLD=$(py QuestieDB); NEW=$(git -C /home/claude/ref/QuestieDB rev-parse origin/HEAD 2>/dev/null || git -C /home/claude/ref/QuestieDB rev-parse origin/main)
 echo "QuestieDB vanha=$OLD uusi=$NEW"
 git -C /home/claude/ref/QuestieDB checkout -q $OLD

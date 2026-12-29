@@ -4,3 +4,8 @@ pipeline/parts/
 pipeline/logs/
 pipeline/out7/
 *.zip
+pipeline/parts_alliance/
+pipeline/logs_alliance/
+pipeline/terrain/grid/
+pipeline/terrain/cache/
+pipeline/terrain/walk.so
