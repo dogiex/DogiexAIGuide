@@ -793,7 +793,7 @@ def check_ir(chs,done0,label):
     return errs
 TALKQ={4506}   # v4.33: QuestieDB merkitsee tavoitteen puhuttavaksi (ICON_TYPE_TALK), mutta NPC:ltä puuttuu npcFlags (Corrupted Sabers: oma Common Kitten, ei tapettava)
 # v4.38: sama virhe yksittäisellä tavoitteella {quest: NPC:t}; questin muut tavoitteet ennallaan (Standing Our Ground: Aamelia puhutaan, Ferauu tapetaan)
-TALKN={92693:{252800},93737:{256083}}
+TALKN={92693:{252800},93737:{256083},92679:{252800,252448},94414:{257554}}   # v4.39: Blood Tithe, The Anchors of Zephras
 def obj_texts(items):
     texts=[]; mobs=[]
     for qid,o_ in items:

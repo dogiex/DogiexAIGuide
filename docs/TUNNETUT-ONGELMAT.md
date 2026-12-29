@@ -49,7 +49,6 @@ Opasta ei ole pelitestattu kokonaisuutena. Quest-data tulee QuestieDB:n Forever-
 - **RestedXP:n dungeon-asetukset** eivät piilota oppaan dungeon-askeleita (opas ei käytä `.dungeon`-merkintöjä). Jos et tee dungeonia, ohita sen askeleet käsin.
 
 ## Reitti
-- **The Anchors of Zephras ja Blood Tithe** (Skyborne, Zephras Isle): askel sanoo "Tapa Halaan Hawk-Eye", "Tapa Aamelia Windfield" tai "Tapa Alvarion Windfield", mutta he ovat ystävällisiä NPC:itä. Puhu heille; älä yritä hyökätä.
 - **Corrupted Sabers** (Horde, Felwood): oppaasta puuttuu välivaihe. Vie kissanpentu ensin Jadefire-satyyrien turmeltuneelle kuukaivolle ja vapauta se siellä. Palaa sitten sen kanssa Winna Hazzardin luo ja puhu pennulle.
 - **Questiketjut** (v4.0): aloitettu ketju tehdään loppuun, mutta osa ketjuista jää kesken, koska jatkon tiedot puuttuvat QuestieDB:stä (sijainti tai esineen lähde) tai jatko vaatii muita questeja. Nämä tulevat oppaaseen, kun data korjautuu.
 - **Ketjujen elite-questit** (v4.0) ovat vapaaehtoisia ryhmäquesteja. Jos ohitat sellaisen, RestedXP ohittaa sen palautus- ja jatkoaskeleet itsestään; Guidelimessä ne ovat valinnaisia rivejä.

@@ -1936,9 +1936,8 @@ step
     .target Windshaper Boro
 step
     .goto 2521,43.80,24.10
-    >>Tapa |cRXP_ENEMY_Halaan Hawk-Eye|r
+    >>Puhu: |cRXP_FRIENDLY_Halaan Hawk-Eye|r
     .complete 94414,1
-    .mob Halaan Hawk-Eye
 step
     .goto 2521,43.80,24.10
     >>Puhu: |cRXP_FRIENDLY_Halaan Hawk-Eye|r
@@ -2402,9 +2401,8 @@ step
     .target Olariaan Swiftburn
 step
     .goto 2521,46.70,82.00
-    >>Tapa |cRXP_ENEMY_Aamelia Windfield|r
+    >>Puhu: |cRXP_FRIENDLY_Aamelia Windfield|r
     .complete 92679,1
-    .mob Aamelia Windfield
 step
     .goto 2521,51.60,74.50
     >>Kerää |cRXP_LOOT_Windsong Crawler Meat|r (|cRXP_ENEMY_Windsong Crawler|r)
@@ -2417,9 +2415,8 @@ step
     .target Nyalah Brightfire
 step
     .goto 2521,62.10,73.30
-    >>Tapa |cRXP_ENEMY_Alvarion Windfield|r
+    >>Puhu: |cRXP_FRIENDLY_Alvarion Windfield|r
     .complete 92679,2
-    .mob Alvarion Windfield
 step
     .goto 2521,58.31,78.51
     .trainer >>Shaman-trainer (taso 12): Fire Nova Totem, Healing Wave r3, Purge

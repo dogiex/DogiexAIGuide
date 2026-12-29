@@ -3005,9 +3005,8 @@ step
     .target Falorne Fallwind
 step
     .goto 2521,43.80,24.10
-    >>Tapa |cRXP_ENEMY_Halaan Hawk-Eye|r
+    >>Puhu: |cRXP_FRIENDLY_Halaan Hawk-Eye|r
     .complete 94414,1
-    .mob Halaan Hawk-Eye
 step
     .goto 2521,43.80,24.10
     >>Puhu: |cRXP_FRIENDLY_Halaan Hawk-Eye|r
@@ -3438,11 +3437,10 @@ step
     .target Ealaane Nimbuswalker
 step
     .goto 2521,62.10,73.30
-    >>Tapa |cRXP_ENEMY_Alvarion Windfield|r
+    >>Puhu: |cRXP_FRIENDLY_Alvarion Windfield|r
     >>Kerää |cRXP_LOOT_Stolen Shen'dar Supplies|r (|cRXP_ENEMY_Al'Aketh Healer|r, |cRXP_ENEMY_Al'Aketh Stormcaller|r, |cRXP_PICK_Supply Cache|r)
     .complete 92679,2
     .complete 92551,1
-    .mob Alvarion Windfield
     .mob Al'Aketh Healer
     .mob Al'Aketh Stormcaller
 step
@@ -3457,9 +3455,8 @@ step
     .target Nyalah Brightfire
 step
     .goto 2521,46.70,82.00
-    >>Tapa |cRXP_ENEMY_Aamelia Windfield|r
+    >>Puhu: |cRXP_FRIENDLY_Aamelia Windfield|r
     .complete 92679,1
-    .mob Aamelia Windfield
 step
     .goto 2521,46.70,82.00
     >>Puhu: |cRXP_FRIENDLY_Aamelia Windfield|r
