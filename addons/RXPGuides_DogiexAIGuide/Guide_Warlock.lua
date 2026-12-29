@@ -1500,7 +1500,7 @@ step
     .turnin 99144 >>Palauta: Seeking Refuge
     .target Shari Stilwell
 step
-    .goto 1420/0,2287.74,1885.40
+    .goto 1420/0,2328.41,1918.54
     >>Kerää |cRXP_LOOT_Scarlet Insignia Ring|r (|cRXP_ENEMY_Tarnished Zealot|r, |cRXP_ENEMY_Scarlet Zealot|r, |cRXP_ENEMY_Scarlet Warrior|r)
     .complete 374,1
     .mob Tarnished Zealot
@@ -1734,27 +1734,15 @@ step
     .trainer >>Warlock-trainer (taso 12): Health Funnel, Shadow Bolt r3. Osta myös uudet demonin grimoiret
     .target Rupert Boch
 step
-    .goto 1420/0,55.48,1996.86
-    >>Puhu: |cRXP_FRIENDLY_Hadric Harlson|r
-    .turnin 96898 >>Palauta: Remnants of War
-    .target Hadric Harlson
-step
-    .goto 1420/0,23.85,1981.80
+    .goto 1420/0,73.55,2030.00
     >>Tapa |cRXP_ENEMY_Dark Enforcer|r
     .complete 96897,2
     .mob Dark Enforcer
 step
     .goto 1420/0,55.48,1996.86
     >>Puhu: |cRXP_FRIENDLY_Hadric Harlson|r
+    .turnin 96898 >>Palauta: Remnants of War
     .turnin 96897 >>Palauta: The Cult of the Damned
-    .target Hadric Harlson
-step
-    .goto 1420/0,308.08,2246.30
-    .vendor >>Myy harmaat roinat ja korjaa varusteet (Eliza Callen)
-    .target Eliza Callen
-step
-    .goto 1420/0,55.48,1996.86
-    >>Puhu: |cRXP_FRIENDLY_Hadric Harlson|r
     .accept 96899 >>Ota: Bandarion Keep
     .target Hadric Harlson
 step
@@ -1770,6 +1758,10 @@ step
     .mob Wandering Spirit
     .mob Scarlet Zealot
     .mob Bleeding Horror
+step
+    .goto 1420/0,308.08,2246.30
+    .vendor >>Myy harmaat roinat ja korjaa varusteet (Eliza Callen)
+    .target Eliza Callen
 step
     .goto 1420/0,439.57,2364.39
     >>Puhu: |cRXP_FRIENDLY_Junior Apothecary Holland|r
@@ -1972,10 +1964,6 @@ step
 step
     .zone Silverpine Forest >>Matkusta: Silverpine Forest. Undercitystä lounaaseen Silverpine Forestiin
 step
-    .goto 1421/0,1636.44,510.83
-    .home >>Aseta Hearthstone tähän (Innkeeper Bates)
-    .target Innkeeper Bates
-step
     .goto 1421/0,1627.20,521.47
     >>Puhu: |cRXP_FRIENDLY_High Executor Hadrec|r
     .accept 428 >>Ota: Lost Deathstalkers
@@ -1985,6 +1973,10 @@ step
     >>Puhu: |cRXP_FRIENDLY_Deathguard Podrig|r
     .accept 6321 >>Ota: Supplying the Sepulcher
     .target Deathguard Podrig
+step
+    .goto 1421/0,1636.44,510.83
+    .home >>Aseta Hearthstone tähän (Innkeeper Bates)
+    .target Innkeeper Bates
 step
     .goto 1421/0,1593.60,552.27
     >>Puhu: |cRXP_FRIENDLY_Dalar Dawnweaver|r
@@ -2073,10 +2065,6 @@ step
     .accept 91921 >>Ota: Return to Quinn (Again)
     .target Apothecary Renferrel
 step
-    .goto 1421/0,1630.14,508.87
-    .vendor >>Myy harmaat roinat (Sebastian Meloche)
-    .target Sebastian Meloche
-step
     .goto 1421/0,1207.20,1313.87
     >>Puhu: |cRXP_FRIENDLY_Quinn Yorick|r
     .turnin 91921 >>Palauta: Return to Quinn (Again)
@@ -2115,6 +2103,10 @@ step
     .accept 1359 >>Ota: Zinge's Delivery
     .target Apothecary Renferrel
 step
+    .goto 1421/0,1630.14,508.87
+    .vendor >>Myy harmaat roinat (Sebastian Meloche)
+    .target Sebastian Meloche
+step
     .goto 1421/0,1648.20,751.07
     >>Kerää |cRXP_LOOT_Glutton Shackle|r (|cRXP_ENEMY_Moonrage Glutton|r)
     >>Kerää |cRXP_LOOT_Darksoul Shackle|r (|cRXP_ENEMY_Moonrage Darksoul|r)
@@ -2133,12 +2125,6 @@ step
     >>Kerää |cRXP_LOOT_Head of Grimson|r (|cRXP_ENEMY_Grimson the Pale|r)
     .complete 424,1
     .mob Grimson the Pale
-step
-    .goto 1421/0,1635.60,516.43
-    .trainer >>|cRXP_WARN_Ammatti: Blacksmithing 50+|r. Opettele Journeyman Blacksmithing (max 150) ja uudet reseptit: |cRXP_FRIENDLY_Guillaume Sorouy|r
-    .skill blacksmithing,<50,1
-    .skill blacksmithing,150,1,1
-    .target Guillaume Sorouy
 step
     .goto 1421/0,1593.60,552.27
     >>Puhu: |cRXP_FRIENDLY_Dalar Dawnweaver|r
@@ -2159,6 +2145,12 @@ step
 step
     #softcore
     .deathskip >>Deathskip: kuole ja herää |cRXP_FRIENDLY_Spirit Healer|r:llä (Silverpine Forest). Säästää juoksun takaisin. Hardcore: ohita ja kävele
+step
+    .goto 1421/0,1635.60,516.43
+    .trainer >>|cRXP_WARN_Ammatti: Blacksmithing 50+|r. Opettele Journeyman Blacksmithing (max 150) ja uudet reseptit: |cRXP_FRIENDLY_Guillaume Sorouy|r
+    .skill blacksmithing,<50,1
+    .skill blacksmithing,150,1,1
+    .target Guillaume Sorouy
 step
     .goto 1421/0,1593.60,552.27
     >>Puhu: |cRXP_FRIENDLY_Dalar Dawnweaver|r
@@ -7388,11 +7380,11 @@ step
 step
     .goto 1443/1,1729.15,-1580.50
     >>Escort Gizelton Caravan past Mannoroc Coven
-    >>Tapa |cRXP_ENEMY_Aged Kodo|r, |cRXP_ENEMY_Dying Kodo|r, |cRXP_ENEMY_Ancient Kodo|r
+    >>Tapa |cRXP_ENEMY_Aged Kodo|r, |cRXP_ENEMY_Tamed Kodo|r, |cRXP_ENEMY_Ancient Kodo|r
     .complete 5943,1
     .complete 5561,1
     .mob Aged Kodo
-    .mob Dying Kodo
+    .mob Tamed Kodo
     .mob Ancient Kodo
 step
     .goto 1443/1,1495.37,-1403.63
@@ -7776,7 +7768,7 @@ step
     .accept 638 >>Ota: Trollbane
     .target Nimboya
 step
-    .goto 1434/0,185.21,-12266.32
+    .goto 1434/0,178.83,-12266.32
     >>Tapa |cRXP_ENEMY_Carnivorous Weed|r
     >>Tapa |cRXP_ENEMY_Lashtail Raptor|r
     .complete 97453,1
@@ -11772,11 +11764,11 @@ step
 step
     .goto 1425/0,-3569.30,-73.33
     >>Tapa |cRXP_ENEMY_Silvermane Howler|r
-    >>Tapa |cRXP_ENEMY_Vilebranch Soothsayer|r
+    >>Tapa |cRXP_ENEMY_Vilebranch Scalper|r
     .complete 7828,2
     .complete 7844,2
     .mob Silvermane Howler
-    .mob Vilebranch Soothsayer
+    .mob Vilebranch Scalper
 step
     .goto 1425/0,-2518.25,-209.37
     >>Kerää |cRXP_LOOT_Ti'ik's Head|r (|cRXP_ENEMY_Witch Doctor Ti'ik|r)
@@ -12567,7 +12559,7 @@ step
     .accept 91608 >>Ota: Gettin' Buzzed
     .target Kurll
 step
-    .goto 1447/1,-4291.25,3583.42
+    .goto 1447/1,-4291.25,3580.04
     >>Kerää |cRXP_LOOT_Wild Honey|r (|cRXP_ENEMY_Honey Wasp|r)
     .complete 91608,1
     .mob Honey Wasp
@@ -12592,14 +12584,11 @@ step
     .accept 86746 >>Ota: The Legashi Threat
     .target Ekkal
 step
-    .goto 1447/1,-5660.37,3857.30
-    >>Kerää |cRXP_LOOT_Highborne Treasure Fragment|r (|cRXP_ENEMY_Makrinni Burrower|r, |cRXP_PICK_Loose Sand|r)
+    .goto 1447/1,-5680.66,3779.53
     >>Kerää |cRXP_LOOT_Filled Vial Labeled #4|r (|cRXP_PICK_the Fourth Tide Pool|r)
     >>Kerää |cRXP_LOOT_Filled Vial Labeled #3|r (|cRXP_PICK_the Third Tide Pool|r)
-    .complete 91568,1
     .complete 3568,4
     .complete 3568,3
-    .mob Makrinni Burrower
 step
     .goto 1447/1,-5700.94,3603.70
     >>Kerää |cRXP_LOOT_Filled Vial Labeled #2|r (|cRXP_PICK_the Second Tide Pool|r)
@@ -12612,6 +12601,7 @@ step
     .goto 1447/1,-4423.09,3603.70
     >>Puhu: |cRXP_FRIENDLY_Jediga|r
     .turnin 3517 >>Palauta: Stealing Knowledge
+    .accept 3518 >>Ota: Delivery to Magatha Grimtotem
     .target Jediga
 step
     .goto 1447/1,-4383.54,3580.04
@@ -12629,7 +12619,6 @@ step
 step
     .goto 1447/1,-4423.09,3603.70
     >>Puhu: |cRXP_FRIENDLY_Jediga|r
-    .accept 3518 >>Ota: Delivery to Magatha Grimtotem
     .accept 3541 >>Ota: Delivery to Jes'rimon
     .accept 3542 >>Ota: Delivery to Andron Gant
     .accept 3561 >>Ota: Delivery to Archmage Xylem
@@ -12737,7 +12726,7 @@ step
     .complete 91497,2
     .mob Magister Hawkhelm
 step
-    .goto 1447/1,-6603.55,4432.11
+    .goto 1447/1,-6583.27,4428.73
     >>Kerää |cRXP_LOOT_Mana-Siphoning Wand|r (|cRXP_ENEMY_Blood Elf Arcanist|r)
     >>Kerää |cRXP_LOOT_Seal of the Warden|r (|cRXP_ENEMY_Lieutenant Suncrest|r)
     .complete 91569,1
@@ -12763,9 +12752,12 @@ step
     .complete 91500,1
     .mob Magus Rimtori
 step
-    .goto 1447/1,-5548.82,3870.82
+    .goto 1447/1,-5660.37,3867.44
+    >>Kerää |cRXP_LOOT_Highborne Treasure Fragment|r (|cRXP_ENEMY_Makrinni Burrower|r, |cRXP_PICK_Loose Sand|r)
     >>Kerää |cRXP_LOOT_Some Rune|r (|cRXP_ENEMY_Spitelash Siren|r, |cRXP_ENEMY_Spitelash Myrmidon|r, |cRXP_ENEMY_Spitelash Battlemaster|r)
+    .complete 91568,1
     .complete 5534,1
+    .mob Makrinni Burrower
     .mob Spitelash Siren
     .mob Spitelash Myrmidon
     .mob Spitelash Battlemaster
@@ -13878,7 +13870,7 @@ step
     .target Brakkar
     .zoneskip Azshara
 step
-    .goto 1447/1,-6598.48,4736.42
+    .goto 1447/1,-6593.41,4736.42
     >>Kerää |cRXP_LOOT_Flawless Fel Essence (Azshara)|r (|cRXP_ENEMY_Legashi Hellraiser|r, |cRXP_ENEMY_Legashi Soulstealer|r, |cRXP_ENEMY_Legashi Blackguard|r)
     .complete 7602,1
     .mob Legashi Hellraiser

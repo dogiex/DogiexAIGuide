@@ -309,7 +309,7 @@ step
     .accept 99162 >>Ota: Treacherous Cold
     .target Father Gavin
 step
-    .goto 1426/0,-1000.24,-5295.48
+    .goto 1426/0,-1034.72,-5354.58
     >>Tapa |cRXP_ENEMY_Minor Ice Elemental|r
     .complete 99160,1
     .mob Minor Ice Elemental
@@ -767,7 +767,7 @@ step
     .turnin 433 >>Palauta: The Public Servant
     .target Senator Mehr Stonehallow
 step
-    .goto 1426/0,-1719.29,-5673.07
+    .goto 1426/0,-1719.29,-5669.78
     >>Kerää |cRXP_LOOT_Pristine Leopard Pelt|r (|cRXP_ENEMY_Elder Snow Leopard|r)
     .complete 95212,1
     .mob Elder Snow Leopard
@@ -2928,6 +2928,10 @@ step
     .accept 125 >>Ota: The Lost Tools
     .target Foreman Oslow
 step
+    .goto 1433/0,-2471.43,-9367.01
+    >>Kerää |cRXP_LOOT_Oslow's Toolbox|r (|cRXP_PICK_Sunken Chest|r)
+    .complete 125,1
+step
     .goto 1433/0,-2206.59,-9351.08
     >>Puhu: |cRXP_FRIENDLY_Shawn|r
     .accept 3741 >>Ota: Hilary's Necklace
@@ -2976,11 +2980,12 @@ step
     .vendor >>Osta vettä (Melon Juice) ja ruokaa, noin 20+20
     .target Innkeeper Brianna
 step
-    .goto 1433/0,-2471.43,-9367.01
-    >>Kerää |cRXP_LOOT_Oslow's Toolbox|r (|cRXP_PICK_Sunken Chest|r)
-    .complete 125,1
+    .goto 1433/0,-2269.55,-9278.69
+    >>Puhu: |cRXP_FRIENDLY_Foreman Oslow|r
+    .turnin 125 >>Palauta: The Lost Tools
+    .target Foreman Oslow
 step
-    .goto 1433/0,-2668.98,-9162.85
+    .goto 1433/0,-2710.23,-9100.59
     >>Kerää |cRXP_LOOT_Crisp Spider Meat|r (|cRXP_ENEMY_Greater Tarantula|r, |cRXP_ENEMY_Tarantula|r)
     .complete 92,3
     .mob Greater Tarantula
@@ -2990,11 +2995,6 @@ step
     >>Kerää |cRXP_LOOT_Tough Condor Meat|r (|cRXP_ENEMY_Dire Condor|r)
     .complete 92,2
     .mob Dire Condor
-step
-    .goto 1433/0,-2269.55,-9278.69
-    >>Puhu: |cRXP_FRIENDLY_Foreman Oslow|r
-    .turnin 125 >>Palauta: The Lost Tools
-    .target Foreman Oslow
 step
     .goto 1433/0,-2147.98,-9216.43
     >>Puhu: |cRXP_FRIENDLY_Darcy|r
@@ -3549,7 +3549,7 @@ step
     .mob Rabid Thistle Bear
     .mob Anaya Dawnrunner
 step
-    .goto 1439/1,53.12,5678.40
+    .goto 1439/1,46.57,5682.77
     >>Kerää |cRXP_LOOT_Feather of Jai'vhanel|r (|cRXP_ENEMY_Jai'vhanel|r)
     .complete 98025,1
     .mob Jai'vhanel
@@ -3882,9 +3882,12 @@ step
     .accept 98386 >>Ota: Alther's Mill
     .target Foreman Oslow
 step
-    .goto 1433/0,-2688.52,-9216.43
+    .goto 1433/0,-2684.18,-9236.70
+    >>Tapa |cRXP_ENEMY_Greater Tarantula|r
     >>Käytä / kerää: |cRXP_PICK_Tarantula Egg|r
+    .complete 98386,1
     .complete 98386,2
+    .mob Greater Tarantula
 step
     .goto 1433/0,-2851.33,-9207.74
     >>Kerää |cRXP_LOOT_Battleworn Axe|r (|cRXP_ENEMY_Blackrock Outrunner|r, |cRXP_ENEMY_Blackrock Grunt|r, |cRXP_ENEMY_Blackrock Summoner|r)
@@ -3893,10 +3896,11 @@ step
     .mob Blackrock Grunt
     .mob Blackrock Summoner
 step
-    .goto 1433/0,-2677.66,-9206.29
-    >>Tapa |cRXP_ENEMY_Greater Tarantula|r
-    .complete 98386,1
-    .mob Greater Tarantula
+    .goto 1433/0,-3096.63,-9675.42
+    >>Kerää |cRXP_LOOT_Stolen Weapon|r (|cRXP_PICK_Weapon Rack|r, |cRXP_PICK_Stolen Weapon|r)
+    >>Kerää |cRXP_LOOT_Blackrock Supplies|r (|cRXP_PICK_Blackrock Supplies|r, |cRXP_PICK_Water Barrel|r, |cRXP_PICK_Meat Haunch|r)
+    .complete 98387,1
+    .complete 98387,2
 step
     .goto 1433/0,-2269.55,-9278.69
     >>Puhu: |cRXP_FRIENDLY_Foreman Oslow|r
@@ -3906,16 +3910,6 @@ step
     .goto 1433/0,-2297.77,-9284.48
     >>Puhu: |cRXP_FRIENDLY_Marshal Marris|r
     .turnin 20 >>Palauta: Blackrock Menace
-    .target Marshal Marris
-step
-    .goto 1433/0,-3096.63,-9675.42
-    >>Kerää |cRXP_LOOT_Stolen Weapon|r (|cRXP_PICK_Weapon Rack|r, |cRXP_PICK_Stolen Weapon|r)
-    >>Kerää |cRXP_LOOT_Blackrock Supplies|r (|cRXP_PICK_Blackrock Supplies|r, |cRXP_PICK_Water Barrel|r, |cRXP_PICK_Meat Haunch|r)
-    .complete 98387,1
-    .complete 98387,2
-step
-    .goto 1433/0,-2297.77,-9284.48
-    >>Puhu: |cRXP_FRIENDLY_Marshal Marris|r
     .turnin 98387 >>Palauta: Blackrock Blockade
     .target Marshal Marris
 ]])
@@ -4181,7 +4175,7 @@ step
     .mob Raging Reef Crawler
     .mob Encrusted Tide Crawler
 step
-    .goto 1439/1,-294.03,7761.30
+    .goto 1439/1,-372.63,7997.10
     >>Kerää |cRXP_LOOT_Rod of Deep Dominion|r (|cRXP_ENEMY_Stormscale Beastmistress|r)
     .complete 87760,1
     .mob Stormscale Beastmistress
@@ -6711,7 +6705,7 @@ step
     .vendor >>Myy harmaat roinat (Robert Aebischer)
     .target Robert Aebischer
 step
-    .goto 1424/0,119.47,-508.80
+    .goto 1424/0,119.47,-510.93
     >>Sealed Company Request delivered to Hillsbrad council
     .complete 98059,1
 step
@@ -8222,11 +8216,11 @@ step
 step
     .goto 1443/1,1787.60,-1460.59
     >>Kerää |cRXP_LOOT_Kodo Bone|r (|cRXP_PICK_Kodo Bones|r)
-    >>Tapa |cRXP_ENEMY_Aged Kodo|r, |cRXP_ENEMY_Dying Kodo|r, |cRXP_ENEMY_Ancient Kodo|r
+    >>Tapa |cRXP_ENEMY_Aged Kodo|r, |cRXP_ENEMY_Tamed Kodo|r, |cRXP_ENEMY_Ancient Kodo|r
     .complete 5501,1
     .complete 5561,1
     .mob Aged Kodo
-    .mob Dying Kodo
+    .mob Tamed Kodo
     .mob Ancient Kodo
 step
     .goto 1443/1,2084.32,-1400.63
@@ -8626,7 +8620,7 @@ step
     .accept 205 >>Ota: Troll Witchery
     .target Brother Nimetz
 step
-    .goto 1434/0,-472.05,-11960.02
+    .goto 1434/0,-472.05,-11964.28
     >>Kerää |cRXP_LOOT_Drum of Crude Oil|r (|cRXP_ENEMY_Venture Co. Mechanic|r, |cRXP_PICK_Drum of Crude Oil|r)
     .complete 97420,1
     .mob Venture Co. Mechanic
@@ -11154,13 +11148,13 @@ step
     .goto 1425/0,-2464.35,-42.53
     >>Käytä / kerää: |cRXP_PICK_Second Witherbark Cage|r
     >>Käytä / kerää: |cRXP_PICK_First Witherbark Cage|r
-    >>Kerää |cRXP_LOOT_Troll Tribal Necklace|r (|cRXP_ENEMY_Vilebranch Scalper|r, |cRXP_ENEMY_Vilebranch Soothsayer|r, |cRXP_ENEMY_Witherbark Sadist|r)
+    >>Kerää |cRXP_LOOT_Troll Tribal Necklace|r (|cRXP_ENEMY_Vilebranch Scalper|r, |cRXP_ENEMY_Witherbark Sadist|r, |cRXP_ENEMY_Witherbark Hideskinner|r)
     .complete 2988,2
     .complete 2988,1
     .complete 2880,1
     .mob Vilebranch Scalper
-    .mob Vilebranch Soothsayer
     .mob Witherbark Sadist
+    .mob Witherbark Hideskinner
 step
     .goto 1425/0,-2807.00,-4.03
     >>Käytä / kerää: |cRXP_PICK_Third Witherbark Cage|r
@@ -11203,9 +11197,9 @@ step
     .complete 2641,1
 step
     .goto 1425/0,-3380.65,-150.33
-    >>Kerää |cRXP_LOOT_Vilebranch Totem|r (|cRXP_ENEMY_Vilebranch Soothsayer|r, |cRXP_PICK_Vilebranch Totem|r)
+    >>Kerää |cRXP_LOOT_Vilebranch Totem|r (|cRXP_ENEMY_Vilebranch Scalper|r, |cRXP_PICK_Vilebranch Totem|r)
     .complete 86616,1
-    .mob Vilebranch Soothsayer
+    .mob Vilebranch Scalper
 step
     .goto 1425/0,-3461.50,-296.63
     >>Search the Altar of Zul
@@ -12992,7 +12986,7 @@ step
     .target Mishellena
     .zoneskip Azshara
 step
-    .goto 1447/1,-6598.48,4736.42
+    .goto 1447/1,-6593.41,4736.42
     >>Kerää |cRXP_LOOT_Flawless Fel Essence (Azshara)|r (|cRXP_ENEMY_Legashi Hellraiser|r, |cRXP_ENEMY_Legashi Soulstealer|r, |cRXP_ENEMY_Legashi Blackguard|r)
     .complete 7602,1
     .mob Legashi Hellraiser

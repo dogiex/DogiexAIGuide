@@ -27,7 +27,8 @@ Tämä kansio sisältää kaiken, millä opas rakennetaan uudelleen tyhjästä y
 8. `python3 compare.py state.json --update <QuestieDB-commit> <versio>`, kopioi muuttuneet skriptit, state.json ja `out7/`-kansiot takaisin repositorioon (`pipeline/`, `addons/`), kirjoita `RELEASE_NOTES.md`, päivitä `docs/PELIN-PERUSTIEDOT.md`:n Quest-data-riville sekä commit että QuestieDB-versio (TOC:n `## Version:`, daily.sh tulostaa sen; myös kun vain state.json päivitetään) ja tee commit + push main-haaraan. GitHub Actions (`.github/workflows/release.yml`) luo tagin `vX` ja julkaisun zipeineen TOC-tiedoston versiosta. Claude-istunto ei saa itse luoda tageja eikä julkaisuja (HTTP 403).
 
 ## Esiquestikorjaukset (`lib.py` `PREFIX`, v4.28)
-- Kun peli on todettu QuestieDB-datasta poikkeavaksi (pelaajan havainto ja Foreverin jäljitysdata), esiquest korjataan `PREFIX`-taulukossa, joka muuttaa ladattua dataa ennen reititystä. Nykyiset: Call to Arms 677 vaatii The Hammer May Fall 676:n (issue #6). Poista rivi, kun QuestieDB korjaa datan.
+- Kun peli on todettu QuestieDB-datasta poikkeavaksi (pelaajan havainto ja Foreverin jäljitysdata), esiquest korjataan `PREFIX`-taulukossa, joka muuttaa ladattua dataa ennen reititystä. Nykyiset: Call to Arms 677 vaatii The Hammer May Fall 676:n (issue #6), ja Al'Aketh Thugs 92544:n kolmas tavoite on Malduko Cloudcrush (v4.37). Poista rivi, kun QuestieDB korjaa datan.
+- Virheellinen esineen pudottaja poistetaan `DROPFIX`-taulukossa (lib.py, v4.37): Plagued Flesh Sample 13174 ei lue Toumani Dabatia 250942.
 - Questin aluekoodi dungeoniksi (r3.py `QZ_DUNG`, v4.30): QuestieDB d9967fe siirsi Ruins of Lordaeron -dungeonin questit `zoneOrSort`-arvosta 16611 Tirisfalin alialueeseen 153; `dungeon_of` lukee 153:n dungeoniksi 16611.
 
 ## Aikasimulaatio (`timesim.py`)
