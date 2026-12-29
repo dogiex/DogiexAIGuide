@@ -91,9 +91,13 @@ def obj_location(ob, zones):
                 names[(kind,nm)]+=len(sp)
                 if kind=='npc' and z not in DUNG: lv.append(n(i,'minLevel') or 0)
         if pts:
-            c,cnt=cluster(pts)
-            return (z,c,cnt,[k for k,_ in names.most_common(3)], (sum(lv)/len(lv) if lv else None), dense_spots(pts,cnt,c))
+            pk=tuple((p_[0],p_[1]) for p_ in pts); hit=_SPOTS.get(pk)   # 29.12.2026: samat pisteet -> sama tulos, lasketaan kerran
+            if hit is None:
+                c,cnt=cluster(pts); hit=_SPOTS[pk]=(c,cnt,dense_spots(pts,cnt,c))
+            c,cnt,ds_=hit
+            return (z,c,cnt,[k for k,_ in names.most_common(3)], (sum(lv)/len(lv) if lv else None), ds_)
     return None
+_SPOTS={}
 def dense_spots(pts,cnt,c,r=6.0):
     """v2.0: kohdat, joissa tavoitteen saa tehtyä (spawn, jonka ympärillä r:n säteellä vähintään max(3, puolet tiheimmästä) spawnia).
     Reitti tekee tavoitteen lähimmässä tällaisessa kohdassa tiheimmän kohdan (cluster) sijaan."""

@@ -18,4 +18,4 @@ run_class() {
 }
 export -f run_class; export R_DEF="$(declare -p R S)"
 mkdir -p logs_alliance parts_alliance
-for c in WARRIOR PALADIN HUNTER ROGUE PRIEST SHAMAN MAGE WARLOCK DRUID; do echo $c; done | { while read c; do bash -c "$R_DEF; $(declare -f run_class); run_class $c" & while [ $(jobs -r | wc -l) -ge 2 ]; do sleep 1; done; done; wait; }
+for c in WARRIOR PALADIN HUNTER ROGUE PRIEST SHAMAN MAGE WARLOCK DRUID; do echo $c; done | { while read c; do bash -c "$R_DEF; $(declare -f run_class); run_class $c" & while [ $(jobs -r | wc -l) -ge ${JOBS:-$(nproc)} ]; do sleep 1; done; done; wait; }

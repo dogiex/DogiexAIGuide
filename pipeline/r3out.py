@@ -583,6 +583,11 @@ def reorder_visits(steps):
         prev=next((_wy(x['loc']) for x in reversed(out) if x['type']!='visit'),None)
         nxt=next((_wy(x['loc']) for x in steps[j:] if x['type']!='visit'),None)
         P=[_wy(x['loc']) for x in seg]
+        full_=all(p_ is not None for p_ in P); MX={}
+        def dk(x,y):   # 29.12.2026: väli askelten x ja y välillä; -1 = edeltävä käynti, -2 = seuraava
+            v=MX.get((x,y))
+            if v is None: v=MX[(x,y)]=_dy(prev if x==-1 else P[x],nxt if y==-2 else P[y])
+            return v
         def cost(order):
             t=0.0; c=prev
             for k in order:
@@ -606,8 +611,14 @@ def reorder_visits(steps):
             imp=False
             for k in [k for k in order if seg[k]['type']!='accept']:
                 a=order.index(k); rest=order[:a]+order[a+1:]
+                if full_:
+                    l_=order[a-1] if a else -1; r_=order[a+1] if a+1<len(order) else -2
+                    base_=best-dk(l_,k)-dk(k,r_)+dk(l_,r_)
                 for b in range(len(rest)+1):
                     if b==a: continue
+                    if full_:   # 29.12.2026: ensin vain muuttuvat välit; lupaava paikka lasketaan alla kokonaan kuten ennen
+                        l_=rest[b-1] if b else -1; r_=rest[b] if b<len(rest) else -2
+                        if base_-dk(l_,r_)+dk(l_,k)+dk(k,r_)>=best-1+1e-6: continue
                     cand=rest[:b]+[k]+rest[b:]
                     c_=cost(cand)
                     if c_<best-1 and ok(cand): order,best,imp=cand,c_,True; break
