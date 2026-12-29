@@ -330,7 +330,7 @@ Guidelime.registerGuide([[
 [G 58.1,78.3 Zephras Isle]Puhu: *Endaria Mistgaze* [QA93736 Unwelcome Spirits]
 [G 59.1,73.0 Zephras Isle]Puhu: *Riaani Nightwind* [QT93735 The Broken Construct] [QA93737 The Broken Construct]
 [G 64.0,75.1 Zephras Isle][T Druid-trainer (taso 14)] (*Lotheluum Starbreeze*): Thorns r2, Wrath r3, Healing Touch r3, Bash, Revive r1
-[G 59.1,73.0 Zephras Isle]Tapa *Riaani Nightwind* [QC93737,1 The Broken Construct]
+[G 59.1,73.0 Zephras Isle]Puhu: *Riaani Nightwind* [QC93737,1 The Broken Construct]
 [G 52.1,66.5 Zephras Isle]Kerää *Crystallized Lightning* (Construct Parts) [QC93737,2 The Broken Construct]
 [G 44.2,75.0 Zephras Isle]Kerää *Air Construct Core* (Construct Parts) [QC93737,4 The Broken Construct]
 [G 46.7,82.0 Zephras Isle]Tapa *Aamelia Windfield* [QC92679,1 Blood Tithe]
@@ -352,7 +352,7 @@ Guidelime.registerGuide([[
 [G 46.7,82.0 Zephras Isle]Puhu: *Aamelia Windfield* [QT92683 Flutterfly Dust] [QA92685 The Hills Have Eyes]
 [G 46.1,78.8 Zephras Isle]Kerää *Blood-Stained Bandit Mask* (Bandit Highwayman) [QC92685,1 The Hills Have Eyes]
 [G 46.7,82.0 Zephras Isle]Puhu: *Aamelia Windfield* [QT92685 The Hills Have Eyes] [QA92693 Standing Our Ground]
-[G 46.7,82.0 Zephras Isle]Tapa *Aamelia Windfield*; Tapa *Ferauu the Bludgeon* [QC92693,1 Standing Our Ground] [QC92693,2 Standing Our Ground]
+[G 46.7,82.0 Zephras Isle]Puhu: *Aamelia Windfield*; Tapa *Ferauu the Bludgeon* [QC92693,1 Standing Our Ground] [QC92693,2 Standing Our Ground]
 [G 46.7,82.0 Zephras Isle]Puhu: *Aamelia Windfield* [QT92693 Standing Our Ground] [QA92703 Deliver the News]
 [G 59.7,76.0 Zephras Isle][V Myy harmaat roinat] ja [R korjaa varusteet] (*Ergaan Eastwind*)
 [G 62.2,72.6 Zephras Isle][V Osta vettä (Ice Cold Milk) ja ruokaa, noin 20+20] (*Donaal Downbreeze*)

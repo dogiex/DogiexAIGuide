@@ -2458,11 +2458,10 @@ step
     .target Aamelia Windfield
 step
     .goto 2521,46.70,82.00
-    >>Tapa |cRXP_ENEMY_Aamelia Windfield|r
+    >>Puhu: |cRXP_FRIENDLY_Aamelia Windfield|r
     >>Tapa |cRXP_ENEMY_Ferauu the Bludgeon|r
     .complete 92693,1
     .complete 92693,2
-    .mob Aamelia Windfield
     .mob Ferauu the Bludgeon
 step
     .goto 2521,46.70,82.00
@@ -2690,9 +2689,8 @@ step
     .target Riaani Nightwind
 step
     .goto 2521,59.10,73.00
-    >>Tapa |cRXP_ENEMY_Riaani Nightwind|r
+    >>Puhu: |cRXP_FRIENDLY_Riaani Nightwind|r
     .complete 93737,1
-    .mob Riaani Nightwind
 step
     .goto 2521,52.10,66.50
     >>Kerää |cRXP_LOOT_Crystallized Lightning|r (|cRXP_PICK_Construct Parts|r)

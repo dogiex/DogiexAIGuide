@@ -3950,11 +3950,10 @@ step
     .target Aamelia Windfield
 step
     .goto 2521,46.70,82.00
-    >>Tapa |cRXP_ENEMY_Aamelia Windfield|r
+    >>Puhu: |cRXP_FRIENDLY_Aamelia Windfield|r
     >>Tapa |cRXP_ENEMY_Ferauu the Bludgeon|r
     .complete 92693,1
     .complete 92693,2
-    .mob Aamelia Windfield
     .mob Ferauu the Bludgeon
 step
     .goto 2521,46.70,82.00
