@@ -38,6 +38,7 @@ Tämä kansio sisältää kaiken, millä opas rakennetaan uudelleen tyhjästä y
 - Käyttö: askelten järjestys (`_dy`), lentojen valinta (`fly_alt`, `fly_cost`) ja karsinta (`prune_candidates`). `TERR=0` palauttaa linnuntiemallin (vertailuajot; myös timesim.py).
 - Todennus: haku vastaa Twinmapin omaa hakua (2283 matkaa, mediaanisuhde 1,000).
 - Verkko ei tunne vihollisia eikä dungeonien sisäosia.
+- Yksittäisten pahojen siirtymien etsintä ja v4.39:n tai vanhempien versioiden mittaus: skilli `.claude/skills/wow-terrain-distance/` (ei kuulu rakennusputkeen).
 
 ## Esiquestikorjaukset (`lib.py` `PREFIX`, v4.28)
 - Kun peli on todettu QuestieDB-datasta poikkeavaksi (pelaajan havainto ja Foreverin jäljitysdata), esiquest korjataan `PREFIX`-taulukossa, joka muuttaa ladattua dataa ennen reititystä. Nykyiset: Call to Arms 677 vaatii The Hammer May Fall 676:n (issue #6), ja Al'Aketh Thugs 92544:n kolmas tavoite on Malduko Cloudcrush (v4.37). Poista rivi, kun QuestieDB korjaa datan.
