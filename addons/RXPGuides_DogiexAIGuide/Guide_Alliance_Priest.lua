@@ -2384,11 +2384,6 @@ step
     .accept 928 >>Ota: Crown of the Earth
     .target Tenaron Stormgrip
 step
-    .goto 1438/1,988.71,9893.42
-    >>Puhu: |cRXP_FRIENDLY_Aldia|r
-    .turnin 87288 >>Palauta: Soft Saber Pelts
-    .target Aldia
-step
     .goto 1438/1,983.62,9896.81
     >>Puhu: |cRXP_FRIENDLY_Tallonkai Swiftroot|r
     .turnin 2438 >>Palauta: The Emerald Dreamcatcher
@@ -2430,19 +2425,6 @@ step
     .goto 1438/1,876.69,9906.99
     >>Käytä / kerää: |cRXP_PICK_Basic Campfire|r
     .complete 96606,1
-step
-    .goto 1438/1,985.65,9905.30
-    .trainer >>Priest-trainer (taso 10): Desperate Prayer Human Dwarf, Mind Blast, Shadow Word Pain r2, Lesser Heal r3, Touch of Weakness Undead
-    .target Laurna Morninglight
-step
-    .goto 1438/1,999.40,9902.92
-    .trainer >>|cRXP_WARN_Ammatti: First Aid 50+|r. Opettele Journeyman First Aid (max 150) ja uudet reseptit: |cRXP_FRIENDLY_Byancie|r
-    .skill firstaid,<50,1
-    .skill firstaid,150,1,1
-    .target Byancie
-step
-    .goto 1438/1,876.69,9906.99
-    >>Käytä / kerää: |cRXP_PICK_Basic Campfire|r
     .complete 96606,2
 ]])
 
@@ -2455,6 +2437,10 @@ RXPGuides.RegisterGuide([[
 #defaultfor NightElf
 #next 12-15 Dun Morogh, Westfall (Priest)
 
+step
+    .goto 1438/1,985.65,9905.30
+    .trainer >>Priest-trainer (taso 10): Desperate Prayer Human Dwarf, Mind Blast, Shadow Word Pain r2, Lesser Heal r3, Touch of Weakness Undead
+    .target Laurna Morninglight
 step
     .goto 1438/1,882.80,9909.03
     >>|cRXP_WARN_Ammattitehtävä (First Aid 1+)|r: puhu |cRXP_FRIENDLY_Lyreena Duskblade|r
@@ -2512,6 +2498,12 @@ step
     .skill enchanting,<1,1
     .target Lyreena Duskblade
 step
+    .goto 1438/1,999.40,9902.92
+    .trainer >>|cRXP_WARN_Ammatti: First Aid 50+|r. Opettele Journeyman First Aid (max 150) ja uudet reseptit: |cRXP_FRIENDLY_Byancie|r
+    .skill firstaid,<50,1
+    .skill firstaid,150,1,1
+    .target Byancie
+step
     .goto 1438/1,881.78,9910.39
     >>Puhu: |cRXP_FRIENDLY_Lyreena Duskblade|r
     .turnin 96606 >>Palauta: The Great Outdoors
@@ -2561,7 +2553,53 @@ step
     .turnin 490 >>Palauta: Bounty: Gnarlpine Furbolg
     .target Sentinel Shayla Nightbreeze
 step
+    .hs >>Hearthstone: Innkeeper Keldamyr
+    .cooldown item,6948,>0
+step
+    .goto 1438/1,988.71,9893.42
+    >>Puhu: |cRXP_FRIENDLY_Aldia|r
+    .turnin 87288 >>Palauta: Soft Saber Pelts
+    .target Aldia
+step
+    .goto 1438/1,983.62,9896.81
+    >>Puhu: |cRXP_FRIENDLY_Tallonkai Swiftroot|r
+    >>|cRXP_WARN_Elite-quest (ryhmä): voit ohittaa tämän, jos se tuntuu vaikealta, tai pyytää kavereita avuksi|r
+    .accept 98403 >>Ota: Twisted Hatred
+    .target Tallonkai Swiftroot
+step
+    .goto 1438/1,1304.39,10052.92
+    >>Tapa |cRXP_ENEMY_Befouled Webwood|r
+    >>|cRXP_WARN_Elite-quest (ryhmä): voit ohittaa tämän, jos se tuntuu vaikealta, tai pyytää kavereita avuksi|r
+    .isOnQuest 98403
+    .complete 98403,1
+    .mob Befouled Webwood
+step
+    .goto 1438/1,1207.65,10354.97
+    >>Kerää |cRXP_LOOT_Mature Fel Moss|r (|cRXP_ENEMY_Xethorr the Wicked (elite, ryhmä)|r)
+    >>|cRXP_WARN_Elite-quest (ryhmä): voit ohittaa tämän, jos se tuntuu vaikealta, tai pyytää kavereita avuksi|r
+    .isOnQuest 98403
+    .complete 98403,2
+step
+    .goto 1438/1,983.62,9896.81
+    >>Puhu: |cRXP_FRIENDLY_Tallonkai Swiftroot|r
+    >>|cRXP_WARN_Elite-quest (ryhmä): voit ohittaa tämän, jos se tuntuu vaikealta, tai pyytää kavereita avuksi|r
+    .isOnQuest 98403
+    .turnin 98403 >>Palauta: Twisted Hatred
+    .target Tallonkai Swiftroot
+step
     .zone Darnassus >>Matkusta: Darnassus. Darnassus: lennä Rut'theran Villageen ja kulje portaalista Darnassukseen
+step
+    .goto 1457/1,2431.53,9838.52
+    >>|cRXP_WARN_Ammattitehtävä (Fishing)|r: palauta jos tavoite on valmis, muuten ohita
+    .turnin 97943 >>Palauta: Camping 101: Fishing
+    .isOnQuest 97943
+    .target Astaia
+step
+    .goto 1457/1,2265.79,10088.63
+    >>|cRXP_WARN_Ammattitehtävä (Tailoring)|r: palauta jos tavoite on valmis, muuten ohita
+    .turnin 97950 >>Palauta: Camping 101: Tailoring
+    .isOnQuest 97950
+    .target Trianna
 step
     .goto 1457/1,2256.80,10081.50
     >>|cRXP_WARN_Ammattitehtävä (Leatherworking 90+)|r: puhu |cRXP_FRIENDLY_Lotherias|r
@@ -2627,17 +2665,9 @@ step
     .accept 6344 >>Ota: Nessa Shadowsong
     .target Mydrannul
 step
-    .goto 1457/1,2431.53,9838.52
-    >>|cRXP_WARN_Ammattitehtävä (Fishing)|r: palauta jos tavoite on valmis, muuten ohita
-    .turnin 97943 >>Palauta: Camping 101: Fishing
-    .isOnQuest 97943
-    .target Astaia
-step
-    .goto 1457/1,2265.79,10088.63
-    >>|cRXP_WARN_Ammattitehtävä (Tailoring)|r: palauta jos tavoite on valmis, muuten ohita
-    .turnin 97950 >>Palauta: Camping 101: Tailoring
-    .isOnQuest 97950
-    .target Trianna
+    .goto 1457/1,2190.33,9918.06
+    .vendor >>Myy harmaat roinat (Mydrannul)
+    .target Mydrannul
 step
     .goto 1457/1,2551.01,9632.09
     >>Puhu: |cRXP_FRIENDLY_Priestess A'moora|r
@@ -2649,8 +2679,7 @@ step
     .accept 2518 >>Ota: Tears of the Moon
     .target Priestess A'moora
 step
-    .hs >>Hearthstone: Innkeeper Keldamyr
-    .cooldown item,6948,>0
+    .zone Teldrassil >>Matkusta: Teldrassil. Lennä Rut'theran Villageen (Teldrassil) tai laiva Auberdinesta
 step
     .goto 1438/1,1604.80,10806.34
     >>Kerää |cRXP_LOOT_Mossy Tumor|r (|cRXP_ENEMY_Timberling Trampler|r, |cRXP_ENEMY_Timberling Mire Beast|r, |cRXP_ENEMY_Elder Timberling|r)
@@ -2675,10 +2704,6 @@ step
     .turnin 2518 >>Palauta: Tears of the Moon
     .accept 2520 >>Ota: Sathrah's Sacrifice
     .target Priestess A'moora
-step
-    .goto 1457/1,2525.72,9714.31
-    .vendor >>Myy harmaat roinat (Alaindia)
-    .target Alaindia
 step
     .goto 1457/1,2256.80,10081.50
     >>|cRXP_WARN_Ammattitehtävä (Leatherworking)|r: palauta jos tavoite on valmis, muuten ohita
@@ -2809,8 +2834,8 @@ step
     >>Kerää |cRXP_LOOT_Filled Tourmaline Phial|r (|cRXP_PICK_Pools of Arlithrien Moonwell|r)
     .complete 933,1
 step
-    #softcore
-    .deathskip >>Deathskip: kuole ja herää |cRXP_FRIENDLY_Spirit Healer|r:llä (Teldrassil). Säästää juoksun takaisin. Hardcore: ohita ja kävele
+    .hs >>Hearthstone: Innkeeper Keldamyr
+    .cooldown item,6948,>0
 step
     .goto 1438/1,958.16,9737.31
     >>Puhu: |cRXP_FRIENDLY_Corithras Moonrage|r
@@ -2845,10 +2870,6 @@ step
     .turnin 6341 >>Palauta: The Bounty of Teldrassil
     .accept 6342 >>Ota: Flight to Auberdine
     .target Vesprystus
-step
-    .goto 1438/1,950.01,8694.07
-    .vendor >>Myy harmaat roinat (Nessa Shadowsong)
-    .target Nessa Shadowsong
 step
     .goto 1438/1,1945.43,10671.94
     >>|cRXP_WARN_Ammattitehtävä (Enchanting)|r: palauta jos tavoite on valmis, muuten ohita
@@ -2930,9 +2951,6 @@ step
     .trainer >>Priest-trainer (taso 12): Power Word Shield r2, Inner Fire, Power Word
     .target Laurna Morninglight
 step
-    .hs >>Hearthstone: Innkeeper Keldamyr
-    .cooldown item,6948,>0
-step
     .goto 1438/1,998.89,9903.60
     >>Puhu: |cRXP_FRIENDLY_Byancie|r
     .turnin 99047 >>Palauta: Not Dead Yet
@@ -2961,7 +2979,7 @@ step
     .target Corithras Moonrage
 step
     .goto 1438/1,947.47,9812.31
-    .vendor >>Myy harmaat roinat (Shalomon)
+    .vendor >>Myy harmaat roinat ja korjaa varusteet (Shalomon)
     .target Shalomon
 step
     .goto 1438/1,982.60,9802.13
@@ -3006,10 +3024,8 @@ step
     .accept 6343 >>Ota: Return to Nessa
     .target Laird
 step
-    .goto 1439/1,561.40,6343.01
-    .fly Rut'theran Village >>Lennä: Rut'theran Village
-    .target Caylais Moonfeather
-    .zoneskip Teldrassil
+    .hs >>Hearthstone: Innkeeper Keldamyr
+    .cooldown item,6948,>0
 step
     .goto 1438/1,947.98,8695.42
     >>Puhu: |cRXP_FRIENDLY_Nessa Shadowsong|r
@@ -6565,14 +6581,6 @@ step
     .accept 277 >>Ota: Fire Taboo
     .target Rethiel the Greenwarden
 step
-    .goto 1437/0,-2821.21,-3393.74
-    >>Klikkaa: |cRXP_PICK_Dragonmaw Armaments|r
-    .accept 98293 >>Ota: Forced Disarmament
-step
-    .goto 1437/0,-2903.92,-3390.99
-    >>Kerää |cRXP_LOOT_Dragonmaw Armaments|r (|cRXP_PICK_Dragonmaw Armaments|r)
-    .complete 98293,1
-step
     .goto 1437/0,-3147.91,-3189.78
     >>Kerää |cRXP_LOOT_Perfect Razormaw Egg|r (|cRXP_PICK_Razormaw Egg|r, |cRXP_PICK_Razormaw Eggs|r)
     >>Kerää |cRXP_LOOT_Razormaw Incisor|r (|cRXP_ENEMY_Highland Razormaw|r, |cRXP_ENEMY_Elder Razormaw|r)
@@ -6610,20 +6618,6 @@ step
     .turnin 275 >>Palauta: Blisters on the Land
     .target Rethiel the Greenwarden
 step
-    .goto 1437/0,-2457.29,-2649.55
-    >>Puhu: |cRXP_FRIENDLY_Ashlan Stonesmirk|r
-    .accept 88756 >>Ota: Bring Back a Bang
-    .target Ashlan Stonesmirk
-step
-    .goto 1437/0,-2862.56,-2828.71
-    >>Kerää |cRXP_LOOT_Stolen Explosives|r (|cRXP_PICK_Stolen Explosives|r)
-    .complete 88756,1
-step
-    .goto 1437/0,-2457.29,-2649.55
-    >>Puhu: |cRXP_FRIENDLY_Ashlan Stonesmirk|r
-    .turnin 88756 >>Palauta: Bring Back a Bang
-    .target Ashlan Stonesmirk
-step
     .goto 1437/0,-2449.02,-2652.31
     >>Puhu: |cRXP_FRIENDLY_Longbraid the Grim|r
     .turnin 472 >>Palauta: Fall of Dun Modr
@@ -6643,11 +6637,6 @@ step
     .complete 294,2
     .mob Mottled Raptor
     .mob Mottled Screecher
-step
-    .goto 1437/0,-1994.12,-3592.19
-    >>Puhu: |cRXP_FRIENDLY_Prospector Whelgar|r
-    .turnin 299 >>Palauta: Uncovering the Past
-    .target Prospector Whelgar
 step
     .goto 1437/0,-1969.31,-3550.85
     >>Puhu: |cRXP_FRIENDLY_Ormer Ironbraid|r
@@ -6674,20 +6663,10 @@ step
     .complete 296,1
     .mob Sarltooth
 step
-    .goto 1437/0,-1969.31,-3550.85
-    >>Puhu: |cRXP_FRIENDLY_Ormer Ironbraid|r
-    .turnin 296 >>Palauta: Ormer's Revenge
-    .target Ormer Ironbraid
-step
     .goto 1437/0,-865.16,-3586.68
     >>Puhu: |cRXP_FRIENDLY_Tarrel Rockweaver|r
     .turnin 306 >>Palauta: In Search of the Excavation Team
     .target Tarrel Rockweaver
-step
-    .goto 1437/0,-877.56,-3746.54
-    >>Puhu: |cRXP_FRIENDLY_Sida|r
-    .turnin 470 >>Palauta: Digging Through the Ooze
-    .target Sida
 step
     .goto 1437/0,-720.00,-3687.01
     .trainer >>|cRXP_WARN_Ammatti: Herbalism 125+|r. Opettele Expert Herbalism (max 225) ja uudet reseptit: |cRXP_FRIENDLY_Telurinon Moonshadow|r
@@ -6698,18 +6677,211 @@ step
     .goto 1437/0,-798.99,-3732.76
     >>Puhu: |cRXP_FRIENDLY_Captain Stoutfist|r
     .turnin 464 >>Palauta: War Banners
-    .turnin 98293 >>Palauta: Forced Disarmament
     .target Captain Stoutfist
 step
-    .xp 23 >>Tavoitetaso 23 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
+    .goto 1437/0,-877.56,-3746.54
+    >>Puhu: |cRXP_FRIENDLY_Sida|r
+    .turnin 470 >>Palauta: Digging Through the Ooze
+    .target Sida
 step
-    .goto 1437/0,-849.44,-3755.36
-    .vendor >>Myy harmaat roinat (Edwina Monzor)
-    .target Edwina Monzor
+    .goto 1437/0,-855.64,-3758.39
+    .vendor >>Myy harmaat roinat (Naela Trance)
+    .target Naela Trance
 step
     .goto 1437/0,-832.07,-3827.85
     .vendor >>Osta vettä (Sweet Nectar) ja ruokaa, noin 20+20
     .target Innkeeper Helbrek
+step
+    .goto 1437/0,-1969.31,-3550.85
+    >>Puhu: |cRXP_FRIENDLY_Ormer Ironbraid|r
+    .turnin 296 >>Palauta: Ormer's Revenge
+    .target Ormer Ironbraid
+step
+    .goto 1437/0,-1994.12,-3592.19
+    >>Puhu: |cRXP_FRIENDLY_Prospector Whelgar|r
+    .turnin 299 >>Palauta: Uncovering the Past
+    .target Prospector Whelgar
+step
+    .goto 1437/0,-1994.12,-3592.19
+    >>Puhu: |cRXP_FRIENDLY_Prospector Whelgar|r
+    >>|cRXP_WARN_Elite-quest (ryhmä): voit ohittaa tämän, jos se tuntuu vaikealta, tai pyytää kavereita avuksi|r
+    .accept 98216 >>Ota: Understanding Our Present
+    .target Prospector Whelgar
+step
+    .goto 1437/0,-1828.71,-3534.31
+    >>Kerää |cRXP_LOOT_Titanic Keystone|r (|cRXP_ENEMY_Goaz Warder (elite, ryhmä)|r)
+    >>|cRXP_WARN_Elite-quest (ryhmä): voit ohittaa tämän, jos se tuntuu vaikealta, tai pyytää kavereita avuksi|r
+    .isOnQuest 98216
+    .complete 98216,1
+step
+    .goto 1437/0,-1994.12,-3592.19
+    >>Puhu: |cRXP_FRIENDLY_Prospector Whelgar|r
+    >>|cRXP_WARN_Elite-quest (ryhmä): voit ohittaa tämän, jos se tuntuu vaikealta, tai pyytää kavereita avuksi|r
+    .isOnQuest 98216
+    .turnin 98216 >>Palauta: Understanding Our Present
+    .target Prospector Whelgar
+step
+    .goto 1437/0,-1994.12,-3592.19
+    >>Puhu: |cRXP_FRIENDLY_Prospector Whelgar|r
+    >>|cRXP_WARN_Elite-quest (ryhmä): voit ohittaa tämän, jos se tuntuu vaikealta, tai pyytää kavereita avuksi|r
+    .accept 98310 >>Ota: Gleaning Our Future
+    .target Prospector Whelgar
+step
+    .goto 1437/0,-2432.48,-3308.30
+    >>Puhu: |cRXP_FRIENDLY_Howin Kindfeather|r
+    >>|cRXP_WARN_Elite-quest (ryhmä): voit ohittaa tämän, jos se tuntuu vaikealta, tai pyytää kavereita avuksi|r
+    .accept 98291 >>Ota: Death to the Dragonmaw
+    .target Howin Kindfeather
+step
+    .goto 1437/0,-2721.96,-3261.44
+    >>Puhu: |cRXP_FRIENDLY_Rethiel the Greenwarden|r
+    >>|cRXP_WARN_Elite-quest (ryhmä): voit ohittaa tämän, jos se tuntuu vaikealta, tai pyytää kavereita avuksi|r
+    .accept 98283 >>Ota: Carnage
+    .target Rethiel the Greenwarden
+step
+    .goto 1437/0,-2721.96,-3269.71
+    >>Kerää |cRXP_LOOT_Malignant Rotclaw Flesh|r (|cRXP_ENEMY_Maddened Rotclaw|r)
+    >>|cRXP_WARN_Elite-quest (ryhmä): voit ohittaa tämän, jos se tuntuu vaikealta, tai pyytää kavereita avuksi|r
+    .isOnQuest 98283
+    .complete 98283,1
+    .mob Maddened Rotclaw
+step
+    .goto 1437/0,-2994.90,-3407.52
+    >>Tapa |cRXP_ENEMY_Dragonmaw Soulbinder (elite, ryhmä)|r
+    >>Tapa |cRXP_ENEMY_Dragonmaw Reclaimer (elite, ryhmä)|r
+    >>Tapa |cRXP_ENEMY_Dragonmaw Infiltrator (elite, ryhmä)|r
+    >>|cRXP_WARN_Elite-quest (ryhmä): voit ohittaa tämän, jos se tuntuu vaikealta, tai pyytää kavereita avuksi|r
+    .isOnQuest 98291
+    .complete 98291,2
+    .complete 98291,1
+    .complete 98291,3
+step
+    .goto 1437/0,-3549.04,-3424.06
+    >>Kerää |cRXP_LOOT_Heart of Ados|r (|cRXP_ENEMY_Ados (elite, ryhmä)|r)
+    >>|cRXP_WARN_Elite-quest (ryhmä): voit ohittaa tämän, jos se tuntuu vaikealta, tai pyytää kavereita avuksi|r
+    .isOnQuest 98310
+    .complete 98310,1
+step
+    .goto 1437/0,-3271.97,-2949.99
+    >>Kerää |cRXP_LOOT_Carnage's Head|r (|cRXP_ENEMY_Carnage (elite, ryhmä)|r)
+    >>|cRXP_WARN_Elite-quest (ryhmä): voit ohittaa tämän, jos se tuntuu vaikealta, tai pyytää kavereita avuksi|r
+    .isOnQuest 98283
+    .complete 98283,2
+step
+    .goto 1437/0,-2879.10,-2801.15
+    >>Kerää |cRXP_LOOT_Heart of Neru|r (|cRXP_ENEMY_Neru (elite, ryhmä)|r)
+    >>|cRXP_WARN_Elite-quest (ryhmä): voit ohittaa tämän, jos se tuntuu vaikealta, tai pyytää kavereita avuksi|r
+    .isOnQuest 98310
+    .complete 98310,4
+step
+    .goto 1437/0,-2477.97,-2627.50
+    >>Kerää |cRXP_LOOT_Heart of Modr|r (|cRXP_ENEMY_Modr (elite, ryhmä)|r)
+    >>|cRXP_WARN_Elite-quest (ryhmä): voit ohittaa tämän, jos se tuntuu vaikealta, tai pyytää kavereita avuksi|r
+    .isOnQuest 98310
+    .complete 98310,2
+step
+    .goto 1437/0,-2721.96,-3261.44
+    >>Puhu: |cRXP_FRIENDLY_Rethiel the Greenwarden|r
+    >>|cRXP_WARN_Elite-quest (ryhmä): voit ohittaa tämän, jos se tuntuu vaikealta, tai pyytää kavereita avuksi|r
+    .isOnQuest 98283
+    .turnin 98283 >>Palauta: Carnage
+    .target Rethiel the Greenwarden
+step
+    .goto 1437/0,-2432.48,-3308.30
+    >>Puhu: |cRXP_FRIENDLY_Howin Kindfeather|r
+    >>|cRXP_WARN_Elite-quest (ryhmä): voit ohittaa tämän, jos se tuntuu vaikealta, tai pyytää kavereita avuksi|r
+    .isOnQuest 98291
+    .turnin 98291 >>Palauta: Death to the Dragonmaw
+    .target Howin Kindfeather
+step
+    .goto 1437/0,-2432.48,-3308.30
+    >>Puhu: |cRXP_FRIENDLY_Howin Kindfeather|r
+    >>|cRXP_WARN_Elite-quest (ryhmä): voit ohittaa tämän, jos se tuntuu vaikealta, tai pyytää kavereita avuksi|r
+    .accept 98297 >>Ota: Stopping the Cycle
+    .target Howin Kindfeather
+step
+    .goto 1437/0,-3544.91,-3399.25
+    >>Tapa |cRXP_ENEMY_Subdued Dragonspawn (elite, ryhmä)|r
+    >>|cRXP_WARN_Elite-quest (ryhmä): voit ohittaa tämän, jos se tuntuu vaikealta, tai pyytää kavereita avuksi|r
+    .isOnQuest 98297
+    .complete 98297,1
+step
+    .goto 1437/0,-2432.48,-3308.30
+    >>Puhu: |cRXP_FRIENDLY_Howin Kindfeather|r
+    >>|cRXP_WARN_Elite-quest (ryhmä): voit ohittaa tämän, jos se tuntuu vaikealta, tai pyytää kavereita avuksi|r
+    .isOnQuest 98297
+    .turnin 98297 >>Palauta: Stopping the Cycle
+    .target Howin Kindfeather
+step
+    .goto 1437/0,-2432.48,-3308.30
+    >>Puhu: |cRXP_FRIENDLY_Howin Kindfeather|r
+    >>|cRXP_WARN_Elite-quest (ryhmä): voit ohittaa tämän, jos se tuntuu vaikealta, tai pyytää kavereita avuksi|r
+    .isQuestTurnedIn 98297
+    .accept 98300 >>Ota: Word to Ironforge
+    .target Howin Kindfeather
+step
+    .goto 1437/0,-3135.50,-4113.12
+    >>Kerää |cRXP_LOOT_Heart of Golm|r (|cRXP_ENEMY_Golm (elite, ryhmä)|r)
+    >>|cRXP_WARN_Elite-quest (ryhmä): voit ohittaa tämän, jos se tuntuu vaikealta, tai pyytää kavereita avuksi|r
+    .isOnQuest 98310
+    .complete 98310,3
+step
+    .goto 1437/0,-1994.12,-3592.19
+    >>Puhu: |cRXP_FRIENDLY_Prospector Whelgar|r
+    >>|cRXP_WARN_Elite-quest (ryhmä): voit ohittaa tämän, jos se tuntuu vaikealta, tai pyytää kavereita avuksi|r
+    .isOnQuest 98310
+    .turnin 98310 >>Palauta: Gleaning Our Future
+    .target Prospector Whelgar
+step
+    .goto 1437/0,-1994.12,-3592.19
+    >>Puhu: |cRXP_FRIENDLY_Prospector Whelgar|r
+    >>|cRXP_WARN_Elite-quest (ryhmä): voit ohittaa tämän, jos se tuntuu vaikealta, tai pyytää kavereita avuksi|r
+    .isQuestTurnedIn 98310
+    .accept 98313 >>Ota: For Further Study
+    .target Prospector Whelgar
+step
+    .goto 1437/0,-782.03,-3793.12
+    .fly Ironforge >>Lennä: Ironforge
+    .target Shellei Brondir
+    .zoneskip Ironforge
+step
+    .goto 1455/0,-1108.90,-4707.95
+    .trainer >>|cRXP_WARN_Ammatti: Mining 125+|r. Opettele Expert Mining (max 225) ja uudet reseptit: |cRXP_FRIENDLY_Geofram Bouldertoe|r
+    .skill mining,<125,1
+    .skill mining,225,1,1
+    .target Geofram Bouldertoe
+step
+    .goto 1455/0,-1127.56,-4793.74
+    .trainer >>|cRXP_WARN_Ammatti: Blacksmithing 125+|r. Opettele Expert Blacksmithing (max 225) ja uudet reseptit: |cRXP_FRIENDLY_Rotgath Stonebeard|r
+    .skill blacksmithing,<125,1
+    .skill blacksmithing,225,1,1
+    .target Rotgath Stonebeard
+step
+    .goto 1455/0,-1247.11,-4795.64
+    .trainer >>|cRXP_WARN_Ammatti: Engineering 125+|r. Opettele Expert Engineering (max 225) ja uudet reseptit: |cRXP_FRIENDLY_Trixie Quikswitch|r
+    .skill engineering,<125,1
+    .skill engineering,225,1,1
+    .target Trixie Quikswitch
+step
+    .goto 1455/0,-1022.73,-4865.75
+    >>Puhu: |cRXP_FRIENDLY_King Magni Bronzebeard|r
+    >>|cRXP_WARN_Elite-quest (ryhmä): voit ohittaa tämän, jos se tuntuu vaikealta, tai pyytää kavereita avuksi|r
+    .isOnQuest 98300
+    .turnin 98300 >>Palauta: Word to Ironforge
+    .target King Magni Bronzebeard
+step
+    .goto 1455/0,-1326.33,-4631.50
+    >>Puhu: |cRXP_FRIENDLY_Historian Karnik|r
+    >>|cRXP_WARN_Elite-quest (ryhmä): voit ohittaa tämän, jos se tuntuu vaikealta, tai pyytää kavereita avuksi|r
+    .isOnQuest 98313
+    .turnin 98313 >>Palauta: For Further Study
+    .target Historian Karnik
+step
+    .xp 23 >>Tavoitetaso 23 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
+step
+    .goto 1455/0,-1249.95,-4793.47
+    .vendor >>Myy harmaat roinat (Gearcutter Cogspinner)
+    .target Gearcutter Cogspinner
 step
     .zone Darkshore >>Matkusta: Darkshore. Vaihda mannerta laivalla (Menethil Harbor - Auberdine / Theramore) ja lennä perille. Laiva Menethil Harborista Auberdineen tai lento Rut'theranista. Auberdine on länsirannikolla
 step
@@ -6727,6 +6899,12 @@ step
     >>Puhu: |cRXP_FRIENDLY_Shindrell Swiftfire|r
     .accept 4581 >>Ota: Kayneth Stillwind
     .target Shindrell Swiftfire
+step
+    .goto 1440/1,-374.85,2670.32
+    .trainer >>|cRXP_WARN_Ammatti: Leatherworking 125+|r. Opettele Expert Leatherworking (max 225) ja uudet reseptit: |cRXP_FRIENDLY_Aayndia Floralwind|r
+    .skill leatherworking,<125,1
+    .skill leatherworking,225,1,1
+    .target Aayndia Floralwind
 step
     .goto 1440/1,-410.60,2766.42
     >>Puhu: |cRXP_FRIENDLY_Raene Wolfrunner|r
@@ -6915,15 +7093,13 @@ step
     .accept 1029 >>Ota: Raene's Cleansing
     .target Shael'dryn
 step
-    .goto 1440/1,-374.85,2670.32
-    .trainer >>|cRXP_WARN_Ammatti: Leatherworking 125+|r. Opettele Expert Leatherworking (max 225) ja uudet reseptit: |cRXP_FRIENDLY_Aayndia Floralwind|r
-    .skill leatherworking,<125,1
-    .skill leatherworking,225,1,1
-    .target Aayndia Floralwind
-step
     .goto 1440/1,-292.38,2754.89
     .vendor >>Myy harmaat roinat (Tandaan Lightmane)
     .target Tandaan Lightmane
+step
+    .goto 1440/1,-433.09,2781.02
+    .vendor >>Osta vettä (Sweet Nectar) ja ruokaa, noin 20+20
+    .target Innkeeper Kimlya
 step
     .goto 1440/1,-456.73,2681.85
     >>Puhu: |cRXP_FRIENDLY_Pelturas Whitemoon|r
@@ -7186,10 +7362,6 @@ step
     .vendor >>Myy harmaat roinat ja korjaa varusteet (Vexspindle)
     .target Vexspindle
 step
-    .goto 1413/1,-3664.82,-1050.14
-    .vendor >>Osta vettä (Sweet Nectar) ja ruokaa, noin 20+20
-    .target Innkeeper Wiley
-step
     .goto 1413/1,-3700.28,-927.85
     >>Puhu: |cRXP_FRIENDLY_Mebok Mizzyrix|r
     .turnin 1491 >>Palauta: Smart Drinks
@@ -7203,6 +7375,12 @@ step
     .zoneskip Teldrassil
 step
     .zone Darnassus >>Matkusta: Darnassus. Rut'theran Villagen portaalista Darnassukseen
+step
+    .goto 1457/1,2430.89,9758.21
+    .trainer >>|cRXP_WARN_Ammatti: Herbalism 125+|r. Opettele Expert Herbalism (max 225) ja uudet reseptit: |cRXP_FRIENDLY_Firodren Mooncaller|r
+    .skill herbalism,<125,1
+    .skill herbalism,225,1,1
+    .target Firodren Mooncaller
 step
     .goto 1457/1,2259.55,10081.22
     .trainer >>|cRXP_WARN_Ammatti: Skinning 125+|r. Opettele Expert Skinning (max 225) ja uudet reseptit: |cRXP_FRIENDLY_Eladriel|r
@@ -7239,12 +7417,6 @@ step
     .target Vesprystus
     .zoneskip Darkshore
 step
-    .goto 1439/1,436.29,6542.56
-    .trainer >>|cRXP_WARN_Ammatti: Mining 125+|r. Opettele Expert Mining (max 225) ja uudet reseptit: |cRXP_FRIENDLY_Kurdram Stonehammer|r
-    .skill mining,<125,1
-    .skill mining,225,1,1
-    .target Kurdram Stonehammer
-step
     .goto 1439/1,433.02,6455.67
     >>Puhu: |cRXP_FRIENDLY_Gershala Nightwhisper|r
     .accept 1275 >>Ota: Researching the Corruption
@@ -7264,18 +7436,6 @@ step
     .goto 1455/0,-896.46,-4653.34
     .vendor >>Myy harmaat roinat ja korjaa varusteet (Harick Boulderdrum)
     .target Harick Boulderdrum
-step
-    .goto 1455/0,-1129.06,-4787.99
-    .trainer >>|cRXP_WARN_Ammatti: Blacksmithing 125+|r. Opettele Expert Blacksmithing (max 225) ja uudet reseptit: |cRXP_FRIENDLY_Bengus Deepforge|r
-    .skill blacksmithing,<125,1
-    .skill blacksmithing,225,1,1
-    .target Bengus Deepforge
-step
-    .goto 1455/0,-1247.11,-4795.64
-    .trainer >>|cRXP_WARN_Ammatti: Engineering 125+|r. Opettele Expert Engineering (max 225) ja uudet reseptit: |cRXP_FRIENDLY_Trixie Quikswitch|r
-    .skill engineering,<125,1
-    .skill engineering,225,1,1
-    .target Trixie Quikswitch
 step
     .goto 1455/0,-1115.23,-4598.79
     >>Puhu: |cRXP_FRIENDLY_Gerrig Bonegrip|r
@@ -7385,16 +7545,28 @@ step
     .complete 387,3
     .complete 388,1
 step
+    .goto 1453/0,693.45,-8434.03
+    .trainer >>|cRXP_WARN_Ammatti: Mining 125+|r. Opettele Expert Mining (max 225) ja uudet reseptit: |cRXP_FRIENDLY_Gelman Stonehand|r
+    .skill mining,<125,1
+    .skill mining,225,1,1
+    .target Gelman Stonehand
+step
+    .goto 1453/0,616.82,-8424.53
+    .trainer >>|cRXP_WARN_Ammatti: Blacksmithing 125+|r. Opettele Expert Blacksmithing (max 225) ja uudet reseptit: |cRXP_FRIENDLY_Therum Deepforge|r
+    .skill blacksmithing,<125,1
+    .skill blacksmithing,225,1,1
+    .target Therum Deepforge
+step
+    .goto 1453/0,644.10,-8346.92
+    .trainer >>|cRXP_WARN_Ammatti: Engineering 125+|r. Opettele Expert Engineering (max 225) ja uudet reseptit: |cRXP_FRIENDLY_Lilliam Sparkspindle|r
+    .skill engineering,<125,1
+    .skill engineering,225,1,1
+    .target Lilliam Sparkspindle
+step
     .goto 1453/0,828.11,-8799.72
     >>Puhu: |cRXP_FRIENDLY_Warden Thelwater|r
     .turnin 387 >>Palauta: Quell the Uprising
     .target Warden Thelwater
-step
-    .goto 1453/0,779.63,-8969.99
-    .trainer >>|cRXP_WARN_Ammatti: Herbalism 125+|r. Opettele Expert Herbalism (max 225) ja uudet reseptit: |cRXP_FRIENDLY_Tannysa|r
-    .skill herbalism,<125,1
-    .skill herbalism,225,1,1
-    .target Tannysa
 step
     .goto 1453/0,720.38,-8550.67
     >>Puhu: |cRXP_FRIENDLY_Baros Alexston|r
@@ -7438,6 +7610,10 @@ step
     .vendor >>Myy harmaat roinat (Morg Gnarltree)
     .target Morg Gnarltree
 step
+    .goto 1431/0,-1161.16,-10516.05
+    .vendor >>Osta vettä (Sweet Nectar) ja ruokaa, noin 20+20
+    .target Innkeeper Trelayne
+step
     .goto 1431/0,-1258.90,-10513.89
     .fly Lakeshire >>Lennä: Lakeshire
     .target Felicia Maline
@@ -7460,6 +7636,12 @@ step
     >>Kerää |cRXP_LOOT_Head of Bazil Thredd|r (|cRXP_ENEMY_Bazil Thredd|r)
     .complete 378,1
     .complete 391,1
+step
+    .goto 1453/0,477.30,-8725.58
+    .trainer >>|cRXP_WARN_Ammatti: Leatherworking 125+|r. Opettele Expert Leatherworking (max 225) ja uudet reseptit: |cRXP_FRIENDLY_Simon Tanner|r
+    .skill leatherworking,<125,1
+    .skill leatherworking,225,1,1
+    .target Simon Tanner
 step
     .goto 1453/0,828.11,-8799.72
     >>Puhu: |cRXP_FRIENDLY_Warden Thelwater|r
@@ -7714,10 +7896,6 @@ step
     .vendor >>Myy harmaat roinat ja korjaa varusteet (Robert Aebischer)
     .target Robert Aebischer
 step
-    .goto 1424/0,-570.77,-857.17
-    .vendor >>Osta vettä (Sweet Nectar) ja ruokaa, noin 20+20
-    .target Innkeeper Anderson
-step
     .goto 1424/0,-472.53,-860.80
     >>Puhu: |cRXP_FRIENDLY_Magistrate Henry Maleb|r
     .turnin 512 >>Palauta: Noble Deaths
@@ -7793,7 +7971,7 @@ RXPGuides.RegisterGuide([[
 #name 35-37 Barrens, Elwynn Forest, Arathi + Gnomer (Priest)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
-#next 37-40 1K Needles, Desolace, STV (Priest)
+#next 37-40 1K Needles, Badlands, STV (Priest)
 
 step
     .zone Wetlands >>Matkusta: Wetlands. Vaihda mannerta laivalla (Menethil Harbor - Auberdine / Theramore) ja lennä perille. Loch Modanin luoteiskulmasta Dun Algazin solan läpi Wetlandsiin. Menethil Harbor on länsirannikolla
@@ -7830,12 +8008,6 @@ step
     .skill alchemy,<125,1
     .skill alchemy,225,1,1
     .target Lilyssia Nightbreeze
-step
-    .goto 1453/0,477.30,-8725.58
-    .trainer >>|cRXP_WARN_Ammatti: Leatherworking 125+|r. Opettele Expert Leatherworking (max 225) ja uudet reseptit: |cRXP_FRIENDLY_Simon Tanner|r
-    .skill leatherworking,<125,1
-    .skill leatherworking,225,1,1
-    .target Simon Tanner
 step
     .goto 1453/0,800.65,-8938.14
     .trainer >>|cRXP_WARN_Ammatti: Tailoring 200+|r. Opettele Artisan Tailoring (max 300) ja uudet reseptit: |cRXP_FRIENDLY_Georgio Bolero|r
@@ -7934,6 +8106,10 @@ step
     .vendor >>Myy harmaat roinat ja korjaa varusteet (Gregory Ardus)
     .target Gregory Ardus
 step
+    .goto 1453/0,673.64,-8867.71
+    .vendor >>Osta vettä (Moonberry Juice) ja ruokaa, noin 20+20
+    .target Innkeeper Allison
+step
     .zone Elwynn Forest >>Matkusta: Elwynn Forest. Stormwindin portista ulos Elwynn Forestiin. Goldshire on tien varrella
 step
     .goto 1429/0,355.33,-9263.52
@@ -7959,24 +8135,6 @@ step
     .fly Stormwind >>Lennä: Stormwind
     .target Shellei Brondir
     .zoneskip Stormwind City
-step
-    .goto 1453/0,693.45,-8434.03
-    .trainer >>|cRXP_WARN_Ammatti: Mining 125+|r. Opettele Expert Mining (max 225) ja uudet reseptit: |cRXP_FRIENDLY_Gelman Stonehand|r
-    .skill mining,<125,1
-    .skill mining,225,1,1
-    .target Gelman Stonehand
-step
-    .goto 1453/0,616.82,-8424.53
-    .trainer >>|cRXP_WARN_Ammatti: Blacksmithing 125+|r. Opettele Expert Blacksmithing (max 225) ja uudet reseptit: |cRXP_FRIENDLY_Therum Deepforge|r
-    .skill blacksmithing,<125,1
-    .skill blacksmithing,225,1,1
-    .target Therum Deepforge
-step
-    .goto 1453/0,644.10,-8346.92
-    .trainer >>|cRXP_WARN_Ammatti: Engineering 125+|r. Opettele Expert Engineering (max 225) ja uudet reseptit: |cRXP_FRIENDLY_Lilliam Sparkspindle|r
-    .skill engineering,<125,1
-    .skill engineering,225,1,1
-    .target Lilliam Sparkspindle
 step
     .goto 1453/0,451.07,-8408.20
     >>Puhu: |cRXP_FRIENDLY_Tyrion|r
@@ -8111,6 +8269,18 @@ step
     .target Shellei Brondir
     .zoneskip Ironforge
 step
+    .goto 1455/0,-1129.06,-4787.99
+    .trainer >>|cRXP_WARN_Ammatti: Blacksmithing 125+|r. Opettele Expert Blacksmithing (max 225) ja uudet reseptit: |cRXP_FRIENDLY_Bengus Deepforge|r
+    .skill blacksmithing,<125,1
+    .skill blacksmithing,225,1,1
+    .target Bengus Deepforge
+step
+    .goto 1455/0,-1254.85,-4798.96
+    .trainer >>|cRXP_WARN_Ammatti: Engineering 125+|r. Opettele Expert Engineering (max 225) ja uudet reseptit: |cRXP_FRIENDLY_Springspindle Fizzlegear|r
+    .skill engineering,<125,1
+    .skill engineering,225,1,1
+    .target Springspindle Fizzlegear
+step
     .goto 1455/0,-1250.43,-4812.47
     >>Puhu: |cRXP_FRIENDLY_Klockmort Spannerspan|r
     .turnin 2925 >>Palauta: Klockmort's Essentials
@@ -8193,6 +8363,14 @@ step
 step
     .xp 30 >>Tavoitetaso 30 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
+    .goto 1426/0,-529.41,-5590.65
+    .trainer >>Priest-trainer (taso 36): Devouring Plague r3 Undead, Mind Flay r2, Holy Fire r4, Power Word, Power Word Shield r6, Mind Flay r3, Shadowguard r3 Troll, Smite r6 Nopenope, Mind Soothe r2 ...
+    .target Maxan Anvol
+step
+    .goto 1426/0,-428.45,-5590.65
+    .vendor >>Myy harmaat roinat ja korjaa varusteet (Grawn Thromwyn)
+    .target Grawn Thromwyn
+step
     .goto 1455/0,-1152.39,-4821.12
     .fly Southshore >>Lennä: Southshore
     .target Gryth Thurden
@@ -8210,10 +8388,10 @@ step
     .accept 658 >>Ota: Hints of a New Plague?
     .target Quae
 step
-    .goto 1417/0,-2756.67,-1609.33
-    >>Kerää |cRXP_LOOT_Sealed Folder|r (|cRXP_ENEMY_Forsaken Courier|r)
-    .complete 658,1
-    .mob Forsaken Courier
+    .goto 1417/0,-2544.27,-1261.33
+    >>Puhu: |cRXP_FRIENDLY_Skuerto|r
+    .turnin 690 >>Palauta: Malin's Request
+    .target Skuerto
 step
     .goto 1417/0,-2529.87,-1280.53
     >>Puhu: |cRXP_FRIENDLY_Apprentice Kryten|r
@@ -8250,22 +8428,10 @@ step
     .turnin 663 >>Palauta: Land Ho!
     .target Shakes O'Breen
 step
-    .goto 1417/0,-2421.87,-2355.73
-    >>Puhu: |cRXP_FRIENDLY_Foggy MacKreel|r
-    .accept 647 >>Ota: MacKreel's Moonshine
-    .target Foggy MacKreel
-step
-    .goto 1417/0,-3289.47,-2065.33
-    >>Kerää |cRXP_LOOT_Witherbark Tusk|r (|cRXP_ENEMY_Witherbark Headhunter|r, |cRXP_ENEMY_Witherbark Axe Thrower|r, |cRXP_ENEMY_Witherbark Witch Doctor|r)
-    >>Kerää |cRXP_LOOT_Shadow Hunter Knife|r (|cRXP_ENEMY_Witherbark Shadow Hunter|r)
-    >>Kerää |cRXP_LOOT_Witherbark Medicine Pouch|r (|cRXP_ENEMY_Witherbark Witch Doctor|r)
-    .complete 691,1
-    .complete 691,3
-    .complete 691,2
-    .mob Witherbark Headhunter
-    .mob Witherbark Axe Thrower
-    .mob Witherbark Witch Doctor
-    .mob Witherbark Shadow Hunter
+    .goto 1417/0,-2756.67,-1609.33
+    >>Kerää |cRXP_LOOT_Sealed Folder|r (|cRXP_ENEMY_Forsaken Courier|r)
+    .complete 658,1
+    .mob Forsaken Courier
 step
     .goto 1417/0,-3033.87,-1426.93
     >>Puhu: |cRXP_FRIENDLY_Quae|r
@@ -8289,10 +8455,22 @@ step
     .accept 661 >>Ota: Hints of a New Plague?
     .target Quae
 step
-    .goto 1417/0,-2544.27,-1261.33
-    >>Puhu: |cRXP_FRIENDLY_Skuerto|r
-    .turnin 690 >>Palauta: Malin's Request
-    .target Skuerto
+    .goto 1417/0,-3257.07,-1664.53
+    >>Kerää |cRXP_LOOT_Witherbark Medicine Pouch|r (|cRXP_ENEMY_Witherbark Witch Doctor|r)
+    .complete 691,2
+    .mob Witherbark Witch Doctor
+step
+    .goto 1417/0,-3383.07,-2024.53
+    >>Kerää |cRXP_LOOT_Shadow Hunter Knife|r (|cRXP_ENEMY_Witherbark Shadow Hunter|r)
+    .complete 691,3
+    .mob Witherbark Shadow Hunter
+step
+    .goto 1417/0,-3213.87,-1755.73
+    >>Kerää |cRXP_LOOT_Witherbark Tusk|r (|cRXP_ENEMY_Witherbark Headhunter|r, |cRXP_ENEMY_Witherbark Axe Thrower|r, |cRXP_ENEMY_Witherbark Witch Doctor|r)
+    .complete 691,1
+    .mob Witherbark Headhunter
+    .mob Witherbark Axe Thrower
+    .mob Witherbark Witch Doctor
 step
     .goto 1417/0,-2529.87,-1280.53
     >>Puhu: |cRXP_FRIENDLY_Apprentice Kryten|r
@@ -8385,22 +8563,9 @@ step
 step
     .xp 30 >>Tavoitetaso 30 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
-    .goto 1417/0,-2512.95,-1239.73
-    .fly Stormwind >>Lennä: Stormwind
-    .target Cedrik Prose
-    .zoneskip Stormwind City
-step
-    .goto 1453/0,862.33,-8512.45
-    .trainer >>Priest-trainer (taso 36): Devouring Plague r3 Undead, Mind Flay r2, Holy Fire r4, Power Word, Power Word Shield r6, Mind Flay r3, Shadowguard r3 Troll, Smite r6 Nopenope, Mind Soothe r2 ...
-    .target High Priestess Laurena
-step
-    .goto 1453/0,886.66,-8634.31
-    .vendor >>Myy harmaat roinat ja korjaa varusteet (Gregory Ardus)
-    .target Gregory Ardus
-step
-    .goto 1453/0,673.64,-8867.71
-    .vendor >>Osta vettä (Moonberry Juice) ja ruokaa, noin 20+20
-    .target Innkeeper Allison
+    .goto 1417/0,-2521.95,-1278.61
+    .vendor >>Myy harmaat roinat (Jannos Ironwill)
+    .target Jannos Ironwill
 step
     .zone Darkshore >>Matkusta: Darkshore. Vaihda mannerta laivalla (Menethil Harbor - Auberdine / Theramore) ja lennä perille. Laiva Menethil Harborista Auberdineen tai lento Rut'theranista. Auberdine on länsirannikolla
 step
@@ -8486,6 +8651,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Fizzle Brassbolts|r
     .accept 1106 >>Ota: Martek the Exiled
     .target Fizzle Brassbolts
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Priest
+#name 37-40 1K Needles, Badlands, STV (Priest)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 40-42 STV, Alterac, Hillsbrad + Exc. Site/Dalaran (Priest)
+
 step
     .goto 1441/1,-3869.73,-6228.27
     >>Puhu: |cRXP_FRIENDLY_Wizzle Brassbolts|r
@@ -8568,16 +8743,6 @@ step
     >>Puhu: |cRXP_FRIENDLY_Pozzik|r
     .turnin 1194 >>Palauta: Rizzle's Schematics
     .target Pozzik
-]])
-
-RXPGuides.RegisterGuide([[
-#forever
-<< Alliance Priest
-#name 37-40 1K Needles, Desolace, STV (Priest)
-#version 1
-#group Dogiex's AI Guide: 1-60 (Forever)
-#next 40-42 STV, Alterac, Hillsbrad + Exc. Site/Dalaran (Priest)
-
 step
     .xp 30 >>Tavoitetaso 30 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
@@ -8590,6 +8755,10 @@ step
     .goto 1443/1,1179.31,202.96
     .vendor >>Myy harmaat roinat (Maxton Strang)
     .target Maxton Strang
+step
+    .goto 1443/1,1253.94,255.72
+    .vendor >>Osta vettä (Moonberry Juice) ja ruokaa, noin 20+20
+    .target Innkeeper Lyshaerya
 step
     .goto 1443/1,1253.94,255.72
     .home >>Aseta Hearthstone tähän (Innkeeper Lyshaerya)
@@ -8871,12 +9040,6 @@ step
     .skill fishing,<125,1
     .skill fishing,225,1,1
     .target Old Man Heming
-step
-    .goto 1434/0,370.91,-14383.20
-    .trainer >>|cRXP_WARN_Ammatti: Blacksmithing 125+|r. Opettele Expert Blacksmithing (max 225) ja uudet reseptit: |cRXP_FRIENDLY_Brikk Keencraft|r
-    .skill blacksmithing,<125,1
-    .skill blacksmithing,225,1,1
-    .target Brikk Keencraft
 step
     .goto 1434/0,370.91,-14383.20
     .trainer >>|cRXP_WARN_Ammatti: Blacksmithing 200+|r. Opettele Artisan Blacksmithing (max 300) ja uudet reseptit: |cRXP_FRIENDLY_Brikk Keencraft|r
@@ -9316,6 +9479,21 @@ step
     .accept 587 >>Ota: Up to Snuff
     .target Deeg
 step
+    .goto 1434/0,485.13,-14444.46
+    >>Puhu: |cRXP_FRIENDLY_Fleet Master Seahorn|r
+    .accept 604 >>Ota: The Bloodsail Buccaneers
+    .target Fleet Master Seahorn
+step
+    .goto 1434/0,510.66,-14418.93
+    >>Puhu: |cRXP_FRIENDLY_Privateer Bloads|r
+    .accept 617 >>Ota: Akiris by the Bundle
+    .target Privateer Bloads
+step
+    .goto 1434/0,395.80,-14397.66
+    >>Puhu: |cRXP_FRIENDLY_Dizzy One-Eye|r
+    .accept 576 >>Ota: Keep An Eye Out
+    .target Dizzy One-Eye
+step
     .goto 1434/0,414.94,-14469.98
     >>Puhu: |cRXP_FRIENDLY_Drizzlik|r
     .turnin 575 >>Palauta: Supply and Demand
@@ -9328,20 +9506,28 @@ step
     .turnin 97331 >>Palauta: Zimmix's Great Escape
     .target Wharfmaster Lozgil
 step
-    .goto 1434/0,485.13,-14444.46
-    >>Puhu: |cRXP_FRIENDLY_Fleet Master Seahorn|r
-    .accept 604 >>Ota: The Bloodsail Buccaneers
-    .target Fleet Master Seahorn
+    .goto 1434/0,440.46,-13916.94
+    >>Kerää |cRXP_LOOT_Akiris Reed|r (|cRXP_ENEMY_Naga Explorer|r)
+    .complete 617,1
+    .mob Naga Explorer
 step
-    .goto 1434/0,510.66,-14418.93
-    >>Puhu: |cRXP_FRIENDLY_Privateer Bloads|r
-    .accept 617 >>Ota: Akiris by the Bundle
-    .target Privateer Bloads
+    .goto 1434/0,504.28,-14733.74
+    >>Kerää |cRXP_LOOT_Dizzy's Eye|r (|cRXP_ENEMY_Bloodsail Sea Dog|r, |cRXP_ENEMY_Bloodsail Elder Magus|r, |cRXP_ENEMY_Bloodsail Warlock|r)
+    >>Kerää |cRXP_LOOT_Snuff|r (|cRXP_ENEMY_Bloodsail Sea Dog|r, |cRXP_ENEMY_Bloodsail Elder Magus|r, |cRXP_ENEMY_Bloodsail Warlock|r)
+    >>Kerää |cRXP_LOOT_Bloodsail Orders|r (|cRXP_PICK_Bloodsail Orders|r)
+    >>Kerää |cRXP_LOOT_Bloodsail Charts|r (|cRXP_PICK_Bloodsail Charts|r)
+    .complete 576,1
+    .complete 587,1
+    .complete 604,3
+    .complete 604,2
+    .mob Bloodsail Sea Dog
+    .mob Bloodsail Elder Magus
+    .mob Bloodsail Warlock
 step
-    .goto 1434/0,453.23,-14431.70
-    >>Puhu: |cRXP_FRIENDLY_Captain Aransas|r
-    .turnin 97048 >>Palauta: Returning to Port
-    .target Captain Aransas
+    .goto 1434/0,242.65,-14618.88
+    >>Tapa |cRXP_ENEMY_Bloodsail Swashbuckler|r
+    .complete 604,1
+    .mob Bloodsail Swashbuckler
 step
     .goto 1434/0,471.09,-14451.26
     >>|cRXP_WARN_Ammatti: Fishing 125+|r. Osta ja lue kirja |cRXP_BUY_Expert Fishing - The Bass and You|r (Old Man Heming) avataksesi Expert Fishing (max 225)
@@ -9354,39 +9540,6 @@ step
     .skill blacksmithing,<200,1
     .skill blacksmithing,300,1,1
     .target Brikk Keencraft
-step
-    .goto 1434/0,395.80,-14397.66
-    >>Puhu: |cRXP_FRIENDLY_Dizzy One-Eye|r
-    .accept 576 >>Ota: Keep An Eye Out
-    .target Dizzy One-Eye
-step
-    .goto 1434/0,446.85,-14448.71
-    >>Puhu: |cRXP_FRIENDLY_"Sea Wolf" MacKinley|r
-    .turnin 607 >>Palauta: Return to MacKinley
-    .target "Sea Wolf" MacKinley
-step
-    .goto 1434/0,440.46,-13916.94
-    >>Kerää |cRXP_LOOT_Akiris Reed|r (|cRXP_ENEMY_Naga Explorer|r)
-    .complete 617,1
-    .mob Naga Explorer
-step
-    .goto 1434/0,331.98,-14606.12
-    >>Kerää |cRXP_LOOT_Bloodsail Charts|r (|cRXP_PICK_Bloodsail Charts|r)
-    >>Kerää |cRXP_LOOT_Bloodsail Orders|r (|cRXP_PICK_Bloodsail Orders|r)
-    >>Kerää |cRXP_LOOT_Snuff|r (|cRXP_ENEMY_Bloodsail Sea Dog|r, |cRXP_ENEMY_Bloodsail Elder Magus|r, |cRXP_ENEMY_Bloodsail Warlock|r)
-    >>Kerää |cRXP_LOOT_Dizzy's Eye|r (|cRXP_ENEMY_Bloodsail Sea Dog|r, |cRXP_ENEMY_Bloodsail Elder Magus|r, |cRXP_ENEMY_Bloodsail Warlock|r)
-    .complete 604,2
-    .complete 604,3
-    .complete 587,1
-    .complete 576,1
-    .mob Bloodsail Sea Dog
-    .mob Bloodsail Elder Magus
-    .mob Bloodsail Warlock
-step
-    .goto 1434/0,242.65,-14618.88
-    >>Tapa |cRXP_ENEMY_Bloodsail Swashbuckler|r
-    .complete 604,1
-    .mob Bloodsail Swashbuckler
 step
     .goto 1434/0,485.13,-14444.46
     >>Puhu: |cRXP_FRIENDLY_Fleet Master Seahorn|r
@@ -9435,6 +9588,11 @@ step
     .turnin 576 >>Palauta: Keep An Eye Out
     .target Dizzy One-Eye
 step
+    .goto 1434/0,453.23,-14431.70
+    >>Puhu: |cRXP_FRIENDLY_Captain Aransas|r
+    .turnin 97048 >>Palauta: Returning to Port
+    .target Captain Aransas
+step
     .goto 1434/0,485.13,-14440.20
     >>Puhu: |cRXP_FRIENDLY_Baron Revilgaz|r
     .turnin 601 >>Palauta: Water Elementals
@@ -9455,6 +9613,11 @@ step
     >>Puhu: |cRXP_FRIENDLY_Deeg|r
     .turnin 587 >>Palauta: Up to Snuff
     .target Deeg
+step
+    .goto 1434/0,446.85,-14448.71
+    >>Puhu: |cRXP_FRIENDLY_"Sea Wolf" MacKinley|r
+    .turnin 607 >>Palauta: Return to MacKinley
+    .target "Sea Wolf" MacKinley
 step
     .goto 1434/0,414.94,-14469.98
     >>Puhu: |cRXP_FRIENDLY_Drizzlik|r
@@ -9589,11 +9752,6 @@ step
     .turnin 1052 >>Palauta: Down the Scarlet Path
     .accept 1053 >>Ota: In the Name of the Light
     .target Raleigh the Devout
-step
-    .goto 1424/0,-600.53,-852.27
-    >>Puhu: |cRXP_FRIENDLY_Brewmeister Bilger|r
-    .turnin 647 >>Palauta: MacKreel's Moonshine
-    .target Brewmeister Bilger
 step
     .goto 1424/0,-546.13,-858.67
     >>Puhu: |cRXP_FRIENDLY_Phin Odelic|r
@@ -9941,12 +10099,6 @@ step
     .skill skinning,300,1,1
     .target Balthus Stoneflayer
 step
-    .goto 1455/0,-1247.11,-4795.64
-    .trainer >>|cRXP_WARN_Ammatti: Engineering 125+|r. Opettele Expert Engineering (max 225) ja uudet reseptit: |cRXP_FRIENDLY_Trixie Quikswitch|r
-    .skill engineering,<125,1
-    .skill engineering,225,1,1
-    .target Trixie Quikswitch
-step
     .goto 1455/0,-1254.85,-4798.96
     .trainer >>|cRXP_WARN_Ammatti: Engineering 200+|r. Opettele Artisan Engineering (max 300) ja uudet reseptit: |cRXP_FRIENDLY_Springspindle Fizzlegear|r
     .skill engineering,<200,1
@@ -10087,7 +10239,7 @@ RXPGuides.RegisterGuide([[
 #name 42-44 Alterac, Dustwallow, Swamp + SM (Priest)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
-#next 44-46 Swamp, Blasted Lands, Desolace + RFD/Ulda (Priest)
+#next 44-46 STV, Swamp, Blasted Lands + RFD/Ulda (Priest)
 
 step
     +|cRXP_WARN_Dungeon: Scarlet Monastery|r (suositus taso 34+, ryhmä). Seuraavat askeleet hakevat puuttuvat dungeon-questit, vievät sisäänkäynnille (Tirisfal Glades) ja palauttavat questit. Etsi ryhmä jo matkalla. Jos et tee dungeonia, ohita nämä askeleet.
@@ -10102,12 +10254,6 @@ step
     .turnin 5284 >>Palauta: The Way of the Weaponsmith
     .isOnQuest 5284
     .target Ironus Coldsteel
-step
-    .goto 1455/0,-1129.06,-4787.99
-    .trainer >>|cRXP_WARN_Ammatti: Blacksmithing 200+|r. Opettele Artisan Blacksmithing (max 300) ja uudet reseptit: |cRXP_FRIENDLY_Bengus Deepforge|r
-    .skill blacksmithing,<200,1
-    .skill blacksmithing,300,1,1
-    .target Bengus Deepforge
 step
     .goto 1455/0,-1306.56,-4635.19
     >>Puhu: |cRXP_FRIENDLY_Librarian Mae Paledust|r
@@ -10167,6 +10313,12 @@ step
     .goto 1455/0,-909.11,-4612.29
     .trainer >>Priest-trainer (taso 42): Desperate Prayer r5 Dwarf Human, Power Word Shield r7, Psychic Scream r3 Moneyskip, Shadow Word Pain r6, Shadow Protection r2 Moneyskip, Starshards r5 Night Elf
     .target High Priest Rohan
+step
+    .goto 1455/0,-1129.06,-4787.99
+    .trainer >>|cRXP_WARN_Ammatti: Blacksmithing 200+|r. Opettele Artisan Blacksmithing (max 300) ja uudet reseptit: |cRXP_FRIENDLY_Bengus Deepforge|r
+    .skill blacksmithing,<200,1
+    .skill blacksmithing,300,1,1
+    .target Bengus Deepforge
 step
     .goto 1455/0,-1001.38,-4588.23
     >>Puhu: |cRXP_FRIENDLY_Talvash del Kissel|r
@@ -10601,50 +10753,65 @@ step
     .isOnQuest 613
     .turnin 613 >>Palauta: Cracking Maury's Foot
     .target "Sea Wolf" MacKinley
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Priest
+#name 44-46 STV, Swamp, Blasted Lands + RFD/Ulda (Priest)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 46-48 Badlands, Tanaris, Feralas (Priest)
+
 step
     .xp 38 >>Tavoitetaso 38 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
     .goto 1434/0,468.54,-14467.86
-    .vendor >>Myy harmaat roinat (Jutak)
+    .vendor >>Myy harmaat roinat ja korjaa varusteet (Jutak)
     .target Jutak
 step
+    .goto 1434/0,495.34,-14457.65
+    .vendor >>Osta vettä (Moonberry Juice) ja ruokaa, noin 20+20
+    .target Innkeeper Skindle
+step
     .goto 1434/0,464.08,-14478.07
-    .fly Lakeshire >>Lennä: Lakeshire
+    .fly Darkshire >>Lennä: Darkshire
     .target Gyll
-    .zoneskip Redridge Mountains
+    .zoneskip Duskwood
 step
     .zone Swamp of Sorrows >>Matkusta: Swamp of Sorrows. Duskwoodista Deadwind Passin läpi itään Swamp of Sorrowsiin, tai lennä Nethergarde Keepiin ja juokse pohjoiseen
 step
-    .goto 1435/0,-2585.33,-10178.98
+    .goto 1435/0,-2585.33,-10244.73
     >>Kerää |cRXP_LOOT_Khadgar's Essays on Dimensional Convergence|r (|cRXP_ENEMY_Tangled Horror|r, |cRXP_ENEMY_Swampwalker|r, |cRXP_ENEMY_Swampwalker Elder|r)
     .complete 1364,1
     .mob Tangled Horror
     .mob Swampwalker
     .mob Swampwalker Elder
 step
-    .goto 1435/0,-2819.29,-10100.99
-    >>Puhu: |cRXP_FRIENDLY_Magtoor|r
-    .accept 1389 >>Ota: Draenethyst Crystals
-    .target Magtoor
+    .goto 1435/0,-3725.32,-9899.14
+    >>Puhu: |cRXP_FRIENDLY_Galen Goodward|r
+    .accept 1393 >>Ota: Galen's Escape
+    .target Galen Goodward
 step
-    .goto 1435/0,-2830.76,-10085.70
-    >>Puhu: |cRXP_FRIENDLY_Pelluk|r
-    .accept 93430 >>Ota: Taking the Bait Back
-    .target Pelluk
+    .goto 1435/0,-3440.90,-10073.47
+    >>Escort Galen out of the Fallow Sanctuary.
+    .complete 1393,1
 step
-    .goto 1435/0,-2789.47,-10119.34
-    >>Puhu: |cRXP_FRIENDLY_Karana|r
-    .accept 93429 >>Ota: Blood of My Blood
-    .target Karana
+    .goto 1435/0,-3319.33,-10229.44
+    >>Klikkaa: |cRXP_PICK_Galen's Strongbox|r
+    .turnin 1393 >>Palauta: Galen's Escape
 step
     .goto 1435/0,-2835.35,-10535.27
     >>Puhu: |cRXP_FRIENDLY_Watcher Biggs|r
     .accept 1396 >>Ota: Encroaching Wildlife
     .target Watcher Biggs
 step
-    .goto 1435/0,-2844.52,-10463.40
+    .goto 1435/0,-2805.53,-10527.63
+    >>Tapa |cRXP_ENEMY_Sorrow Spinner|r
     >>Tapa |cRXP_ENEMY_Young Sawtooth Crocolisk|r
+    .complete 1396,2
     .complete 1396,1
+    .mob Sorrow Spinner
     .mob Young Sawtooth Crocolisk
 step
     .goto 1435/0,-3076.19,-10310.49
@@ -10652,68 +10819,10 @@ step
     .complete 1396,3
     .mob Swamp Jaguar
 step
-    .goto 1435/0,-3539.53,-10001.60
-    >>Kerää |cRXP_LOOT_Draenethyst Crystal|r (|cRXP_PICK_Draenethyst Crystals|r)
-    .complete 1389,1
-step
-    .goto 1435/0,-3725.32,-9899.14
-    >>Puhu: |cRXP_FRIENDLY_Galen Goodward|r
-    .accept 1393 >>Ota: Galen's Escape
-    .target Galen Goodward
-step
-    .goto 1435/0,-3502.83,-10065.82
-    >>Tapa |cRXP_ENEMY_Lost One Muckdweller|r, |cRXP_ENEMY_Lost One Hunter|r, |cRXP_ENEMY_Lost One Riftseeker|r
-    >>Escort Galen out of the Fallow Sanctuary.
-    .complete 93429,1
-    .complete 1393,1
-    .mob Lost One Muckdweller
-    .mob Lost One Hunter
-    .mob Lost One Riftseeker
-step
-    .goto 1435/0,-3383.55,-10114.75
-    >>Kerää |cRXP_LOOT_Lucky Lure|r (|cRXP_ENEMY_Lost One Fisherman|r)
-    .complete 93430,1
-    .mob Lost One Fisherman
-step
-    .goto 1435/0,-3319.33,-10229.44
-    >>Klikkaa: |cRXP_PICK_Galen's Strongbox|r
-    .turnin 1393 >>Palauta: Galen's Escape
-step
-    .goto 1435/0,-2830.76,-10085.70
-    >>Puhu: |cRXP_FRIENDLY_Pelluk|r
-    .turnin 93430 >>Palauta: Taking the Bait Back
-    .target Pelluk
-step
-    .goto 1435/0,-2819.29,-10100.99
-    >>Puhu: |cRXP_FRIENDLY_Magtoor|r
-    .turnin 1389 >>Palauta: Draenethyst Crystals
-    .accept 93464 >>Ota: The Visiting Mage
-    .target Magtoor
-step
-    .goto 1435/0,-2789.47,-10119.34
-    >>Puhu: |cRXP_FRIENDLY_Karana|r
-    .turnin 93429 >>Palauta: Blood of My Blood
-    .target Karana
-step
-    .goto 1435/0,-2805.53,-10527.63
-    >>Tapa |cRXP_ENEMY_Sorrow Spinner|r
-    .complete 1396,2
-    .mob Sorrow Spinner
-step
     .goto 1435/0,-2835.35,-10535.27
     >>Puhu: |cRXP_FRIENDLY_Watcher Biggs|r
     .turnin 1396 >>Palauta: Encroaching Wildlife
     .target Watcher Biggs
-]])
-
-RXPGuides.RegisterGuide([[
-#forever
-<< Alliance Priest
-#name 44-46 Swamp, Blasted Lands, Desolace + RFD/Ulda (Priest)
-#version 1
-#group Dogiex's AI Guide: 1-60 (Forever)
-#next 46-48 Badlands, Tanaris, Feralas (Priest)
-
 step
     .goto 1435/0,-2835.35,-10535.27
     >>Puhu: |cRXP_FRIENDLY_Watcher Biggs|r
@@ -10751,48 +10860,6 @@ step
     .turnin 1425 >>Palauta: Deliver the First Shipment
     .target Quartermaster Lungertz
 step
-    .goto 1419/0,-3455.35,-10949.91
-    .vendor >>Myy harmaat roinat ja korjaa varusteet (Strumner Flintheel)
-    .target Strumner Flintheel
-step
-    .zone Darkshore >>Matkusta: Darkshore. Vaihda mannerta laivalla (Menethil Harbor - Auberdine / Theramore) ja lennä perille. Laiva Menethil Harborista Auberdineen tai lento Rut'theranista. Auberdine on länsirannikolla
-step
-    .goto 1439/1,561.40,6343.01
-    .fly Nijel's Point >>Lennä: Nijel's Point
-    .target Caylais Moonfeather
-    .zoneskip Desolace
-step
-    .goto 1443/1,2484.45,-363.35
-    >>Puhu: |cRXP_FRIENDLY_Azore Aldamort|r
-    .turnin 93464 >>Palauta: The Visiting Mage
-    .accept 93465 >>Ota: Notes on Draenethyst
-    .target Azore Aldamort
-step
-    .goto 1443/1,596.20,-1841.32
-    >>Kerää |cRXP_LOOT_Gimashi's Findings|r (|cRXP_ENEMY_Gimashi|r)
-    .complete 93465,1
-    .mob Gimashi
-step
-    .goto 1443/1,2484.45,-363.35
-    >>Puhu: |cRXP_FRIENDLY_Azore Aldamort|r
-    .turnin 93465 >>Palauta: Notes on Draenethyst
-    .accept 93678 >>Ota: Abridged Notes on Draenethyst
-    .target Azore Aldamort
-step
-    .zone Wetlands >>Matkusta: Wetlands. Vaihda mannerta laivalla (Menethil Harbor - Auberdine / Theramore) ja lennä perille. Loch Modanin luoteiskulmasta Dun Algazin solan läpi Wetlandsiin. Menethil Harbor on länsirannikolla
-step
-    .goto 1437/0,-782.03,-3793.12
-    .fly Nethergarde Keep >>Lennä: Nethergarde Keep
-    .target Shellei Brondir
-    .zoneskip Blasted Lands
-step
-    .zone Swamp of Sorrows >>Matkusta: Swamp of Sorrows. Duskwoodista Deadwind Passin läpi itään Swamp of Sorrowsiin, tai lennä Nethergarde Keepiin ja juokse pohjoiseen
-step
-    .goto 1435/0,-2819.29,-10100.99
-    >>Puhu: |cRXP_FRIENDLY_Magtoor|r
-    .turnin 93678 >>Palauta: Abridged Notes on Draenethyst
-    .target Magtoor
-step
     +|cRXP_WARN_Dungeon: Razorfen Downs|r (suositus taso 38+, ryhmä). Seuraavat askeleet hakevat puuttuvat dungeon-questit, vievät sisäänkäynnille (The Barrens) ja palauttavat questit. Etsi ryhmä jo matkalla. Jos et tee dungeonia, ohita nämä askeleet.
 step
     .goto 1419/0,-3437.26,-11110.26
@@ -10807,10 +10874,6 @@ step
     .goto 1453/0,886.66,-8634.31
     .vendor >>Myy harmaat roinat ja korjaa varusteet (Gregory Ardus)
     .target Gregory Ardus
-step
-    .goto 1453/0,673.64,-8867.71
-    .vendor >>Osta vettä (Moonberry Juice) ja ruokaa, noin 20+20
-    .target Innkeeper Allison
 step
     .goto 1453/0,693.45,-8434.03
     .trainer >>|cRXP_WARN_Ammatti: Mining 200+|r. Opettele Artisan Mining (max 300) ja uudet reseptit: |cRXP_FRIENDLY_Gelman Stonehand|r
@@ -11407,7 +11470,7 @@ RXPGuides.RegisterGuide([[
 #name 46-48 Badlands, Tanaris, Feralas (Priest)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
-#next 48-50 Hinterlands, Badlands, STV + ZF (Priest)
+#next 48-50 STV, Blasted Lands, Searing Gorge + ZF (Priest)
 
 step
     .xp 42 >>Tavoitetaso 42 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
@@ -11643,11 +11706,20 @@ step
     .accept 2606 >>Ota: In Good Taste
     .target Marin Noggenfogger
 step
+    .goto 1446/1,-3861.95,-7135.40
+    >>Puhu: |cRXP_FRIENDLY_Andi Lynn|r
+    .turnin 5863 >>Palauta: The Dunemaul Compound
+    .target Andi Lynn
+step
     .goto 1446/1,-3744.65,-7112.40
     >>Puhu: |cRXP_FRIENDLY_Sprinkle|r
     .turnin 2606 >>Palauta: In Good Taste
     .accept 2641 >>Ota: Sprinkle's Secret Ingredient
     .target Sprinkle
+step
+    .goto 1446/1,-3719.81,-7141.38
+    .vendor >>Myy harmaat roinat (Blizrik Buckshot)
+    .target Blizrik Buckshot
 step
     .goto 1446/1,-4814.15,-6900.80
     >>Puhu: |cRXP_FRIENDLY_Haughty Modiste|r
@@ -11658,47 +11730,6 @@ step
     >>Puhu: |cRXP_FRIENDLY_Security Chief Bilgewhizzle|r
     .turnin 97530 >>Palauta: Dunemaul Dues
     .target Security Chief Bilgewhizzle
-step
-    .goto 1446/1,-3779.15,-7107.80
-    >>Puhu: |cRXP_FRIENDLY_Tran'rek|r
-    .accept 3362 >>Ota: Thistleshrub Valley
-    .target Tran'rek
-step
-    .goto 1446/1,-2254.25,-8658.00
-    >>Puhu: |cRXP_FRIENDLY_Tooga|r
-    .accept 1560 >>Ota: Tooga's Quest
-    .target Tooga
-step
-    .goto 1446/1,-2212.85,-8722.40
-    >>Tapa |cRXP_ENEMY_Thistleshrub Rootshaper|r
-    >>Tapa |cRXP_ENEMY_Gnarled Thistleshrub|r
-    .complete 3362,2
-    .complete 3362,1
-    .mob Thistleshrub Rootshaper
-    .mob Gnarled Thistleshrub
-step
-    .goto 1446/1,-3861.95,-7135.40
-    >>Puhu: |cRXP_FRIENDLY_Andi Lynn|r
-    .turnin 5863 >>Palauta: The Dunemaul Compound
-    .target Andi Lynn
-step
-    .goto 1446/1,-3841.94,-7158.86
-    .vendor >>Myy harmaat roinat (Innkeeper Fizzgrimble)
-    .target Innkeeper Fizzgrimble
-step
-    .goto 1446/1,-3779.15,-7107.80
-    >>Puhu: |cRXP_FRIENDLY_Tran'rek|r
-    .turnin 3362 >>Palauta: Thistleshrub Valley
-    .target Tran'rek
-step
-    .goto 1446/1,-4814.15,-7057.20
-    >>Puhu: |cRXP_FRIENDLY_Torta|r
-    .complete 1560,1
-step
-    .goto 1446/1,-4814.15,-7057.20
-    >>Puhu: |cRXP_FRIENDLY_Torta|r
-    .turnin 1560 >>Palauta: Tooga's Quest
-    .target Torta
 step
     .xp 43 >>Tavoitetaso 43 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
@@ -11751,6 +11782,10 @@ step
     >>Tavoite: Bring 10 Thick Leather to Pratt McGrubben in Feathermoon Stronghold.
     .skill leatherworking,<200,1
     .target Pratt McGrubben
+step
+    .goto 1444/1,3289.25,-4381.70
+    .home >>Aseta Hearthstone tähän (Innkeeper Shyria)
+    .target Innkeeper Shyria
 step
     .goto 1444/1,3314.97,-4345.10
     >>Puhu: |cRXP_FRIENDLY_Pratt McGrubben|r
@@ -11852,8 +11887,8 @@ step
     .turnin 7003 >>Palauta: Zapped Giants
     .target Zorbin Fandazzle
 step
-    .goto 1444/1,2453.17,-4359.00
-    >>Forgotten Coastin laiturilta laiva Feathermoon Strongholdiin (saarella)
+    .hs >>Hearthstone: Innkeeper Shyria
+    .cooldown item,6948,>0
 step
     .goto 1444/1,3312.88,-4345.56
     >>|cRXP_WARN_Ammattitehtävä (Leatherworking)|r: palauta jos tavoite on valmis, muuten ohita
@@ -11971,6 +12006,15 @@ step
     >>Käytä / kerää: |cRXP_PICK_Third Witherbark Cage|r
     .complete 2988,3
 step
+    .goto 1425/0,-3138.10,-65.63
+    >>Kerää |cRXP_LOOT_Violet Tragan|r (|cRXP_PICK_Violet Tragan|r)
+    .complete 2641,1
+step
+    .goto 1425/0,-3380.65,-150.33
+    >>Kerää |cRXP_LOOT_Vilebranch Totem|r (|cRXP_ENEMY_Vilebranch Scalper|r, |cRXP_PICK_Vilebranch Totem|r)
+    .complete 86616,1
+    .mob Vilebranch Scalper
+step
     .goto 1425/0,-3750.25,311.67
     >>Tapa |cRXP_ENEMY_Jade Ooze|r
     .complete 2877,2
@@ -11994,73 +12038,30 @@ step
     .turnin 2880 >>Palauta: Troll Necklace Bounty
     .target Fraggar Thundermantle
 step
-    .goto 1425/0,-2029.30,268.03
-    >>Puhu: |cRXP_FRIENDLY_Tove Redstone|r
-    .accept 86615 >>Ota: Treaty Obligations
-    .target Tove Redstone
-step
-    .goto 1425/0,-1952.30,324.50
-    >>Puhu: |cRXP_FRIENDLY_Gryphon Master Talonaxe|r
-    .turnin 2988 >>Palauta: Witherbark Cages
-    .accept 2989 >>Ota: The Altar of Zul
-    .accept 86620 >>Ota: Fledgling Rescue
-    .target Gryphon Master Talonaxe
-step
-    .goto 1425/0,-2133.25,196.17
-    >>Kerää |cRXP_LOOT_Lost Gryphon Egg|r (|cRXP_PICK_Lost Gryphon Egg|r)
-    .complete 86620,1
-step
-    .goto 1425/0,-3138.10,-65.63
-    >>Kerää |cRXP_LOOT_Violet Tragan|r (|cRXP_PICK_Violet Tragan|r)
-    .complete 2641,1
-step
-    .goto 1425/0,-3380.65,-150.33
-    >>Kerää |cRXP_LOOT_Vilebranch Totem|r (|cRXP_ENEMY_Vilebranch Scalper|r, |cRXP_PICK_Vilebranch Totem|r)
-    .complete 86616,1
-    .mob Vilebranch Scalper
-step
-    .goto 1425/0,-3461.50,-296.63
-    >>Search the Altar of Zul
-    .complete 2989,1
-step
     .goto 1425/0,-2129.40,373.27
     >>Puhu: |cRXP_FRIENDLY_Farseer Maret Firetend|r
     .turnin 86616 >>Palauta: Repurposed Totems
     .target Farseer Maret Firetend
 step
-    .goto 1425/0,-2094.75,373.27
-    >>Kerää |cRXP_LOOT_Diplomatic Satchel|r (|cRXP_PICK_Diplomatic Satchel|r)
-    .complete 86615,1
-step
-    .goto 1425/0,-2029.30,268.03
-    >>Puhu: |cRXP_FRIENDLY_Tove Redstone|r
-    .turnin 86615 >>Palauta: Treaty Obligations
-    .target Tove Redstone
-step
     .goto 1425/0,-1952.30,324.50
     >>Puhu: |cRXP_FRIENDLY_Gryphon Master Talonaxe|r
-    .turnin 86620 >>Palauta: Fledgling Rescue
-    .turnin 2989 >>Palauta: The Altar of Zul
-    .accept 2990 >>Ota: Thadius Grimshade
+    .turnin 2988 >>Palauta: Witherbark Cages
+    .accept 2989 >>Ota: The Altar of Zul
     .target Gryphon Master Talonaxe
-]])
-
-RXPGuides.RegisterGuide([[
-#forever
-<< Alliance Priest
-#name 48-50 Hinterlands, Badlands, STV + ZF (Priest)
-#version 1
-#group Dogiex's AI Guide: 1-60 (Forever)
-#next 50-52 Dustwallow, Azshara, Swamp + Mara (Priest)
-
 step
     .goto 1425/0,-2091.67,333.74
     .vendor >>Myy harmaat roinat (Harggan)
     .target Harggan
 step
-    .goto 1425/0,-2119.78,399.70
-    .vendor >>Osta vettä (Morning Glory Dew) ja ruokaa, noin 20+20
-    .target Innkeeper Thulfram
+    .goto 1425/0,-3461.50,-296.63
+    >>Search the Altar of Zul
+    .complete 2989,1
+step
+    .goto 1425/0,-1952.30,324.50
+    >>Puhu: |cRXP_FRIENDLY_Gryphon Master Talonaxe|r
+    .turnin 2989 >>Palauta: The Altar of Zul
+    .accept 2990 >>Ota: Thadius Grimshade
+    .target Gryphon Master Talonaxe
 step
     .goto 1425/0,-2001.20,282.15
     .fly Thelsamar >>Lennä: Thelsamar
@@ -12133,6 +12134,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Fleet Master Seahorn|r
     .turnin 608 >>Palauta: The Bloodsail Buccaneers
     .target Fleet Master Seahorn
+]])
+
+RXPGuides.RegisterGuide([[
+#forever
+<< Alliance Priest
+#name 48-50 STV, Blasted Lands, Searing Gorge + ZF (Priest)
+#version 1
+#group Dogiex's AI Guide: 1-60 (Forever)
+#next 50-52 Dustwallow, Azshara, Swamp + Mara (Priest)
+
 step
     .goto 1434/0,464.08,-14478.07
     .fly Nethergarde Keep >>Lennä: Nethergarde Keep
@@ -12213,22 +12224,6 @@ step
     .turnin 2583 >>Palauta: A Boar's Vitality
     .turnin 2585 >>Palauta: The Decisive Striker
     .target Bloodmage Drazial
-step
-    .goto 1419/0,-3368.92,-10946.33
-    >>Puhu: |cRXP_FRIENDLY_Bernie Heisten|r
-    .accept 87295 >>Ota: Deflective Surface
-    .target Bernie Heisten
-step
-    .goto 1419/0,-3288.52,-11245.60
-    >>Kerää |cRXP_LOOT_Redstone Basilisk Scale|r (|cRXP_ENEMY_Redstone Crystalhide|r, |cRXP_ENEMY_Redstone Basilisk|r)
-    .complete 87295,1
-    .mob Redstone Crystalhide
-    .mob Redstone Basilisk
-step
-    .goto 1419/0,-3368.92,-10946.33
-    >>Puhu: |cRXP_FRIENDLY_Bernie Heisten|r
-    .turnin 87295 >>Palauta: Deflective Surface
-    .target Bernie Heisten
 step
     .xp 46 >>Tavoitetaso 46 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
@@ -12381,8 +12376,10 @@ step
     >>Kerää |cRXP_LOOT_Overdue Package|r (|cRXP_PICK_Damaged Crate|r)
     .complete 4450,3
 step
-    .hs >>Hearthstone: Innkeeper Fizzgrimble
-    .cooldown item,6948,>0
+    .goto 1445/1,-4517.70,-3828.83
+    .fly Gadgetzan >>Lennä: Gadgetzan
+    .target Baldruc
+    .zoneskip Tanaris
 step
     .goto 1446/1,-3830.21,-7150.12
     .trainer >>|cRXP_WARN_Ammatti: Engineering 200+|r. Opettele Artisan Engineering (max 300) ja uudet reseptit: |cRXP_FRIENDLY_Buzzek Bracketswing|r
@@ -12476,6 +12473,10 @@ step
     .vendor >>Myy harmaat roinat ja korjaa varusteet (Harick Boulderdrum)
     .target Harick Boulderdrum
 step
+    .goto 1455/0,-857.09,-4840.69
+    .vendor >>Osta vettä (Morning Glory Dew) ja ruokaa, noin 20+20
+    .target Innkeeper Firebrew
+step
     .zone Dustwallow Marsh >>Matkusta: Dustwallow Marsh. Vaihda mannerta laivalla (Menethil Harbor - Auberdine / Theramore) ja lennä perille. Lennä Theramoreen tai laiva Menethil Harborista Theramoreen
 step
     .goto 1445/1,-4517.70,-3828.83
@@ -12493,6 +12494,7 @@ step
     >>Puhu: |cRXP_FRIENDLY_Tran'rek|r
     .turnin 2864 >>Palauta: Tran'rek
     .accept 2865 >>Ota: Scarab Shells
+    .accept 3362 >>Ota: Thistleshrub Valley
     .target Tran'rek
 step
     .goto 1446/1,-3765.35,-7199.80
@@ -12519,6 +12521,33 @@ step
     .turnin 3520 >>Palauta: Screecher Spirits
     .accept 3527 >>Ota: The Prophecy of Mosh'aru
     .target Yeh'kinya
+step
+    .goto 1446/1,-2254.25,-8658.00
+    >>Puhu: |cRXP_FRIENDLY_Tooga|r
+    .accept 1560 >>Ota: Tooga's Quest
+    .target Tooga
+step
+    .goto 1446/1,-2240.45,-8745.40
+    >>Tapa |cRXP_ENEMY_Gnarled Thistleshrub|r
+    >>Tapa |cRXP_ENEMY_Thistleshrub Rootshaper|r
+    .complete 3362,1
+    .complete 3362,2
+    .mob Gnarled Thistleshrub
+    .mob Thistleshrub Rootshaper
+step
+    .goto 1446/1,-3779.15,-7107.80
+    >>Puhu: |cRXP_FRIENDLY_Tran'rek|r
+    .turnin 3362 >>Palauta: Thistleshrub Valley
+    .target Tran'rek
+step
+    .goto 1446/1,-4814.15,-7057.20
+    >>Puhu: |cRXP_FRIENDLY_Torta|r
+    .complete 1560,1
+step
+    .goto 1446/1,-4814.15,-7057.20
+    >>Puhu: |cRXP_FRIENDLY_Torta|r
+    .turnin 1560 >>Palauta: Tooga's Quest
+    .target Torta
 step
     +|cRXP_WARN_Dungeon: Zul'Farrak|r (suositus taso 46+, ryhmä). Seuraavat askeleet hakevat puuttuvat dungeon-questit, vievät sisäänkäynnille (Tanaris) ja palauttavat questit. Etsi ryhmä jo matkalla. Jos et tee dungeonia, ohita nämä askeleet.
 step
@@ -12585,28 +12614,6 @@ step
     .turnin 3527 >>Palauta: The Prophecy of Mosh'aru
     .target Yeh'kinya
 step
-    .goto 1446/1,-3738.44,-7224.64
-    .fly Rut'theran Village >>Lennä: Rut'theran Village
-    .target Bera Stonehammer
-    .zoneskip Teldrassil
-step
-    .zone Darnassus >>Matkusta: Darnassus. Rut'theran Villagen portaalista Darnassukseen
-step
-    .goto 1457/1,2520.11,9665.26
-    .trainer >>Priest-trainer (taso 50): Desperate Prayer r6 Human Dwarf, Feedback r4 Human, Shadow Word Pain r7, Flash Heal r6, Inner Fire r5, Renew r8, Touch of Weakness r5, Starshards r6 Night Elf, Elune's Grace r4
-    .target Priestess Alathea
-step
-    .goto 1457/1,2335.85,9699.63
-    .vendor >>Myy harmaat roinat ja korjaa varusteet (Caynrus)
-    .target Caynrus
-step
-    .zone Teldrassil >>Matkusta: Teldrassil. Darnassuksen portaalista alas Rut'theran Villageen (Teldrassil)
-step
-    .goto 1438/1,841.05,8640.45
-    .fly Gadgetzan >>Lennä: Gadgetzan
-    .target Vesprystus
-    .zoneskip Tanaris
-step
     .zone Thousand Needles >>Matkusta: Thousand Needles. Feralasin Thalanaarista itään tai Tanarisista pohjoiseen Thousand Needlesiin
 step
     .goto 1441/1,-3869.73,-6228.27
@@ -12631,10 +12638,32 @@ RXPGuides.RegisterGuide([[
 #name 50-52 Dustwallow, Azshara, Swamp + Mara (Priest)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
-#next 52-54 Dustwallow, Blasted Lands, Swamp + ST (Priest)
+#next 52-54 Hinterlands, Blasted Lands + ST (Priest)
 
 step
     .xp 47 >>Tavoitetaso 47 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
+step
+    .goto 1446/1,-3738.44,-7224.64
+    .fly Rut'theran Village >>Lennä: Rut'theran Village
+    .target Bera Stonehammer
+    .zoneskip Teldrassil
+step
+    .zone Darnassus >>Matkusta: Darnassus. Rut'theran Villagen portaalista Darnassukseen
+step
+    .goto 1457/1,2520.11,9665.26
+    .trainer >>Priest-trainer (taso 50): Desperate Prayer r6 Human Dwarf, Feedback r4 Human, Shadow Word Pain r7, Flash Heal r6, Inner Fire r5, Renew r8, Touch of Weakness r5, Starshards r6 Night Elf, Elune's Grace r4
+    .target Priestess Alathea
+step
+    .goto 1457/1,2335.85,9699.63
+    .vendor >>Myy harmaat roinat ja korjaa varusteet (Caynrus)
+    .target Caynrus
+step
+    .zone Teldrassil >>Matkusta: Teldrassil. Darnassuksen portaalista alas Rut'theran Villageen (Teldrassil)
+step
+    .goto 1438/1,841.05,8640.45
+    .fly Ratchet >>Lennä: Ratchet
+    .target Vesprystus
+    .zoneskip The Barrens
 step
     .zone Azshara >>Matkusta: Azshara. Lennä Talrendis Pointiin (Azshara). Ensimmäisellä kerralla: Ashenvalen itäpäästä Azsharaan
 step
@@ -13036,22 +13065,66 @@ step
     >>Puhu: |cRXP_FRIENDLY_Archmage Tervosh|r
     .turnin 7070 >>Palauta: Shadowshard Fragments
     .target Archmage Tervosh
+step
+    .xp 48 >>Tavoitetaso 48 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
+step
+    .zone Wetlands >>Matkusta: Wetlands. Vaihda mannerta laivalla (Menethil Harbor - Auberdine / Theramore) ja lennä perille. Loch Modanin luoteiskulmasta Dun Algazin solan läpi Wetlandsiin. Menethil Harbor on länsirannikolla
+step
+    .goto 1437/0,-782.03,-3793.12
+    .fly Aerie Peak >>Lennä: Aerie Peak
+    .target Shellei Brondir
+    .zoneskip The Hinterlands
+step
+    .goto 1425/0,-2876.30,-463.47
+    >>Puhu: |cRXP_FRIENDLY_Atal'ai Exile|r
+    .accept 1446 >>Ota: Jammal'an the Prophet
+    .target Atal'ai Exile
+step
+    .goto 1425/0,-2029.30,268.03
+    >>Puhu: |cRXP_FRIENDLY_Tove Redstone|r
+    .accept 86615 >>Ota: Treaty Obligations
+    .target Tove Redstone
+step
+    .goto 1425/0,-1952.30,324.50
+    >>Puhu: |cRXP_FRIENDLY_Gryphon Master Talonaxe|r
+    .accept 86620 >>Ota: Fledgling Rescue
+    .target Gryphon Master Talonaxe
+step
+    .goto 1425/0,-2094.75,373.27
+    >>Kerää |cRXP_LOOT_Diplomatic Satchel|r (|cRXP_PICK_Diplomatic Satchel|r)
+    .complete 86615,1
+step
+    .goto 1425/0,-2133.25,196.17
+    >>Kerää |cRXP_LOOT_Lost Gryphon Egg|r (|cRXP_PICK_Lost Gryphon Egg|r)
+    .complete 86620,1
+step
+    .goto 1425/0,-2029.30,268.03
+    >>Puhu: |cRXP_FRIENDLY_Tove Redstone|r
+    .turnin 86615 >>Palauta: Treaty Obligations
+    .target Tove Redstone
+step
+    .goto 1425/0,-1952.30,324.50
+    >>Puhu: |cRXP_FRIENDLY_Gryphon Master Talonaxe|r
+    .turnin 86620 >>Palauta: Fledgling Rescue
+    .target Gryphon Master Talonaxe
 ]])
 
 RXPGuides.RegisterGuide([[
 #forever
 << Alliance Priest
-#name 52-54 Dustwallow, Blasted Lands, Swamp + ST (Priest)
+#name 52-54 Hinterlands, Blasted Lands + ST (Priest)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
 #next 54-56 Un'Goro, Felwood, Barrens (Priest)
 
 step
-    .zone Wetlands >>Matkusta: Wetlands. Vaihda mannerta laivalla (Menethil Harbor - Auberdine / Theramore) ja lennä perille. Loch Modanin luoteiskulmasta Dun Algazin solan läpi Wetlandsiin. Menethil Harbor on länsirannikolla
+    .goto 1425/0,-2091.67,333.74
+    .vendor >>Myy harmaat roinat (Harggan)
+    .target Harggan
 step
-    .goto 1437/0,-782.03,-3793.12
+    .goto 1425/0,-2001.20,282.15
     .fly Nethergarde Keep >>Lennä: Nethergarde Keep
-    .target Shellei Brondir
+    .target Guthrum Thunderfist
     .zoneskip Blasted Lands
 step
     .goto 1419/0,-3482.82,-11002.17
@@ -13060,9 +13133,10 @@ step
     .accept 2992 >>Ota: The Divination
     .target Thadius Grimshade
 step
-    .goto 1419/0,-3455.35,-10949.91
-    .vendor >>Myy harmaat roinat (Strumner Flintheel)
-    .target Strumner Flintheel
+    .goto 1419/0,-3368.92,-10946.33
+    >>Puhu: |cRXP_FRIENDLY_Bernie Heisten|r
+    .accept 87295 >>Ota: Deflective Surface
+    .target Bernie Heisten
 step
     .goto 1419/0,-3482.82,-11002.17
     >>Puhu: |cRXP_FRIENDLY_Thadius Grimshade|r
@@ -13073,16 +13147,19 @@ step
     .turnin 2992 >>Palauta: The Divination
     .target Thadius Grimshade
 step
+    .goto 1419/0,-3288.52,-11245.60
+    >>Kerää |cRXP_LOOT_Redstone Basilisk Scale|r (|cRXP_ENEMY_Redstone Crystalhide|r, |cRXP_ENEMY_Redstone Basilisk|r)
+    .complete 87295,1
+    .mob Redstone Crystalhide
+    .mob Redstone Basilisk
+step
     .goto 1419/0,-2983.67,-11361.73
     >>Puhu: |cRXP_FRIENDLY_Kum'isha the Collector|r
-    .accept 2521 >>Ota: To Serve Kum'isha
     .accept 3501 >>Ota: Everything Counts In Large Amounts
     .target Kum'isha the Collector
 step
     .goto 1419/0,-2943.47,-11352.80
-    >>Kerää |cRXP_LOOT_Flawless Draenethyst Sphere|r (|cRXP_ENEMY_Helboar|r, |cRXP_ENEMY_Nethergarde Miner|r, |cRXP_ENEMY_Scorpok Stinger|r)
     >>Kerää |cRXP_LOOT_Imperfect Draenethyst Fragment|r (|cRXP_ENEMY_Helboar|r, |cRXP_ENEMY_Nethergarde Miner|r, |cRXP_ENEMY_Scorpok Stinger|r)
-    .complete 2521,1
     .complete 3501,1
     .mob Helboar
     .mob Nethergarde Miner
@@ -13090,56 +13167,13 @@ step
 step
     .goto 1419/0,-2983.67,-11361.73
     >>Puhu: |cRXP_FRIENDLY_Kum'isha the Collector|r
-    .turnin 2521 >>Palauta: To Serve Kum'isha
     .turnin 3501 >>Palauta: Everything Counts In Large Amounts
     .target Kum'isha the Collector
 step
-    .zone Swamp of Sorrows >>Matkusta: Swamp of Sorrows. Duskwoodista Deadwind Passin läpi itään Swamp of Sorrowsiin, tai lennä Nethergarde Keepiin ja juokse pohjoiseen
-step
-    .goto 1435/0,-2819.29,-10100.99
-    >>Puhu: |cRXP_FRIENDLY_Magtoor|r
-    .accept 93679 >>Ota: Visions of Another
-    .target Magtoor
-step
-    .goto 1435/0,-2789.47,-10102.52
-    >>Watch Onku's vision with Magtoor
-    .complete 93679,1
-step
-    .goto 1435/0,-2819.29,-10100.99
-    >>Puhu: |cRXP_FRIENDLY_Magtoor|r
-    .turnin 93679 >>Palauta: Visions of Another
-    .accept 93684 >>Ota: The Found One
-    .target Magtoor
-step
-    .zone Blasted Lands >>Matkusta: Blasted Lands. Lennä Nethergarde Keepiin (Blasted Lands)
-step
-    .goto 1419/0,-2983.67,-11361.73
-    >>Puhu: |cRXP_FRIENDLY_Kum'isha the Collector|r
-    .turnin 93684 >>Palauta: The Found One
-    .accept 93685 >>Ota: To Serve Kum'isha
-    .target Kum'isha the Collector
-step
-    .goto 1419/0,-2943.47,-11352.80
-    >>Kerää |cRXP_LOOT_Flawless Draenethyst Sphere|r (|cRXP_ENEMY_Helboar|r, |cRXP_ENEMY_Nethergarde Miner|r, |cRXP_ENEMY_Scorpok Stinger|r)
-    .complete 93685,1
-    .mob Helboar
-    .mob Nethergarde Miner
-    .mob Scorpok Stinger
-step
-    .goto 1419/0,-2983.67,-11361.73
-    >>Puhu: |cRXP_FRIENDLY_Kum'isha the Collector|r
-    .turnin 93685 >>Palauta: To Serve Kum'isha
-    .accept 93572 >>Ota: To Serve The Draenei
-    .target Kum'isha the Collector
-step
-    .goto 1419/0,-2983.67,-11361.73
-    >>Protect the draenei refugees as they pass through Kum'isha's rift
-    .complete 93572,1
-step
-    .goto 1419/0,-2983.67,-11361.73
-    >>Puhu: |cRXP_FRIENDLY_Kum'isha the Collector|r
-    .turnin 93572 >>Palauta: To Serve The Draenei
-    .target Kum'isha the Collector
+    .goto 1419/0,-3368.92,-10946.33
+    >>Puhu: |cRXP_FRIENDLY_Bernie Heisten|r
+    .turnin 87295 >>Palauta: Deflective Surface
+    .target Bernie Heisten
 step
     .goto 1419/0,-3482.82,-11002.17
     >>Puhu: |cRXP_FRIENDLY_Thadius Grimshade|r
@@ -13183,11 +13217,6 @@ step
     .target Gryphon Master Talonaxe
 step
     +|cRXP_WARN_Dungeon: Sunken Temple|r (suositus taso 50+, ryhmä). Seuraavat askeleet hakevat puuttuvat dungeon-questit, vievät sisäänkäynnille (Swamp of Sorrows) ja palauttavat questit. Etsi ryhmä jo matkalla. Jos et tee dungeonia, ohita nämä askeleet.
-step
-    .goto 1425/0,-2876.30,-463.47
-    >>Puhu: |cRXP_FRIENDLY_Atal'ai Exile|r
-    .accept 1446 >>Ota: Jammal'an the Prophet
-    .target Atal'ai Exile
 step
     .goto 1425/0,-2001.20,282.15
     .fly Stormwind >>Lennä: Stormwind
@@ -14471,6 +14500,11 @@ step
     .complete 6023,1
     .mob Huntsman Radley
 step
+    .goto 1422/0,-2597.63,2102.47
+    >>Puhu: |cRXP_FRIENDLY_Fallen Skyborne|r
+    .accept 7790 >>Ota: River Ends
+    .target Fallen Skyborne
+step
     .goto 1422/0,-1432.33,944.33
     >>Puhu: |cRXP_FRIENDLY_High Priestess MacDonnell|r
     .turnin 5220 >>Palauta: Return to Chillwind Camp
@@ -14524,7 +14558,7 @@ RXPGuides.RegisterGuide([[
 #name 56-58 WPL, Tanaris, Un'Goro + BRD (Priest)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
-#next 58-60 Winterspring, Un'Goro, WPL + BRD (Priest)
+#next 58-60 Winterspring, Un'Goro, WPL + LBRS (Priest)
 
 step
     .goto 1422/0,-1815.03,2561.13
@@ -14632,11 +14666,6 @@ step
     .goto 1427/0,-648.68,-6641.45
     >>Klikkaa: |cRXP_PICK_Weathered Etching|r
     .accept 81900 >>Ota: The Burning Beast
-step
-    .goto 1427/0,-1039.15,-7508.66
-    >>Puhu: |cRXP_FRIENDLY_Lothos Riftwaker|r
-    .accept 7848 >>Ota: Attunement to the Core
-    .target Lothos Riftwaker
 step
     .zone Burning Steppes >>Matkusta: Burning Steppes. Lennä Morgan's Vigiliin (Burning Steppes) tai Redridgesta pohjoiseen
 step
@@ -14867,6 +14896,10 @@ step
     .vendor >>Myy harmaat roinat ja korjaa varusteet (Grawn Thromwyn)
     .target Grawn Thromwyn
 step
+    .goto 1426/0,-531.38,-5601.49
+    .vendor >>Osta vettä (Morning Glory Dew) ja ruokaa, noin 20+20
+    .target Innkeeper Belm
+step
     .goto 1426/0,-502.82,-5597.55
     >>Puhu: |cRXP_FRIENDLY_Ragnar Thunderbrew|r
     .turnin 4128 >>Palauta: Ragnar Thunderbrew
@@ -14911,7 +14944,6 @@ step
     >>Kerää |cRXP_LOOT_Ribbly's Head|r (|cRXP_ENEMY_Ribbly Screwspigot|r)
     >>Tapa |cRXP_ENEMY_Overmaster Pyron|r
     >>Kerää |cRXP_LOOT_Dark Iron Fanny Pack|r (|cRXP_ENEMY_Anvilrage Overseer|r, |cRXP_ENEMY_Anvilrage Warden|r, |cRXP_ENEMY_Anvilrage Guardsman|r)
-    >>Kerää |cRXP_LOOT_Core Fragment|r (|cRXP_PICK_Core Fragment|r)
     .complete 3441,1
     .complete 3802,1
     .complete 4023,1
@@ -14920,7 +14952,6 @@ step
     .complete 4136,1
     .complete 4262,1
     .complete 4286,1
-    .complete 7848,1
 step
     .goto 1427/0,-1099.39,-7368.84
     >>|cRXP_WARN_Mene dungeoniin: Blackrock Depths|r. Korjaa varusteet ja osta vettä ennen sisäänmenoa
@@ -14955,11 +14986,6 @@ step
     .turnin 4342 >>Palauta: Kharan's Tale
     .accept 4361 >>Ota: The Bearer of Bad News
     .target Kharan Mighthammer
-step
-    .goto 1427/0,-1039.15,-7508.66
-    >>Puhu: |cRXP_FRIENDLY_Lothos Riftwaker|r
-    .turnin 7848 >>Palauta: Attunement to the Core
-    .target Lothos Riftwaker
 step
     .goto 1427/0,-1195.34,-6680.12
     >>Puhu: |cRXP_FRIENDLY_Velarok Windblade|r
@@ -15187,10 +15213,6 @@ step
     .vendor >>Myy harmaat roinat (Raena Flinthammer)
     .target Raena Flinthammer
 step
-    .goto 1455/0,-857.09,-4840.69
-    .vendor >>Osta vettä (Morning Glory Dew) ja ruokaa, noin 20+20
-    .target Innkeeper Firebrew
-step
     .goto 1455/0,-1152.39,-4821.12
     .fly Thorium Point >>Lennä: Thorium Point
     .target Gryth Thurden
@@ -15251,8 +15273,18 @@ step
     .target Marshal Maxwell
 step
     .goto 1428/0,-2736.83,-8365.11
-    .fly Thorium Point >>Lennä: Thorium Point
+    .fly Ironforge >>Lennä: Ironforge
     .target Borgus Stoutarm
+    .zoneskip Ironforge
+step
+    .goto 1455/0,-1022.73,-4865.75
+    >>Puhu: |cRXP_FRIENDLY_King Magni Bronzebeard|r
+    .turnin 4363 >>Palauta: The Princess's Surprise
+    .target King Magni Bronzebeard
+step
+    .goto 1455/0,-1152.39,-4821.12
+    .fly Thorium Point >>Lennä: Thorium Point
+    .target Gryth Thurden
     .zoneskip Searing Gorge
 step
     .goto 1427/0,-1099.39,-7368.84
@@ -15530,10 +15562,10 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 << Alliance Priest
-#name 58-60 Winterspring, Un'Goro, WPL + BRD (Priest)
+#name 58-60 Winterspring, Un'Goro, WPL + LBRS (Priest)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
-#next 60 (1/2) Searing Gorge, Silithus + LBRS (Priest)
+#next 60 Silithus, WPL, EPL + DM/Scholo/Strat/LBRS (Priest)
 
 step
     .zone Wetlands >>Matkusta: Wetlands. Vaihda mannerta laivalla (Menethil Harbor - Auberdine / Theramore) ja lennä perille. Loch Modanin luoteiskulmasta Dun Algazin solan läpi Wetlandsiin. Menethil Harbor on länsirannikolla
@@ -15567,6 +15599,10 @@ step
     .goto 1453/0,793.18,-8662.57
     .vendor >>Myy harmaat roinat ja korjaa varusteet (Agustus Moulaine)
     .target Agustus Moulaine
+step
+    .goto 1453/0,673.64,-8867.71
+    .vendor >>Osta vettä (Morning Glory Dew) ja ruokaa, noin 20+20
+    .target Innkeeper Allison
 step
     .zone Dustwallow Marsh >>Matkusta: Dustwallow Marsh. Vaihda mannerta laivalla (Menethil Harbor - Auberdine / Theramore) ja lennä perille. Lennä Theramoreen tai laiva Menethil Harborista Theramoreen
 step
@@ -15660,6 +15696,11 @@ step
     .turnin 5544 >>Palauta: Carrion Grubbage
     .target Tirion Fordring
 step
+    .goto 1423/0,-2428.33,2745.67
+    >>Klikkaa: |cRXP_PICK_Argent Wayfinder|r
+    .turnin 7790 >>Palauta: River Ends
+    .accept 8152 >>Ota: Rapid Escape
+step
     .goto 1423/0,-2746.69,2934.87
     >>Puhu: |cRXP_FRIENDLY_Augustus the Touched|r
     .accept 6164 >>Ota: Augustus' Receipt Book
@@ -15670,11 +15711,6 @@ step
     >>Kerää |cRXP_LOOT_Plagueland Termites|r (|cRXP_PICK_Large Termite Mound|r)
     .complete 6164,1
     .complete 5903,1
-step
-    .goto 1423/0,-3925.46,2782.93
-    >>Tapa |cRXP_ENEMY_Frenzied Plaguehound|r
-    .complete 5542,3
-    .mob Frenzied Plaguehound
 step
     .goto 1423/0,-4256.72,3233.00
     >>Puhu: |cRXP_FRIENDLY_Aurora Skycaller|r
@@ -15694,6 +15730,12 @@ step
     .goto 1423/0,-5345.15,2300.76
     .home >>Aseta Hearthstone tähän (Jessica Chambers)
     .target Jessica Chambers
+step
+    .goto 1423/0,-5306.43,2309.93
+    >>Puhu: |cRXP_FRIENDLY_Argent Medic|r
+    .turnin 8152 >>Palauta: Rapid Escape
+    .accept 97986 >>Ota: Argent Arbiter
+    .target Argent Medic
 step
     .goto 1423/0,-5340.84,2258.33
     >>Puhu: |cRXP_FRIENDLY_Carlin Redpath|r
@@ -15715,46 +15757,64 @@ step
     .complete 5542,2
     .mob Plaguehound
 step
-    .goto 1423/0,-4592.28,2049.07
-    >>Puhu: |cRXP_FRIENDLY_Darrowshire Spirit|r
-    .complete 5211,1
+    .goto 1423/0,-3998.59,2676.87
+    >>Puhu: |cRXP_FRIENDLY_Argent Medic|r
+    .turnin 97986 >>Palauta: Argent Arbiter
+    .accept 98109 >>Ota: Bleeding Edge
+    .target Argent Medic
 step
-    .goto 1423/0,-3594.20,1455.67
-    >>Puhu: |cRXP_FRIENDLY_Pamela Redpath|r
-    .turnin 5142 >>Palauta: Little Pamela
-    .target Pamela Redpath
+    .goto 1423/0,-3925.46,2782.93
+    >>Tapa |cRXP_ENEMY_Frenzied Plaguehound|r
+    .complete 5542,3
+    .mob Frenzied Plaguehound
 step
-    .goto 1423/0,-3271.54,1576.07
-    >>Klikkaa: |cRXP_PICK_Mound of Dirt|r
-    .turnin 6024 >>Palauta: Hameya's Plea
-step
-    .goto 1423/0,-3250.03,1610.47
-    >>Kerää |cRXP_LOOT_Zaeldarr's Head|r (|cRXP_ENEMY_Zaeldarr the Outcast|r)
-    .complete 6021,1
-    .mob Zaeldarr the Outcast
-step
-    .goto 1423/0,-2479.96,2671.13
-    >>Puhu: |cRXP_FRIENDLY_Tirion Fordring|r
-    .turnin 5542 >>Palauta: Demon Dogs
-    .target Tirion Fordring
+    .goto 1423/0,-4446.01,3362.00
+    >>Puhu: |cRXP_FRIENDLY_Adon|r
+    .turnin 98109 >>Palauta: Bleeding Edge
+    .accept 97987 >>Ota: Stormwind's High Order
+    .target Adon
 step
     .goto 1423/0,-2746.69,2934.87
     >>Puhu: |cRXP_FRIENDLY_Augustus the Touched|r
     .turnin 6164 >>Palauta: Augustus' Receipt Book
     .target Augustus the Touched
 step
-    .hs >>Hearthstone: Jessica Chambers
-    .cooldown item,6948,>0
+    .goto 1423/0,-2479.96,2671.13
+    >>Puhu: |cRXP_FRIENDLY_Tirion Fordring|r
+    .turnin 5542 >>Palauta: Demon Dogs
+    .target Tirion Fordring
+step
+    .goto 1423/0,-3250.03,1610.47
+    >>Kerää |cRXP_LOOT_Zaeldarr's Head|r (|cRXP_ENEMY_Zaeldarr the Outcast|r)
+    .complete 6021,1
+    .mob Zaeldarr the Outcast
+step
+    .goto 1423/0,-3271.54,1576.07
+    >>Klikkaa: |cRXP_PICK_Mound of Dirt|r
+    .turnin 6024 >>Palauta: Hameya's Plea
+step
+    .goto 1423/0,-3594.20,1455.67
+    >>Puhu: |cRXP_FRIENDLY_Pamela Redpath|r
+    .turnin 5142 >>Palauta: Little Pamela
+    .target Pamela Redpath
+step
+    .goto 1423/0,-4592.28,2049.07
+    >>Puhu: |cRXP_FRIENDLY_Darrowshire Spirit|r
+    .complete 5211,1
+step
+    .goto 1423/0,-5263.41,2152.27
+    >>Puhu: |cRXP_FRIENDLY_Caretaker Alen|r
+    .turnin 6021 >>Palauta: Zaeldarr the Outcast
+    .target Caretaker Alen
 step
     .goto 1423/0,-5340.84,2258.33
     >>Puhu: |cRXP_FRIENDLY_Carlin Redpath|r
     .turnin 5211 >>Palauta: Defenders of Darrowshire
     .target Carlin Redpath
 step
-    .goto 1423/0,-5263.41,2152.27
-    >>Puhu: |cRXP_FRIENDLY_Caretaker Alen|r
-    .turnin 6021 >>Palauta: Zaeldarr the Outcast
-    .target Caretaker Alen
+    .goto 1423/0,-5321.05,2261.20
+    .vendor >>Myy harmaat roinat (Craftsman Wilhelm)
+    .target Craftsman Wilhelm
 step
     .zone Darkshore >>Matkusta: Darkshore. Vaihda mannerta laivalla (Menethil Harbor - Auberdine / Theramore) ja lennä perille. Laiva Menethil Harborista Auberdineen tai lento Rut'theranista. Auberdine on länsirannikolla
 step
@@ -15767,12 +15827,8 @@ step
     >>Kerää |cRXP_LOOT_Sacred Highborne Writings|r (|cRXP_PICK_Sacred Highborne Writings|r)
     .complete 5246,1
 step
-    .zone Wetlands >>Matkusta: Wetlands. Vaihda mannerta laivalla (Menethil Harbor - Auberdine / Theramore) ja lennä perille. Loch Modanin luoteiskulmasta Dun Algazin solan läpi Wetlandsiin. Menethil Harbor on länsirannikolla
-step
-    .goto 1437/0,-782.03,-3793.12
-    .fly Light's Hope Chapel >>Lennä: Light's Hope Chapel
-    .target Shellei Brondir
-    .zoneskip Eastern Plaguelands
+    .hs >>Hearthstone: Jessica Chambers
+    .cooldown item,6948,>0
 step
     .goto 1423/0,-4256.72,3233.00
     >>Puhu: |cRXP_FRIENDLY_Aurora Skycaller|r
@@ -15788,6 +15844,11 @@ step
     >>Puhu: |cRXP_FRIENDLY_Cyrus Therepentous|r
     .turnin 4024 >>Palauta: A Taste of Flame
     .target Cyrus Therepentous
+step
+    .goto 1428/0,-2202.85,-7458.76
+    >>Puhu: |cRXP_FRIENDLY_Yuka Screwspigot|r
+    .turnin 4136 >>Palauta: Ribbly Screwspigot
+    .target Yuka Screwspigot
 step
     .goto 1428/0,-2196.99,-7458.76
     >>Puhu: |cRXP_FRIENDLY_Kibler|r
@@ -15866,65 +15927,26 @@ step
     .turnin 81917 >>Palauta: Chains That Bind
     .target Bloodmage Lynnore
 step
-    .goto 1419/0,-3437.26,-11110.26
-    .fly Morgan's Vigil >>Lennä: Morgan's Vigil
-    .target Alexandra Constantine
-    .zoneskip Burning Steppes
+    .goto 1419/0,-2936.77,-10886.03
+    >>Puhu: |cRXP_FRIENDLY_Bloodmage Lynnore|r
+    >>|cRXP_WARN_Elite-quest (ryhmä): voit ohittaa tämän, jos se tuntuu vaikealta, tai pyytää kavereita avuksi|r
+    .accept 81919 >>Ota: Brought to Heel
+    .target Bloodmage Lynnore
 step
-    .goto 1428/0,-2202.85,-7458.76
-    >>Puhu: |cRXP_FRIENDLY_Yuka Screwspigot|r
-    .turnin 4136 >>Palauta: Ribbly Screwspigot
-    .target Yuka Screwspigot
+    .goto 1419/0,-2812.82,-11346.10
+    >>Kerää |cRXP_LOOT_Fel Lifeblood|r (|cRXP_ENEMY_Calefactus the Unleashed (elite, ryhmä)|r)
+    >>|cRXP_WARN_Elite-quest (ryhmä): voit ohittaa tämän, jos se tuntuu vaikealta, tai pyytää kavereita avuksi|r
+    .isOnQuest 81919
+    .complete 81919,1
 step
-    .xp 60 >>Tavoitetaso 60 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
-step
-    +|cRXP_WARN_Dungeon: Blackrock Depths|r (suositus taso 60+, ryhmä). Seuraavat askeleet hakevat puuttuvat dungeon-questit, vievät sisäänkäynnille (Searing Gorge) ja palauttavat questit. Etsi ryhmä jo matkalla. Jos et tee dungeonia, ohita nämä askeleet.
-step
-    .zone Searing Gorge >>Matkusta: Searing Gorge. Kävele suoraan, kohde on lähellä (lento ei säästä aikaa)
-step
-    .goto 1427/0,-1099.39,-7368.84
-    >>Dungeonissa: looti |cRXP_LOOT_Thorium Brotherhood Contract|r aloittaa questin
-    .accept 7604 >>Ota: A Binding Contract
-step
-    .goto 1427/0,-1099.39,-7368.84
-    >>|cRXP_WARN_Mene dungeoniin: Blackrock Depths|r. Korjaa varusteet ja osta vettä ennen sisäänmenoa
-    >>Varaa vettä, olet todennäköisesti healer
-    >>Kerää |cRXP_LOOT_Sulfuron Ingot|r (|cRXP_ENEMY_Golemagg the Incinerator|r)
-    .complete 7604,1
-step
-    .goto 1427/0,-1099.39,-7368.84
-    >>Dungeonin sisällä - Puhu: |cRXP_FRIENDLY_Lokhtos Darkbargainer|r
-    .turnin 7604 >>Palauta: A Binding Contract
-    .target Lokhtos Darkbargainer
-]])
-
-RXPGuides.RegisterGuide([[
-#forever
-<< Alliance Priest
-#name 60 (1/2) Searing Gorge, Silithus + LBRS (Priest)
-#version 1
-#group Dogiex's AI Guide: 1-60 (Forever)
-#next 60 (2/2) Silithus, WPL, EPL + DM/Scholo/Strat (Priest)
-
+    .goto 1419/0,-2936.77,-10886.03
+    >>Puhu: |cRXP_FRIENDLY_Bloodmage Lynnore|r
+    >>|cRXP_WARN_Elite-quest (ryhmä): voit ohittaa tämän, jos se tuntuu vaikealta, tai pyytää kavereita avuksi|r
+    .isOnQuest 81919
+    .turnin 81919 >>Palauta: Brought to Heel
+    .target Bloodmage Lynnore
 step
     +|cRXP_WARN_Dungeon: Blackrock Spire|r (suositus taso 57+, ryhmä). Seuraavat askeleet hakevat puuttuvat dungeon-questit, vievät sisäänkäynnille (Searing Gorge) ja palauttavat questit. Etsi ryhmä jo matkalla. Jos et tee dungeonia, ohita nämä askeleet.
-step
-    .goto 1427/0,-1169.45,-6559.04
-    .fly Stormwind >>Lennä: Stormwind
-    .target Lanie Reed
-    .zoneskip Stormwind City
-step
-    .goto 1453/0,862.33,-8512.45
-    .trainer >>Priest-trainer (taso 60): Mind Flay r6, Vampiric Touch r2, Chastise r5 Draenei Dwarf, Devouring Plague r6 Undead, Feedback r5 Human, Greater Heal r5, Inner Fire r6, Power Word, Power Word Shield r10 ...
-    .target High Priestess Laurena
-step
-    .goto 1453/0,886.66,-8634.31
-    .vendor >>Myy harmaat roinat ja korjaa varusteet (Gregory Ardus)
-    .target Gregory Ardus
-step
-    .goto 1453/0,673.64,-8867.71
-    .vendor >>Osta vettä (Morning Glory Dew) ja ruokaa, noin 20+20
-    .target Innkeeper Allison
 step
     .zone Dustwallow Marsh >>Matkusta: Dustwallow Marsh. Vaihda mannerta laivalla (Menethil Harbor - Auberdine / Theramore) ja lennä perille. Lennä Theramoreen tai laiva Menethil Harborista Theramoreen
 step
@@ -16001,10 +16023,6 @@ step
     .target Awbee
 step
     .goto 1427/0,-1099.39,-7368.84
-    >>Dungeonissa: looti |cRXP_LOOT_Blackhand's Command|r aloittaa questin
-    .accept 7761 >>Ota: Blackhand's Command
-step
-    .goto 1427/0,-1099.39,-7368.84
     >>|cRXP_WARN_Mene dungeoniin: Blackrock Spire|r. Korjaa varusteet ja osta vettä ennen sisäänmenoa
     >>Varaa vettä, olet todennäköisesti healer
     >>Tapa |cRXP_ENEMY_Halycon|r
@@ -16046,10 +16064,6 @@ step
     .turnin 5001 >>Palauta: Bijou's Belongings
     .accept 5002 >>Ota: Message to Maxwell
     .target Bijou
-step
-    .goto 1427/0,-1099.39,-7368.84
-    >>Dungeonin sisällä - Klikkaa: |cRXP_PICK_Drakkisath's Brand|r
-    .turnin 7761 >>Palauta: Blackhand's Command
 step
     .goto 1427/0,-1169.45,-6559.04
     .fly Morgan's Vigil >>Lennä: Morgan's Vigil
@@ -16187,21 +16201,6 @@ step
     .accept 8318 >>Ota: Secret Communication
     .target Bor Wildmane
 step
-    .goto 1451/1,844.60,-6838.72
-    >>Puhu: |cRXP_FRIENDLY_Huum Wildmane|r
-    .accept 8320 >>Ota: Twilight Geolords
-    .target Huum Wildmane
-step
-    .goto 1451/1,795.83,-6803.88
-    >>Puhu: |cRXP_FRIENDLY_Windcaller Kaldon|r
-    .accept 8800 >>Ota: Cenarion Battlegear
-    .target Windcaller Kaldon
-step
-    .goto 1451/1,771.45,-6764.39
-    >>Puhu: |cRXP_FRIENDLY_Rifleman Torrig|r
-    .accept 9415 >>Ota: Report to Marshal Bluewall
-    .target Rifleman Torrig
-step
     .goto 1451/1,757.52,-6848.01
     >>Puhu: |cRXP_FRIENDLY_Windcaller Proudhorn|r
     .turnin 8280 >>Palauta: Securing the Supply Lines
@@ -16222,31 +16221,31 @@ step
     .accept 8278 >>Ota: Noggle's Last Hope
     .target Beetix Ficklespragg
 step
+    .goto 1451/1,844.60,-6838.72
+    >>Puhu: |cRXP_FRIENDLY_Huum Wildmane|r
+    .accept 8320 >>Ota: Twilight Geolords
+    .target Huum Wildmane
+step
+    .goto 1451/1,1112.82,-6938.60
+    >>Kerää |cRXP_LOOT_Encrypted Twilight Text|r (|cRXP_ENEMY_Twilight Avenger|r, |cRXP_ENEMY_Twilight Geolord|r, |cRXP_ENEMY_Twilight Stonecaller|r)
+    >>Tapa |cRXP_ENEMY_Twilight Geolord|r
+    .complete 8318,1
+    .complete 8320,1
+    .mob Twilight Avenger
+    .mob Twilight Geolord
+    .mob Twilight Stonecaller
+step
+    .goto 1451/1,1318.33,-6896.79
+    >>Tapa |cRXP_ENEMY_Dredge Crusher|r
+    >>Kerää |cRXP_LOOT_Stonelash Pincer Stinger|r (|cRXP_ENEMY_Stonelash Pincer|r)
+    .complete 8281,1
+    .complete 8278,2
+    .mob Dredge Crusher
+    .mob Stonelash Pincer
+step
     .goto 1451/1,1617.90,-6327.68
     >>Kerää |cRXP_LOOT_Twilight Tablet Fragment|r (|cRXP_PICK_Twilight Tablet Fragment|r)
     .complete 8284,1
-step
-    .goto 1451/1,1377.55,-7145.34
-    >>Puhu: |cRXP_FRIENDLY_Marshal Bluewall|r
-    .turnin 9415 >>Palauta: Report to Marshal Bluewall
-    .target Marshal Bluewall
-step
-    .goto 1451/1,1321.82,-7215.03
-    >>Kerää |cRXP_LOOT_Stonelash Pincer Stinger|r (|cRXP_ENEMY_Stonelash Pincer|r)
-    >>Tapa |cRXP_ENEMY_Dredge Crusher|r
-    .complete 8278,2
-    .complete 8281,1
-    .mob Stonelash Pincer
-    .mob Dredge Crusher
-step
-    .goto 1451/1,1130.23,-6999.00
-    >>Tapa |cRXP_ENEMY_Twilight Geolord|r
-    >>Kerää |cRXP_LOOT_Encrypted Twilight Text|r (|cRXP_ENEMY_Twilight Avenger|r, |cRXP_ENEMY_Twilight Geolord|r, |cRXP_ENEMY_Twilight Stonecaller|r)
-    .complete 8320,1
-    .complete 8318,1
-    .mob Twilight Geolord
-    .mob Twilight Avenger
-    .mob Twilight Stonecaller
 step
     .goto 1451/1,844.60,-6838.72
     >>Puhu: |cRXP_FRIENDLY_Huum Wildmane|r
@@ -16289,19 +16288,6 @@ step
     .mob Rock Stalker
     .mob Stonelash Flayer
 step
-    .goto 1451/1,754.03,-6861.95
-    >>Puhu: |cRXP_FRIENDLY_Vargus|r
-    .turnin 8800 >>Palauta: Cenarion Battlegear
-    .target Vargus
-step
-    .goto 1451/1,730.00,-6867.99
-    .vendor >>Myy harmaat roinat (Calandrath)
-    .target Calandrath
-step
-    .goto 1451/1,730.00,-6867.99
-    .home >>Aseta Hearthstone tähän (Calandrath)
-    .target Calandrath
-step
     .goto 1451/1,740.10,-6854.98
     >>Puhu: |cRXP_FRIENDLY_Beetix Ficklespragg|r
     .turnin 8278 >>Palauta: Noggle's Last Hope
@@ -16343,8 +16329,9 @@ step
     .accept 8323 >>Ota: True Believers
     .target Hermit Ortell
 step
-    .hs >>Hearthstone: Calandrath
-    .cooldown item,6948,>0
+    .goto 1451/1,730.00,-6867.99
+    .vendor >>Myy roinat. Osta vettä (Morning Glory Dew) ja ruokaa, noin 20+20
+    .target Calandrath
 step
     .goto 1451/1,740.10,-6852.66
     >>Puhu: |cRXP_FRIENDLY_Noggle Ficklespragg|r
@@ -16372,7 +16359,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 << Alliance Priest
-#name 60 (2/2) Silithus, WPL, EPL + DM/Scholo/Strat (Priest)
+#name 60 Silithus, WPL, EPL + DM/Scholo/Strat/LBRS (Priest)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
 
@@ -16380,30 +16367,33 @@ step
     .zone Wetlands >>Matkusta: Wetlands. Vaihda mannerta laivalla (Menethil Harbor - Auberdine / Theramore) ja lennä perille. Loch Modanin luoteiskulmasta Dun Algazin solan läpi Wetlandsiin. Menethil Harbor on länsirannikolla
 step
     .goto 1437/0,-782.03,-3793.12
-    .fly Ironforge >>Lennä: Ironforge
+    .fly Stormwind >>Lennä: Stormwind
     .target Shellei Brondir
-    .zoneskip Ironforge
+    .zoneskip Stormwind City
 step
-    .goto 1455/0,-1022.73,-4865.75
-    >>Puhu: |cRXP_FRIENDLY_King Magni Bronzebeard|r
-    .turnin 4363 >>Palauta: The Princess's Surprise
-    .target King Magni Bronzebeard
+    .goto 1453/0,814.55,-8547.78
+    .trainer >>Priest-trainer (taso 60): Mind Flay r6, Vampiric Touch r2, Chastise r5 Draenei Dwarf, Devouring Plague r6 Undead, Feedback r5 Human, Greater Heal r5, Inner Fire r6, Power Word, Power Word Shield r10 ...
+    .target Brother Benjamin
 step
-    .goto 1455/0,-1058.30,-4846.76
-    >>Puhu: |cRXP_FRIENDLY_Deliana|r
-    .accept 84151 >>Ota: An Earnest Proposition
-    .target Deliana
+    .goto 1453/0,357.24,-8552.99
+    >>Puhu: |cRXP_FRIENDLY_Saera Wirraway|r
+    .turnin 97987 >>Palauta: Stormwind's High Order
+    .target Saera Wirraway
 step
-    .goto 1455/0,-1155.55,-4998.71
-    >>Puhu: |cRXP_FRIENDLY_Courier Hammerfall|r
+    .goto 1453/0,381.22,-8660.37
+    .vendor >>Myy harmaat roinat ja korjaa varusteet (Heinrich Stone)
+    .target Heinrich Stone
+step
+    .goto 1453/0,742.97,-8854.16
+    >>Puhu: |cRXP_FRIENDLY_Crier Goodman|r
     .accept 7494 >>Ota: Feathermoon Stronghold
-    .target Courier Hammerfall
+    .target Crier Goodman
 step
     .xp 58 >>Tavoitetaso 58 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
-    .goto 1455/0,-1152.39,-4821.12
+    .goto 1453/0,484.25,-8832.50
     .fly Chillwind Camp >>Lennä: Chillwind Camp
-    .target Gryth Thurden
+    .target Dungar Longdrink
     .zoneskip Western Plaguelands
 step
     .goto 1422/0,-1449.53,935.73
@@ -16436,10 +16426,8 @@ step
     .turnin 6389 >>Palauta: A Plague Upon Thee
     .target Nathaniel Dumah
 step
-    .goto 1422/0,-1428.89,928.28
-    .fly Light's Hope Chapel >>Lennä: Light's Hope Chapel
-    .target Bibilfaz Featherwhistle
-    .zoneskip Eastern Plaguelands
+    .hs >>Hearthstone: Jessica Chambers
+    .cooldown item,6948,>0
 step
     .goto 1423/0,-5340.84,2261.20
     >>Puhu: |cRXP_FRIENDLY_Betina Bigglezink|r
@@ -16461,20 +16449,6 @@ step
     >>Puhu: |cRXP_FRIENDLY_Smokey LaRue|r
     .accept 5214 >>Ota: The Great Ezra Grimm
     .target Smokey LaRue
-step
-    .goto 1423/0,-2996.21,3324.73
-    >>Puhu: |cRXP_FRIENDLY_Eris Havenfire|r
-    .accept 7622 >>Ota: The Balance of Light and Shadow
-    .target Eris Havenfire
-step
-    .goto 1423/0,-3004.81,3341.93
-    >>The Balance of Light and Shadow
-    .complete 7622,1
-step
-    .goto 1423/0,-2996.21,3324.73
-    >>Puhu: |cRXP_FRIENDLY_Eris Havenfire|r
-    .turnin 7622 >>Palauta: The Balance of Light and Shadow
-    .target Eris Havenfire
 step
     +|cRXP_WARN_Dungeon: Dire Maul|r (suositus taso 58+, ryhmä). Seuraavat askeleet hakevat puuttuvat dungeon-questit, vievät sisäänkäynnille (Feralas) ja palauttavat questit. Etsi ryhmä jo matkalla. Jos et tee dungeonia, ohita nämä askeleet.
 step
@@ -16541,10 +16515,6 @@ step
     .goto 1444/1,3328.87,-4507.27
     >>Puhu: |cRXP_FRIENDLY_Latronicus Moonspear|r
     .turnin 7494 >>Palauta: Feathermoon Stronghold
-    .target Latronicus Moonspear
-step
-    .goto 1444/1,3328.87,-4507.27
-    >>Puhu: |cRXP_FRIENDLY_Latronicus Moonspear|r
     .accept 7488 >>Ota: Lethtendris's Web
     .target Latronicus Moonspear
 step
@@ -16691,14 +16661,14 @@ step
     .target Bibilfaz Featherwhistle
     .zoneskip Eastern Plaguelands
 step
+    .goto 1423/0,-5321.05,2261.20
+    .vendor >>Myy harmaat roinat ja korjaa varusteet (Craftsman Wilhelm)
+    .target Craftsman Wilhelm
+step
     .goto 1423/0,-5340.84,2261.20
     >>Puhu: |cRXP_FRIENDLY_Betina Bigglezink|r
     .turnin 5529 >>Palauta: Plagued Hatchlings
     .target Betina Bigglezink
-step
-    .goto 1423/0,-5321.05,2261.20
-    .vendor >>Myy harmaat roinat ja korjaa varusteet (Craftsman Wilhelm)
-    .target Craftsman Wilhelm
 step
     .goto 1423/0,-5345.58,2269.80
     .fly Chillwind Camp >>Lennä: Chillwind Camp
@@ -16763,10 +16733,8 @@ step
     .accept 5462 >>Ota: The Dying, Ras Frostwhisper
     .target Magistrate Marduke
 step
-    .goto 1422/0,-1428.89,928.28
-    .fly Light's Hope Chapel >>Lennä: Light's Hope Chapel
-    .target Bibilfaz Featherwhistle
-    .zoneskip Eastern Plaguelands
+    .hs >>Hearthstone: Jessica Chambers
+    .cooldown item,6948,>0
 step
     .goto 1423/0,-5349.45,2307.07
     >>Puhu: |cRXP_FRIENDLY_Leonid Barthalomew the Revered|r
@@ -16797,6 +16765,16 @@ step
     >>Puhu: |cRXP_FRIENDLY_Tirion Fordring|r
     .accept 5742 >>Ota: Redemption
     .target Tirion Fordring
+step
+    .goto 1422/0,-1428.89,928.28
+    .fly Ironforge >>Lennä: Ironforge
+    .target Bibilfaz Featherwhistle
+    .zoneskip Ironforge
+step
+    .goto 1455/0,-1058.30,-4846.76
+    >>Puhu: |cRXP_FRIENDLY_Deliana|r
+    .accept 84151 >>Ota: An Earnest Proposition
+    .target Deliana
 step
     .zone Darkshore >>Matkusta: Darkshore. Vaihda mannerta laivalla (Menethil Harbor - Auberdine / Theramore) ja lennä perille. Laiva Menethil Harborista Auberdineen tai lento Rut'theranista. Auberdine on länsirannikolla
 step
@@ -16892,10 +16870,6 @@ step
     >>Kerää |cRXP_LOOT_Symbol of Lost Honor|r (|cRXP_PICK_Symbol of Lost Honor|r)
     .complete 5845,1
 step
-    .goto 1423/0,-5321.05,2261.20
-    .vendor >>Myy harmaat roinat (Craftsman Wilhelm)
-    .target Craftsman Wilhelm
-step
     .goto 1423/0,-5306.43,2304.20
     >>Puhu: |cRXP_FRIENDLY_Smokey LaRue|r
     .turnin 5214 >>Palauta: The Great Ezra Grimm
@@ -16916,6 +16890,10 @@ step
     >>Puhu: |cRXP_FRIENDLY_Duke Nicholas Zverenhoff|r
     .turnin 5251 >>Palauta: The Archivist
     .target Duke Nicholas Zverenhoff
+step
+    .goto 1423/0,-5321.05,2261.20
+    .vendor >>Myy harmaat roinat (Craftsman Wilhelm)
+    .target Craftsman Wilhelm
 step
     .goto 1423/0,-2479.96,2671.13
     >>Puhu: |cRXP_FRIENDLY_Tirion Fordring|r
@@ -16954,10 +16932,6 @@ step
     .turnin 8922 >>Palauta: A Supernatural Device
     .accept 8921 >>Ota: The Ectoplasmic Distiller
     .target Mux Manascrambler
-step
-    .goto 1446/1,-3841.94,-7158.86
-    .vendor >>Myy harmaat roinat (Innkeeper Fizzgrimble)
-    .target Innkeeper Fizzgrimble
 step
     .zone Wetlands >>Matkusta: Wetlands. Vaihda mannerta laivalla (Menethil Harbor - Auberdine / Theramore) ja lennä perille. Loch Modanin luoteiskulmasta Dun Algazin solan läpi Wetlandsiin. Menethil Harbor on länsirannikolla
 step
@@ -16998,6 +16972,9 @@ step
     .turnin 5848 >>Palauta: Of Love and Family
     .target Tirion Fordring
 step
+    .hs >>Hearthstone: Jessica Chambers
+    .cooldown item,6948,>0
+step
     .goto 1423/0,-5336.54,2255.47
     >>Puhu: |cRXP_FRIENDLY_Duke Nicholas Zverenhoff|r
     .turnin 5262 >>Palauta: The Truth Comes Crashing Down
@@ -17022,8 +16999,14 @@ step
     .accept 8924 >>Ota: Hunting for Ectoplasm
     .target Mux Manascrambler
 step
-    .hs >>Hearthstone: Calandrath
-    .cooldown item,6948,>0
+    .goto 1446/1,-3841.94,-7158.86
+    .vendor >>Myy harmaat roinat (Innkeeper Fizzgrimble)
+    .target Innkeeper Fizzgrimble
+step
+    .goto 1446/1,-3738.44,-7224.64
+    .fly Cenarion Hold >>Lennä: Cenarion Hold
+    .target Bera Stonehammer
+    .zoneskip Silithus
 step
     .goto 1451/1,363.90,-7189.48
     >>Kerää |cRXP_LOOT_Scorched Ectoplasm|r (|cRXP_ENEMY_Tortured Sentinel|r, |cRXP_ENEMY_Tortured Druid|r)
@@ -17146,9 +17129,9 @@ step
     .accept 8977 >>Ota: Return to Deliana
     .target Mux Manascrambler
 step
-    .goto 1446/1,-3841.94,-7158.86
-    .vendor >>Myy harmaat roinat (Innkeeper Fizzgrimble)
-    .target Innkeeper Fizzgrimble
+    .goto 1446/1,-3769.49,-7200.26
+    .vendor >>Myy harmaat roinat ja korjaa varusteet (Krinkle Goodsteel)
+    .target Krinkle Goodsteel
 step
     .zone Wetlands >>Matkusta: Wetlands. Vaihda mannerta laivalla (Menethil Harbor - Auberdine / Theramore) ja lennä perille. Loch Modanin luoteiskulmasta Dun Algazin solan läpi Wetlandsiin. Menethil Harbor on länsirannikolla
 step
@@ -17163,6 +17146,69 @@ step
     .isOnQuest 8977
     .turnin 8977 >>Palauta: Return to Deliana
     .target Deliana
+step
+    +|cRXP_WARN_Dungeon: Blackrock Spire|r (suositus taso 58+, ryhmä). Seuraavat askeleet hakevat puuttuvat dungeon-questit, vievät sisäänkäynnille (Searing Gorge) ja palauttavat questit. Etsi ryhmä jo matkalla. Jos et tee dungeonia, ohita nämä askeleet.
+step
+    .goto 1455/0,-1058.30,-4846.76
+    >>Puhu: |cRXP_FRIENDLY_Deliana|r
+    .accept 84167 >>Ota: Just Compensation
+    .target Deliana
+step
+    .goto 1455/0,-1122.66,-4794.95
+    .vendor >>Myy harmaat roinat ja korjaa varusteet (Thurgrum Deepforge)
+    .target Thurgrum Deepforge
+step
+    .goto 1455/0,-1152.39,-4821.12
+    .fly Thorium Point >>Lennä: Thorium Point
+    .target Gryth Thurden
+    .zoneskip Searing Gorge
+step
+    .goto 1427/0,-1099.39,-7368.84
+    >>|cRXP_WARN_Mene dungeoniin: Blackrock Spire|r. Korjaa varusteet ja osta vettä ennen sisäänmenoa
+    >>Varaa vettä, olet todennäköisesti healer
+    >>Kerää |cRXP_LOOT_Devout Belt|r (|cRXP_ENEMY_Scarshield Spellbinder|r, |cRXP_ENEMY_Smolderthorn Shadow Priest|r, |cRXP_ENEMY_Firebrand Darkweaver|r)
+    >>Kerää |cRXP_LOOT_Devout Gloves|r (|cRXP_ENEMY_Archivist Galford|r)
+    .complete 84167,1
+    .complete 84167,2
+step
+    .goto 1427/0,-1169.45,-6559.04
+    .fly Ironforge >>Lennä: Ironforge
+    .target Lanie Reed
+    .zoneskip Ironforge
+step
+    .goto 1455/0,-1058.30,-4846.76
+    >>Puhu: |cRXP_FRIENDLY_Deliana|r
+    .turnin 84167 >>Palauta: Just Compensation
+    .accept 8929 >>Ota: In Search of Anthion
+    .target Deliana
+step
+    .goto 1455/0,-1152.39,-4821.12
+    .fly Light's Hope Chapel >>Lennä: Light's Hope Chapel
+    .target Gryth Thurden
+    .zoneskip Eastern Plaguelands
+step
+    .goto 1423/0,-3379.09,3356.27
+    >>Puhu: |cRXP_FRIENDLY_Anthion Harmon|r
+    .turnin 8929 >>Palauta: In Search of Anthion
+    .target Anthion Harmon
+step
+    +|cRXP_WARN_Dungeon: Stratholme|r (suositus taso 58+, ryhmä). Seuraavat askeleet hakevat puuttuvat dungeon-questit, vievät sisäänkäynnille (Eastern Plaguelands) ja palauttavat questit. Etsi ryhmä jo matkalla. Jos et tee dungeonia, ohita nämä askeleet.
+step
+    .goto 1423/0,-3379.09,3356.27
+    >>Puhu: |cRXP_FRIENDLY_Anthion Harmon|r
+    .accept 8945 >>Ota: Dead Man's Plea
+    .target Anthion Harmon
+step
+    .goto 1423/0,-3397.16,3394.68
+    >>|cRXP_WARN_Mene dungeoniin: Stratholme|r. Korjaa varusteet ja osta vettä ennen sisäänmenoa
+    >>Varaa vettä, olet todennäköisesti healer
+    >>Puhu: |cRXP_FRIENDLY_Ysida Harmon|r
+    .complete 8945,1
+step
+    .goto 1423/0,-3397.16,3394.68
+    >>Dungeonin sisällä - Puhu: |cRXP_FRIENDLY_Ysida Harmon|r
+    .turnin 8945 >>Palauta: Dead Man's Plea
+    .target Ysida Harmon
 step
     +Reitti päättyy tähän. Jos et ole vielä 60: toista dungeoneita tai tee Foreverin uusien alueiden questeja.
 ]])

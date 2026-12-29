@@ -5,6 +5,7 @@ Nämä asiat tiedetään jo. Niistä ei tarvitse tehdä uutta ilmoitusta, ellei 
 Opasta ei ole pelitestattu kokonaisuutena. Quest-data tulee QuestieDB:n Forever-datasta, joten osa puutteista korjautuu, kun QuestieDB päivittyy.
 
 ## Questit, jotka puuttuvat oppaasta
+- **Attunement to the Core, Blackhand's Command, To Serve Kum'isha, Betrayed, A Binding Contract, Cenarion Battlegear** ja muutama muu (v4.41): Questien mukaan näitä ei ole tällä hetkellä Foreverissa. Jos jokin niistä löytyy pelistä, kerro siitä.
 - **Toil and Trouble ja Felfire Burn, Cauldron Bubble** (v4.19): QuestieDB-datassa ketju vaatii nyt An Unlikely Source -questin, joka ei ole reitillä.
 - **Microcrystal Contamination** (Un'Goro, v4.19): alkaa datassa nyt raptorien pudottamasta esineestä, joten se ei ole oppaassa. Jos esine putoaa, voit tehdä questin itse.
 - **Noin 30 questia kummallekin factionille**: kohde on elite- tai rare-mob (esim. WANTED: Bruuz, Chol'aruk the Ravener) tai Foreverin uusi quest ilman sijaintitietoa (esim. Finding Warmth, Rime's Wrath, Important Heirlooms).
@@ -41,7 +42,6 @@ Opasta ei ole pelitestattu kokonaisuutena. Quest-data tulee QuestieDB:n Forever-
 - **Horde Trauma** (First Aid, Horde, v4.33) puuttuu Druidilta, Hunterilta, Paladinilta, Priestiltä, Roguelta ja Warriorilta. Se on vain ohjausquest: voit aloittaa Triagen suoraan Doctor Gregory Victorilta Hammerfallissa.
 
 ## Dungeonit
-- **Just Compensation** (Alliance Shaman ja Horde Priest, Blackrock Spire, v4.17): QuestieDB-datassa quest vaatii nyt Return to Delianan / Mokvarin, joka tulee vasta Ectoplasm-ketjun lopussa, joten se puuttuu näiden luokkien oppaasta. Jos sinulla on Tier 0 -vyö ja -hanskat, voit tehdä sen itse ketjun jälkeen.
 - **Lost in the Thicket Things** (Alliance, Excavation Site, v4.13): askel sanoo "Tapa Ardin Grassman", mutta Ardin on ystävällinen NPC, joka pitää todennäköisesti vain löytää dungeonista. Älä yritä hyökätä häneen; quest palautetaan hänelle samassa paikassa.
 - **Test of Faith** (Horde, Thousand Needles, v4.7): QuestieDB-datassa ei ole enää hyppypaikan sijaintia, joten opas näyttää tehtävän tekstin Dorn Plainstalkerin luona. Hyppää lankuilta Thousand Needlesin reunalla ja palaa Dornin luo. Ketju jatkuu Scarlet Monasteryn Test of Lore -questiin.
 - **Craftsman's Writ: Truesilver Transformer** (Blackrock Depths, v4.7): QuestieDB merkitsi sen toistettavaksi päivittäiseksi questiksi, joten se ei ole enää oppaassa.

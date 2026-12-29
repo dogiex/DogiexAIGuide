@@ -11,7 +11,7 @@ run_class() {
     rs=""
     for r in ${S[$z]//,/ }; do [[ ",$races," == *",$r,"* ]] && rs="$rs,$r"; done
     rs=${rs#,}
-    [ -n "$rs" ] && WOW_CLASS=$c WOW_RACES=$rs python3 sim7.py glstart $z > logs_alliance/${c}_gls_$z.log 2>&1 || echo "$c $z" >> logs_alliance/VIRHEET
+    [ -z "$rs" ] || WOW_CLASS=$c WOW_RACES=$rs python3 sim7.py glstart $z > logs_alliance/${c}_gls_$z.log 2>&1 || echo "$c $z" >> logs_alliance/VIRHEET
   done
   WOW_CLASS=$c WOW_RACES=$races python3 sim7.py glmain > logs_alliance/${c}_glm.log 2>&1 || echo "$c glmain" >> logs_alliance/VIRHEET
   echo "done $c"

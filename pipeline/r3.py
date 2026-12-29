@@ -378,6 +378,10 @@ def main_visits():
     i=[k for k,v in enumerate(out) if v.get('block')==Z['BRD']][-1]
     out.insert(i+1,B('LBRS',57))
     out+= [B('DME',58),B('SCHOLO',58),B('STRAT',58)]
+    # v4.41: Tier 0.5 -ketju voi palata Blackrock Spireen vasta Stratholmen questin jälkeen (Rogue: 84152 Stratholme -> 84168/84175 LBRS -> 8945 Stratholme)
+    for x,ed in ((Z['LBRS'],Z['STRAT']),(Z['STRAT'],Z['LBRS'])):
+        if not any(a in DQ[ed] and elig_d(a) for a in ancestors(DQ[x])): break
+        out.append(B('LBRS' if x==Z['LBRS'] else 'STRAT',58))
     return out
 PRE=[V('Durotar','DUROTAR',maxq=8),V('Orgrimmar','ORG',maxq=10),V('Durotar','DUROTAR',maxq=12),V('Barrens','BARRENS',min=10,maxq=14),V('Orgrimmar','ORG',maxq=15),
  B('RFC',14),V('Barrens','BARRENS',maxq=17),V('Stonetalon','STONETALON',maxq=18),B('WC',18),V('Barrens','BARRENS',maxq=20),V('Thunder Bluff','TB',maxq=22),
