@@ -1272,7 +1272,7 @@ RXPGuides.RegisterGuide([[
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
 #defaultfor Human
-#next 10-12 Elwynn Forest, Duskwood, Durotar (Paladin)
+#next 10-13 Elwynn Forest, Duskwood, Durotar (Paladin)
 
 step
     .goto 1429/0,-161.82,-8902.45
@@ -1662,7 +1662,7 @@ step
 RXPGuides.RegisterGuide([[
 #forever
 << Alliance Paladin
-#name 10-12 Elwynn Forest, Duskwood, Durotar (Paladin)
+#name 10-13 Elwynn Forest, Duskwood, Durotar (Paladin)
 #version 1
 #group Dogiex's AI Guide: 1-60 (Forever)
 #defaultfor Human
@@ -4855,6 +4855,10 @@ step
     .skill blacksmithing,225,1,1
     .target Clarise Gnarltree
 step
+    .goto 1431/0,-1161.16,-10516.05
+    .home >>Aseta Hearthstone tähän (Innkeeper Trelayne)
+    .target Innkeeper Trelayne
+step
     .goto 1431/0,-1126.87,-10573.47
     >>Puhu: |cRXP_FRIENDLY_Sirra Von'Indi|r
     .accept 96139 >>Ota: The Valor Family
@@ -4875,10 +4879,6 @@ step
     >>Puhu: |cRXP_FRIENDLY_Madame Eva|r
     .turnin 148 >>Palauta: Supplies from Darkshire
     .target Madame Eva
-step
-    .goto 1431/0,-1161.16,-10516.05
-    .home >>Aseta Hearthstone tähän (Innkeeper Trelayne)
-    .target Innkeeper Trelayne
 step
     .goto 1431/0,-1213.27,-10532.07
     >>Puhu: |cRXP_FRIENDLY_Madame Eva|r
@@ -11936,16 +11936,16 @@ step
     .fp Talrendis Point >>Hae flight path: Talrendis Point
     .target Jarrodenus
 step
+    .goto 1447/1,-3916.01,2725.93
+    .home >>Aseta Hearthstone tähän (Berdun Cliffbrew)
+    .target Berdun Cliffbrew
+step
     .goto 1447/1,-3885.58,2691.44
     .vendor >>Myy harmaat roinat (Brinna Valanaar)
     .target Brinna Valanaar
 step
     .goto 1447/1,-3916.01,2725.93
     .vendor >>Osta vettä (Morning Glory Dew) ja ruokaa, noin 20+20
-    .target Berdun Cliffbrew
-step
-    .goto 1447/1,-3916.01,2725.93
-    .home >>Aseta Hearthstone tähän (Berdun Cliffbrew)
     .target Berdun Cliffbrew
 step
     .goto 1447/1,-3916.01,2724.58
@@ -14796,13 +14796,13 @@ step
     .accept 5245 >>Ota: Troubled Spirits of Kel'Theril
     .target Jaron Stoneshaper
 step
-    .goto 1452/1,-4698.79,6733.25
-    .vendor >>Myy harmaat roinat (Wixxrak)
-    .target Wixxrak
-step
     .goto 1452/1,-4673.23,6695.38
     .home >>Aseta Hearthstone tähän (Innkeeper Vizzie)
     .target Innkeeper Vizzie
+step
+    .goto 1452/1,-4698.79,6733.25
+    .vendor >>Myy harmaat roinat (Wixxrak)
+    .target Wixxrak
 step
     .goto 1452/1,-4633.47,6744.13
     >>Puhu: |cRXP_FRIENDLY_Evie Whirlbrew|r

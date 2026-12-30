@@ -1,6 +1,6 @@
 from r3base import *
 import prof as PF
-import sys
+import sys, copy
 OUT='/home/claude/work/out6'
 GROUP='Oma reitti 1-60 (Horde)'
 BOUNDS=[99]   # v4.25: kiinteät rajat vain aloitusalueella (sim7.py glstart [6,99]); muuten luvut CH_MIN/CH_MAX-tasojen mukaan
@@ -97,7 +97,27 @@ def effz(loc):
     z=loc[0]; return (DUNG[z][2],DUNG[z][3]) if z in DUNG else (z,loc[1])
 SELL_TI=8; REP_MINL=10; SUP_LV=2   # v3.2: myynti palautusten välein, korjaus tasolta, ruoka/vesi tasojen välein
 def water(l): return 'Ice Cold Milk' if l<15 else 'Melon Juice' if l<25 else 'Sweet Nectar' if l<35 else 'Moonberry Juice' if l<45 else 'Morning Glory Dew'
+def DY(z,p1,p2):
+    if z not in TB_: return math.hypot(p1[0]-p2[0],p1[1]-p2[1])*30
+    _,_,x1,y1=wc(z,p1); _,_,x2,y2=wc(z,p2); return math.hypot(x1-x2,y1-y2)
 def to_ir(simsteps,known_fp,bounds,start_level,done0=()):
+    """v4.42 (käyttäjän päätös 30.12.2026): Hearthstone asetetaan käynnin alussa. 1. kierros valitsee sidonnat kuten ennen
+    (huoltotarkistuksen yhteydessä); 2. kierros tekee ne saman aluekäynnin ensimmäisellä ota/palauta-askeleella, joka on
+    enintään HOME_NEAR jaardin päässä samasta majatalosta. Ennen sidonta jäi myöhempään kyläkäyntiin, jos edellisestä
+    huoltotarkistuksesta oli alle 30 askelta (esim. Warlock, Shadowprey Village: askel 105, nyt 84)."""
+    log=[]; _to_ir(copy.deepcopy(simsteps),known_fp,bounds,start_level,done0,{},log)
+    early={}
+    for idx,z,h in log:
+        best=idx
+        for j in range(idx,-1,-1):
+            st=simsteps[j]
+            if st['type']=='visit': break
+            ez,ep=effz(st['loc'])
+            if ez!=z: break
+            if st['type'] in('accept','turnin') and st['loc'][0] not in DUNG and DY(z,h[1],ep)<=HOME_NEAR: best=j
+        early[best]=h
+    return _to_ir(simsteps,known_fp,bounds,start_level,done0,early,[])
+def _to_ir(simsteps,known_fp,bounds,start_level,done0,early,bindlog):
     SBOX[0]=None
     chapters=[]; chap=None; have=set(known_fp); cur=None; pos=None; bi=0
     S=dict(pend=None,pobj=None,cnt=0,hs=-99,vend=-99,bind=None,trained=(20 if start_level>=22 else 1),block=None,arrived=False,tlog=[],sold=None,sellpend=None,lastp=None)
@@ -164,9 +184,8 @@ def to_ir(simsteps,known_fp,bounds,start_level,done0=()):
         nonlocal chap
         chap=dict(lo=int(l),steps=[],zones=[zname(cur)] if cur and zname(cur) else [],dungeons=[]); chapters.append(chap)
     def add(st): st.setdefault('_lv',S.get('lv')); chap['steps'].append(st)
-    def DY(z,p1,p2):
-        if z not in TB_: return math.hypot(p1[0]-p2[0],p1[1]-p2[1])*30
-        _,_,x1,y1=wc(z,p1); _,_,x2,y2=wc(z,p2); return math.hypot(x1-x2,y1-y2)
+    def bind_home(idx,z,h):
+        add(dict(t='home',area=z,pos=h[1],npc=h[0])); S['bind']=(z,h[1],h[0],DUNG and (n(h[0],'name'))); S['phome']=None; bindlog.append((idx,z,h))
     def is_hub(z,p):
         if z in CITY: return True
         if any(DY(z,h[1],p)<=120 for h in INN.get(z,[])): return True
@@ -502,6 +521,8 @@ def to_ir(simsteps,known_fp,bounds,start_level,done0=()):
             lvp=pending(level); nt=near_trainer(ez,ep)
             if lvp and nt: flush(); emit_train(nt[0],ez,nt[1],lvp,True)
             prof_here(idx,ez,ep,level)
+        h=early.get(idx)   # v4.42: ks. to_ir
+        if h and not S['block'] and (S['bind'] is None or S['bind'][2]!=h[0]): flush(); bind_home(idx,ez,h)
         hubs=[h for h in INN.get(ez,[]) if D(h[1],ep)<=10]
         if hubs and not indung and S['cnt']-S['vend']>=30:
             flush(); h=min(hubs,key=lambda h:D(h[1],ep))
@@ -516,13 +537,13 @@ def to_ir(simsteps,known_fp,bounds,start_level,done0=()):
                 # lisättiin minkä tahansa askeleen kohdalle (myös tavoitteen, jopa noin 690 jaardin päässä), ja vendor_pass saattoi
                 # karsia huoltoaskeleet sen ympäriltä, jolloin sidonnasta tuli erillinen juoksu kesken käynnin.
                 if t in('accept','turnin') and DY(ez,h[1],ep)<=HOME_NEAR:
-                    add(dict(t='home',area=ez,pos=h[1],npc=h[0])); S['bind']=(ez,h[1],h[0],DUNG and (n(h[0],'name'))); S['phome']=None
+                    bind_home(idx,ez,h)
                 else: S['phome']=(ez,h)
         elif S.get('phome'):
             pz,h=S['phome']
             if pz!=ez or S['block'] or (S['bind'] and S['bind'][2]==h[0]): S['phome']=None
             elif not indung and t in('accept','turnin') and DY(ez,h[1],ep)<=HOME_NEAR and ahead[idx]>=12:
-                flush(); add(dict(t='home',area=ez,pos=h[1],npc=h[0])); S['bind']=(ez,h[1],h[0],DUNG and (n(h[0],'name'))); S['phome']=None
+                flush(); bind_home(idx,ez,h)
         loc=st['loc']
         if t in('accept','turnin'):
             if S['pobj']: flush()
