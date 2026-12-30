@@ -3543,6 +3543,10 @@ step
     .accept 1339 >>Ota: Mountaineer Stormpike's Task
     .target Mountaineer Kadrell
 step
+    .goto 1432/0,-2973.79,-5377.86
+    .home >>Aseta Hearthstone tähän (Innkeeper Hearthstove)
+    .target Innkeeper Hearthstove
+step
     .goto 1432/0,-2953.65,-5394.41
     >>Puhu: |cRXP_FRIENDLY_Vidra Hearthstove|r
     .accept 418 >>Ota: Thelsamar Blood Sausages
@@ -3645,6 +3649,9 @@ step
     >>Puhu: |cRXP_FRIENDLY_Marek Ironheart|r
     .turnin 385 >>Palauta: Crocolisk Hunting
     .target Marek Ironheart
+step
+    .hs >>Hearthstone: Innkeeper Hearthstove
+    .cooldown item,6948,>0
 step
     .goto 1432/0,-3019.85,-5359.46
     >>Puhu: |cRXP_FRIENDLY_Jern Hornhelm|r
@@ -3936,13 +3943,19 @@ step
     .turnin 96393 >>Palauta: Old Ironforge Incursion
     .target King Magni Bronzebeard
 step
-    .hs >>Hearthstone: Innkeeper Heather
-    .cooldown item,6948,>0
+    .goto 1455/0,-1152.39,-4821.12
+    .fly Sentinel Hill >>Lennä: Sentinel Hill
+    .target Gryth Thurden
+    .zoneskip Westfall
 step
     .goto 1436/0,1046.17,-10508.33
     >>Puhu: |cRXP_FRIENDLY_Gryan Stoutmantle|r
     .accept 14 >>Ota: The People's Militia
     .target Gryan Stoutmantle
+step
+    .goto 1436/0,1166.57,-10653.23
+    .home >>Aseta Hearthstone tähän (Innkeeper Heather)
+    .target Innkeeper Heather
 step
     .goto 1436/0,1179.17,-10636.67
     >>Puhu: |cRXP_FRIENDLY_Alba Fairmoon|r
@@ -3978,6 +3991,9 @@ step
     >>Puhu: |cRXP_FRIENDLY_Captain Grayson|r
     .turnin 103 >>Palauta: Keeper of the Flame
     .target Captain Grayson
+step
+    .hs >>Hearthstone: Innkeeper Heather
+    .cooldown item,6948,>0
 step
     .goto 1436/0,996.82,-10658.60
     .vendor >>Myy harmaat roinat (William MacGregor)
@@ -4972,6 +4988,10 @@ step
     .skill cooking,150,1,1
     .target Crystal Boughman
 step
+    .goto 1433/0,-2157.10,-9223.96
+    .home >>Aseta Hearthstone tähän (Innkeeper Brianna)
+    .target Innkeeper Brianna
+step
     .goto 1433/0,-2171.86,-9261.31
     >>Puhu: |cRXP_FRIENDLY_Dockmaster Baren|r
     .accept 127 >>Ota: Selling Fish
@@ -5061,6 +5081,9 @@ step
     .isOnQuest 19,115
     .complete 115,1
     .complete 19,1
+step
+    .hs >>Hearthstone: Innkeeper Brianna
+    .cooldown item,6948,>0
 step
     .goto 1433/0,-2297.77,-9284.48
     >>Puhu: |cRXP_FRIENDLY_Marshal Marris|r
@@ -5208,8 +5231,7 @@ step
     .vendor >>Osta ruokaa ja vettä vain tarvittaessa (Conjure Food/Water riittää yleensä)
     .target Innkeeper Firebrew
 step
-    .hs >>Hearthstone: Innkeeper Shaussiy
-    .cooldown item,6948,>0
+    .zone Darkshore >>Matkusta: Darkshore. Vaihda mannerta laivalla (Menethil Harbor - Auberdine / Theramore) ja lennä perille. Laiva Menethil Harborista Auberdineen tai lento Rut'theranista. Auberdine on länsirannikolla
 step
     .goto 1439/1,92.42,5001.57
     >>Puhu: |cRXP_FRIENDLY_Onu|r
@@ -5225,6 +5247,10 @@ step
     >>Puhu: |cRXP_FRIENDLY_Kerlonian Evershade|r
     .accept 5321 >>Ota: The Sleeper Has Awakened
     .target Kerlonian Evershade
+step
+    .goto 1439/1,515.55,6406.32
+    .home >>Aseta Hearthstone tähän (Innkeeper Shaussiy)
+    .target Innkeeper Shaussiy
 step
     .goto 1439/1,544.37,6342.13
     >>Puhu: |cRXP_FRIENDLY_Gwennyth Bly'Leggonde|r
@@ -5312,6 +5338,9 @@ step
     .mob Greymist Coastrunner
     .mob Greymist Seer
     .mob Greymist Tidehunter
+step
+    .hs >>Hearthstone: Innkeeper Shaussiy
+    .cooldown item,6948,>0
 step
     .goto 1439/1,360.97,6433.83
     >>Puhu: |cRXP_FRIENDLY_Terenthis|r
@@ -6262,6 +6291,10 @@ step
     .accept 34 >>Ota: An Unwelcome Guest
     .target Martie Jainrose
 step
+    .goto 1433/0,-2157.10,-9223.96
+    .home >>Aseta Hearthstone tähän (Innkeeper Brianna)
+    .target Innkeeper Brianna
+step
     .goto 1433/0,-2152.32,-9246.83
     >>Klikkaa: |cRXP_PICK_Wanted: Lieutenant Fangore|r
     .accept 180 >>Ota: WANTED: Lieutenant Fangore
@@ -6285,6 +6318,10 @@ step
     >>Puhu: |cRXP_FRIENDLY_Martie Jainrose|r
     .turnin 34 >>Palauta: An Unwelcome Guest
     .target Martie Jainrose
+step
+    .goto 1433/0,-2028.15,-9244.66
+    .vendor >>Myy harmaat roinat (Lamar Veisilli)
+    .target Lamar Veisilli
 step
     .goto 1433/0,-2210.93,-8744.41
     >>Tapa |cRXP_ENEMY_Blackrock Champion|r
@@ -6321,6 +6358,9 @@ step
     >>Kerää |cRXP_LOOT_Fangore's Paw|r (|cRXP_ENEMY_Lieutenant Fangore|r)
     .complete 180,1
     .mob Lieutenant Fangore
+step
+    .hs >>Hearthstone: Innkeeper Brianna
+    .cooldown item,6948,>0
 step
     .goto 1433/0,-2221.79,-9219.32
     >>Puhu: |cRXP_FRIENDLY_Magistrate Solomon|r
@@ -10508,6 +10548,10 @@ step
     .turnin 623 >>Palauta: Akiris by the Bundle
     .target Privateer Groy
 step
+    .goto 1445/1,-4470.97,-3616.03
+    .home >>Aseta Hearthstone tähän (Innkeeper Janene)
+    .target Innkeeper Janene
+step
     .goto 1445/1,-4455.75,-3625.83
     >>Puhu: |cRXP_FRIENDLY_Morgan Stern|r
     .turnin 1260 >>Palauta: Morgan Stern
@@ -10559,6 +10603,9 @@ step
     >>Puhu: |cRXP_FRIENDLY_Mudcrush Durtfeet|r
     .accept 1177 >>Ota: Hungry!
     .target Mudcrush Durtfeet
+step
+    .hs >>Hearthstone: Innkeeper Janene
+    .cooldown item,6948,>0
 step
     .goto 1445/1,-4387.50,-3678.33
     >>Puhu: |cRXP_FRIENDLY_Theramore Lieutenant|r
@@ -10634,8 +10681,12 @@ step
 step
     .xp 37 >>Tavoitetaso 37 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
-    .hs >>Hearthstone: Innkeeper Skindle
-    .cooldown item,6948,>0
+    .zone Wetlands >>Matkusta: Wetlands. Vaihda mannerta laivalla (Menethil Harbor - Auberdine / Theramore) ja lennä perille. Loch Modanin luoteiskulmasta Dun Algazin solan läpi Wetlandsiin. Menethil Harbor on länsirannikolla
+step
+    .goto 1437/0,-782.03,-3793.12
+    .fly Booty Bay >>Lennä: Booty Bay
+    .target Shellei Brondir
+    .zoneskip Stranglethorn Vale
 step
     .goto 1434/0,471.09,-14451.26
     >>|cRXP_WARN_Ammatti: Fishing 125+|r. Osta ja lue kirja |cRXP_BUY_Expert Fishing - The Bass and You|r (Old Man Heming) avataksesi Expert Fishing (max 225)
@@ -10730,6 +10781,10 @@ step
     .turnin 621 >>Palauta: Zanzil's Secret
     .target Crank Fizzlebub
 step
+    .goto 1434/0,495.34,-14457.65
+    .home >>Aseta Hearthstone tähän (Innkeeper Skindle)
+    .target Innkeeper Skindle
+step
     .goto 1434/0,478.75,-14465.73
     >>Puhu: |cRXP_FRIENDLY_Catelyn the Blade|r
     >>|cRXP_WARN_Elite-quest (ryhmä): voit ohittaa tämän, jos se tuntuu vaikealta, tai pyytää kavereita avuksi|r
@@ -10792,6 +10847,9 @@ step
     .isOnQuest 208
     .turnin 208 >>Palauta: Big Game Hunter
     .target Hemet Nesingwary
+step
+    .hs >>Hearthstone: Innkeeper Skindle
+    .cooldown item,6948,>0
 step
     .goto 1434/0,468.54,-14467.86
     .vendor >>Myy harmaat roinat ja korjaa varusteet (Jutak)
@@ -12031,6 +12089,10 @@ step
     .skill leatherworking,<200,1
     .target Pratt McGrubben
 step
+    .goto 1444/1,3289.25,-4381.70
+    .home >>Aseta Hearthstone tähän (Innkeeper Shyria)
+    .target Innkeeper Shyria
+step
     .goto 1444/1,3314.97,-4345.10
     >>Puhu: |cRXP_FRIENDLY_Pratt McGrubben|r
     .accept 2821 >>Ota: The Mark of Quality
@@ -12105,6 +12167,9 @@ step
     >>Kerää |cRXP_LOOT_Mysterious Relic|r (|cRXP_ENEMY_Lord Shalzaru|r)
     .complete 2870,1
     .mob Lord Shalzaru
+step
+    .hs >>Hearthstone: Innkeeper Shyria
+    .cooldown item,6948,>0
 step
     .goto 1444/1,3231.57,-4479.47
     >>Puhu: |cRXP_FRIENDLY_Angelas Moonbreeze|r
@@ -12424,6 +12489,10 @@ step
     .accept 2880 >>Ota: Troll Necklace Bounty
     .target Fraggar Thundermantle
 step
+    .goto 1425/0,-2119.78,399.70
+    .home >>Aseta Hearthstone tähän (Innkeeper Thulfram)
+    .target Innkeeper Thulfram
+step
     .goto 1425/0,-2129.40,373.27
     >>Puhu: |cRXP_FRIENDLY_Farseer Maret Firetend|r
     .accept 86616 >>Ota: Repurposed Totems
@@ -12517,6 +12586,9 @@ step
     .goto 1425/0,-3461.50,-296.63
     >>Search the Altar of Zul
     .complete 2989,1
+step
+    .hs >>Hearthstone: Innkeeper Thulfram
+    .cooldown item,6948,>0
 step
     .goto 1425/0,-1952.30,324.50
     >>Puhu: |cRXP_FRIENDLY_Gryphon Master Talonaxe|r
@@ -12815,8 +12887,10 @@ step
     >>Kerää |cRXP_LOOT_Overdue Package|r (|cRXP_PICK_Damaged Crate|r)
     .complete 4450,3
 step
-    .hs >>Hearthstone: Innkeeper Fizzgrimble
-    .cooldown item,6948,>0
+    .goto 1445/1,-4517.70,-3828.83
+    .fly Gadgetzan >>Lennä: Gadgetzan
+    .target Baldruc
+    .zoneskip Tanaris
 step
     .goto 1446/1,-3830.21,-7150.12
     .trainer >>|cRXP_WARN_Ammatti: Engineering 200+|r. Opettele Artisan Engineering (max 300) ja uudet reseptit: |cRXP_FRIENDLY_Buzzek Bracketswing|r
@@ -16508,6 +16582,10 @@ step
     .fp Cenarion Hold >>Hae flight path: Cenarion Hold
     .target Cloud Skydancer
 step
+    .goto 1451/1,730.00,-6867.99
+    .home >>Aseta Hearthstone tähän (Calandrath)
+    .target Calandrath
+step
     .goto 1451/1,757.52,-6848.01
     >>Puhu: |cRXP_FRIENDLY_Windcaller Proudhorn|r
     .turnin 8275 >>Palauta: Taking Back Silithus
@@ -16590,6 +16668,9 @@ step
     >>Kerää |cRXP_LOOT_Vyral's Signet Ring|r (|cRXP_ENEMY_Vyral the Vile|r)
     .complete 8321,1
     .mob Vyral the Vile
+step
+    .hs >>Hearthstone: Calandrath
+    .cooldown item,6948,>0
 step
     .goto 1451/1,844.60,-6836.40
     >>Puhu: |cRXP_FRIENDLY_Bor Wildmane|r
@@ -16750,8 +16831,10 @@ step
     .turnin 6389 >>Palauta: A Plague Upon Thee
     .target Nathaniel Dumah
 step
-    .hs >>Hearthstone: Jessica Chambers
-    .cooldown item,6948,>0
+    .goto 1422/0,-1428.89,928.28
+    .fly Light's Hope Chapel >>Lennä: Light's Hope Chapel
+    .target Bibilfaz Featherwhistle
+    .zoneskip Eastern Plaguelands
 step
     .goto 1423/0,-5340.84,2261.20
     >>Puhu: |cRXP_FRIENDLY_Betina Bigglezink|r
@@ -17011,10 +17094,8 @@ step
     .accept 8924 >>Ota: Hunting for Ectoplasm
     .target Mux Manascrambler
 step
-    .goto 1446/1,-3738.44,-7224.64
-    .fly Cenarion Hold >>Lennä: Cenarion Hold
-    .target Bera Stonehammer
-    .zoneskip Silithus
+    .hs >>Hearthstone: Calandrath
+    .cooldown item,6948,>0
 step
     .goto 1451/1,363.90,-7189.48
     >>Kerää |cRXP_LOOT_Scorched Ectoplasm|r (|cRXP_ENEMY_Tortured Sentinel|r, |cRXP_ENEMY_Tortured Druid|r)
@@ -17033,8 +17114,12 @@ step
     .mob Suffering Highborne
     .mob Anguished Highborne
 step
-    .hs >>Hearthstone: Jessica Chambers
-    .cooldown item,6948,>0
+    .zone Wetlands >>Matkusta: Wetlands. Vaihda mannerta laivalla (Menethil Harbor - Auberdine / Theramore) ja lennä perille. Loch Modanin luoteiskulmasta Dun Algazin solan läpi Wetlandsiin. Menethil Harbor on länsirannikolla
+step
+    .goto 1437/0,-782.03,-3793.12
+    .fly Light's Hope Chapel >>Lennä: Light's Hope Chapel
+    .target Shellei Brondir
+    .zoneskip Eastern Plaguelands
 step
     .goto 1423/0,-4519.15,2023.27
     >>Kerää |cRXP_LOOT_Stable Ectoplasm|r (|cRXP_ENEMY_Hate Shrieker|r, |cRXP_ENEMY_Death Singer|r, |cRXP_ENEMY_Torn Screamer|r)
@@ -17359,9 +17444,6 @@ step
     .goto 1423/0,-4945.05,2923.40
     >>Kerää |cRXP_LOOT_Symbol of Lost Honor|r (|cRXP_PICK_Symbol of Lost Honor|r)
     .complete 5845,1
-step
-    .hs >>Hearthstone: Jessica Chambers
-    .cooldown item,6948,>0
 step
     .goto 1423/0,-5321.05,2261.20
     .vendor >>Myy harmaat roinat (Craftsman Wilhelm)

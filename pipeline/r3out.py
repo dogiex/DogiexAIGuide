@@ -100,12 +100,33 @@ def water(l): return 'Ice Cold Milk' if l<15 else 'Melon Juice' if l<25 else 'Sw
 def DY(z,p1,p2):
     if z not in TB_: return math.hypot(p1[0]-p2[0],p1[1]-p2[1])*30
     _,_,x1,y1=wc(z,p1); _,_,x2,y2=wc(z,p2); return math.hypot(x1-x2,y1-y2)
+def home_returns(simsteps,log):
+    """v4.43 (käyttäjän päätös 30.12.2026): sidonta myös aluekäynnille, jolla huoltotarkistus ei tee sitä, jos reitti palaa
+    myöhemmin samalla käynnillä kylään hearthstonen käyttöehdoilla (askelten väli yli 700 jaardia, kohde alle 200 jaardin
+    päässä majatalosta). Paikka: käynnin ensimmäinen ota/palauta-askel enintään HOME_NEAR jaardin päässä majatalosta.
+    Jos alueella on useita majataloja, valitaan se, johon palataan useimmin."""
+    out={}; i=0; N=len(simsteps); bound={x[0] for x in log}
+    while i<N:
+        if simsteps[i]['type']=='visit': i+=1; continue
+        z=effz(simsteps[i]['loc'])[0]; j=i
+        while j<N and simsteps[j]['type']!='visit' and effz(simsteps[j]['loc'])[0]==z: j+=1
+        if not any(k in bound for k in range(i,j)):
+            P=[effz(simsteps[k]['loc'])[1] for k in range(i,j)]; best=None
+            for h in INN.get(z,[]):
+                f=next((k for k in range(i,j) if simsteps[k]['type'] in('accept','turnin') and simsteps[k]['loc'][0] not in DUNG
+                        and DY(z,h[1],P[k-i])<=HOME_NEAR),None)
+                if f is None: continue
+                r=sum(1 for k in range(f+1,j) if DY(z,P[k-i-1],P[k-i])>700 and DY(z,h[1],P[k-i])<200)
+                if r and (best is None or r>best[0]): best=(r,f,h)
+            if best: out[best[1]]=best[2]
+        i=j
+    return out
 def to_ir(simsteps,known_fp,bounds,start_level,done0=()):
     """v4.42 (käyttäjän päätös 30.12.2026): Hearthstone asetetaan käynnin alussa. 1. kierros valitsee sidonnat kuten ennen
     (huoltotarkistuksen yhteydessä); 2. kierros tekee ne saman aluekäynnin ensimmäisellä ota/palauta-askeleella, joka on
     enintään HOME_NEAR jaardin päässä samasta majatalosta. Ennen sidonta jäi myöhempään kyläkäyntiin, jos edellisestä
     huoltotarkistuksesta oli alle 30 askelta (esim. Warlock, Shadowprey Village: askel 105, nyt 84)."""
-    log=[]; _to_ir(copy.deepcopy(simsteps),known_fp,bounds,start_level,done0,{},log)
+    log=[]; _to_ir(copy.deepcopy(simsteps),known_fp,bounds,start_level,done0,{},log); log=[x for x in log if x]
     early={}
     for idx,z,h in log:
         best=idx
@@ -116,6 +137,13 @@ def to_ir(simsteps,known_fp,bounds,start_level,done0=()):
             if ez!=z: break
             if st['type'] in('accept','turnin') and st['loc'][0] not in DUNG and DY(z,h[1],ep)<=HOME_NEAR: best=j
         early[best]=h
+    new=home_returns(simsteps,log)
+    for _ in range(6):   # uusi sidonta, jota ei käytetä ennen seuraavaa sidontaa, jää pois
+        b=[]; _to_ir(copy.deepcopy(simsteps),known_fp,bounds,start_level,done0,{**early,**new},b)
+        drop=[x[0] for x,y in zip(b,b[1:]+[(0,)]) if x and y and x[0] in new and x[0] not in early]
+        if not drop: break
+        for k in drop: del new[k]
+    early={**early,**new}
     return _to_ir(simsteps,known_fp,bounds,start_level,done0,early,[])
 def _to_ir(simsteps,known_fp,bounds,start_level,done0,early,bindlog):
     SBOX[0]=None
@@ -183,7 +211,9 @@ def _to_ir(simsteps,known_fp,bounds,start_level,done0,early,bindlog):
     def newchap(l):
         nonlocal chap
         chap=dict(lo=int(l),steps=[],zones=[zname(cur)] if cur and zname(cur) else [],dungeons=[]); chapters.append(chap)
-    def add(st): st.setdefault('_lv',S.get('lv')); chap['steps'].append(st)
+    def add(st):
+        st.setdefault('_lv',S.get('lv')); chap['steps'].append(st)
+        if st['t']=='hs': bindlog.append(None)   # None = hearthstonen käyttö
     def bind_home(idx,z,h):
         add(dict(t='home',area=z,pos=h[1],npc=h[0])); S['bind']=(z,h[1],h[0],DUNG and (n(h[0],'name'))); S['phome']=None; bindlog.append((idx,z,h))
     def is_hub(z,p):
