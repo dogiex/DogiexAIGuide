@@ -297,7 +297,7 @@ step
     .accept 99159 >>Ota: Finding Warmth
     .target Father Gavin
 step
-    .goto 1426/0,-950.99,-5472.78
+    .goto 1426/0,-1024.87,-5400.55
     >>Kerää |cRXP_LOOT_Mostly Dry Firewood|r (|cRXP_PICK_Fallen Log|r)
     .complete 99159,1
 step
@@ -3311,7 +3311,7 @@ step
     .turnin 97237 >>Palauta: Shelf Picked
     .target Roy Lewells
 step
-    .goto 1453/0,1078.48,-8855.32
+    .goto 1453/0,1078.48,-8855.20
     .vendor >>Myy harmaat roinat (Liv Bradford)
     .target Liv Bradford
 step
@@ -3897,7 +3897,7 @@ step
     .mob Rabid Thistle Bear
     .mob Anaya Dawnrunner
 step
-    .goto 1439/1,46.57,5682.77
+    .goto 1439/1,40.02,5682.77
     >>Kerää |cRXP_LOOT_Feather of Jai'vhanel|r (|cRXP_ENEMY_Jai'vhanel|r)
     .complete 98025,1
     .mob Jai'vhanel
@@ -4235,11 +4235,11 @@ step
     .accept 98386 >>Ota: Alther's Mill
     .target Foreman Oslow
 step
-    .goto 1433/0,-2688.52,-9216.43
-    >>Käytä / kerää: |cRXP_PICK_Tarantula Egg|r
+    .goto 1433/0,-2677.66,-9206.29
     >>Tapa |cRXP_ENEMY_Greater Tarantula|r
-    .complete 98386,2
+    >>Käytä / kerää: |cRXP_PICK_Tarantula Egg|r
     .complete 98386,1
+    .complete 98386,2
     .mob Greater Tarantula
 step
     .goto 1433/0,-2851.33,-9207.74
@@ -4532,7 +4532,7 @@ step
     .mob Raging Reef Crawler
     .mob Encrusted Tide Crawler
 step
-    .goto 1439/1,-294.03,7765.67
+    .goto 1439/1,-294.03,7761.30
     >>Kerää |cRXP_LOOT_Rod of Deep Dominion|r (|cRXP_ENEMY_Stormscale Beastmistress|r)
     .complete 87760,1
     .mob Stormscale Beastmistress
@@ -5852,7 +5852,7 @@ step
     .accept 98216 >>Ota: Understanding Our Present
     .target Prospector Whelgar
 step
-    .goto 1437/0,-1828.71,-3534.31
+    .goto 1437/0,-1828.71,-3531.55
     >>Kerää |cRXP_LOOT_Titanic Keystone|r (|cRXP_ENEMY_Goaz Warder (elite, ryhmä)|r)
     >>|cRXP_WARN_Elite-quest (ryhmä): voit ohittaa tämän, jos se tuntuu vaikealta, tai pyytää kavereita avuksi|r
     .isOnQuest 98216
@@ -5944,7 +5944,7 @@ step
     .accept 98297 >>Ota: Stopping the Cycle
     .target Howin Kindfeather
 step
-    .goto 1437/0,-3544.91,-3399.25
+    .goto 1437/0,-3540.77,-3399.25
     >>Tapa |cRXP_ENEMY_Subdued Dragonspawn (elite, ryhmä)|r
     >>|cRXP_WARN_Elite-quest (ryhmä): voit ohittaa tämän, jos se tuntuu vaikealta, tai pyytää kavereita avuksi|r
     .isOnQuest 98297
@@ -5964,7 +5964,7 @@ step
     .accept 98300 >>Ota: Word to Ironforge
     .target Howin Kindfeather
 step
-    .goto 1437/0,-3135.50,-4113.12
+    .goto 1437/0,-3131.36,-4110.37
     >>Kerää |cRXP_LOOT_Heart of Golm|r (|cRXP_ENEMY_Golm (elite, ryhmä)|r)
     >>|cRXP_WARN_Elite-quest (ryhmä): voit ohittaa tämän, jos se tuntuu vaikealta, tai pyytää kavereita avuksi|r
     .isOnQuest 98310
@@ -8020,10 +8020,10 @@ step
     .target Smeed Scrabblescrew
 step
     .goto 1443/1,1792.10,-1442.60
-    >>Tapa |cRXP_ENEMY_Aged Kodo|r, |cRXP_ENEMY_Tamed Kodo|r, |cRXP_ENEMY_Ancient Kodo|r
+    >>Tapa |cRXP_ENEMY_Aged Kodo|r, |cRXP_ENEMY_Dying Kodo|r, |cRXP_ENEMY_Ancient Kodo|r
     .complete 5561,1
     .mob Aged Kodo
-    .mob Tamed Kodo
+    .mob Dying Kodo
     .mob Ancient Kodo
 step
     .goto 1443/1,1495.37,-1403.63
@@ -11305,11 +11305,11 @@ step
     .mob Green Sludge
 step
     .goto 1425/0,-2510.55,47.30
-    >>Kerää |cRXP_LOOT_Troll Tribal Necklace|r (|cRXP_ENEMY_Vilebranch Scalper|r, |cRXP_ENEMY_Witherbark Sadist|r, |cRXP_ENEMY_Witherbark Hideskinner|r)
+    >>Kerää |cRXP_LOOT_Troll Tribal Necklace|r (|cRXP_ENEMY_Vilebranch Scalper|r, |cRXP_ENEMY_Vilebranch Soothsayer|r, |cRXP_ENEMY_Witherbark Sadist|r)
     .complete 2880,1
     .mob Vilebranch Scalper
+    .mob Vilebranch Soothsayer
     .mob Witherbark Sadist
-    .mob Witherbark Hideskinner
 step
     .goto 1425/0,-2144.80,321.93
     >>Puhu: |cRXP_FRIENDLY_Fraggar Thundermantle|r
@@ -11332,9 +11332,9 @@ step
     .complete 2641,1
 step
     .goto 1425/0,-3380.65,-150.33
-    >>Kerää |cRXP_LOOT_Vilebranch Totem|r (|cRXP_ENEMY_Vilebranch Scalper|r, |cRXP_PICK_Vilebranch Totem|r)
+    >>Kerää |cRXP_LOOT_Vilebranch Totem|r (|cRXP_ENEMY_Vilebranch Soothsayer|r, |cRXP_PICK_Vilebranch Totem|r)
     .complete 86616,1
-    .mob Vilebranch Scalper
+    .mob Vilebranch Soothsayer
 step
     .goto 1425/0,-3461.50,-296.63
     >>Search the Altar of Zul
@@ -12075,7 +12075,7 @@ step
     .complete 89013,1
     .mob Honey Wasp
 step
-    .goto 1447/1,-5031.59,3400.83
+    .goto 1447/1,-5031.59,3397.45
     >>Kerää |cRXP_LOOT_Lord Sarthiss' Head|r (|cRXP_ENEMY_Lord Sarthiss|r)
     >>Kerää |cRXP_LOOT_Eldarath Relic|r (|cRXP_ENEMY_Spitelash Siren|r, |cRXP_ENEMY_Spitelash Myrmidon|r, |cRXP_ENEMY_Spitelash Serpent Guard|r)
     .complete 88809,2

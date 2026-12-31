@@ -1,18 +1,18 @@
-Dogiex's AI Guide: 1-60 (Forever) v4.43
+Dogiex's AI Guide: 1-60 (Forever) v4.44
 
-Hearthstone asetetaan nyt kylässä heti ensimmäisellä käynnillä, ja myös kyliin, joista asetus aiemmin puuttui.
+Päivitys uusimpaan QuestieDB-dataan. Questit ovat kaikilla luokilla samat kuin versiossa 4.43.
 
-- Uudet asetukset: jos reitti palaa samaan kylään kauempaa saman käynnin aikana, hearthstone asetetaan sinne. Asetuksia on kaikissa oppaissa yhteensä 483 (ennen 312), ja hearthstonea käytetään 603 kertaa (ennen 484).
-- Versiosta 4.42: asetus tulee käynnin alussa eikä vasta myöhemmin. Esimerkiksi Warlockin osassa 35-37 Shadowprey Villagen hearthstone asetetaan askeleella 84, ennen 105.
-- Simuloitu aika tasolle 60 versioon 4.42 verrattuna: Horde keskimäärin 16 min ja Alliance 9 min nopeampi. Eniten hyötyvät Horde Rogue (38 min) ja Shaman (26 min). Alliance Druid on 8 min ja Alliance Shaman 7 min hitaampi.
-- Questit ovat ennallaan. Askelnumerot muuttuvat: jos luku on kesken, tee se loppuun vanhalla versiolla ja päivitä sitten.
+- Zephras Isle: Breaking the Breaker neuvoo nyt tappamaan vain Commander Belguilosin (ennen myös Al'Aketh Brawlereita ja Healereita).
+- Zephras Isle: alun tehtävien järjestys muuttui, koska vihollisten sijainnit tarkentuivat (esim. Infestation Investigation ja Harmony in Balance).
+- Kodo Roundupin ja Cannibalistic Cousinsin moblistat päivittyivät, ja koordinaatteja tarkentui useilla alueilla.
+- Simuloitu aika tasolle 60 on ennallaan. Zephras Islen askelnumerot muuttuvat: jos luku on kesken, tee se loppuun vanhalla versiolla ja päivitä sitten.
 
 Validointi 0 virhettä ja Lua-latauskoe kaikille faction- ja luokkayhdistelmille.
 
 Korjatut issuet: ei uusia.
 
-Quest-data ennallaan: QuestieDB (Forever), commit 406706f (1.1.19), ja Questie, commit c61a321f3. Maastodata: Twinmap / Shortest Path Forever. Opasta ei ole pelitestattu kokonaisuutena.
+Quest-data: QuestieDB (Forever), commit 1212918 (1.1.19), ja Questie, commit c61a321f3 (ennallaan). Maastodata: Twinmap / Shortest Path Forever. Opasta ei ole pelitestattu kokonaisuutena.
 
 Asennus: poista vanhat kansiot ja pura zip kansioon `World of Warcraft\_forever_\Interface\AddOns\`.
-- RestedXP: `RXPGuides_DogiexAIGuide_v4.43.zip` -> `Interface/AddOns/RXPGuides_DogiexAIGuide`
-- Guidelime: `Guidelime_DogiexAIGuide_v4.43.zip` -> `Interface/AddOns/Guidelime_DogiexAIGuide`
+- RestedXP: `RXPGuides_DogiexAIGuide_v4.44.zip` -> `Interface/AddOns/RXPGuides_DogiexAIGuide`
+- Guidelime: `Guidelime_DogiexAIGuide_v4.44.zip` -> `Interface/AddOns/Guidelime_DogiexAIGuide`

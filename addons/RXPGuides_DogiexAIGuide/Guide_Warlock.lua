@@ -1536,7 +1536,7 @@ step
     .vendor >>Osta vettä (Ice Cold Milk) ja ruokaa, noin 20+20
     .target Innkeeper Renee
 step
-    .goto 1420/0,2328.41,1918.54
+    .goto 1420/0,2292.26,1885.40
     >>Kerää |cRXP_LOOT_Scarlet Insignia Ring|r (|cRXP_ENEMY_Tarnished Zealot|r, |cRXP_ENEMY_Scarlet Zealot|r, |cRXP_ENEMY_Scarlet Warrior|r)
     .complete 374,1
     .mob Tarnished Zealot
@@ -1908,7 +1908,7 @@ step
     .mob Scarlet Bodyguard
     .mob Captain Melrache
 step
-    .goto 1420/0,2238.03,2277.02
+    .goto 1420/0,2179.29,2283.05
     >>Kerää |cRXP_LOOT_Vile Fin Scale|r (|cRXP_ENEMY_Vile Fin Seer|r, |cRXP_ENEMY_Vile Fin Attacker|r, |cRXP_ENEMY_Vile Fin Muckdweller|r)
     .complete 368,1
     .mob Vile Fin Seer
@@ -7267,11 +7267,11 @@ step
 step
     .goto 1443/1,1729.15,-1580.50
     >>Escort Gizelton Caravan past Mannoroc Coven
-    >>Tapa |cRXP_ENEMY_Aged Kodo|r, |cRXP_ENEMY_Tamed Kodo|r, |cRXP_ENEMY_Ancient Kodo|r
+    >>Tapa |cRXP_ENEMY_Aged Kodo|r, |cRXP_ENEMY_Dying Kodo|r, |cRXP_ENEMY_Ancient Kodo|r
     .complete 5943,1
     .complete 5561,1
     .mob Aged Kodo
-    .mob Tamed Kodo
+    .mob Dying Kodo
     .mob Ancient Kodo
 step
     .goto 1443/1,1495.37,-1403.63
@@ -7628,7 +7628,7 @@ step
     .accept 638 >>Ota: Trollbane
     .target Nimboya
 step
-    .goto 1434/0,178.83,-12266.32
+    .goto 1434/0,166.07,-12270.58
     >>Tapa |cRXP_ENEMY_Carnivorous Weed|r
     >>Tapa |cRXP_ENEMY_Lashtail Raptor|r
     .complete 97453,1
@@ -11667,11 +11667,11 @@ step
 step
     .goto 1425/0,-3569.30,-73.33
     >>Tapa |cRXP_ENEMY_Silvermane Howler|r
-    >>Tapa |cRXP_ENEMY_Vilebranch Scalper|r
+    >>Tapa |cRXP_ENEMY_Vilebranch Soothsayer|r
     .complete 7828,2
     .complete 7844,2
     .mob Silvermane Howler
-    .mob Vilebranch Scalper
+    .mob Vilebranch Soothsayer
 step
     .goto 1425/0,-2518.25,-209.37
     >>Kerää |cRXP_LOOT_Ti'ik's Head|r (|cRXP_ENEMY_Witch Doctor Ti'ik|r)
@@ -12454,7 +12454,7 @@ step
     .accept 91608 >>Ota: Gettin' Buzzed
     .target Kurll
 step
-    .goto 1447/1,-4291.25,3580.04
+    .goto 1447/1,-4296.32,3586.80
     >>Kerää |cRXP_LOOT_Wild Honey|r (|cRXP_ENEMY_Honey Wasp|r)
     .complete 91608,1
     .mob Honey Wasp

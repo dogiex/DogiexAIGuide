@@ -7,9 +7,7 @@ QK,Q=load('Quest'); NK,N=load('Npc'); OK,O=load('Object'); IK,I=load('Item')
 # Esiquestikorjaukset, joissa peli on todettu QuestieDB:stä poikkeavaksi (pelaajan havainto + Foreverin jäljitysdata).
 # Call to Arms 677 tulee Drum Felille vasta, kun The Hammer May Fall 676 on palautettu (issue #6); QuestieDB poistaa
 # esiquestin Era-korjauksella (#1162), mutta foreverQuestRelationTraces.lua: "turning it in led straight to 677 (handoff, absence)".
-# Al'Aketh Thugs 92544: QuestieDB 406706f muutti kolmannen tavoitteen (Malduko Cloudcrush) yhteiseksi tapoksi kaikista kolmesta mobista, vaikka
-# questin teksti vaatii Maldukon tappamisen; palautetaan aiempi tavoite, muuten opas ohjaa väärään kohtaan.
-PREFIX={677:{'preQuestSingle':[676]},92544:{'objectives':[[[251145],[251448],[256935]]]}}
+PREFIX={677:{'preQuestSingle':[676]}}
 for _id,_f in PREFIX.items():
     for _k,_v in _f.items():
         _r=Q[_id]; _i=QK[_k]
@@ -18,7 +16,9 @@ for _id,_f in PREFIX.items():
         else: _r[str(_i)]=_v
 # Pudotuskorjaukset {esine: poistettavat NPC:t}: Plagued Flesh Sample 13174 (quest 5212) kerätään Stratholmesta (questin teksti), mutta QuestieDB 406706f
 # antoi datan pudottajalle Toumani Dabati 250942 sijainnin Wetlandsissa, ja reitti kävi siellä. Poista rivi, kun QuestieDB korjaa datan.
-DROPFIX={13174:{250942}}
+# Bloodvenom Essence 20614 (Warlock, The Wrong Stuff 8421): Vile Moonwell Ooze 260975 on taso 61 (QuestieDB 436a077), mutta saman esineen saa Tainted Oozesta (51-52).
+# r3.py eff ajoittaa ketjun korkeimman pudottajan mukaan, joten Alliancen kierros siirtyi tasolta 53 tasolle 59 ja karsinta peruuntui.
+DROPFIX={13174:{250942},20614:{260975}}
 for _id,_bad in DROPFIX.items():
     _r=I[_id]; _i=IK['npcDrops']; _k=_i-1 if isinstance(_r,list) else str(_i)
     _r[_k]=[x for x in _r[_k] if x not in _bad]

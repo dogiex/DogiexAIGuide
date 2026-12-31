@@ -48,8 +48,8 @@ Tämä kansio sisältää kaiken, millä opas rakennetaan uudelleen tyhjästä y
 - Yksittäisten pahojen siirtymien etsintä ja v4.39:n tai vanhempien versioiden mittaus: skilli `.claude/skills/wow-terrain-distance/` (ei kuulu rakennusputkeen).
 
 ## Esiquestikorjaukset (`lib.py` `PREFIX`, v4.28)
-- Kun peli on todettu QuestieDB-datasta poikkeavaksi (pelaajan havainto ja Foreverin jäljitysdata), esiquest korjataan `PREFIX`-taulukossa, joka muuttaa ladattua dataa ennen reititystä. Nykyiset: Call to Arms 677 vaatii The Hammer May Fall 676:n (issue #6), ja Al'Aketh Thugs 92544:n kolmas tavoite on Malduko Cloudcrush (v4.37). Poista rivi, kun QuestieDB korjaa datan.
-- Virheellinen esineen pudottaja poistetaan `DROPFIX`-taulukossa (lib.py, v4.37): Plagued Flesh Sample 13174 ei lue Toumani Dabatia 250942.
+- Kun peli on todettu QuestieDB-datasta poikkeavaksi (pelaajan havainto ja Foreverin jäljitysdata), esiquest korjataan `PREFIX`-taulukossa, joka muuttaa ladattua dataa ennen reititystä. Nykyinen: Call to Arms 677 vaatii The Hammer May Fall 676:n (issue #6). Poista rivi, kun QuestieDB korjaa datan.
+- Virheellinen esineen pudottaja poistetaan `DROPFIX`-taulukossa (lib.py, v4.37): Plagued Flesh Sample 13174 ei lue Toumani Dabatia 250942. Myös oikea mutta liian korkeatasoinen pudottaja voidaan jättää pois, kun helpompi riittää ja se siirtäisi class-ketjun kierrosta (v4.44): Bloodvenom Essence 20614 ei lue Vile Moonwell Oozea 260975 (taso 61).
 - Questin aluekoodi dungeoniksi (r3.py `QZ_DUNG`, v4.30): QuestieDB d9967fe siirsi Ruins of Lordaeron -dungeonin questit `zoneOrSort`-arvosta 16611 Tirisfalin alialueeseen 153; `dungeon_of` lukee 153:n dungeoniksi 16611.
 
 ## Aikasimulaatio (`timesim.py`)

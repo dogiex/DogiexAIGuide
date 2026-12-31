@@ -577,7 +577,7 @@ step
     .accept 91316 >>Ota: Making Repairs
     .target Jorin Croge
 step
-    .goto 1420/0,2486.56,2075.19
+    .goto 1420/0,2482.05,2075.19
     >>Tapa |cRXP_ENEMY_Tarnished Drudge|r
     >>Tapa |cRXP_ENEMY_Tarnished Zealot|r
     .complete 91317,2
@@ -682,7 +682,7 @@ step
     .accept 405 >>Ota: The Prodigal Lich
     .target Magistrate Sevren
 step
-    .goto 1420/0,2328.41,1918.54
+    .goto 1420/0,2292.26,1885.40
     >>Kerää |cRXP_LOOT_Scarlet Insignia Ring|r (|cRXP_ENEMY_Tarnished Zealot|r, |cRXP_ENEMY_Scarlet Zealot|r, |cRXP_ENEMY_Scarlet Warrior|r)
     .complete 374,1
     .mob Tarnished Zealot
@@ -872,7 +872,7 @@ step
     .accept 94440 >>Ota: A Lesson in Divinity
     .target Deathguard Falgan
 step
-    .goto 1420/0,2328.41,1918.54
+    .goto 1420/0,2292.26,1885.40
     >>Kerää |cRXP_LOOT_Scarlet Crusade Attack Plans|r (|cRXP_ENEMY_Tarnished Zealot|r, |cRXP_ENEMY_Scarlet Zealot|r, |cRXP_ENEMY_Scarlet Friar|r)
     .complete 94440,1
     .mob Tarnished Zealot
@@ -1120,7 +1120,7 @@ step
     .mob Scarlet Bodyguard
     .mob Captain Melrache
 step
-    .goto 1420/0,2238.03,2277.02
+    .goto 1420/0,2179.29,2283.05
     >>Kerää |cRXP_LOOT_Vile Fin Scale|r (|cRXP_ENEMY_Vile Fin Seer|r, |cRXP_ENEMY_Vile Fin Attacker|r, |cRXP_ENEMY_Vile Fin Muckdweller|r)
     .complete 368,1
     .mob Vile Fin Seer
@@ -1534,7 +1534,7 @@ step
     .accept 1358 >>Ota: Sample for Helbrim
     .target Apothecary Zinge
 step
-    .goto 1458/0,417.20,1781.99
+    .goto 1458/0,417.20,1781.93
     .trainer >>Paladin-trainer (taso 16): Retribution Aura
     .target Garen Largo
 step
@@ -1598,7 +1598,7 @@ step
 step
     .zone Undercity >>Matkusta: Undercity. Undercity: Tirisfal Gladesin kautta, tai lennä Undercityyn Tarren Millistä / Hammerfallista
 step
-    .goto 1458/0,417.20,1781.99
+    .goto 1458/0,417.20,1781.93
     .trainer >>Paladin-trainer (taso 12): Judgement, Blessing of Might, Holy Light R2, Parry, Divine Protection, Hammer of Justice, Purify, Lay On Hands, Blessing of Protection ...
     .target Garen Largo
 step
@@ -3402,7 +3402,7 @@ step
     >>Hanki Auction Housesta tai ammatilla: Moonsilver Blade
     .complete 95140,2
 step
-    .goto 1421/0,1366.80,-744.13
+    .goto 1421/0,1366.80,-746.93
     >>Tapa |cRXP_ENEMY_Old Fire-Eye (elite, ryhmä)|r
     .complete 95140,1
 step
@@ -3825,7 +3825,7 @@ step
     .turnin 5725 >>Palauta: The Power to Destroy...
     .target Varimathras
 step
-    .goto 1458/0,417.20,1781.99
+    .goto 1458/0,417.20,1781.93
     .trainer >>Paladin-trainer (taso 24): Blessing of Wisdom r2, Hammer of Justice r2, Blessing of Pretection r2, Turn Undead
     .target Garen Largo
 step
@@ -4043,7 +4043,7 @@ step
     .target Zarise
     .zoneskip Undercity
 step
-    .goto 1458/0,417.20,1781.99
+    .goto 1458/0,417.20,1781.93
     .trainer >>Paladin-trainer (taso 26): Flash of Light r2, Retribution Aura r2
     .target Garen Largo
 step
@@ -4231,7 +4231,7 @@ step
 step
     .zone Undercity >>Matkusta: Undercity. Undercity: Tirisfal Gladesin kautta, tai lennä Undercityyn Tarren Millistä / Hammerfallista
 step
-    .goto 1458/0,417.20,1781.99
+    .goto 1458/0,417.20,1781.93
     .trainer >>Paladin-trainer (taso 28): Exorcism r2, Concerntration Aura
     .target Garen Largo
 step
@@ -5655,7 +5655,7 @@ step
     .target Urda
     .zoneskip Undercity
 step
-    .goto 1458/0,417.20,1781.99
+    .goto 1458/0,417.20,1781.93
     .trainer >>Paladin-trainer (taso 34): Divine Shield, Flash of Light r3, Blessing of Wisdom r3
     .target Garen Largo
 step
@@ -5957,10 +5957,10 @@ step
     .target Smeed Scrabblescrew
 step
     .goto 1443/1,1792.10,-1442.60
-    >>Tapa |cRXP_ENEMY_Aged Kodo|r, |cRXP_ENEMY_Tamed Kodo|r, |cRXP_ENEMY_Ancient Kodo|r
+    >>Tapa |cRXP_ENEMY_Aged Kodo|r, |cRXP_ENEMY_Dying Kodo|r, |cRXP_ENEMY_Ancient Kodo|r
     .complete 5561,1
     .mob Aged Kodo
-    .mob Tamed Kodo
+    .mob Dying Kodo
     .mob Ancient Kodo
 step
     .goto 1443/1,2192.22,-1805.35
@@ -6414,7 +6414,7 @@ step
     .mob Shadowmaw Panther
     .mob Elder Shadowmaw Panther
 step
-    .goto 1434/0,178.83,-12266.32
+    .goto 1434/0,166.07,-12270.58
     >>Tapa |cRXP_ENEMY_Carnivorous Weed|r
     .complete 97453,1
     .mob Carnivorous Weed
@@ -7005,7 +7005,7 @@ step
     .target Urda
     .zoneskip Undercity
 step
-    .goto 1458/0,417.20,1781.99
+    .goto 1458/0,417.20,1781.93
     .trainer >>Paladin-trainer (taso 40): Blessing of Protection r3, Holy Light r6, Seal of Wisdom, Summon Warhorse (alliance), Consecration r3, Hammer of Justice r3, Devotion Aura r5, Seal of Command r3
     .target Garen Largo
 step
@@ -7812,7 +7812,7 @@ step
     .turnin 96988 >>Palauta: Source of Power
     .target Doctor Martin Felben
 step
-    .goto 1458/0,417.20,1781.99
+    .goto 1458/0,417.20,1781.93
     .trainer >>Paladin-trainer (taso 42): Cleanse, Blessing of Might r5, Flash of Light r4, Seal of the Crusader r5
     .target Garen Largo
 step
@@ -9132,7 +9132,7 @@ step
     .accept 243 >>Ota: Into the Field
     .target Apothecary Zinge
 step
-    .goto 1458/0,417.20,1781.99
+    .goto 1458/0,417.20,1781.93
     .trainer >>Paladin-trainer (taso 46): Retribution Aura r4, Holy Light r7, Seal of Wisdom r2
     .target Garen Largo
 step
@@ -10421,11 +10421,11 @@ step
 step
     .goto 1425/0,-3569.30,-73.33
     >>Tapa |cRXP_ENEMY_Silvermane Howler|r
-    >>Tapa |cRXP_ENEMY_Vilebranch Scalper|r
+    >>Tapa |cRXP_ENEMY_Vilebranch Soothsayer|r
     .complete 7828,2
     .complete 7844,2
     .mob Silvermane Howler
-    .mob Vilebranch Scalper
+    .mob Vilebranch Soothsayer
 step
     .goto 1425/0,-2518.25,-209.37
     >>Kerää |cRXP_LOOT_Ti'ik's Head|r (|cRXP_ENEMY_Witch Doctor Ti'ik|r)
@@ -10472,7 +10472,7 @@ step
     .target Gorkas
     .zoneskip Undercity
 step
-    .goto 1458/0,417.20,1781.99
+    .goto 1458/0,417.20,1781.93
     .trainer >>Paladin-trainer (taso 50): Divine Shield r2, Holy Wrath, Flash of Light r5, Lay of Hands r3, Devotion Aura r6, Consecration r4, Seal of Command r4
     .target Garen Largo
 step
@@ -11226,7 +11226,7 @@ step
     .accept 91608 >>Ota: Gettin' Buzzed
     .target Kurll
 step
-    .goto 1447/1,-4291.25,3580.04
+    .goto 1447/1,-4296.32,3586.80
     >>Kerää |cRXP_LOOT_Wild Honey|r (|cRXP_ENEMY_Honey Wasp|r)
     .complete 91608,1
     .mob Honey Wasp
@@ -13954,7 +13954,7 @@ step
 step
     .zone Undercity >>Matkusta: Undercity. Vaihda mannerta zeppeliinillä (Orgrimmar - Undercity / Grom'gol) ja lennä perille. Undercity: zeppeliini Orgrimmarin edustalta tai lento Tarren Millistä / Hammerfallista
 step
-    .goto 1458/0,417.20,1781.99
+    .goto 1458/0,417.20,1781.93
     .trainer >>Paladin-trainer (taso 58): Flash of Light r6, Seal of Widom r3
     .target Garen Largo
 step
