@@ -12,6 +12,7 @@ for f in sorted(glob.glob(sys.argv[1]+'/Guide_*.lua')):
         if not m: continue
         d=names.get(m.group(1))
         if d is None: bad['TUNTEMATON '+m.group(1)].add(b); continue
+        if d==796 and 'siipi: ' not in st: bad['Scarlet Monastery ilman siipeä (r3out.py SM_W)'].add(b)   # v4.46
         for x,i in re.findall(r'\.complete (\d+),(\d+)',st):
             x=int(x); i=int(i); obs=objectives(x)
             if x not in Q or i<1 or i>len(obs): continue

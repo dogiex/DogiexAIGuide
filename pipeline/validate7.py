@@ -43,7 +43,7 @@ for f in sorted(glob.glob(RXPDIR+'/Guide_*.lua')):
             if not m or m.group(1) not in funcs: errs.append('cmd '+l[:80]); continue
             cmd,rest=m.groups(); args=rest.split('>>')[0].strip()
             if cmd=='goto':
-                mm=re.fullmatch(r'(\d+)/([01]),(-?[\d.]+),(-?[\d.]+)',args); mz=re.fullmatch(r'(\d+),([\d.]+),([\d.]+)',args)
+                mm=re.fullmatch(r'(\d+)/([01]),(-?[\d.]+),(-?[\d.]+)(?:,\d+,0)?',args); mz=re.fullmatch(r'(\d+),([\d.]+),([\d.]+)',args)
                 if mm:
                     um=int(mm.group(1))
                     if um not in BND: errs.append('goto map '+l); continue

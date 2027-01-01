@@ -1460,7 +1460,9 @@ Guidelime.registerGuide([[
 [G 9.5,59.7 Wetlands]Lennä (*Shellei Brondir*): [F Southshore]
 [G 51.5,58.4 Hillsbrad Foothills]Puhu: *Raleigh the Devout* [QT1052 Down the Scarlet Path] [QA1053 In the Name of the Light]
 [OC]Matkusta: *Tirisfal Glades*. 
-[G 82.6,33.8 Tirisfal Glades]*Mene dungeoniin: Scarlet Monastery*. Korjaa ja osta vettä ennen sisäänmenoa (Varaa vettä ja Ankh-reagenssi). Kerää *Mythology of the Titans* (Mythology of the Titans); Tapa *High Inquisitor Whitemane*; Tapa *Scarlet Commander Mograine*; Tapa *Herod*; Tapa *Houndmaster Loksey*; Kerää *The Lost Magic of the Runemasters* (The Lost Magic of the Runemasters) [QC1050,1 Mythology of the Titans] [QC1053,1 In the Name of the Light] [QC1053,2 In the Name of the Light] [QC1053,3 In the Name of the Light] [QC1053,4 In the Name of the Light] [QC96800,1 Past Due]
+[G 82.6,33.8 Tirisfal Glades][G 85.3,32.1 Tirisfal Glades]*Mene dungeoniin: Scarlet Monastery*, siipi: *Library*. Korjaa ja osta vettä ennen sisäänmenoa (Varaa vettä ja Ankh-reagenssi). Ota lopuksi The Scarlet Key (Doan's Strongbox, Arcanist Doanin takana): avaa Armoryn ja Cathedralin ovet. Kerää *Mythology of the Titans* (Mythology of the Titans); Tapa *Houndmaster Loksey*; Kerää *The Lost Magic of the Runemasters* (The Lost Magic of the Runemasters) [QC1050,1 Mythology of the Titans] [QC1053,4 In the Name of the Light] [QC96800,1 Past Due]
+[G 85.6,31.6 Tirisfal Glades]*Mene dungeoniin: Scarlet Monastery*, siipi: *Armory*. Ovi vaatii The Scarlet Keyn (Library-siivestä), yksi avain ryhmässä riittää. Tapa *Herod* [QC1053,3 In the Name of the Light]
+[G 85.4,30.6 Tirisfal Glades]*Mene dungeoniin: Scarlet Monastery*, siipi: *Cathedral*. Tapa *High Inquisitor Whitemane*; Tapa *Scarlet Commander Mograine* [QC1053,1 In the Name of the Light] [QC1053,2 In the Name of the Light]
 [XP31 Tavoitetaso 31: jos olet alle, toista edellinen dungeon tai grindaa]
 [OC]Matkusta: *Hillsbrad Foothills*. Lähin haettu lentopaikka on täällä: kulje maata pitkin lentomestarin luo (Darla Harris)
 [G 49.3,52.3 Hillsbrad Foothills]Lennä (*Darla Harris*): [F Ironforge]

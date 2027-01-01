@@ -971,6 +971,52 @@ def split_dep(steps):
             out.append(dict(st,items=b,dep=True))
         else: out.append(st)
     return out
+# ---------------- v4.46: Scarlet Monasteryn siivet (käyttäjän pyyntö 1.1.2027) ----------------
+# Yksi instanssi, neljä omaa ovea. QuestieDB ei kerro siipeä (kaikki alueella 796), joten kohteen siipi on tässä: tavoitteen NPC tai esine -> siipi.
+SM=796; SM_WINGS=('Graveyard','Library','Armory','Cathedral')   # kulkujärjestys: Libraryn avain avaa Armoryn ja Cathedralin
+SM_W={3981:'Graveyard',5538:'Graveyard',3974:'Library',5535:'Library',5536:'Library',5861:'Library',7274:'Library',273169:'Library',210953:'Library',
+    3975:'Armory',3976:'Cathedral',3977:'Cathedral'}
+SM_ALL={5805}   # Heart of Zeal: tippuu jokaisessa siivessä
+SM_TIP={210953:'Eye of Bhossca: tehtävä pitää tehdä yksin. Hae ensin Reliquary Key (Stone Coffer) Graveyard-siivestä, se avaa Padlocked Reliquaryn Libraryssa'}
+def _sm_doors():
+    """Siipien ovien paikat Tirisfalin kartalla (Twinmapin lähdekoodista, maailmankoordinaatit -> prosentit)"""
+    b=TB_[DUNG[SM][2]]['target_bounds']; d={}
+    for x,y,w in re.findall(r"x: (-?[\d.]+), y: (-?[\d.]+), entrance: '\w+', wing: 'Scarlet Monastery: (\w+)'",open(R+'/Twinmap/app/src/shared/dungeon-doors.ts').read()):
+        d[w]=((b['left']-float(y))/(b['left']-b['right'])*100,(b['top']-float(x))/(b['top']-b['bottom'])*100)
+    assert set(d)==set(SM_WINGS),d
+    return d
+SM_DOOR=_sm_doors()
+def split_wings(steps):
+    """Scarlet Monasteryn askel jaetaan siivittäin (oma ovi ja omat kohteet). Kohde, jonka kaikki lähteet ovat ulkomaailmassa
+    (Fragments of Rok'Alim, Thousand Needles), siirretään juuri ennen questin palautusta, jos palautus on samassa luvussa ja samalla alueella."""
+    out=[]; late=[]; inside=False
+    for st in steps:
+        if st['t'] not in('npc','obj') or st['loc'][0]!=SM:
+            for i in [i for i in late if st['t']=='npc' and ('turnin',i[0]) in st['seq']]:
+                late.remove(i); z=st['loc'][0]; pts=[p for k,e in obj_sources(i[1]['ob']) for p in spawns_of(k,e).get(z,())]
+                out.append(dict(t='obj',loc=(z,tuple(min(pts,key=lambda p:D(p,st['loc'][1])))),items=[i]))
+            out.append(st); inside=False; continue
+        if st['t']=='npc':
+            w=SM_W.get(st['ent'][1]); out.append(dict(st,wing=w,enter=not inside) if w else st); inside=True; continue
+        by={w:[] for w in SM_WINGS}; rest=[]; every=[]
+        for i in st['items']:
+            e=(i[1]['ob']['ids'] or [None])[0]; z={z_ for k,x in obj_sources(i[1]['ob']) for z_ in spawns_of(k,x)}
+            if e in SM_W: by[SM_W[e]].append(i)
+            elif e in SM_ALL: every.append(i)
+            elif z and SM not in z and any(s2['t']=='npc' and ('turnin',i[0]) in s2['seq'] and s2['loc'][0] in z for s2 in steps): late.append(i)
+            else: rest.append(i)
+        ws=[w for w in SM_WINGS if by[w]]
+        if not ws: rest+=every; every=[]
+        for w in ws:
+            last=w==ws[-1]; note=[]
+            if w=='Library' and not last: note.append("Ota lopuksi The Scarlet Key (Doan's Strongbox, Arcanist Doanin takana): avaa Armoryn ja Cathedralin ovet")
+            if w in('Armory','Cathedral') and w==next(x for x in ws if x in('Armory','Cathedral')): note.append('Ovi vaatii The Scarlet Keyn (Library-siivestä), yksi avain ryhmässä riittää')
+            note+=[SM_TIP[i[1]['ob']['ids'][0]] for i in by[w] if i[1]['ob']['ids'][0] in SM_TIP]
+            if every: note.append('Kerää samalla Heart of Zeal: tippuu kaikissa siivissä')
+            out.append(dict(st,items=by[w]+([(x,dict(o_,loc=o_['loc'][:3]+([],)+o_['loc'][4:])) for x,o_ in every] if last else []),wing=w,enter=not inside,first=w==ws[0],wnote=note)); inside=True
+        if rest: out.append(dict(st,items=rest)); inside=True
+    assert not late,late
+    return out
 def dep_cond(st):
     """RestedXP-ehto valinnaiselle askeleelle (Guidelimessä [O])"""
     if st['t']=='obj': return '    .isOnQuest %s'%','.join(str(x) for x in sorted({x for x,_ in st['items']}))
@@ -981,12 +1027,15 @@ def dep_cond(st):
 # ---------------- RXP ----------------
 def rxp_steps(c):
     L=[]
-    c=dict(c,steps=split_dep(c['steps']))
+    c=dict(c,steps=split_wings(split_dep(c['steps'])))
     def goto(area,p):
         if area not in TB_: return '    .goto %d,%.2f,%.2f'%(A2U[area][0],p[0],p[1])
         return '    .goto %d/%d,%.2f,%.2f'%wc(area,p)
     def eg(loc):
         z=loc[0]; return goto(DUNG[z][2],DUNG[z][3]) if z in DUNG else goto(*loc)
+    def egw(st):   # v4.46: siiven ovi; ulkoa tultaessa ensin luostarin sisäänkäynnin kautta
+        if not st.get('wing'): return [eg(st['loc'])]
+        return ([eg(st['loc'])+',20,0'] if st['enter'] else [])+[goto(DUNG[SM][2],SM_DOOR[st['wing']])]
     for st in c['steps']:
         t=st['t']
         if t=='xp':
@@ -1019,21 +1068,22 @@ def rxp_steps(c):
             kind,eid=st['ent']; ins=st['loc'][0] in DUNG
             cls=all((q(x,'requiredClasses') or 0) for _,x in st['seq'])
             rt=race_tag([x for _,x in st['seq']])
-            L+=['step'+(' << '+rt if rt else ''),eg(st['loc'])]
+            L+=['step'+(' << '+rt if rt else '')]+egw(st)
             if kind=='item' and not ins: L.append('    >>Käytä palkkioesinettä |cRXP_LOOT_%s|r (laukussa) aloittaaksesi questin'%clean(it(eid,'name') if eid in I else 'quest-esine'))
             elif kind=='item': L.append('    >>Dungeonissa: looti |cRXP_LOOT_%s|r aloittaa questin'%clean(it(eid,'name') if eid in I else 'quest-esine'))
             else:
                 nm=clean(ent_name(kind,eid))
-                L.append('    >>%s%s: |cRXP_%s_%s|r'%('Dungeonin sisällä - ' if ins else '','Puhu' if kind=='npc' else 'Klikkaa','FRIENDLY' if kind=='npc' else 'PICK',nm))
+                L.append('    >>%s%s: |cRXP_%s_%s|r'%('Dungeonin sisällä%s - '%(' (%s-siipi)'%st['wing'] if st.get('wing') else '') if ins else '','Puhu' if kind=='npc' else 'Klikkaa','FRIENDLY' if kind=='npc' else 'PICK',nm))
             if st.get('dep'): L+=['    >>|cRXP_WARN_%s|r'%ELITE_TXT,dep_cond(st)]
             for k_,qid in st['seq']: L.append(('    .turnin %d >>Palauta: %s' if k_=='turnin' else '    .accept %d >>Ota: %s')%(qid,clean(q(qid,'name'))))
             if kind=='npc' and ',' not in nm: L.append('    .target %s'%nm)
         elif t=='obj':
             texts,mobs=obj_texts(st['items']); ins=st['loc'][0] in DUNG
-            L+=['step',eg(st['loc'])]
+            L+=['step']+egw(st)
             if ins:
-                L.append('    >>|cRXP_WARN_Mene dungeoniin: %s|r. Korjaa varusteet ja osta vettä ennen sisäänmenoa'%clean(DUNG[st['loc'][0]][1]))
-                L.append('    >>'+DPREP)
+                L.append('    >>|cRXP_WARN_Mene dungeoniin: %s|r%s%s'%(clean(DUNG[st['loc'][0]][1]),', siipi: |cRXP_WARN_%s|r'%st['wing'] if st.get('wing') else '','. Korjaa varusteet ja osta vettä ennen sisäänmenoa' if st.get('first',True) else ''))
+                if st.get('first',True): L.append('    >>'+DPREP)
+                L+=['    >>'+x for x in st.get('wnote',())]
             for tx in texts[:(14 if ins else 5)]:
                 if tx[0]=='kill': L.append('    >>Tapa '+', '.join('|cRXP_ENEMY_%s|r'%x for x in tx[1]))
                 elif tx[0]=='talk': L.append('    >>Puhu: '+', '.join('|cRXP_FRIENDLY_%s|r'%x for x in tx[1]))
@@ -1078,10 +1128,13 @@ def rxp_steps(c):
 def gc(t): return clean(t).replace('[','(').replace(']',')').replace('*','').replace(chr(92),'/')
 def gl_steps(c):
     L=[]
-    c=dict(c,steps=split_dep(c['steps']))
+    c=dict(c,steps=split_wings(split_dep(c['steps'])))
     def G(area,p): return '[G %.1f,%.1f %s]'%(p[0],p[1],zname(area))
     def eg(loc):
         z=loc[0]; return G(DUNG[z][2],DUNG[z][3]) if z in DUNG else G(*loc)
+    def egw(st):   # v4.46, kuten rxp_steps
+        if not st.get('wing'): return eg(st['loc'])
+        return (eg(st['loc']) if st['enter'] else '')+G(DUNG[SM][2],SM_DOOR[st['wing']])
     for st in c['steps']:
         t=st['t']
         if t=='xp' and st.get('start'): L.append('[XP%d Tavoitetaso %d: jos olet alle, grindaa aloitusalueella ennen lähtöä]'%(st['level'],st['level']))
@@ -1105,17 +1158,17 @@ def gl_steps(c):
             kind,eid=st['ent']; ins=st['loc'][0] in DUNG
             cls=all((q(x,'requiredClasses') or 0) for _,x in st['seq'])
             rt=race_tag([x for _,x in st['seq']])
-            s=('[A %s]'%rt.replace('/',',') if rt else '')+eg(st['loc'])
+            s=('[A %s]'%rt.replace('/',',') if rt else '')+egw(st)
             if kind=='item' and not ins: s+='Käytä palkkioesinettä *%s* (laukussa) aloittaaksesi questin '%gc(it(eid,'name') if eid in I else 'quest-esine')
             elif kind=='item': s+='Dungeonissa: looti *%s* aloittaa questin '%gc(it(eid,'name') if eid in I else 'quest-esine')
-            else: s+=('Dungeonin sisällä - ' if ins else '')+('Puhu: *%s* ' if kind=='npc' else 'Klikkaa: *%s* ')%gc(ent_name(kind,eid))
+            else: s+=('Dungeonin sisällä%s - '%(' (%s-siipi)'%st['wing'] if st.get('wing') else '') if ins else '')+('Puhu: *%s* ' if kind=='npc' else 'Klikkaa: *%s* ')%gc(ent_name(kind,eid))
             s+=' '.join(('[QT%d %s]' if k_=='turnin' else '[QA%d %s]')%(qid,gc(q(qid,'name'))) for k_,qid in st['seq'])
             if st.get('dep'): s='[O]'+s+' *%s*'%gc(ELITE_TXT)
             L.append(s)
         elif t=='obj':
             texts,mobs=obj_texts(st['items']); ins=st['loc'][0] in DUNG
-            s=eg(st['loc'])
-            if ins: s+=('*Mene dungeoniin: %s*. Korjaa ja osta vettä ennen sisäänmenoa ('%gc(DUNG[st['loc'][0]][1]))+gc(DPREP)+'). '
+            s=egw(st)
+            if ins: s+='*Mene dungeoniin: %s*%s. '%(gc(DUNG[st['loc'][0]][1]),', siipi: *%s*'%st['wing'] if st.get('wing') else '')+('Korjaa ja osta vettä ennen sisäänmenoa (%s). '%gc(DPREP) if st.get('first',True) else '')+''.join(gc(x)+'. ' for x in st.get('wnote',()))
             parts=[]
             for tx in texts[:(14 if ins else 5)]:
                 if tx[0]=='kill': parts.append('Tapa '+', '.join('*%s*'%gc(x) for x in tx[1]))

@@ -80,6 +80,12 @@ Tämä kansio sisältää kaiken, millä opas rakennetaan uudelleen tyhjästä y
 - Bring Me His Head 94768 odottaa Rise Up! 95432:n palautusta (r3.py): pelaajan havainto, jota QuestieDB ei listaa.
 - Dungeon-questien vaatimukset, esiquestit ja ketjut voi tarkistaa DungeonJournal-addonista (ExehnTV, All Rights Reserved). Käytä sitä vain tarkistamiseen: sisältöä ei kopioida repoon.
 
+## Scarlet Monasteryn siivet (v4.46, käyttäjän pyyntö 1.1.2027)
+- QuestieDB pitää Scarlet Monasteryn yhtenä alueena (796), joten r3out.py `split_wings` jakaa askeleen siivittäin juuri ennen tekstin kirjoittamista (RestedXP ja Guidelime). Simulaatio ja reitti eivät muutu.
+- `SM_W`: tavoitteen NPC tai esine -> siipi. `SM_ALL`: tippuu kaikissa siivissä, kuitataan viimeisessä. Siivet on tarkistettu DungeonJournalista ja pomojen osalta yleisestä Classic-tiedosta. Uusi Scarlet Monasteryn quest pitää lisätä `SM_W`:hen; muuten sen askel jää ilman siipeä, ja `dungeonkohteet.py` ilmoittaa siitä.
+- Ovien paikat luetaan rakennettaessa Twinmapin lähdekoodista (`dungeon-doors.ts`), ei kopioida repoon. Vain Armory ja Cathedral vaativat avaimen.
+- Kohde, jota ei saa Scarlet Monasterysta lainkaan (Fragments of Rok'Alim), siirretään palautuksen eteen.
+
 ## Reitin optimointi (v2.0, käyttäjän päätös 15.11.2026)
 Tavoite: mahdollisimman vähän ylimääräistä juoksemista. Kaikki koskevat sekä Guidelime- että RestedXP-opasta (sama reitti) ja molempia factioneita.
 - Tavoitteen kohta (engine.py `dense_spots`, `near_spot`): tappo- ja keräystavoite tehdään lähimmässä riittävän tiheässä spawn-kohdassa (vähintään 3 tai puolet tiheimmän kohdan spawneista 6 %:n säteellä) tiheimmän kohdan sijaan.

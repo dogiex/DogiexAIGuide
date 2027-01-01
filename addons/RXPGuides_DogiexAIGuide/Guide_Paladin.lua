@@ -6176,28 +6176,42 @@ step
 step
     .zone Tirisfal Glades >>Matkusta: Tirisfal Glades. Vaihda mannerta zeppeliinillä (Orgrimmar - Undercity / Grom'gol) ja lennä perille. Undercityn ulkopuolelle Tirisfal Gladesiin
 step
-    .goto 1420/0,-699.15,2819.27
-    >>Dungeonin sisällä - Puhu: |cRXP_FRIENDLY_Vorrel Sengutz|r
+    .goto 1420/0,-699.15,2819.27,20,0
+    .goto 1420/0,-801.58,2915.34
+    >>Dungeonin sisällä (Graveyard-siipi) - Puhu: |cRXP_FRIENDLY_Vorrel Sengutz|r
     .accept 1051 >>Ota: Vorrel's Revenge
     .target Vorrel Sengutz
 step
-    .goto 1420/0,-699.15,2819.27
-    >>|cRXP_WARN_Mene dungeoniin: Scarlet Monastery|r. Korjaa varusteet ja osta vettä ennen sisäänmenoa
+    .goto 1420/0,-801.58,2915.34
+    >>|cRXP_WARN_Mene dungeoniin: Scarlet Monastery|r, siipi: |cRXP_WARN_Graveyard|r. Korjaa varusteet ja osta vettä ennen sisäänmenoa
     >>Varaa vettä
+    >>Kerää samalla Heart of Zeal: tippuu kaikissa siivissä
+    >>Kerää |cRXP_LOOT_Vorrel's Wedding Ring|r (|cRXP_ENEMY_Nancy Vishas|r)
+    .complete 1051,1
+step
+    .goto 1420/0,-820.82,2869.32
+    >>|cRXP_WARN_Mene dungeoniin: Scarlet Monastery|r, siipi: |cRXP_WARN_Library|r
+    >>Ota lopuksi The Scarlet Key (Doan's Strongbox, Arcanist Doanin takana): avaa Armoryn ja Cathedralin ovet
+    >>Kerää samalla Heart of Zeal: tippuu kaikissa siivissä
+    >>Tapa |cRXP_ENEMY_Houndmaster Loksey|r
+    .complete 1048,4
+step
+    .goto 1420/0,-835.80,2885.96
+    >>|cRXP_WARN_Mene dungeoniin: Scarlet Monastery|r, siipi: |cRXP_WARN_Armory|r
+    >>Ovi vaatii The Scarlet Keyn (Library-siivestä), yksi avain ryhmässä riittää
+    >>Kerää samalla Heart of Zeal: tippuu kaikissa siivissä
+    >>Tapa |cRXP_ENEMY_Herod|r
+    .complete 1048,3
+step
+    .goto 1420/0,-823.64,2915.13
+    >>|cRXP_WARN_Mene dungeoniin: Scarlet Monastery|r, siipi: |cRXP_WARN_Cathedral|r
+    >>Kerää samalla Heart of Zeal: tippuu kaikissa siivissä
     >>Tapa |cRXP_ENEMY_High Inquisitor Whitemane|r
     >>Tapa |cRXP_ENEMY_Scarlet Commander Mograine|r
-    >>Tapa |cRXP_ENEMY_Herod|r
-    >>Tapa |cRXP_ENEMY_Houndmaster Loksey|r
-    >>Kerää |cRXP_LOOT_Vorrel's Wedding Ring|r (|cRXP_ENEMY_Nancy Vishas|r)
-    >>Kerää |cRXP_LOOT_Heart of Zeal|r (|cRXP_ENEMY_Houndmaster Loksey|r, |cRXP_ENEMY_Herod|r, |cRXP_ENEMY_Scarlet Commander Mograine|r)
-    >>Kerää |cRXP_LOOT_Fragments of Rok'Alim|r (|cRXP_ENEMY_Rok'Alim the Pounder|r)
+    >>Kerää |cRXP_LOOT_Heart of Zeal|r
     .complete 1048,1
     .complete 1048,2
-    .complete 1048,3
-    .complete 1048,4
-    .complete 1051,1
     .complete 1113,1
-    .complete 1151,1
 step
     .zone Undercity >>Matkusta: Undercity. Undercity: Tirisfal Gladesin kautta, tai lennä Undercityyn Tarren Millistä / Hammerfallista
 step
@@ -6217,6 +6231,11 @@ step
     .fly Freewind Post >>Lennä: Freewind Post
     .target Doras
     .zoneskip Thousand Needles
+step
+    .goto 1441/1,-1185.73,-5084.27
+    >>Kerää |cRXP_LOOT_Fragments of Rok'Alim|r (|cRXP_ENEMY_Rok'Alim the Pounder|r)
+    .complete 1151,1
+    .mob Rok'Alim the Pounder
 step
     .goto 1441/1,-2809.33,-5184.00
     >>Puhu: |cRXP_FRIENDLY_Dorn Plainstalker|r
@@ -6273,8 +6292,9 @@ step
 step
     .zone Tirisfal Glades >>Matkusta: Tirisfal Glades. Undercityn ulkopuolelle Tirisfal Gladesiin
 step
-    .goto 1420/0,-699.15,2819.27
-    >>|cRXP_WARN_Mene dungeoniin: Scarlet Monastery|r. Korjaa varusteet ja osta vettä ennen sisäänmenoa
+    .goto 1420/0,-699.15,2819.27,20,0
+    .goto 1420/0,-820.82,2869.32
+    >>|cRXP_WARN_Mene dungeoniin: Scarlet Monastery|r, siipi: |cRXP_WARN_Library|r. Korjaa varusteet ja osta vettä ennen sisäänmenoa
     >>Varaa vettä
     >>Kerää |cRXP_LOOT_Beginnings of the Undead Threat|r (|cRXP_PICK_Beginnings of the Undead Threat|r)
     .complete 1160,1
