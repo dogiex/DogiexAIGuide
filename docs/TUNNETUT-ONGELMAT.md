@@ -27,7 +27,6 @@ Opasta ei ole pelitestattu kokonaisuutena. Quest-data tulee QuestieDB:n Forever-
 - **Mage**: Investigate the Blue Recluse -ketju (Manaweave Robe) ei ole reitillä, ja Research Access vaatii Season of Discovery -kirjastoquestit.
 - **Paladin (v4.19)**: Some Good News -ketju (The Mysterious Merchant, Elrick, Paladin of the Silver Hand) ja In Search of Aeonas puuttuvat, koska QuestieDB-datassa ne vaativat nyt questeja, joita ei voi reitittää.
 - **Warlock**: You Have Served Us Well (esiquest ei reitillä) ja Seeking Strahad.
-- **Druid**: Torwa Pathfinder.
 
 ## Tarkoituksella pois jätetyt
 - **The Hunter's Path** (Hunter, Durotar): tämä vapaaehtoinen ohjausquest Sen'jinissä jää pois, koska Taming the Beast otetaan suoraan Razor Hillistä. Itse questiketju tehdään.
@@ -41,7 +40,6 @@ Opasta ei ole pelitestattu kokonaisuutena. Quest-data tulee QuestieDB:n Forever-
 - **Horde Trauma** (First Aid, Horde, v4.33) puuttuu Druidilta, Hunterilta, Paladinilta, Priestiltä, Roguelta ja Warriorilta. Se on vain ohjausquest: voit aloittaa Triagen suoraan Doctor Gregory Victorilta Hammerfallissa.
 
 ## Dungeonit
-- **Kohde on dungeonin ulkopuolella** (v4.46): muutaman questin kohde näkyy dungeonin askeleessa, vaikka se on ulkona. The Dark Iron War (Alliance): Wetlands, ei The Stockade. Divine Retribution, The Flame's Casing ja The Torch of Retribution: Searing Gorge; A Taste of Flame ja Dragonkin Menace: Burning Steppes, ei Blackrock Depths. Redemption, Duskwing ja The Corpulent One: Eastern Plaguelands, ei Stratholme.
 - **Riverglades ja Krol'dok Stronghold** (v4.45): reittiä ei ole kokeiltu pelissä. Opas ohjaa alueelle kävellen Badlandsin eteläreunalta, koska lentoyhteyksiä ei tiedetä. Kerro, jos reitti ei toimi tai tiedät lentoyhteydet.
 - **More Valuable Than Gold** (Alcaz Prison, v4.45) päättyy Moonbrookin majataloon Westfalliin. Hordelle alue on Alliancen hallussa: ohita quest, jos et halua mennä sinne.
 - **Puuttuvat uusien dungeonien questit** (v4.45): Blackmaw Holdin maine- ja toistoquestit sekä The Shaper's Terracen Heart of Flesh, Heart of Stone.

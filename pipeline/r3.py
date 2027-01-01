@@ -245,6 +245,13 @@ class Sim3(Sim):
                     loc=(fi[2],fi[3],1,[],None); ob=dict(type='event',ids=[],text=tx)
                     obs.append(dict(idx=idx,ob=dict(ob,real_idx=idx),loc=loc,done=False)); continue
                 if not d: return None
+                # v4.47: kohde on vain ulkomaailmassa, mutta obj_location ei hyväksynyt sitä (elite-mobit, n rank 1): tehdään oikeassa paikassa,
+                # ei dungeonin sisäänkäynnillä (esim. The Dark Iron War 303: Wetlands, ei The Stockade)
+                sz={z for k,i in obj_sources(ob) for z in spawns_of(k,i)}
+                el=obj_location_any(ob,zones) if sz and not sz&set(DUNG) else None
+                if el:
+                    fr=all(k=='npc' and friendly(i) for k,i in obj_sources(ob))
+                    obs.append(dict(idx=idx,ob=ob if fr else dict(ob,elite=True),loc=el,done=False)); continue
                 nm=[]
                 if ob['type']=='item' and ob['ids'][0] in I: nm=[]
                 sd=src_dung(ob) if qid in MULTID else (); e=next(iter(sd)) if len(sd)==1 and next(iter(sd)) in DUNG else d   # v4.45: esine voi olla eri dungeonissa kuin questin muut tavoitteet
@@ -310,6 +317,16 @@ class Sim3(Sim):
         if any(qid in (aslist(q(y,'preQuestSingle') or [])+aslist(q(y,'preQuestGroup') or [])) and y not in s.done for y in v['only']): return False
         if any(qid in BREAD.get(y,()) and y not in s.done for y in v['only']): return False   # ohjausquest: pääquest otetaan vasta sen palautuksen jälkeen
         return any(not w.get('block') and not w.get('cblock') and z in w['zones'] for w in s.visits[vi+1:])
+    def defer_obj(s,vi,v,qid,p,rem):
+        """v4.47: kun questin jäljellä olevat kohteet ovat ulkomaailmassa ja palautus siirtyy (defer_ok), myös kohteet tehdään
+        myöhemmällä normaalilla käynnillä ennen palautusta, ei erillisellä reissulla (esim. Vorrel's Revenge 1051: Alterac ja Hillsbrad)"""
+        oz={o_['loc'][0] for o_ in rem}
+        if oz&set(DUNG) or not s.defer_ok(vi,v,qid,p): return False
+        later=[set(w['zones']) for w in s.visits[vi+1:] if not w.get('block') and not w.get('cblock')]
+        for i,z in enumerate(later):
+            oz-=z
+            if not oz: return any(p['fin'][2] in z2 for z2 in later[i:])
+        return False
     def run_visit(s,vi,v):
         if not v.get('block') and not v.get('cblock'): return super().run_visit(vi,v)
         d=v.get('block'); only=v['only']
@@ -347,6 +364,7 @@ class Sim3(Sim):
                 else:
                     for o_ in rem:
                         if o_['loc'][0] in DUNG and o_['loc'][0]!=d: continue   # v4.45: toisen dungeonin tavoite tehdään sen omalla käynnillä
+                        if d and o_['loc'][0]!=d and s.defer_obj(vi,v,qid,p,rem): continue   # v4.47
                         c.append(('obj',qid,o_,o_['loc'][0],near_spot(o_['loc'],s.zone,s.pos)))
             for qid in only:
                 p=s.can_accept(qid,vi)

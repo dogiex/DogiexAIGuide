@@ -873,7 +873,7 @@ def check_ir(chs,done0,label):
     return errs
 TALKQ={4506}   # v4.33: QuestieDB merkitsee tavoitteen puhuttavaksi (ICON_TYPE_TALK), mutta NPC:ltä puuttuu npcFlags (Corrupted Sabers: oma Common Kitten, ei tapettava)
 # v4.38: sama virhe yksittäisellä tavoitteella {quest: NPC:t}; questin muut tavoitteet ennallaan (Standing Our Ground: Aamelia puhutaan, Ferauu tapetaan)
-TALKN={92693:{252800},93737:{256083},92679:{252800,252448},94414:{257554}}   # v4.39: Blood Tithe, The Anchors of Zephras
+TALKN={92693:{252800},93737:{256083},92679:{252800,252448},94414:{257554},95285:{260383}}   # v4.39: Blood Tithe, The Anchors of Zephras; v4.47: Right Place, Wrong Time
 def obj_texts(items):
     texts=[]; mobs=[]
     for qid,o_ in items:
@@ -974,7 +974,7 @@ def split_dep(steps):
 # ---------------- v4.46: Scarlet Monasteryn siivet (käyttäjän pyyntö 1.1.2027) ----------------
 # Yksi instanssi, neljä omaa ovea. QuestieDB ei kerro siipeä (kaikki alueella 796), joten kohteen siipi on tässä: tavoitteen NPC tai esine -> siipi.
 SM=796; SM_WINGS=('Graveyard','Library','Armory','Cathedral')   # kulkujärjestys: Libraryn avain avaa Armoryn ja Cathedralin
-SM_W={3981:'Graveyard',5538:'Graveyard',3974:'Library',5535:'Library',5536:'Library',5861:'Library',7274:'Library',273169:'Library',210953:'Library',
+SM_W={3981:'Graveyard',3974:'Library',5535:'Library',5536:'Library',5861:'Library',7274:'Library',273169:'Library',210953:'Library',
     3975:'Armory',3976:'Cathedral',3977:'Cathedral'}
 SM_ALL={5805}   # Heart of Zeal: tippuu jokaisessa siivessä
 SM_TIP={210953:'Eye of Bhossca: tehtävä pitää tehdä yksin. Hae ensin Reliquary Key (Stone Coffer) Graveyard-siivestä, se avaa Padlocked Reliquaryn Libraryssa'}
@@ -987,23 +987,18 @@ def _sm_doors():
     return d
 SM_DOOR=_sm_doors()
 def split_wings(steps):
-    """Scarlet Monasteryn askel jaetaan siivittäin (oma ovi ja omat kohteet). Kohde, jonka kaikki lähteet ovat ulkomaailmassa
-    (Fragments of Rok'Alim, Thousand Needles), siirretään juuri ennen questin palautusta, jos palautus on samassa luvussa ja samalla alueella."""
-    out=[]; late=[]; inside=False
+    """Scarlet Monasteryn askel jaetaan siivittäin (oma ovi ja omat kohteet)."""
+    out=[]; inside=False
     for st in steps:
         if st['t'] not in('npc','obj') or st['loc'][0]!=SM:
-            for i in [i for i in late if st['t']=='npc' and ('turnin',i[0]) in st['seq']]:
-                late.remove(i); z=st['loc'][0]; pts=[p for k,e in obj_sources(i[1]['ob']) for p in spawns_of(k,e).get(z,())]
-                out.append(dict(t='obj',loc=(z,tuple(min(pts,key=lambda p:D(p,st['loc'][1])))),items=[i]))
             out.append(st); inside=False; continue
         if st['t']=='npc':
             w=SM_W.get(st['ent'][1]); out.append(dict(st,wing=w,enter=not inside) if w else st); inside=True; continue
         by={w:[] for w in SM_WINGS}; rest=[]; every=[]
         for i in st['items']:
-            e=(i[1]['ob']['ids'] or [None])[0]; z={z_ for k,x in obj_sources(i[1]['ob']) for z_ in spawns_of(k,x)}
+            e=(i[1]['ob']['ids'] or [None])[0]
             if e in SM_W: by[SM_W[e]].append(i)
             elif e in SM_ALL: every.append(i)
-            elif z and SM not in z and any(s2['t']=='npc' and ('turnin',i[0]) in s2['seq'] and s2['loc'][0] in z for s2 in steps): late.append(i)
             else: rest.append(i)
         ws=[w for w in SM_WINGS if by[w]]
         if not ws: rest+=every; every=[]
@@ -1015,7 +1010,6 @@ def split_wings(steps):
             if every: note.append('Kerää samalla Heart of Zeal: tippuu kaikissa siivissä')
             out.append(dict(st,items=by[w]+([(x,dict(o_,loc=o_['loc'][:3]+([],)+o_['loc'][4:])) for x,o_ in every] if last else []),wing=w,enter=not inside,first=w==ws[0],wnote=note)); inside=True
         if rest: out.append(dict(st,items=rest)); inside=True
-    assert not late,late
     return out
 def dep_cond(st):
     """RestedXP-ehto valinnaiselle askeleelle (Guidelimessä [O])"""
