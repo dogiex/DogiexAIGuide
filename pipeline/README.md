@@ -81,7 +81,7 @@ Tämä kansio sisältää kaiken, millä opas rakennetaan uudelleen tyhjästä y
 - Dungeon-questien vaatimukset, esiquestit ja ketjut voi tarkistaa DungeonJournal-addonista (ExehnTV, All Rights Reserved). Käytä sitä vain tarkistamiseen: sisältöä ei kopioida repoon.
 
 ## Hearthstone-askeleen paikka (v4.49, käyttäjän pyyntö 1.1.2027)
-- Hearthstone-askel kertoo, mihin Hearthstone vie, esim. "Hearthstone: Hammerfall (Arathi Highlands)" (r3out.py `INN_PLACE`, `inn_place`). Ennen siinä luki majatalon pitäjän nimi. Asetusaskeleessa ("Aseta Hearthstone tähän") on yhä NPC:n nimi, koska hänelle pitää puhua.
+- Hearthstone-askel kertoo, mihin Hearthstone vie, esim. "Hearthstone: Hammerfall (Arathi Highlands)" (r3out.py `INN_PLACE`, `inn_place`). Ennen siinä luki majatalon pitäjän nimi. Asetusaskel kertoo kylän ja sulkeissa NPC:n, jolle puhutaan: "Aseta Hearthstone: Hammerfall (Innkeeper Adegwa)" (v4.50, `inn_town`; ennen "Aseta Hearthstone tähän (Innkeeper Adegwa)").
 - Uusi majatalon NPC lisätään `INN_PLACE`:en; muuten askel näyttää pelkän alueen nimen.
 
 ## Tavoitetasot (v4.48, käyttäjän päätös 1.1.2027)

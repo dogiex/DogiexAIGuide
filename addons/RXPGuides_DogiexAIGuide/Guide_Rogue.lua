@@ -280,7 +280,7 @@ step
     .target Brakk
 step
     .goto 1411/1,-4686.09,340.52
-    .home >>Aseta Hearthstone tähän (Innkeeper Grosk)
+    .home >>Aseta Hearthstone: Razor Hill (Innkeeper Grosk)
     .target Innkeeper Grosk
 step
     .goto 1411/1,-4712.00,274.96
@@ -1174,7 +1174,7 @@ step
     .target Apothecary Johaan
 step
     .goto 1420/0,244.36,2269.49
-    .home >>Aseta Hearthstone tähän (Innkeeper Renee)
+    .home >>Aseta Hearthstone: Brill (Innkeeper Renee)
     .target Innkeeper Renee
 step
     .goto 1420/0,294.97,2277.02
@@ -2024,7 +2024,7 @@ step
     .zone Silverpine Forest >>Matkusta: Silverpine Forest. Undercitystä lounaaseen Silverpine Forestiin
 step
     .goto 1421/0,1636.44,510.83
-    .home >>Aseta Hearthstone tähän (Innkeeper Bates)
+    .home >>Aseta Hearthstone: The Sepulcher (Innkeeper Bates)
     .target Innkeeper Bates
 step
     .goto 1421/0,1627.20,521.47
@@ -2585,7 +2585,7 @@ step
     .target Hanaa Nightwind
 step
     .goto 2521,43.01,43.23
-    .home >>Aseta Hearthstone tähän (Coriella Calmbreeze)
+    .home >>Aseta Hearthstone: Shen'dar Village (Coriella Calmbreeze)
     .target Coriella Calmbreeze
 step
     .goto 2521,41.70,44.80
@@ -2865,7 +2865,7 @@ step
     .target Fendaal Windstone
 step
     .goto 2521,62.19,72.61
-    .home >>Aseta Hearthstone tähän (Donaal Downbreeze)
+    .home >>Aseta Hearthstone: Valanaar (Donaal Downbreeze)
     .target Donaal Downbreeze
 step
     .goto 2521,60.60,72.70
@@ -3563,7 +3563,7 @@ step
     .zoneskip The Barrens
 step
     .goto 1413/1,-2645.40,-406.94
-    .home >>Aseta Hearthstone tähän (Innkeeper Boorand Plainswind)
+    .home >>Aseta Hearthstone: The Crossroads (Innkeeper Boorand Plainswind)
     .target Innkeeper Boorand Plainswind
 step
     .goto 1413/1,-2666.68,-481.94
@@ -3796,7 +3796,7 @@ step
     .target Kamari
 step
     .goto 1454/1,-4439.41,1633.96
-    .home >>Aseta Hearthstone tähän (Innkeeper Gryshka)
+    .home >>Aseta Hearthstone: Orgrimmar (Innkeeper Gryshka)
     .target Innkeeper Gryshka
 step << Orc/Troll
     .goto 1454/1,-4439.41,1634.05
@@ -3999,7 +3999,7 @@ step
     .zoneskip The Barrens
 step
     .goto 1413/1,-2645.40,-406.94
-    .home >>Aseta Hearthstone tähän (Innkeeper Boorand Plainswind)
+    .home >>Aseta Hearthstone: The Crossroads (Innkeeper Boorand Plainswind)
     .target Innkeeper Boorand Plainswind
 step
     .goto 1413/1,-2585.62,-421.13
@@ -4747,7 +4747,7 @@ step
     .target Mahani
 step
     .goto 1413/1,-1995.86,-2376.39
-    .home >>Aseta Hearthstone tähän (Innkeeper Byula)
+    .home >>Aseta Hearthstone: Camp Taurajo (Innkeeper Byula)
     .target Innkeeper Byula
 step
     .goto 1413/1,-1926.95,-2380.44
@@ -5614,7 +5614,7 @@ step
     .mob Deepmoss Venomspitter
 step
     .goto 1442/1,927.72,893.56
-    .home >>Aseta Hearthstone tähän (Innkeeper Jayka)
+    .home >>Aseta Hearthstone: Sun Rock Retreat (Innkeeper Jayka)
     .target Innkeeper Jayka
 step
     .goto 1442/1,1030.75,992.22
@@ -5932,7 +5932,7 @@ step
     .target Zarise
 step
     .goto 1424/0,-942.29,-5.97
-    .home >>Aseta Hearthstone tähän (Innkeeper Shay)
+    .home >>Aseta Hearthstone: Tarren Mill (Innkeeper Shay)
     .target Innkeeper Shay
 step
     .goto 1424/0,-898.13,-7.47
@@ -6298,7 +6298,7 @@ step
     .zoneskip Ashenvale
 step
     .goto 1440/1,-2566.76,2341.68
-    .home >>Aseta Hearthstone tähän (Innkeeper Kaylisk)
+    .home >>Aseta Hearthstone: Splintertree Post (Innkeeper Kaylisk)
     .target Innkeeper Kaylisk
 step
     .goto 1440/1,-2550.03,2366.67
@@ -6441,7 +6441,7 @@ step
     .target Witch Doctor Jin'Zil
 step
     .goto 1442/1,927.72,893.56
-    .home >>Aseta Hearthstone tähän (Innkeeper Jayka)
+    .home >>Aseta Hearthstone: Sun Rock Retreat (Innkeeper Jayka)
     .target Innkeeper Jayka
 step
     .goto 1442/1,940.90,923.84
@@ -6620,7 +6620,7 @@ step
     .target Falla Sagewind
 step
     .goto 1413/1,-1995.86,-2376.39
-    .home >>Aseta Hearthstone tähän (Innkeeper Byula)
+    .home >>Aseta Hearthstone: Camp Taurajo (Innkeeper Byula)
     .target Innkeeper Byula
 step
     .goto 1413/1,-1926.95,-2380.44
@@ -6835,7 +6835,7 @@ step
     .target Elu
 step
     .goto 1441/1,-2460.41,-5477.92
-    .home >>Aseta Hearthstone tähän (Innkeeper Abeqwa)
+    .home >>Aseta Hearthstone: Freewind Post (Innkeeper Abeqwa)
     .target Innkeeper Abeqwa
 step
     .goto 1441/1,-2395.73,-5442.13
@@ -7474,7 +7474,7 @@ step
     .zoneskip Hillsbrad Foothills
 step
     .goto 1424/0,-942.29,-5.97
-    .home >>Aseta Hearthstone tähän (Innkeeper Shay)
+    .home >>Aseta Hearthstone: Tarren Mill (Innkeeper Shay)
     .target Innkeeper Shay
 step
     .goto 1424/0,-955.73,-41.60
@@ -7731,7 +7731,7 @@ step
     .accept 642 >>Ota: The Princess Trapped
 step
     .goto 1417/0,-3524.91,-912.37
-    .home >>Aseta Hearthstone tähän (Innkeeper Adegwa)
+    .home >>Aseta Hearthstone: Hammerfall (Innkeeper Adegwa)
     .target Innkeeper Adegwa
 step
     .goto 1417/0,-3480.27,-946.93
@@ -8321,7 +8321,7 @@ step
     .target Old Man Heming
 step
     .goto 1434/0,495.34,-14457.65
-    .home >>Aseta Hearthstone tähän (Innkeeper Skindle)
+    .home >>Aseta Hearthstone: Booty Bay (Innkeeper Skindle)
     .target Innkeeper Skindle
 step
     .goto 1434/0,491.51,-14452.97
@@ -8363,7 +8363,7 @@ step
     .target Thysta
 step
     .goto 1434/0,211.38,-12434.36
-    .home >>Aseta Hearthstone tähän (Innkeeper Thulbek)
+    .home >>Aseta Hearthstone: Grom'gol Base Camp (Innkeeper Thulbek)
     .target Innkeeper Thulbek
 step
     .goto 1434/0,172.45,-12410.97
@@ -8766,7 +8766,7 @@ step
     .target Fleet Master Seahorn
 step
     .goto 1434/0,495.34,-14457.65
-    .home >>Aseta Hearthstone tähän (Innkeeper Skindle)
+    .home >>Aseta Hearthstone: Booty Bay (Innkeeper Skindle)
     .target Innkeeper Skindle
 step
     .goto 1434/0,504.28,-14452.97
@@ -9340,7 +9340,7 @@ step
     .target Malux
 step
     .goto 1443/1,3150.29,-1592.80
-    .home >>Aseta Hearthstone tähän (Innkeeper Sikewa)
+    .home >>Aseta Hearthstone: Shadowprey Village (Innkeeper Sikewa)
     .target Innkeeper Sikewa
 step
     .goto 1443/1,3073.41,-1677.04
@@ -9875,7 +9875,7 @@ step
     .target Neeka Bloodscar
 step
     .goto 1418/0,-2149.31,-6650.09
-    .home >>Aseta Hearthstone tähän (Innkeeper Shul'kar)
+    .home >>Aseta Hearthstone: Kargath (Innkeeper Shul'kar)
     .target Innkeeper Shul'kar
 step
     .goto 1418/0,-2181.15,-6655.73
@@ -10230,7 +10230,7 @@ step
     .target Friz Frazzlespark
 step
     .goto 2548/0,-5712.01,-8212.02
-    .home >>Aseta Hearthstone tähän (Innkeeper Zizplink)
+    .home >>Aseta Hearthstone: Powderfuse Port (Innkeeper Zizplink)
     .target Innkeeper Zizplink
 step
     .goto 2548/0,-5747.42,-8170.63
@@ -11207,7 +11207,7 @@ step
     .mob Maury "Club Foot" Wilkins
 step
     .goto 1434/0,211.38,-12434.36
-    .home >>Aseta Hearthstone tähän (Innkeeper Thulbek)
+    .home >>Aseta Hearthstone: Grom'gol Base Camp (Innkeeper Thulbek)
     .target Innkeeper Thulbek
 step
     .goto 1434/0,203.72,-12410.12
@@ -11908,7 +11908,7 @@ step
     .target Buzzek Bracketswing
 step
     .goto 1446/1,-3841.94,-7158.86
-    .home >>Aseta Hearthstone tähän (Innkeeper Fizzgrimble)
+    .home >>Aseta Hearthstone: Gadgetzan (Innkeeper Fizzgrimble)
     .target Innkeeper Fizzgrimble
 step
     .goto 1446/1,-3769.49,-7200.26
@@ -12490,7 +12490,7 @@ step
     .target Rogvar
 step
     .goto 1435/0,-3258.77,-10487.26
-    .home >>Aseta Hearthstone tähän (Innkeeper Karakul)
+    .home >>Aseta Hearthstone: Stonard (Innkeeper Karakul)
     .target Innkeeper Karakul
 step
     .goto 1435/0,-3248.22,-10495.52
@@ -12937,7 +12937,7 @@ step
     .target Talo Thornhoof
 step
     .goto 1444/1,243.07,-4460.01
-    .home >>Aseta Hearthstone tähän (Innkeeper Greul)
+    .home >>Aseta Hearthstone: Camp Mojache (Innkeeper Greul)
     .target Innkeeper Greul
 step
     .goto 1444/1,180.52,-4419.23
@@ -13845,7 +13845,7 @@ step
     .target Mystic Yayo'jin
 step
     .goto 1425/0,-4583.39,-622.09
-    .home >>Aseta Hearthstone tähän (Lard)
+    .home >>Aseta Hearthstone: Revantusk Village (Lard)
     .target Lard
 step
     .goto 1425/0,-4624.20,-573.83
@@ -14415,7 +14415,7 @@ step
     .zoneskip Tanaris
 step
     .goto 1446/1,-3841.94,-7158.86
-    .home >>Aseta Hearthstone tähän (Innkeeper Fizzgrimble)
+    .home >>Aseta Hearthstone: Gadgetzan (Innkeeper Fizzgrimble)
     .target Innkeeper Fizzgrimble
 step
     .goto 1446/1,-3841.25,-7186.00
@@ -14533,7 +14533,7 @@ step
     .zoneskip Azshara
 step
     .goto 1447/1,-4383.54,3580.04
-    .home >>Aseta Hearthstone tähän (Kurll)
+    .home >>Aseta Hearthstone: Valormok (Kurll)
     .target Kurll
 step
     .goto 1447/1,-4423.09,3603.70
@@ -17336,7 +17336,7 @@ step
     .target Georgia
 step
     .goto 1423/0,-5345.15,2300.76
-    .home >>Aseta Hearthstone tähän (Jessica Chambers)
+    .home >>Aseta Hearthstone: Light's Hope Chapel (Jessica Chambers)
     .target Jessica Chambers
 step
     .goto 1423/0,-5306.43,2304.20
@@ -18306,7 +18306,7 @@ step
     .zoneskip Silithus
 step
     .goto 1451/1,730.00,-6867.99
-    .home >>Aseta Hearthstone tähän (Calandrath)
+    .home >>Aseta Hearthstone: Cenarion Hold (Calandrath)
     .target Calandrath
 step
     .goto 1451/1,757.52,-6848.01

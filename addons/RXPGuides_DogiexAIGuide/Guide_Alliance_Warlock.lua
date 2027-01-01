@@ -215,7 +215,7 @@ step
     .target Tognus Flintfire
 step
     .goto 1426/0,-531.38,-5601.49
-    .home >>Aseta Hearthstone tähän (Innkeeper Belm)
+    .home >>Aseta Hearthstone: Kharanos (Innkeeper Belm)
     .target Innkeeper Belm
 step
     .goto 1426/0,-463.42,-5574.57
@@ -905,7 +905,7 @@ step
     .target Mountaineer Kadrell
 step
     .goto 1432/0,-2973.79,-5377.86
-    .home >>Aseta Hearthstone tähän (Innkeeper Hearthstove)
+    .home >>Aseta Hearthstone: Thelsamar (Innkeeper Hearthstove)
     .target Innkeeper Hearthstove
 step
     .goto 1432/0,-2953.65,-5394.41
@@ -1297,7 +1297,7 @@ step
     .target Lee Brown
 step
     .goto 1429/0,16.23,-9462.58
-    .home >>Aseta Hearthstone tähän (Innkeeper Farley)
+    .home >>Aseta Hearthstone: Goldshire (Innkeeper Farley)
     .target Innkeeper Farley
 step
     .goto 1429/0,-22.99,-9407.03
@@ -2078,7 +2078,7 @@ step
     .target Captain Danuvin
 step
     .goto 1436/0,1166.57,-10653.23
-    .home >>Aseta Hearthstone tähän (Innkeeper Heather)
+    .home >>Aseta Hearthstone: Sentinel Hill (Innkeeper Heather)
     .target Innkeeper Heather
 step
     .goto 1436/0,1126.67,-10636.67
@@ -2381,7 +2381,7 @@ step
     .target Mountaineer Kadrell
 step
     .goto 1432/0,-2973.79,-5377.86
-    .home >>Aseta Hearthstone tähän (Innkeeper Hearthstove)
+    .home >>Aseta Hearthstone: Thelsamar (Innkeeper Hearthstove)
     .target Innkeeper Hearthstove
 step
     .goto 1432/0,-2953.65,-5394.41
@@ -2783,7 +2783,7 @@ step
     .target Gryan Stoutmantle
 step
     .goto 1436/0,1166.57,-10653.23
-    .home >>Aseta Hearthstone tähän (Innkeeper Heather)
+    .home >>Aseta Hearthstone: Sentinel Hill (Innkeeper Heather)
     .target Innkeeper Heather
 step
     .goto 1436/0,1179.17,-10636.67
@@ -3499,7 +3499,7 @@ step
     .target Terenthis
 step
     .goto 1439/1,515.55,6406.32
-    .home >>Aseta Hearthstone tähän (Innkeeper Shaussiy)
+    .home >>Aseta Hearthstone: Auberdine (Innkeeper Shaussiy)
     .target Innkeeper Shaussiy
 step
     .goto 1439/1,498.52,6429.47
@@ -4003,7 +4003,7 @@ step
     .target Crystal Boughman
 step
     .goto 1433/0,-2157.10,-9223.96
-    .home >>Aseta Hearthstone tähän (Innkeeper Brianna)
+    .home >>Aseta Hearthstone: Lakeshire (Innkeeper Brianna)
     .target Innkeeper Brianna
 step
     .goto 1433/0,-2171.86,-9261.31
@@ -4255,7 +4255,7 @@ step
     .target Kerlonian Evershade
 step
     .goto 1439/1,515.55,6406.32
-    .home >>Aseta Hearthstone tähän (Innkeeper Shaussiy)
+    .home >>Aseta Hearthstone: Auberdine (Innkeeper Shaussiy)
     .target Innkeeper Shaussiy
 step
     .goto 1439/1,544.37,6342.13
@@ -4454,7 +4454,7 @@ step
     .target Aayndia Floralwind
 step
     .goto 1440/1,-433.09,2781.02
-    .home >>Aseta Hearthstone tähän (Innkeeper Kimlya)
+    .home >>Aseta Hearthstone: Astranaar (Innkeeper Kimlya)
     .target Innkeeper Kimlya
 step
     .goto 1440/1,-410.60,2766.42
@@ -4917,7 +4917,7 @@ step
     .target Councilman Millstipe
 step
     .goto 1431/0,-1161.16,-10516.05
-    .home >>Aseta Hearthstone tähän (Innkeeper Trelayne)
+    .home >>Aseta Hearthstone: Darkshire (Innkeeper Trelayne)
     .target Innkeeper Trelayne
 step
     .goto 1431/0,-1126.87,-10573.47
@@ -5929,7 +5929,7 @@ step
     .zoneskip Redridge Mountains
 step
     .goto 1433/0,-2157.10,-9223.96
-    .home >>Aseta Hearthstone tähän (Innkeeper Brianna)
+    .home >>Aseta Hearthstone: Lakeshire (Innkeeper Brianna)
     .target Innkeeper Brianna
 step
     .goto 1433/0,-2152.32,-9246.83
@@ -6985,7 +6985,7 @@ step
     .zoneskip Hillsbrad Foothills
 step
     .goto 1424/0,-570.77,-857.17
-    .home >>Aseta Hearthstone tähän (Innkeeper Anderson)
+    .home >>Aseta Hearthstone: Southshore (Innkeeper Anderson)
     .target Innkeeper Anderson
 step
     .goto 1424/0,-517.33,-852.27
@@ -7685,7 +7685,7 @@ step
     .target Commander Althea Ebonlocke
 step
     .goto 1431/0,-1161.16,-10516.05
-    .home >>Aseta Hearthstone tähän (Innkeeper Trelayne)
+    .home >>Aseta Hearthstone: Darkshire (Innkeeper Trelayne)
     .target Innkeeper Trelayne
 step
     .goto 1431/0,-1151.17,-10559.07
@@ -8572,7 +8572,7 @@ step
     .target Old Man Heming
 step
     .goto 1434/0,495.34,-14457.65
-    .home >>Aseta Hearthstone tähän (Innkeeper Skindle)
+    .home >>Aseta Hearthstone: Booty Bay (Innkeeper Skindle)
     .target Innkeeper Skindle
 step
     .goto 1434/0,485.13,-14444.46
@@ -9838,7 +9838,7 @@ step
     .target Friz Frazzlespark
 step
     .goto 2548/0,-5712.01,-8212.02
-    .home >>Aseta Hearthstone tähän (Innkeeper Zizplink)
+    .home >>Aseta Hearthstone: Powderfuse Port (Innkeeper Zizplink)
     .target Innkeeper Zizplink
 step
     .goto 2548/0,-5747.42,-8170.63
@@ -10351,7 +10351,7 @@ step
     .target Bertrand Ironbrow
 step
     .goto 2548/0,-5025.74,-9187.19
-    .home >>Aseta Hearthstone tähän (Barracks Master Harlan)
+    .home >>Aseta Hearthstone: Farholde Keep (Barracks Master Harlan)
     .target Barracks Master Harlan
 step
     .goto 2548/0,-4985.97,-9124.47
@@ -11459,7 +11459,7 @@ step
     .target Privateer Groy
 step
     .goto 1445/1,-4470.97,-3616.03
-    .home >>Aseta Hearthstone tähän (Innkeeper Janene)
+    .home >>Aseta Hearthstone: Theramore Isle (Innkeeper Janene)
     .target Innkeeper Janene
 step
     .goto 1445/1,-4413.75,-3622.33
@@ -11769,7 +11769,7 @@ step
     .target Tran'rek
 step
     .goto 1446/1,-3841.94,-7158.86
-    .home >>Aseta Hearthstone tähän (Innkeeper Fizzgrimble)
+    .home >>Aseta Hearthstone: Gadgetzan (Innkeeper Fizzgrimble)
     .target Innkeeper Fizzgrimble
 step
     .goto 1446/1,-3861.95,-7135.40
@@ -12214,7 +12214,7 @@ step
     .target Pratt McGrubben
 step
     .goto 1444/1,3289.25,-4381.70
-    .home >>Aseta Hearthstone tähän (Innkeeper Shyria)
+    .home >>Aseta Hearthstone: Feathermoon Stronghold (Innkeeper Shyria)
     .target Innkeeper Shyria
 step
     .goto 1444/1,3314.97,-4345.10
@@ -13655,7 +13655,7 @@ step
     .target Jarrodenus
 step
     .goto 1447/1,-3916.01,2725.93
-    .home >>Aseta Hearthstone tähän (Berdun Cliffbrew)
+    .home >>Aseta Hearthstone: Talrendis Point (Berdun Cliffbrew)
     .target Berdun Cliffbrew
 step
     .goto 1447/1,-3916.01,2724.58
@@ -16513,7 +16513,7 @@ step
     .target Jaron Stoneshaper
 step
     .goto 1452/1,-4673.23,6695.38
-    .home >>Aseta Hearthstone tähän (Innkeeper Vizzie)
+    .home >>Aseta Hearthstone: Everlook (Innkeeper Vizzie)
     .target Innkeeper Vizzie
 step
     .goto 1452/1,-4633.47,6744.13
@@ -16796,7 +16796,7 @@ step
     .mob Infiltrator Hameya
 step
     .goto 1423/0,-5345.15,2300.76
-    .home >>Aseta Hearthstone tähän (Jessica Chambers)
+    .home >>Aseta Hearthstone: Light's Hope Chapel (Jessica Chambers)
     .target Jessica Chambers
 step
     .goto 1423/0,-5321.05,2261.20
@@ -17428,7 +17428,7 @@ step
     .zoneskip Silithus
 step
     .goto 1451/1,730.00,-6867.99
-    .home >>Aseta Hearthstone tähän (Calandrath)
+    .home >>Aseta Hearthstone: Cenarion Hold (Calandrath)
     .target Calandrath
 step
     .goto 1451/1,757.52,-6848.01

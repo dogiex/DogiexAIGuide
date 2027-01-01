@@ -41,6 +41,7 @@ INN_PLACE={9356:"Kargath",6930:"Stonard",6928:"Razor Hill",3621:"Valormok",6791:
 def inn_place(z,i):
     """esim. 'Hammerfall (Arathi Highlands)'; pääkaupungista ja tuntemattomasta majatalosta pelkkä alueen nimi"""
     return '%s (%s)'%(INN_PLACE[i],zname(z)) if i in INN_PLACE else zname(z)
+def inn_town(z,i): return INN_PLACE.get(i) or zname(z)   # v4.50: asetusaskel, esim. 'Hammerfall' (NPC sulkeissa, koska hänelle puhutaan)
 def _spells(cls):
     t=open(R+'/RXPGuides/DB/forever/spells.lua').read()
     blk=t[t.index('s["%s"]'%cls):]; blk=blk[:blk.index('\n}')]
@@ -1061,7 +1062,7 @@ def rxp_steps(c):
         elif t=='death':
             L+=['step','    #softcore','    .deathskip >>Deathskip: kuole ja herää |cRXP_FRIENDLY_Spirit Healer|r:llä (%s). Säästää juoksun takaisin. Hardcore: ohita ja kävele'%zname(st['area'])]
         elif t=='home':
-            L+=['step',goto(st['area'],st['pos']),'    .home >>Aseta Hearthstone tähän (%s)'%clean(n(st['npc'],'name')),'    .target %s'%n(st['npc'],'name')]
+            L+=['step',goto(st['area'],st['pos']),'    .home >>Aseta Hearthstone: %s (%s)'%(clean(inn_town(st['area'],st['npc'])),clean(n(st['npc'],'name'))),'    .target %s'%n(st['npc'],'name')]
         elif t=='vendor':
             L+=['step',goto(st['area'],st['pos']),'    .vendor >>Myy roinat ja korjaa varusteet (%s)'%clean(n(st['npc'],'name')),'    .target %s'%n(st['npc'],'name')]
         elif t=='sell':
@@ -1156,7 +1157,7 @@ def gl_steps(c):
         elif t=='fly': L.append('%sLennä (*%s*): [F %s]'%(G(st['area'],st['pos']),gc(n(st['npc'],'name')),gc(st['to'])))
         elif t=='hs': L.append('[H Hearthstone: %s] (jos cooldownilla, juokse tai lennä)'%gc(st['name']))
         elif t=='death': L.append('[OC]Deathskip: kuole ja herää *Spirit Healer*illa (%s). Säästää juoksun takaisin. Hardcore: ohita ja kävele.'%gc(zname(st['area'])))
-        elif t=='home': L.append('%s[S Aseta Hearthstone tähän] (*%s*)'%(G(st['area'],st['pos']),gc(n(st['npc'],'name'))))
+        elif t=='home': L.append('%s[S Aseta Hearthstone: %s] (*%s*)'%(G(st['area'],st['pos']),gc(inn_town(st['area'],st['npc'])),gc(n(st['npc'],'name'))))
         elif t=='vendor': L.append('%s[V Myy roinat] ja [R korjaa varusteet] (*%s*)'%(G(st['area'],st['pos']),gc(n(st['npc'],'name'))))
         elif t=='sell': L.append('%s[V Myy harmaat roinat]%s (*%s*)'%(G(st['area'],st['pos']),' ja [R korjaa varusteet]' if st['repair'] else '',gc(n(st['npc'],'name'))))
         elif t=='supplies': L.append('%s[V %s%s] (*%s*)'%(G(st['area'],st['pos']),'Myy roinat. ' if st['repair'] else '',supply_txt(st['level']),gc(n(st['npc'],'name'))))
