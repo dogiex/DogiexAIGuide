@@ -739,7 +739,7 @@ step
     .trainer >>Warrior-trainer (taso 12): Battle Shout r2, Overpower
     .target Tarshaw Jaggedscar
 step
-    .hs >>Hearthstone: Innkeeper Grosk
+    .hs >>Hearthstone: Razor Hill (Durotar)
     .cooldown item,6948,>0
 step
     .goto 1411/1,-4722.57,289.06
@@ -1227,7 +1227,7 @@ step
     .complete 766,2
     .mob Flatland Cougar
 step
-    .hs >>Hearthstone: Innkeeper Kauth
+    .hs >>Hearthstone: Bloodhoof Village (Mulgore)
     .cooldown item,6948,>0
 step
     .goto 1412/1,-364.06,-2494.04
@@ -1680,7 +1680,7 @@ step
     .turnin 97485 >>Palauta: Traditions of the Bluff
     .target Eylah Sunhorn
 step
-    .hs >>Hearthstone: Innkeeper Kauth
+    .hs >>Hearthstone: Bloodhoof Village (Mulgore)
     .cooldown item,6948,>0
 step
     .goto 1412/1,-444.06,-2342.26
@@ -2434,7 +2434,7 @@ step
     .complete 427,1
     .mob Scarlet Warrior
 step
-    .hs >>Hearthstone: Innkeeper Renee
+    .hs >>Hearthstone: Brill (Tirisfal Glades)
     .cooldown item,6948,>0
 step
     .goto 1420/0,294.97,2277.02
@@ -2785,7 +2785,7 @@ step
     .mob Vile Fin Muckdweller
     .mob Vile Fin Minor Oracle
 step
-    .hs >>Hearthstone: Innkeeper Renee
+    .hs >>Hearthstone: Brill (Tirisfal Glades)
     .cooldown item,6948,>0
 step
     .goto 1420/0,245.26,2261.96
@@ -2966,7 +2966,7 @@ step
     .complete 408,3
     .mob Captain Dargol
 step
-    .hs >>Hearthstone: Innkeeper Renee
+    .hs >>Hearthstone: Brill (Tirisfal Glades)
     .cooldown item,6948,>0
 step
     .goto 1420/0,263.34,2307.15
@@ -3165,7 +3165,7 @@ step
     .isOnQuest 99
     .complete 99,1
 step
-    .hs >>Hearthstone: Innkeeper Bates
+    .hs >>Hearthstone: The Sepulcher (Silverpine Forest)
     .cooldown item,6948,>0
 step
     .goto 1421/0,1593.60,552.27
@@ -4633,7 +4633,7 @@ step
     >>Klikkaa: |cRXP_PICK_Control Console|r
     .turnin 901 >>Palauta: Samophlange
 step
-    .hs >>Hearthstone: Innkeeper Boorand Plainswind
+    .hs >>Hearthstone: The Crossroads (The Barrens)
     .cooldown item,6948,>0
 step
     .goto 1413/1,-2636.28,-434.64
@@ -4948,7 +4948,7 @@ step
     .turnin 5728 >>Palauta: Hidden Enemies
     .target Thrall
 step
-    .hs >>Hearthstone: Innkeeper Boorand Plainswind
+    .hs >>Hearthstone: The Crossroads (The Barrens)
     .cooldown item,6948,>0
 step
     .goto 1413/1,-3598.95,186.93
@@ -5182,7 +5182,7 @@ step
     .turnin 3922 >>Palauta: Nugget Slugs
     .target Wenikee Boltbucket
 step
-    .hs >>Hearthstone: Innkeeper Boorand Plainswind
+    .hs >>Hearthstone: The Crossroads (The Barrens)
     .cooldown item,6948,>0
 step
     .goto 1413/1,-2666.68,-481.94
@@ -5488,7 +5488,7 @@ step
     >>Escort Wizzlecrank out of the Venture Co. drill site
     .complete 863,1
 step
-    .hs >>Hearthstone: Innkeeper Boorand Plainswind
+    .hs >>Hearthstone: The Crossroads (The Barrens)
     .cooldown item,6948,>0
 step
     .goto 1413/1,-2605.88,-475.18
@@ -5698,7 +5698,7 @@ step
     .turnin 95774 >>Palauta: Her Name Is Olgra
     .target Mankrik
 step
-    .hs >>Hearthstone: Innkeeper Byula
+    .hs >>Hearthstone: Camp Taurajo (The Barrens)
     .cooldown item,6948,>0
 step
     .goto 1413/1,-1926.95,-2380.44
@@ -6251,7 +6251,7 @@ step
     .vendor >>Osta ruokaa, noin 20
     .target Innkeeper Pala
 step
-    .hs >>Hearthstone: Innkeeper Byula
+    .hs >>Hearthstone: Camp Taurajo (The Barrens)
     .cooldown item,6948,>0
 step
     .goto 1413/1,-2028.28,-3589.81
@@ -6469,7 +6469,7 @@ step
     .mob Son of Cenarius
     .mob Cenarion Botanist
 step
-    .hs >>Hearthstone: Innkeeper Jayka
+    .hs >>Hearthstone: Sun Rock Retreat (Stonetalon Mountains)
     .cooldown item,6948,>0
 step
     .goto 1442/1,844.21,1054.74
@@ -6813,7 +6813,7 @@ step
     .complete 567,4
     .mob Farmer Kalaba
 step
-    .hs >>Hearthstone: Innkeeper Shay
+    .hs >>Hearthstone: Tarren Mill (Hillsbrad Foothills)
     .cooldown item,6948,>0
 step
     .goto 1424/0,-926.93,-35.20
@@ -7161,7 +7161,7 @@ step
     >>Kerää |cRXP_LOOT_Murgut's Totem|r (|cRXP_PICK_Murgut's Totem Basket|r)
     .complete 6621,1
 step
-    .hs >>Hearthstone: Innkeeper Kaylisk
+    .hs >>Hearthstone: Splintertree Post (Ashenvale)
     .cooldown item,6948,>0
 step
     .goto 1440/1,-2509.67,2270.57
@@ -7478,7 +7478,7 @@ step
     .turnin 849 >>Palauta: Revenge of Gann
     .target Gann Stonespire
 step
-    .hs >>Hearthstone: Innkeeper Byula
+    .hs >>Hearthstone: Camp Taurajo (The Barrens)
     .cooldown item,6948,>0
 step
     .goto 1413/1,-1949.24,-2374.36
@@ -8542,7 +8542,7 @@ step
     .vendor >>Myy harmaat roinat ja korjaa varusteet (Hogor Thunderhoof)
     .target Hogor Thunderhoof
 step
-    .hs >>Hearthstone: Innkeeper Abeqwa
+    .hs >>Hearthstone: Freewind Post (Thousand Needles)
     .cooldown item,6948,>0
 step
     .goto 1441/1,-2109.73,-5005.07
@@ -8829,7 +8829,7 @@ step
     .complete 556,1
     .mob Dalaran Theurgist
 step
-    .hs >>Hearthstone: Innkeeper Shay
+    .hs >>Hearthstone: Tarren Mill (Hillsbrad Foothills)
     .cooldown item,6948,>0
 step
     .goto 1424/0,-901.33,-45.87
@@ -9052,7 +9052,7 @@ step
     .turnin 96987 >>Palauta: Opportunistic Education
     .target Rexxie Copperclutch
 step
-    .hs >>Hearthstone: Innkeeper Shay
+    .hs >>Hearthstone: Tarren Mill (Hillsbrad Foothills)
     .cooldown item,6948,>0
 step
     .goto 1424/0,-904.53,-45.87
@@ -9239,7 +9239,7 @@ step
     .complete 677,2
     .mob Witherbark Headhunter
 step
-    .hs >>Hearthstone: Innkeeper Adegwa
+    .hs >>Hearthstone: Hammerfall (Arathi Highlands)
     .cooldown item,6948,>0
 step
     .goto 1417/0,-3555.87,-1004.53
@@ -9495,7 +9495,7 @@ step
     .accept 1394 >>Ota: Final Passage
     .target Parqual Fintallas
 step
-    .hs >>Hearthstone: Innkeeper Adegwa
+    .hs >>Hearthstone: Hammerfall (Arathi Highlands)
     .cooldown item,6948,>0
 step
     .goto 1417/0,-3509.43,-1018.69
@@ -9745,7 +9745,7 @@ step
     .vendor >>Osta ruokaa, noin 20
     .target Innkeeper Norman
 step
-    .hs >>Hearthstone: Innkeeper Thulbek
+    .hs >>Hearthstone: Grom'gol Base Camp (Stranglethorn Vale)
     .cooldown item,6948,>0
 step
     .goto 1434/0,-76.42,-12321.63
@@ -10005,7 +10005,7 @@ step
     .complete 582,1
     .mob Bloodscalp Headhunter
 step
-    .hs >>Hearthstone: Innkeeper Thulbek
+    .hs >>Hearthstone: Grom'gol Base Camp (Stranglethorn Vale)
     .cooldown item,6948,>0
 step
     .goto 1434/0,166.07,-12347.15
@@ -10178,7 +10178,7 @@ step
     >>Kerää |cRXP_LOOT_Ziata'jai Trophy|r (|cRXP_PICK_Ziata'jai Trophy Skulls|r)
     .complete 585,2
 step
-    .hs >>Hearthstone: Innkeeper Thulbek
+    .hs >>Hearthstone: Grom'gol Base Camp (Stranglethorn Vale)
     .cooldown item,6948,>0
 step
     .goto 1434/0,166.07,-12342.90
@@ -10450,7 +10450,7 @@ step
 step
     +|cRXP_WARN_Dungeon: The Drowned City|r (suositus taso 35+, ryhmä). Seuraavat askeleet hakevat puuttuvat dungeon-questit, vievät sisäänkäynnille (Stranglethorn Vale) ja palauttavat questit. Etsi ryhmä jo matkalla. Jos et tee dungeonia, ohita nämä askeleet.
 step
-    .hs >>Hearthstone: Innkeeper Thulbek
+    .hs >>Hearthstone: Grom'gol Base Camp (Stranglethorn Vale)
     .cooldown item,6948,>0
 step
     .goto 1434/0,159.69,-12347.15
@@ -10678,7 +10678,7 @@ step
     .accept 1107 >>Ota: Encrusted Tail Fins
     .target Wizzle Brassbolts
 step
-    .hs >>Hearthstone: Innkeeper Thulbek
+    .hs >>Hearthstone: Grom'gol Base Camp (Stranglethorn Vale)
     .cooldown item,6948,>0
 step
     .goto 1434/0,606.38,-12262.07
@@ -10944,7 +10944,7 @@ step
     .turnin 5386 >>Palauta: Catch of the Day
     .target Nataka Longhorn
 step
-    .hs >>Hearthstone: Innkeeper Sikewa
+    .hs >>Hearthstone: Shadowprey Village (Desolace)
     .cooldown item,6948,>0
 step
     .goto 1443/1,3073.41,-1592.50
@@ -11471,7 +11471,7 @@ step
     .complete 709,1
     .complete 2202,1
 step
-    .hs >>Hearthstone: Innkeeper Shul'kar
+    .hs >>Hearthstone: Kargath (Badlands)
     .cooldown item,6948,>0
 step
     .goto 1418/0,-2139.36,-6653.41
@@ -12042,7 +12042,7 @@ step
     .mob Farholde Scout
     .mob Farholde Priest
 step
-    .hs >>Hearthstone: Innkeeper Toka
+    .hs >>Hearthstone: Rog'mar (Riverglades)
     .cooldown item,6948,>0
 step
     .goto 2548/0,-4772.57,-7941.07
@@ -12280,7 +12280,7 @@ step
     .accept 95428 >>Ota: Clugfist's Decree
     .target Clugfist
 step
-    .hs >>Hearthstone: Innkeeper Toka
+    .hs >>Hearthstone: Rog'mar (Riverglades)
     .cooldown item,6948,>0
 step
     .goto 2548/0,-4772.57,-7941.07
@@ -12776,7 +12776,7 @@ step
     .isOnQuest 591
     .complete 591,1
 step
-    .hs >>Hearthstone: Innkeeper Thulbek
+    .hs >>Hearthstone: Grom'gol Base Camp (Stranglethorn Vale)
     .cooldown item,6948,>0
 step
     .goto 1434/0,159.69,-12347.15
@@ -13366,7 +13366,7 @@ step
     .mob Wastewander Shadow Mage
     .mob Wastewander Rogue
 step
-    .hs >>Hearthstone: Innkeeper Fizzgrimble
+    .hs >>Hearthstone: Gadgetzan (Tanaris)
     .cooldown item,6948,>0
 step
     .goto 1446/1,-3850.22,-7168.06
@@ -13580,7 +13580,7 @@ step
     .turnin 3161 >>Palauta: Gahz'ridian
     .target Marvon Rivetseeker
 step
-    .hs >>Hearthstone: Innkeeper Fizzgrimble
+    .hs >>Hearthstone: Gadgetzan (Tanaris)
     .cooldown item,6948,>0
 step
     .goto 1446/1,-3682.55,-7140.00
@@ -13911,7 +13911,7 @@ step
     .complete 1430,1
     .mob Monstrous Crawler
 step
-    .hs >>Hearthstone: Innkeeper Karakul
+    .hs >>Hearthstone: Stonard (Swamp of Sorrows)
     .cooldown item,6948,>0
 step
     .goto 1435/0,-3317.04,-10464.93
@@ -14267,7 +14267,7 @@ step
     .mob Zukk'ash Wasp
     .mob Stinglasher
 step
-    .hs >>Hearthstone: Innkeeper Greul
+    .hs >>Hearthstone: Camp Mojache (Feralas)
     .cooldown item,6948,>0
 step
     .goto 1444/1,236.12,-4335.83
@@ -14865,7 +14865,7 @@ step
     .turnin 97378 >>Palauta: Mirrorscale
     .target Melor Stonehoof
 step
-    .hs >>Hearthstone: Innkeeper Greul
+    .hs >>Hearthstone: Camp Mojache (Feralas)
     .cooldown item,6948,>0
 step
     .goto 1444/1,270.87,-4377.53
@@ -15112,7 +15112,7 @@ step
     .complete 98203,1
     .mob Witch Doctor Ti'ik
 step
-    .hs >>Hearthstone: Lard
+    .hs >>Hearthstone: Revantusk Village (The Hinterlands)
     .cooldown item,6948,>0
 step
     .goto 1425/0,-4547.20,-589.23
@@ -15422,7 +15422,7 @@ step
     .accept 3447 >>Ota: Secret of the Circle
     .target Marvon Rivetseeker
 step
-    .hs >>Hearthstone: Lard
+    .hs >>Hearthstone: Revantusk Village (The Hinterlands)
     .cooldown item,6948,>0
 step
     .goto 1425/0,-3792.60,-761.20
@@ -15808,7 +15808,7 @@ step
     >>Kerää |cRXP_LOOT_Filled Vial Labeled #1|r (|cRXP_PICK_the First Tide Pool|r)
     .complete 3568,1
 step
-    .hs >>Hearthstone: Kurll
+    .hs >>Hearthstone: Valormok (Azshara)
     .cooldown item,6948,>0
 step
     .goto 1447/1,-4423.09,3603.70
@@ -16014,7 +16014,7 @@ step
     .isOnQuest 91685
     .complete 91685,1
 step
-    .hs >>Hearthstone: Kurll
+    .hs >>Hearthstone: Valormok (Azshara)
     .cooldown item,6948,>0
 step
     .goto 1447/1,-4418.02,3586.80
@@ -17611,7 +17611,7 @@ step
     .turnin 5242 >>Palauta: A Final Blow
     .target Greta Mosshoof
 step
-    .hs >>Hearthstone: Kurll
+    .hs >>Hearthstone: Valormok (Azshara)
     .cooldown item,6948,>0
 step
     .goto 1447/1,-4403.82,3614.19
@@ -18707,7 +18707,7 @@ step
     .vendor >>Myy harmaat roinat ja korjaa varusteet (Koru)
     .target Koru
 step
-    .hs >>Hearthstone: Innkeeper Renee
+    .hs >>Hearthstone: Brill (Tirisfal Glades)
     .cooldown item,6948,>0
 step
     .goto 1420/0,-721.75,1680.55
@@ -18919,7 +18919,7 @@ step
     >>Kerää |cRXP_LOOT_Plagueland Termites|r (|cRXP_PICK_Large Termite Mound|r)
     .complete 5901,1
 step
-    .hs >>Hearthstone: Jessica Chambers
+    .hs >>Hearthstone: Light's Hope Chapel (Eastern Plaguelands)
     .cooldown item,6948,>0
 step
     .goto 1423/0,-5263.41,2152.27
@@ -19232,7 +19232,7 @@ step
 step
     +|cRXP_WARN_Dungeon: Stratholme|r (suositus taso 58+, ryhmä). Seuraavat askeleet hakevat puuttuvat dungeon-questit, vievät sisäänkäynnille (Eastern Plaguelands) ja palauttavat questit. Etsi ryhmä jo matkalla. Jos et tee dungeonia, ohita nämä askeleet.
 step
-    .hs >>Hearthstone: Jessica Chambers
+    .hs >>Hearthstone: Light's Hope Chapel (Eastern Plaguelands)
     .cooldown item,6948,>0
 step
     .goto 1423/0,-5263.41,2152.27
@@ -19401,7 +19401,7 @@ step
     .isOnQuest 6136
     .complete 6136,1
 step
-    .hs >>Hearthstone: Jessica Chambers
+    .hs >>Hearthstone: Light's Hope Chapel (Eastern Plaguelands)
     .cooldown item,6948,>0
 step
     .goto 1423/0,-5306.43,2304.20
@@ -19690,7 +19690,7 @@ step
     .complete 8321,1
     .mob Vyral the Vile
 step
-    .hs >>Hearthstone: Calandrath
+    .hs >>Hearthstone: Cenarion Hold (Silithus)
     .cooldown item,6948,>0
 step
     .goto 1451/1,844.60,-6836.40

@@ -28,6 +28,19 @@ for i in N:
     for z,pts in spawns_of('npc',i).items():
         if z in DUNG: continue
         (INN if fl&128 else REP)[z].append((i,tuple(pts[0])))
+# Hearthstone-askeleen teksti kertoo paikan, ei majatalon pitäjän nimeä (käyttäjän toive 1.1.2027). Majatalon NPC -> paikka;
+# tarkistettu lentopaikoista, Twinmapin kaupunkialueista (towns.ts) ja Riverglades/Zephras Isle QuestieDB:n ja RXPGuidesin teksteistä.
+INN_PLACE={9356:"Kargath",6930:"Stonard",6928:"Razor Hill",3621:"Valormok",6791:"Ratchet",7714:"Camp Taurajo",3934:"The Crossroads",
+    6807:"Booty Bay",5814:"Grom'gol Base Camp",9501:"Hammerfall",14731:"Revantusk Village",5688:"Brill",6739:"The Sepulcher",
+    16256:"Light's Hope Chapel",6747:"Bloodhoof Village",2388:"Tarren Mill",12196:"Splintertree Post",7737:"Camp Mojache",
+    11116:"Freewind Post",11106:"Shadowprey Village",7731:"Sun Rock Retreat",7733:"Gadgetzan",11118:"Everlook",15174:"Cenarion Hold",
+    255894:"Powderfuse Port",256675:"Rog'mar",254089:"Shen'dar Village",255940:"Valanaar",257595:"Farholde Keep",
+    1247:"Kharanos",6790:"Darkshire",1464:"Menethil Harbor",295:"Goldshire",6272:"Theramore Isle",240482:"Talrendis Point",
+    6734:"Thelsamar",8931:"Sentinel Hill",6727:"Lakeshire",7744:"Aerie Peak",6736:"Dolanaar",6737:"Auberdine",2352:"Southshore",
+    6738:"Astranaar",7736:"Feathermoon Stronghold",11103:"Nijel's Point",16458:"Stonetalon Peak"}
+def inn_place(z,i):
+    """esim. 'Hammerfall (Arathi Highlands)'; pääkaupungista ja tuntemattomasta majatalosta pelkkä alueen nimi"""
+    return '%s (%s)'%(INN_PLACE[i],zname(z)) if i in INN_PLACE else zname(z)
 def _spells(cls):
     t=open(R+'/RXPGuides/DB/forever/spells.lua').read()
     blk=t[t.index('s["%s"]'%cls):]; blk=blk[:blk.index('\n}')]
@@ -215,7 +228,7 @@ def _to_ir(simsteps,known_fp,bounds,start_level,done0,early,bindlog):
         st.setdefault('_lv',S.get('lv')); chap['steps'].append(st)
         if st['t']=='hs': bindlog.append(None)   # None = hearthstonen käyttö
     def bind_home(idx,z,h):
-        add(dict(t='home',area=z,pos=h[1],npc=h[0])); S['bind']=(z,h[1],h[0],DUNG and (n(h[0],'name'))); S['phome']=None; bindlog.append((idx,z,h))
+        add(dict(t='home',area=z,pos=h[1],npc=h[0])); S['bind']=(z,h[1],h[0],inn_place(z,h[0])); S['phome']=None; bindlog.append((idx,z,h))
     def is_hub(z,p):
         if z in CITY: return True
         if any(DY(z,h[1],p)<=120 for h in INN.get(z,[])): return True

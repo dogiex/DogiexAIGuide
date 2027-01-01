@@ -545,7 +545,7 @@ step
     .trainer >>Shaman-trainer (taso 10): Flame Shock, Strength of Earth Totem, Flametongue Weapon
     .target Ingrid Dunwald
 step
-    .hs >>Hearthstone: Innkeeper Belm
+    .hs >>Hearthstone: Kharanos (Dun Morogh)
     .cooldown item,6948,>0
 step
     .goto 1426/0,-430.91,-5582.45
@@ -963,7 +963,7 @@ step
     .turnin 94467 >>Palauta: Call of Fire
     .accept 94468 >>Ota: Call of Fire
 step
-    .hs >>Hearthstone: Innkeeper Belm
+    .hs >>Hearthstone: Kharanos (Dun Morogh)
     .cooldown item,6948,>0
 step
     .goto 1426/0,-2526.99,-5348.02
@@ -1182,7 +1182,7 @@ step
     .vendor >>Osta vettä (Ice Cold Milk) ja ruokaa, noin 20+20
     .target Innkeeper Firebrew
 step
-    .hs >>Hearthstone: Innkeeper Hearthstove
+    .hs >>Hearthstone: Thelsamar (Loch Modan)
     .cooldown item,6948,>0
 step
     .goto 1432/0,-3014.33,-5366.82
@@ -1718,7 +1718,7 @@ RXPGuides.RegisterGuide([[
 #next 19-21 Redridge, Loch Modan, Wetlands + VC/RoL (Shaman)
 
 step
-    .hs >>Hearthstone: Innkeeper Heather
+    .hs >>Hearthstone: Sentinel Hill (Westfall)
     .cooldown item,6948,>0
 step
     .goto 1436/0,1046.17,-10508.33
@@ -2009,7 +2009,7 @@ RXPGuides.RegisterGuide([[
 step
     +|cRXP_WARN_Dungeon: The Deadmines|r (suositus taso 18+, ryhmä). Seuraavat askeleet hakevat puuttuvat dungeon-questit, vievät sisäänkäynnille (Westfall) ja palauttavat questit. Etsi ryhmä jo matkalla. Jos et tee dungeonia, ohita nämä askeleet.
 step
-    .hs >>Hearthstone: Innkeeper Heather
+    .hs >>Hearthstone: Sentinel Hill (Westfall)
     .cooldown item,6948,>0
 step
     .goto 1436/0,1046.17,-10508.33
@@ -2325,7 +2325,7 @@ step
     .complete 94502,1
     .mob Corrupt Minor Manifestation of Water
 step
-    .hs >>Hearthstone: Innkeeper Heather
+    .hs >>Hearthstone: Sentinel Hill (Westfall)
     .cooldown item,6948,>0
 step
     .goto 1436/0,1420.67,-10797.67
@@ -2550,7 +2550,7 @@ step
     .complete 4740,1
     .mob Murkdeep
 step
-    .hs >>Hearthstone: Innkeeper Shaussiy
+    .hs >>Hearthstone: Auberdine (Darkshore)
     .cooldown item,6948,>0
 step
     .goto 1439/1,544.37,6342.13
@@ -2746,7 +2746,7 @@ step
     >>Kerää |cRXP_LOOT_Talisman of Corruption|r (|cRXP_PICK_Xabraxxis' Demon Bag|r)
     .complete 4763,1
 step
-    .hs >>Hearthstone: Innkeeper Shaussiy
+    .hs >>Hearthstone: Auberdine (Darkshore)
     .cooldown item,6948,>0
 step
     .goto 1439/1,491.97,6582.30
@@ -2999,7 +2999,7 @@ step
     .complete 98387,1
     .complete 98387,2
 step
-    .hs >>Hearthstone: Innkeeper Brianna
+    .hs >>Hearthstone: Lakeshire (Redridge Mountains)
     .cooldown item,6948,>0
 step
     .goto 1433/0,-2269.55,-9278.69
@@ -3233,7 +3233,7 @@ step
     >>Escort Prospector Remtravel
     .complete 731,1
 step
-    .hs >>Hearthstone: Innkeeper Shaussiy
+    .hs >>Hearthstone: Auberdine (Darkshore)
     .cooldown item,6948,>0
 step
     .goto 1439/1,360.97,6433.83
@@ -3581,7 +3581,7 @@ step
     .turnin 1024 >>Palauta: Raene's Cleansing
     .target Shael'dryn
 step
-    .hs >>Hearthstone: Innkeeper Kimlya
+    .hs >>Hearthstone: Astranaar (Ashenvale)
     .cooldown item,6948,>0
 step
     .goto 1440/1,-456.73,2681.85
@@ -3830,7 +3830,7 @@ step
     .accept 971 >>Ota: Knowledge in the Deeps
     .target Gerrig Bonegrip
 step
-    .hs >>Hearthstone: Innkeeper Kimlya
+    .hs >>Hearthstone: Astranaar (Ashenvale)
     .cooldown item,6948,>0
 step
     .goto 1440/1,863.83,4127.10
@@ -4054,7 +4054,7 @@ step
     .accept 158 >>Ota: Zombie Juice
     .target Abercrombie
 step
-    .hs >>Hearthstone: Innkeeper Trelayne
+    .hs >>Hearthstone: Darkshire (Duskwood)
     .cooldown item,6948,>0
 step
     .goto 1431/0,-1159.27,-10517.67
@@ -4369,7 +4369,7 @@ step
     .accept 2746 >>Ota: Items of Some Consequence
     .target Tyrion
 step
-    .hs >>Hearthstone: Innkeeper Trelayne
+    .hs >>Hearthstone: Darkshire (Duskwood)
     .cooldown item,6948,>0
 step
     .goto 1431/0,-1137.67,-10515.87
@@ -4569,7 +4569,7 @@ step
     .complete 58,1
     .mob Plague Spreader
 step
-    .hs >>Hearthstone: Innkeeper Trelayne
+    .hs >>Hearthstone: Darkshire (Duskwood)
     .cooldown item,6948,>0
 step
     .goto 1431/0,-1107.97,-10577.07
@@ -4849,7 +4849,7 @@ step
     .complete 180,1
     .mob Lieutenant Fangore
 step
-    .hs >>Hearthstone: Innkeeper Brianna
+    .hs >>Hearthstone: Lakeshire (Redridge Mountains)
     .cooldown item,6948,>0
 step
     .goto 1433/0,-2221.79,-9219.32
@@ -5449,7 +5449,7 @@ step
     .turnin 95809 >>Palauta: Heartwoven
     .target Caitlin Grassman
 step
-    .hs >>Hearthstone: Innkeeper Brianna
+    .hs >>Hearthstone: Lakeshire (Redridge Mountains)
     .cooldown item,6948,>0
 step
     .goto 1433/0,-2241.33,-9246.83
@@ -6217,7 +6217,7 @@ step
     .turnin 1012 >>Palauta: Insane Druids
     .target Kayneth Stillwind
 step
-    .hs >>Hearthstone: Innkeeper Kimlya
+    .hs >>Hearthstone: Astranaar (Ashenvale)
     .cooldown item,6948,>0
 step
     .goto 1440/1,-456.73,2681.85
@@ -7618,7 +7618,7 @@ step
     .accept 95786 >>Ota: An Acquaintance in Southshore
     .target Brother Nimetz
 step
-    .hs >>Hearthstone: Innkeeper Skindle
+    .hs >>Hearthstone: Booty Bay (Stranglethorn Vale)
     .cooldown item,6948,>0
 step
     .goto 1434/0,536.18,-14299.82
@@ -7871,7 +7871,7 @@ step
     .turnin 206 >>Palauta: Mai'Zoth
     .target Brother Nimetz
 step
-    .hs >>Hearthstone: Innkeeper Skindle
+    .hs >>Hearthstone: Booty Bay (Stranglethorn Vale)
     .cooldown item,6948,>0
 step
     .goto 1434/0,468.54,-14467.86
@@ -8250,7 +8250,7 @@ step
     .turnin 6027 >>Palauta: Book of the Ancients
     .target Azore Aldamort
 step
-    .hs >>Hearthstone: Innkeeper Lyshaerya
+    .hs >>Hearthstone: Nijel's Point (Desolace)
     .cooldown item,6948,>0
 step
     .goto 1443/1,1257.09,164.28
@@ -9027,7 +9027,7 @@ step
     .turnin 94858 >>Palauta: All That's Left
     .target Farmer Elbrim
 step
-    .hs >>Hearthstone: Innkeeper Zizplink
+    .hs >>Hearthstone: Powderfuse Port (Riverglades)
     .cooldown item,6948,>0
 step
     .goto 2548/0,-5631.02,-8177.10
@@ -9191,7 +9191,7 @@ step
     .complete 95267,1
     .mob Monstrous Threshadon
 step
-    .hs >>Hearthstone: Innkeeper Zizplink
+    .hs >>Hearthstone: Powderfuse Port (Riverglades)
     .cooldown item,6948,>0
 step
     .goto 2548/0,-5771.67,-8164.17
@@ -9516,7 +9516,7 @@ step
     .accept 96771 >>Ota: Vengeance of the Highborne
     .target Ranath Nightstride
 step
-    .hs >>Hearthstone: Innkeeper Zizplink
+    .hs >>Hearthstone: Powderfuse Port (Riverglades)
     .cooldown item,6948,>0
 step
     .goto 2548/0,-3707.99,-7672.70
@@ -10275,7 +10275,7 @@ step
     .turnin 98205 >>Palauta: Whelps are the Worst!
     .target Drazzit Dripvalve
 step
-    .hs >>Hearthstone: Innkeeper Janene
+    .hs >>Hearthstone: Theramore Isle (Dustwallow Marsh)
     .cooldown item,6948,>0
 step
     .goto 1445/1,-4413.75,-3622.33
@@ -10500,7 +10500,7 @@ step
     .turnin 208 >>Palauta: Big Game Hunter
     .target Hemet Nesingwary
 step
-    .hs >>Hearthstone: Innkeeper Skindle
+    .hs >>Hearthstone: Booty Bay (Stranglethorn Vale)
     .cooldown item,6948,>0
 step
     .goto 1434/0,446.85,-14448.71
@@ -10765,7 +10765,7 @@ step
     .complete 5863,2
     .mob Dunemaul Enforcer
 step
-    .hs >>Hearthstone: Innkeeper Fizzgrimble
+    .hs >>Hearthstone: Gadgetzan (Tanaris)
     .cooldown item,6948,>0
 step
     .goto 1446/1,-3769.49,-7200.26
@@ -11232,7 +11232,7 @@ step
     .complete 2870,1
     .mob Lord Shalzaru
 step
-    .hs >>Hearthstone: Innkeeper Shyria
+    .hs >>Hearthstone: Feathermoon Stronghold (Feralas)
     .cooldown item,6948,>0
 step
     .goto 1444/1,3231.57,-4479.47
@@ -12114,7 +12114,7 @@ step
     .accept 4142 >>Ota: A Visit to Gregan
     .target Muigin
 step
-    .hs >>Hearthstone: Innkeeper Shyria
+    .hs >>Hearthstone: Feathermoon Stronghold (Feralas)
     .cooldown item,6948,>0
 step
     .goto 1444/1,2307.22,-3552.80
@@ -12617,7 +12617,7 @@ step
     .mob Spitelash Myrmidon
     .mob Spitelash Serpent Guard
 step
-    .hs >>Hearthstone: Berdun Cliffbrew
+    .hs >>Hearthstone: Talrendis Point (Azshara)
     .cooldown item,6948,>0
 step
     .goto 1447/1,-3916.01,2724.58
@@ -15470,7 +15470,7 @@ step
     .turnin 6164 >>Palauta: Augustus' Receipt Book
     .target Augustus the Touched
 step
-    .hs >>Hearthstone: Jessica Chambers
+    .hs >>Hearthstone: Light's Hope Chapel (Eastern Plaguelands)
     .cooldown item,6948,>0
 step
     .goto 1423/0,-5340.84,2258.33
@@ -15807,7 +15807,7 @@ step
     .turnin 5848 >>Palauta: Of Love and Family
     .target Tirion Fordring
 step
-    .hs >>Hearthstone: Jessica Chambers
+    .hs >>Hearthstone: Light's Hope Chapel (Eastern Plaguelands)
     .cooldown item,6948,>0
 step
     .goto 1423/0,-5321.05,2261.20
@@ -16244,7 +16244,7 @@ step
     .complete 8321,1
     .mob Vyral the Vile
 step
-    .hs >>Hearthstone: Calandrath
+    .hs >>Hearthstone: Cenarion Hold (Silithus)
     .cooldown item,6948,>0
 step
     .goto 1451/1,844.60,-6836.40

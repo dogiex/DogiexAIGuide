@@ -80,6 +80,10 @@ Tämä kansio sisältää kaiken, millä opas rakennetaan uudelleen tyhjästä y
 - Bring Me His Head 94768 odottaa Rise Up! 95432:n palautusta (r3.py): pelaajan havainto, jota QuestieDB ei listaa.
 - Dungeon-questien vaatimukset, esiquestit ja ketjut voi tarkistaa DungeonJournal-addonista (ExehnTV, All Rights Reserved). Käytä sitä vain tarkistamiseen: sisältöä ei kopioida repoon.
 
+## Hearthstone-askeleen paikka (v4.49, käyttäjän pyyntö 1.1.2027)
+- Hearthstone-askel kertoo, mihin Hearthstone vie, esim. "Hearthstone: Hammerfall (Arathi Highlands)" (r3out.py `INN_PLACE`, `inn_place`). Ennen siinä luki majatalon pitäjän nimi. Asetusaskeleessa ("Aseta Hearthstone tähän") on yhä NPC:n nimi, koska hänelle pitää puhua.
+- Uusi majatalon NPC lisätään `INN_PLACE`:en; muuten askel näyttää pelkän alueen nimen.
+
 ## Tavoitetasot (v4.48, käyttäjän päätös 1.1.2027)
 - Aluekäynnin alaraja (`V(..., min=N)`) on lattia simulaatiolle. Askel "Tavoitetaso N" kirjoitetaan vain, jos reitin taso käynnin alussa on alle N (r3out.py `low`, `rxp_steps` ja `gl_steps`). Ennen se kirjoitettiin aina, joten luvuissa oli niiden tasoväliä matalampia tavoitteita.
 - Aina kirjoitetaan aloitusalueen taso 6 (`start`) ja dungeonin viimeisen käynnin questivaatimus (`dqlv`).
