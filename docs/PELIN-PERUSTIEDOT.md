@@ -1,6 +1,6 @@
 # Pelin perustiedot
 
-Täydennä puuttuvat kohdat (merkitty "?"). Päivitetty 31.12.2026. Siirretty claude.ai-projektista repoon 13.11.2026. Vanhat versiot, korjatut asiat ja Alliancen kehitysvaiheet: `docs/HISTORIA.md` (etsi sieltä tarvittaessa quest-ID:llä tai tiedostonimellä, ei tarvitse lukea kokonaan).
+Täydennä puuttuvat kohdat (merkitty "?"). Päivitetty 1.1.2027. Siirretty claude.ai-projektista repoon 13.11.2026. Vanhat versiot, korjatut asiat ja Alliancen kehitysvaiheet: `docs/HISTORIA.md` (etsi sieltä tarvittaessa quest-ID:llä tai tiedostonimellä, ei tarvitse lukea kokonaan).
 
 ## Peli
 - Versio: World of Warcraft: Forever (RestedXP:n pelityyppi "camelot", TOC Interface 16001)
@@ -50,7 +50,7 @@ Täydennä puuttuvat kohdat (merkitty "?"). Päivitetty 31.12.2026. Siirretty cl
   - Keräysohjeita (mistä materiaalit, farmausreitit, materiaalimäärät) ei lisätä lainkaan. Käyttäjän päätös 12.11.2026.
   - Oletus (ei varmistettu datasta): kaupunkien Herbalism-, Mining- ja Skinning-trainerit opettavat Artisanin asti; First Aid-, Cooking- ja Fishing-trainerit Journeymaniin asti.
 - Questien estolista ja tagit: Questie c61a321f3 (29.12.2026, v4.41).
-- Quest-data: QuestieDB 1.1.19 (Forever), commit 1212918 (30.12.2026, v4.44; aiemmat git-historiassa). Ei pelitestattu kokonaisuutena.
+- Quest-data: QuestieDB 1.1.20 (Forever), commit b43d842 (31.12.2026, vain versionumero muuttui, data sama kuin v4.44:n 1212918:ssa; aiemmat git-historiassa). Ei pelitestattu kokonaisuutena.
 
 ## Alliance-opas (julkaistu v3.0:ssa 16.11.2026, aloitettu 13.11.2026)
 - Julkaistu v3.0:ssa samoissa addoneissa kuin Horde (alkuperäinen päätös 13.11.2026 alla). Kehitysvaiheet: `docs/HISTORIA.md`; testiaddonien versiot 0.1-0.9 olivat `pilot/`-kansiossa.
