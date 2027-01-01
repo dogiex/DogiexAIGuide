@@ -2,6 +2,8 @@ from data import *
 EXTRA[2482]='Mount Hyjal'
 _dtxt=open(R+'/QuestieDB/support/Forever/Zones/dungeons.lua').read()
 _DT={**({1581:'VC',717:'STOCKS',16919:'HOT'} if ALLY else {}),209:'SFK',719:'BFD',491:'RFK',796:'SM',722:'RFD',1337:'ULDA',1176:'ZF',2100:'MARA',1477:'ST',1584:'BRD',1583:'LBRS',2557:'DME',2057:'SCHOLO',2017:'STRAT',2437:'RFC',718:'WC',16611:'ROL',16544:'COD',16732:'ES',721:'GNOMER'}
+# v4.45: Foreverin uudet dungeonit ja Riverglades (käyttäjän valinta 1.1.2027)
+_DT.update({16842:'KROL',16550:'DROWNED',16620:'ALCAZ',16554:'BLACKMAW',16667:'SHAPER'})
 _DN={1581:'The Deadmines',717:'The Stockade',16919:'The Hall of Thanes',1477:"Sunken Temple",1583:'Blackrock Spire',16732:'Excavation Site'}
 DUNG={}; DALT={}
 for m in re.finditer(r'^\s*\[(\d+)\] = \{"([^"]+)",(nil|\{[^}]*\}),(\d+|nil),\{\{(\d+), ([\d.]+), ([\d.]+)\}',_dtxt,re.M):
@@ -27,7 +29,12 @@ def spawns_of(kind,id):
         pts=[p for p in aslist(pts) if isinstance(p,list) and len(p)>=2 and p[0] is not None and p[0]>=0]
         if pts: out[int(z)]=pts
     return out
+# QuestieDB:stä puuttuu friendlyToFaction, vaikka NPC antaa tai ottaa oppaan dungeon-questeja (v4.45, tarkistettu DungeonJournal 4.0.3:sta). Poista rivi, kun QuestieDB korjaa datan.
+# Horde: Twilight Brute 261208 (The Purple Ones). Alliance: Sully McCleary 260146 (Theramore, Alcaz Prison), Emissary Jacques 247264 (City of Dalaran),
+# Archmage Lan'dalock 20735 ja Archmage Timear 31439 (Dalaran; Razorfen Downs, Zul'Farrak, Drowned City, Alcaz Prison, Blackmaw Hold), Melanie Sable 259287 (Krol'dok Stronghold)
+FRIEND={260146,247264,20735,31439,259287} if ALLY else {261208}
 def friendly(nid):
+    if nid in FRIEND: return True
     f=n(nid,'friendlyToFaction')
     return f is not None and FCODE in f
 def starters(qid):

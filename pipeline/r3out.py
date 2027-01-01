@@ -595,7 +595,7 @@ def _to_ir(simsteps,known_fp,bounds,start_level,done0,early,bindlog):
 def short(z):
     for a,b in ((' Foothills',''),(' Mountains',''),(' Highlands',''),(' Vale',''),(' Marsh',''),(' Crater',''),('The ',''),(' of Sorrows',''),('Western Plaguelands','WPL'),('Eastern Plaguelands','EPL'),('Stranglethorn','STV'),('Thousand Needles','1K Needles')): z=z.replace(a,b)
     return z
-DSH={'Shadowfang Keep':'SFK','Blackfathom Deeps':'BFD','Razorfen Kraul':'RFK','Razorfen Downs':'RFD','Scarlet Monastery':'SM','Gnomeregan':'Gnomer','Excavation Site':'Exc. Site','City of Dalaran':'Dalaran',"Zul'Farrak":'ZF','Maraudon':'Mara','Sunken Temple':'ST','Blackrock Depths':'BRD','Blackrock Spire':'LBRS','Dire Maul':'DM','Scholomance':'Scholo','Stratholme':'Strat','Uldaman':'Ulda','Ragefire Chasm':'RFC','Wailing Caverns':'WC','Ruins of Lordaeron':'RoL','The Deadmines':'VC','The Stockade':'Stocks','The Hall of Thanes':'HoT'}
+DSH={'Shadowfang Keep':'SFK','Blackfathom Deeps':'BFD','Razorfen Kraul':'RFK','Razorfen Downs':'RFD','Scarlet Monastery':'SM','Gnomeregan':'Gnomer','Excavation Site':'Exc. Site','City of Dalaran':'Dalaran',"Zul'Farrak":'ZF','Maraudon':'Mara','Sunken Temple':'ST','Blackrock Depths':'BRD','Blackrock Spire':'LBRS','Dire Maul':'DM','Scholomance':'Scholo','Stratholme':'Strat','Uldaman':'Ulda','Ragefire Chasm':'RFC','Wailing Caverns':'WC','Ruins of Lordaeron':'RoL','The Deadmines':'VC','The Stockade':'Stocks','The Hall of Thanes':'HoT',"Krol'dok Stronghold":"Krol'dok",'The Drowned City':'Drowned City','Alcaz Prison':'Alcaz','Blackmaw Hold':'Blackmaw',"The Shaper's Terrace":"Shaper's"}
 def title(c):
     zs=[short(z) for z in c['zones'] if z not in(('Stormwind City','Ironforge','Darnassus') if ALLY else ('Orgrimmar','Undercity','Thunder Bluff','Tirisfal Glades'))] or [short(z) for z in c['zones']]
     t=('%d %s'%(c['lo'],', '.join(zs[:3]))) if c['lo']>=c['hi'] else '%d-%d %s'%(c['lo'],c['hi'],', '.join(zs[:3]))
@@ -996,7 +996,7 @@ def rxp_steps(c):
             L+=['step','    +|cRXP_WARN_Dungeon: %s|r (suositus taso %d+, ryhmä). Seuraavat askeleet hakevat puuttuvat dungeon-questit, vievät sisäänkäynnille (%s) ja palauttavat questit. Etsi ryhmä jo matkalla. Jos et tee dungeonia, ohita nämä askeleet.'%(clean(nm),st['level'],zname(par))]
         elif t=='zone':
             zn,tx=trav_text(st)
-            L+=['step','    +Matkusta: %s. %s'%(zn,tx)] if st['area']==1 else ['step','    .zone %s >>Matkusta: %s. %s'%(zn,zn,tx)]
+            L+=['step','    +Matkusta: %s. %s'%(zn,tx)] if st['area']==1 else ['step','    .zone %s >>Matkusta: %s. %s'%('2548' if zn=='Riverglades' else zn,zn,tx)]
         elif t=='fly':
             L+=['step',goto(st['area'],st['pos']),'    .fly %s >>Lennä: %s'%(st['to'],st['to']),'    .target %s'%n(st['npc'],'name'),'    .zoneskip %s'%zname(st['toarea'])]
         elif t=='hs':

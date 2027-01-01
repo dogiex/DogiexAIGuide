@@ -1,4 +1,4 @@
-Dogiex's AI Guide: 1-60 (Forever) - Horde ja Alliance, kaikki rodut ja luokat - RestedXP Guides -lisäosa, WoW Forever (v4.44)
+Dogiex's AI Guide: 1-60 (Forever) - Horde ja Alliance, kaikki rodut ja luokat - RestedXP Guides -lisäosa, WoW Forever (v4.45)
 
 ASENNUS
 1. Asenna ilmainen RestedXP Guides -addon (Forever-versio). Poista vanha kansio RXPGuides_DogiexAIGuide ennen uuden
@@ -25,6 +25,8 @@ SISÄLTÖ
   käydään kun reitti kulkee ohi, hearthstone ja deathskip vievät takaisin kylään, haetuilla lentopaikoilla
   lennetään aina kun se säästää aikaa (myös saman alueen kylien välillä), ja questit, joiden juoksu
   maksaa enemmän kuin ne antavat XP:tä, jätetään pois.
+- Dungeonit tehdään suositustasolla (v4.45:stä alkaen), ja Foreverin uudet dungeonit ovat mukana. Lukujen nimet
+  muuttuivat: valitse päivityksen jälkeen tasoasi vastaava luku uudelleen.
 - Mukana dungeonit ja kaikki niiden questit, luokan class-questit, trainer-käynnit, lennot, hearthstone,
   myynti ja korjaus sekä luokan mukaiset ostokset (vesi/ruoka, Hunterille ammukset).
 - DEATHSKIP (tasot 1-15): "kuole ja herää Spirit Healerilla" säästää juoksun takaisin kylään. Askel näkyy vain

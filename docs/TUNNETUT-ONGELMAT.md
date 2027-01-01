@@ -9,7 +9,6 @@ Opasta ei ole pelitestattu kokonaisuutena. Quest-data tulee QuestieDB:n Forever-
 - **Toil and Trouble ja Felfire Burn, Cauldron Bubble** (v4.19): QuestieDB-datassa ketju vaatii nyt An Unlikely Source -questin, joka ei ole reitillä.
 - **Microcrystal Contamination** (Un'Goro, v4.19): alkaa datassa nyt raptorien pudottamasta esineestä, joten se ei ole oppaassa. Jos esine putoaa, voit tehdä questin itse.
 - **Noin 30 questia kummallekin factionille**: kohde on elite- tai rare-mob (esim. WANTED: Bruuz, Chol'aruk the Ravener) tai Foreverin uusi quest ilman sijaintitietoa (esim. Finding Warmth, Rime's Wrath, Important Heirlooms).
-- **An Alarming Request, Starving Arcane ja Heart of Disruption** (Alliance, Dalaran, v4.5): QuestieDB-datassa questin antajalta (Emissary Jacques) puuttuu faction-tieto, joten ne puuttuvat oppaasta.
 - **The Source of the Corruption** (Felwood/Mount Hyjal, Horde v4.8, Alliance v4.9): QuestieDB-datassa palauttaja Ketharas on vain Alliancelle ystävällinen ja nyt vain Mount Hyjalissa, joten quest puuttuu kummankin factionin oppaasta. Jos teet sen pelissä, kerro missä Ketharas on ja onnistuiko palautus.
 - **Ratsuquestit Your First Riding Wolf ja An Epic Ride** (Horde, v4.11): QuestieDB näyttää ne nyt vasta, kun hahmolla on Riding-taito, eikä opas opeta ratsastusta, joten ne puuttuvat oppaasta.
 - **22 questia**, joiden tavoite-esineelle datassa ei ole lähdettä (esim. Elixir of Agony, Coolant Heads Prevail), ja 3 maineeseen sidottua questia.
@@ -42,6 +41,10 @@ Opasta ei ole pelitestattu kokonaisuutena. Quest-data tulee QuestieDB:n Forever-
 - **Horde Trauma** (First Aid, Horde, v4.33) puuttuu Druidilta, Hunterilta, Paladinilta, Priestiltä, Roguelta ja Warriorilta. Se on vain ohjausquest: voit aloittaa Triagen suoraan Doctor Gregory Victorilta Hammerfallissa.
 
 ## Dungeonit
+- **Riverglades ja Krol'dok Stronghold** (v4.45): reittiä ei ole kokeiltu pelissä. Opas ohjaa alueelle kävellen Badlandsin eteläreunalta, koska lentoyhteyksiä ei tiedetä. Kerro, jos reitti ei toimi tai tiedät lentoyhteydet.
+- **More Valuable Than Gold** (Alcaz Prison, v4.45) päättyy Moonbrookin majataloon Westfalliin. Hordelle alue on Alliancen hallussa: ohita quest, jos et halua mennä sinne.
+- **Puuttuvat uusien dungeonien questit** (v4.45): Blackmaw Holdin maine- ja toistoquestit sekä The Shaper's Terracen Heart of Flesh, Heart of Stone.
+- **Liian matala taso** (v4.45): Trouble at the Docks, The Orb of Soran'ruk, Nostro's Compendium ja The Forging of Quel'Serrar voivat tulla vastaan hieman ennen vaatimustasoa. Jos questia ei voi ottaa, ohita askel ja palaa siihen tason noustua.
 - **Lost in the Thicket Things** (Alliance, Excavation Site, v4.13): askel sanoo "Tapa Ardin Grassman", mutta Ardin on ystävällinen NPC, joka pitää todennäköisesti vain löytää dungeonista. Älä yritä hyökätä häneen; quest palautetaan hänelle samassa paikassa.
 - **Test of Faith** (Horde, Thousand Needles, v4.7): QuestieDB-datassa ei ole enää hyppypaikan sijaintia, joten opas näyttää tehtävän tekstin Dorn Plainstalkerin luona. Hyppää lankuilta Thousand Needlesin reunalla ja palaa Dornin luo. Ketju jatkuu Scarlet Monasteryn Test of Lore -questiin.
 - **Craftsman's Writ: Truesilver Transformer** (Blackrock Depths, v4.7): QuestieDB merkitsi sen toistettavaksi päivittäiseksi questiksi, joten se ei ole enää oppaassa.

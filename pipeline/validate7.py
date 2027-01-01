@@ -7,8 +7,9 @@ GSK={"FIRSTAID","COOKING","FISHING","MINING","HERBALISM","SKINNING","ALCHEMY","B
 GRC={"ORC","TROLL","UNDEAD","TAUREN","SKYBORNE","HUMAN","DWARF","NIGHTELF","GNOME","WARRIOR","PALADIN","HUNTER","ROGUE","PRIEST","SHAMAN","MAGE","WARLOCK","DRUID","HORDE","ALLIANCE"}   # rodut: Guidelime Data/Data.lua D.races
 _tr=json.load(open(R+'/QuestieDB/data/Forever/conversion.json'))['geometry']['transforms']
 BND={t['ui_map_id']:t['target_bounds'] for t in _tr}
+BND.setdefault(2548,dict(left=-1891.666015625,right=-6741.666015625,top=-6466.666015625,bottom=-9700.0))   # Riverglades (pelistä luettu 1.1.2027)
 KAL={1411,1412,1413,1438,1439,1440,1441,1442,1443,1444,1445,1446,1447,1448,1449,1450,1451,1452,1454,1456,1457}
-zones=set(RXPMAP.values())|{'Zephras Isle'}
+zones=set(RXPMAP.values())|{'Zephras Isle','2548','Riverglades'}
 import os
 _fd=open(R+'/RXPGuides/DB/forever/flightData.lua').read().split('["Alliance"]')
 FPN={'Horde':re.findall(r'\["name"\] = "([^"]+)"',_fd[0]),'Alliance':re.findall(r'\["name"\] = "([^"]+)"',_fd[1])}

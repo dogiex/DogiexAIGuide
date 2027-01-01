@@ -93,6 +93,7 @@ DUNGEON=[(22,27,'Shadowfang Keep'),(27,33,'Razorfen Kraul'),(30,37,'Scarlet Mona
  (41,47,'Uldaman'),(44,50,"Zul'Farrak"),(46,52,'Maraudon'),(50,55,'Sunken Temple'),(52,60,'Blackrock Depths')]
 ZKEY={v:k for k,v in Z.items()}
 TB_={t['area_id']:t for t in json.load(open(R+'/QuestieDB/data/Forever/conversion.json'))['geometry']['transforms']}
+if 16591 not in TB_: TB_[16591]=dict(area_id=16591,ui_map_id=2548,map_id=0,target_bounds=dict(left=-1891.666015625,right=-6741.666015625,top=-6466.666015625,bottom=-9700.0))
 def clean(t):
     t=str(t).replace('--','-').replace('<<','<').replace('>>','>').replace('|','/').replace(']]',']').strip()
     return t

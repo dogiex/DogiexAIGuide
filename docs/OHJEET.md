@@ -105,7 +105,16 @@ Selkeät kriteerit tarkoittavat, että voit itse todeta onko asia hoidettu. "Lai
 - Tekstit kirjoitetaan virallisten oppaiden tyylillä: värikoodit (`|cRXP_WARN_`, `|cRXP_BUY_`, `|cRXP_FRIENDLY_`), esinekuvake `|T<icon>:0|t[Nimi]` ja `.target`.
 - Erilliset ammattien levutusoppaat (`#group +...`) ovat eri asia, ja niistä sovitaan erikseen.
 
-## 10. Dokumenttien ylläpito
+## 10. Dungeonit oppaassa (käyttäjän sääntö 1.1.2027)
+
+**Kaikkien dungeonien questit tehdään levutuksen yhteydessä, oikealla tasolla.**
+
+- Dungeoniin mennään sen suositustasolla tai vähintään minimitasolla, ei vasta useita tasoja myöhemmin. Yksikään dungeon-quest ei saa jäädä pois ilman datasta löytyvää perustetta.
+- Mukaan kuuluvat myös Foreverin uudet dungeonit ja niiden esiquestit, vaikka ne olisivat uudella alueella.
+- Tarkista jokaisesta dungeon-questista vaatimustaso, esiquestit ja ketju ennen järjestyksen muuttamista.
+- Kun reittiä muutetaan, näytä käyttäjälle tulotasot ja aikavaikutus ennen julkaisua.
+
+## 11. Dokumenttien ylläpito
 
 - Nämä ohjeet ja `docs/PELIN-PERUSTIEDOT.md` ovat repossa, koska ajoitettu päivitystehtävä lukee ja päivittää ne samasta paikasta kuin oppaan. Claude.ai-projektin vanhat dokumentit eivät ole enää ajantasaisia.
 - Kun oppaan tila muuttuu (versio, QuestieDB-commit, päätökset, avoimet ja korjatut asiat), päivitä `docs/PELIN-PERUSTIEDOT.md` samassa commitissa kuin muutos.

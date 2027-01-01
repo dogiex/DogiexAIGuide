@@ -36,6 +36,7 @@ Lataa uusin julkaisu (Releases) ja pura zip kansioon `World of Warcraft\_forever
 
 ## Sisältö
 - Tasot 1-60, dungeonit ja kaikki niiden questit pääreitillä, luokan class-questit, trainer-käynnit, lennot, hearthstone, deathskip (tasot 1-15), myynti, korjaus ja ostokset.
+- Dungeonit tehdään suositustasolla, ja mukana ovat myös Foreverin uudet dungeonit (The Drowned City, Krol'dok Stronghold, Alcaz Prison, Blackmaw Hold, The Shaper's Terrace).
 - Kaikki 12 ammattia ehdollisina askeleina: ne näkyvät vain, jos olet opetellut ammatin.
 - Molemmat versiot ovat kokonaan omaa reittiä ja suomeksi (v2.0:sta alkaen myös RestedXP-versio; aiemmin sen tasot 1-22 olivat RestedXP:n ilmaista reittiä). Reitti on optimoitu ylimääräisen juoksemisen välttämiseksi.
 

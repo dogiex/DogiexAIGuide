@@ -2,7 +2,7 @@ import sys,json,glob,collections
 from r3 import *
 from r3out import PRUNE_K
 f=sys.argv[1]; rows=json.load(open(f))['rows']
-vis=PRE[3:]+main_visits()
+vis=main_visits()
 res=[]
 cur=12; LV=[]
 for v in vis:

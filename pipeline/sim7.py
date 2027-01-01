@@ -24,7 +24,6 @@ for _z,(_rs,_vs) in STARTS.items():
     for _k,_v in enumerate(_vs):
         if _v.get('box'):
             _vs.insert(_k+1,dict(name=_v['name'],zones=list(_v['zones']),box=_v['box'],min=6,lvl6=True)); break
-def pre_main(): return PRE[3:]
 def tagname(c): return '%s (%s)'%(c['title'],CT)
 def chains_cov(s,d0):
     out={}
@@ -77,7 +76,7 @@ elif mode=='glmain':
     anyst=set.union(*dsets)   # raportointiin: rodun oma aloitus tekee nämä (kattavuusluku ei näytä niitä vajaina)
     # Alliance: aloituksissa haetut lentoreitit tunnetaan pääreitin alussa (kaikkien aloitusten yhteiset)
     kfp=set.intersection(*[set(json.load(open('%s/%s_glstart_%s.json'%(OUTD,CLASSNAME,z))).get('fps',[])) for z in starts]) if ALLY else set()
-    s,vis2,ch=route(pre_main()+main_visits(),12,base,kfp,BOUNDS)
+    s,vis2,ch=route(main_visits(),12,base,kfp,BOUNDS)
     e=check_ir(ch,base,'GLM')
     if os.environ.get('STEPDUMP'): json.dump([dict(t=st['type'],q=st.get('q'),loc=st.get('loc'),lv=st.get('level'),v=(dict(name=st['v']['name'],chainb=bool(st['v'].get('chainb')),cblock=bool(st['v'].get('cblock')),block=st['v'].get('block')) if st['type']=='visit' else None)) for st in s.steps],open(os.environ['STEPDUMP'],'w'),default=list)
     # v4.0-analyysi: ketjukierrosten (chainb) juoksu ja palautukset

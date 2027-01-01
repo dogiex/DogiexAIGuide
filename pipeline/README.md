@@ -61,11 +61,24 @@ Tämä kansio sisältää kaiken, millä opas rakennetaan uudelleen tyhjästä y
 
 ## Alliance (julkaistu v3.0:ssa, 16.11.2026; kehitys alkoi 13.11.2026)
 - Faction valitaan ympäristömuuttujalla `WOW_FACTION=Alliance` (oletus Horde). `runall_ally.sh` asettaa sen itse.
-- Alliance-kohtaiset osat: `faction.py`, `visits_a.py` (22-60-aluejärjestys), sim7.py `STARTS` (NORTHSHIRE, COLDRIDGE, SHADOWGLEN, ZEPHRAS), r3.py `PRE`, `CITY`, `START_OF`, gen.py `FP`/`TRAVEL`, r3out.py `RACE_TOK`/`NEAR`, elig.py Alliance-dungeonit (Deadmines, Stockade, Hall of Thanes) ja `friendly()`.
+- Alliance-kohtaiset osat: `faction.py`, `visits_a.py` (aluejärjestys tasolta 12), sim7.py `STARTS` (NORTHSHIRE, COLDRIDGE, SHADOWGLEN, ZEPHRAS), r3.py `CITY`, `START_OF`, gen.py `FP`/`TRAVEL`, r3out.py `RACE_TOK`/`NEAR`, elig.py Alliance-dungeonit (Deadmines, Stockade, Hall of Thanes) ja `friendly()`.
 - Alliance-ajot kirjoittavat kansioon `parts_alliance/` (sim7.py `OUTD`), joten ne eivät korvaa Horden osia `parts/`-kansiossa.
 - Rotu/luokkayhdistelmät ovat `runall.sh`/`runall_ally.sh`:ssa ja `assemble7.py`:n `FAC`-taulukossa (pidä samoina; myös `timesim.py`:n `HORDE_RC`/`ALLY_RC`).
 - v3.0:aan asti Alliance oli erillinen testiaddon `pilot/` (`pilot_ally.py`); molemmat poistettu, Alliance kootaan nyt `assemble7.py`:llä samoihin addoneihin.
 - Kokeiluajo yhdelle factionille: `ASM_FACTIONS=Alliance ASM_PA=<osat> ASM_OUT=<kansio> ASM_CLS=WARRIOR python3 assemble7.py`; aikavertailu `python3 -I timesim.py oppaat VANHA UUSI 60 Alliance` (vaatii `WOW_FACTION=Alliance WOW_RACES=Human`).
+
+## Dungeonit suositustasolla (v4.45, käyttäjän päätökset 1.1.2027)
+- Sääntö: kaikkien dungeonien questit haetaan levutuksen yhteydessä, ja hahmo on dungeoniin mennessä sen suositustasolla tai vähintään minimitasolla.
+- Aluejärjestys tasolta 12 on kokonaan tiedostoissa `visits.py` (Horde) ja `visits_a.py` (Alliance), yhteinen kaikille luokille. `V(...)` = aluekäynti, `D(avain, alaraja)` = dungeon-käynti (r3.py `main_visits` muuttaa sen `B()`-käynniksi). Alaraja on vain lattia: dungeoniin mennään vasta, kun listan aiemmat käynnit on tehty, joten tulotaso säädetään dungeonin paikalla listassa. Ennen v4.45:tä järjestys oli jaettu r3.py:n `PRE`-listaan ja lisäyksiin `main_visits`-funktiossa, ja dungeonit jäivät aiempien alueiden taakse (esim. Gnomeregan 39, City of Dalaran 39).
+- Tarkistus: `WOW_FACTION=Horde WOW_CLASS=WARLOCK WOW_RACES=Orc python3 dungeontasot.py VANHA_RXP_KANSIO UUSI_RXP_KANSIO` tulostaa ajan, dungeonien tulotasot ja dungeon-questit, jotka tulisivat vastaan alle vaatimustason. Se lisää jokaisesta dungeonista 0,45 tasoa tappo-XP:tä; `timesim.py` ei laske sitä ja rankaisee siksi aikaisia dungeoneja. Aja, kun järjestystä muutetaan.
+- Quest, jonka esineet putoavat eri dungeoneista (r3.py `MULTID`: quest -> muut dungeonit, joiden käynnillä se on mukana): The Orb of Soran'ruk 1740 (Blackfathom Deeps ja Shadowfang Keep) ja Priestin Just Compensation 84174/84167 (Blackrock Spire ja Stratholme). Dungeonissa oleva tavoite tehdään vain kyseisen dungeonin käynnillä; myös class-kierros jättää sen dungeon-käynnille.
+- Tarkistus: `WOW_FACTION=Horde WOW_CLASS=WARRIOR python3 dungeonkohteet.py RXP_KANSIO` (sama Alliancelle, noin 10 s) käy läpi kaikkien luokkien dungeon-askeleet ja listaa kohteet, joiden kaikki lähteet ovat muissa dungeoneissa. Tuloksen pitää olla 0; uusi löydös lisätään `MULTID`:iin.
+- Foreverin uudet dungeonit (elig.py `_DT`): The Drowned City 16550, Krol'dok Stronghold 16842, Alcaz Prison 16620, Blackmaw Hold 16554 ja The Shaper's Terrace 16667. Uusi dungeon pitää lisätä `_DT`-tauluun, r3.py:n `Z`-tauluun ja molempiin aluejärjestyksiin; muuten sen questit jäävät hiljaa pois.
+- Questit, jotka tehdään dungeonissa mutta joiden `zoneOrSort` on muu alue: r3.py `QD`-lisäys (959, 6981, 1051, 1394, 94974, 96078, 5511).
+- Riverglades (alue 16591, uiMap 2548): QuestieDB:n `conversion.json`:ssa ei ole sen rajoja, joten ne ovat gen.py:ssä (`TB_`) ja validate7.py:ssä (`BND`). Käyttäjä luki ne pelistä 1.1.2027. RXPGuides ei tunne alueen nimeä, joten RestedXP-askel käyttää numeroa (`.zone 2548`).
+- Puuttuva faction-tieto (elig.py `FRIEND`): NPC:t, joilta QuestieDB:stä puuttuu `friendlyToFaction`, vaikka ne antavat tai ottavat dungeon-questeja. Poista NPC listasta, kun QuestieDB korjaa datan.
+- Bring Me His Head 94768 odottaa Rise Up! 95432:n palautusta (r3.py): pelaajan havainto, jota QuestieDB ei listaa.
+- Dungeon-questien vaatimukset, esiquestit ja ketjut voi tarkistaa DungeonJournal-addonista (ExehnTV, All Rights Reserved). Käytä sitä vain tarkistamiseen: sisältöä ei kopioida repoon.
 
 ## Reitin optimointi (v2.0, käyttäjän päätös 15.11.2026)
 Tavoite: mahdollisimman vähän ylimääräistä juoksemista. Kaikki koskevat sekä Guidelime- että RestedXP-opasta (sama reitti) ja molempia factioneita.

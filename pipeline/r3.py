@@ -4,12 +4,15 @@ from engine import *
 from plan import Z, V
 from gen import FP, KNOWN_FP, TRAVEL, TB_, clean
 from build import TIPS, TRAINER
-import visits as _v
 KF=1.5; W=8
 Z.update(ZEPHRAS=16593,GNOMER=721,DUNMOROGH=1,LBRS=1583,DME=2557,SCHOLO=2057,STRAT=2017,RFC=2437,WC=718,ROL=16611,COD=16544,ES=16732,WETLANDS=11)
+Z.update(KROL=16842,DROWNED=16550,ALCAZ=16620,BLACKMAW=16554,SHAPER=16667)
+import visits as _v
 ZKEY={v:k for k,v in Z.items()}
 if not ALLY: TRAVEL.update(ZEPHRAS="Zephras Isle (Skyborne-aloitusalue)",TIRISFAL="Undercityn ulkopuolelle Tirisfal Gladesiin",DUNMOROGH="Horde: Booty Bayn Scooty-teleportilla Gnomereganiin (quest Chief Engineer Scooty)",WETLANDS="Hammerfallista etelään Thandol Spanin yli Wetlandsiin",DUROTAR="Orgrimmarin portista ulos Durotariin",MULGORE="Thunder Bluffista alas Mulgoreen",
  MOONGLADE="Felwoodin pohjoispäästä Timbermaw Holdin kautta Moongladeen")
+TRAVEL.update(RIVER="Badlandsin eteläreunalta (noin 55, 93) etelään Rivergladesiin. "+("Alliancen Farhold Keep on alueen etelälaidalla (61, 82)" if ALLY else "Horden kylä Rog'mar on alueen keskellä (58, 45)"))
+if not ALLY: TRAVEL.update(WESTFALL="Stranglethorn Valesta pohjoiseen Duskwoodiin ja siitä länteen Westfalliin. Alue on Alliancen hallussa, vältä Sentinel Hilliä")
 ALLOUT=[a for k,a in Z.items() if a not in DUNG]
 CITY={Z['SW'],Z['IF'],Z['DARN']} if ALLY else {Z['ORG'],Z['UC'],Z['TB']}
 # ---------- dungeon quest classification ----------
@@ -77,14 +80,22 @@ for _q in Q:
         if zo<0 and zo!=CLASS_SORT: continue
         d=dungeon_of(_q)
         if d: QD[_q]=d
+if 94768 in Q: Q[94768]['12']=[94745,94748,95432]   # Bring Me His Head: pelaajan havainnon mukaan vaatii myös Rise Up! -questin (QuestieDB ei listaa sitä); se tehdään samassa paikassa joka tapauksessa
+for _q,_d in {959:718,6981:718,1051:796,1394:796,94974:16842,96078:16550,5511:2057}.items():   # v4.45: dungeonissa tehtävät questit, joiden zoneOrSort on muu alue
+    if elig_d(_q): QD[_q]=_d
 DQ=collections.defaultdict(set)
 for _q,d in QD.items(): DQ[d].add(_q)
+# v4.45: dungeon-quest, jonka jokin esine putoaa vain toisessa dungeonissa: The Orb of Soran'ruk 1740 (Blackfathom Deeps ja Shadowfang Keep).
+# quest -> muut dungeonit, joiden käynnillä se on mukana (questin oma dungeon on QD). Alliance ottaa sen jo Wailing Cavernsin käynnillä, koska antaja on Barrensissa.
+def src_dung(ob): return {z for k,i in obj_sources(ob) for z in spawns_of(k,i)}
+# Priestin Just Compensation: vyö Blackrock Spirestä, hansikkaat Stratholmesta.
+MULTID={x:e for x,e in {1740:(209,718) if ALLY else (209,),84174:(2017,),84167:(2017,)}.items() if x in QD}
 def ancestors(qs,done=()):
     anc=set()
     def up(x,depth=0):
         for key in('preQuestSingle','preQuestGroup'):
             for p in aslist(q(x,key)) if q(x,key) else []:
-                if p in Q and p not in anc and p not in done and depth<10: anc.add(p); up(p,depth+1)
+                if p in Q and p not in anc and p not in done and depth<30: anc.add(p); up(p,depth+1)
     for x in qs: up(x)
     return anc
 # QuestieDB poisti tavoitteen (triggerEnd = {}) dungeon-questin esiquestilta, jonka antaja ja palauttaja on sama NPC (Test of Faith 1149, QuestieDB 1983fd1):
@@ -236,7 +247,8 @@ class Sim3(Sim):
                 if not d: return None
                 nm=[]
                 if ob['type']=='item' and ob['ids'][0] in I: nm=[]
-                loc=(d,DUNG[d][3],1,[('npc',n(i,'name')) for k,i in obj_sources(ob) if k=='npc'][:3],None)
+                sd=src_dung(ob) if qid in MULTID else (); e=next(iter(sd)) if len(sd)==1 and next(iter(sd)) in DUNG else d   # v4.45: esine voi olla eri dungeonissa kuin questin muut tavoitteet
+                loc=(e,DUNG[e][3],1,[('npc',n(i,'name')) for k,i in obj_sources(ob) if k=='npc'][:3],None)
             obs.append(dict(idx=idx,ob=ob,loc=loc,done=False))
         if not obs and st[:2]==fi[:2] and ((qid in CLASSQ and not d) or qid in DQ_NOOBJ):
             tx=(aslist(q(qid,'objectivesText')) or [''])[0] or 'Suorita questin tavoite'
@@ -269,7 +281,7 @@ class Sim3(Sim):
         if (q(qid,'requiredLevel') or 1)>s.L or not s.prereq_ok(qid) or len(s.log)>=40: return None
         if d:
             vb=s.next_block(vi,d)
-            if vb is None or vb-vi>W: return None
+            if vb is None or (vb-vi>W and v.get('block') not in MULTID.get(qid,())): return None
             pend=[y for y in BREAD.get(qid,()) if y in s.elig and y not in s.done and y not in s.skip and y not in s.nobread]
             if pend:
                 if only is None: return None
@@ -333,7 +345,9 @@ class Sim3(Sim):
                     if d and s.defer_ok(vi,v,qid,p): continue   # v2.0: palautus myöhemmällä käynnillä, ei erillistä reissua
                     c.append(('turnin',qid,None,p['fin'][2],p['fin'][3]))
                 else:
-                    for o_ in rem: c.append(('obj',qid,o_,o_['loc'][0],near_spot(o_['loc'],s.zone,s.pos)))
+                    for o_ in rem:
+                        if o_['loc'][0] in DUNG and o_['loc'][0]!=d: continue   # v4.45: toisen dungeonin tavoite tehdään sen omalla käynnillä
+                        c.append(('obj',qid,o_,o_['loc'][0],near_spot(o_['loc'],s.zone,s.pos)))
             for qid in only:
                 p=s.can_accept(qid,vi)
                 if p: c.append(('accept',qid,p,p['start'][2],p['start'][3]))
@@ -364,35 +378,10 @@ class Sim3(Sim):
         L1=s.L+s.xp/xp_to_level(s.L) if s.L<60 else 60
         s.report.append((vi,('D:' if d else 'C:')+v['name'],round(L0,2),round(L1,2),sum(1 for st in s.steps[n0:] if st['type']=='turnin'),len(s.log),0))
 def B(key,mn):
-    d=Z[key]; return dict(name=DUNG[d][1],zones=[d]+ALLOUT,block=d,only=DQ[d]|ANC.get(d,set()),min=mn,dungeon=True)
+    d=Z[key]; return dict(name=DUNG[d][1],zones=[d]+ALLOUT,block=d,only=DQ[d]|ANC.get(d,set())|{x for x,e in MULTID.items() if d in e},min=mn,dungeon=True)
 def main_visits():
-    out=[]
-    for v in _v.VISITS:
-        if v.get('dungeon'): out.append(B(ZKEY[v['zones'][0]],v['min'])); continue
-        out.append(v)
-        if ALLY: continue
-        if v['name']=='Stranglethorn' and v.get('min')==32: out.append(B('GNOMER',32))
-        if v['name']=='Arathi' and v.get('min')==30: out.append(B('ES',31))
-        if v['name']=='Hillsbrad' and v.get('min')==33: out.append(B('COD',33))
-        if v['name']=='Blackrock Depths' and v.get('min')==56: pass
-    i=[k for k,v in enumerate(out) if v.get('block')==Z['BRD']][-1]
-    out.insert(i+1,B('LBRS',57))
-    out+= [B('DME',58),B('SCHOLO',58),B('STRAT',58)]
-    # v4.41: Tier 0.5 -ketju voi palata Blackrock Spireen vasta Stratholmen questin jälkeen (Rogue: 84152 Stratholme -> 84168/84175 LBRS -> 8945 Stratholme)
-    for x,ed in ((Z['LBRS'],Z['STRAT']),(Z['STRAT'],Z['LBRS'])):
-        if not any(a in DQ[ed] and elig_d(a) for a in ancestors(DQ[x])): break
-        out.append(B('LBRS' if x==Z['LBRS'] else 'STRAT',58))
-    return out
-PRE=[V('Durotar','DUROTAR',maxq=8),V('Orgrimmar','ORG',maxq=10),V('Durotar','DUROTAR',maxq=12),V('Barrens','BARRENS',min=10,maxq=14),V('Orgrimmar','ORG',maxq=15),
- B('RFC',14),V('Barrens','BARRENS',maxq=17),V('Stonetalon','STONETALON',maxq=18),B('WC',18),V('Barrens','BARRENS',maxq=20),V('Thunder Bluff','TB',maxq=22),
- B('ROL',19),V('Ashenvale','ASHENVALE',maxq=23),V('Barrens','BARRENS',maxq=24),V('Stonetalon','STONETALON',maxq=25),V('Orgrimmar','ORG',maxq=25)]
-if ALLY:
-    # Alliance 12-25 (Guidelime-pääreitin alku; aloitukset sim7.py:n STARTS). PRE[3:] = pre_main()
-    PRE=[V('Elwynn','ELWYNN',maxq=8),V('Stormwind','SW',maxq=10),V('Elwynn','ELWYNN',maxq=12),
-     V('Westfall','WESTFALL',min=11,maxq=15),V('Loch Modan','LOCH',maxq=15),V('Ironforge','IF',maxq=16),B('HOT',17),
-     V('Westfall','WESTFALL',maxq=17),V('Stormwind','SW',maxq=18),V('Redridge','REDRIDGE',maxq=18),B('VC',18),
-     V('Darkshore','DARKSHORE',maxq=19),V('Redridge','REDRIDGE',maxq=21),B('ROL',19),V('Wetlands','WETLANDS',maxq=22),
-     V('Darkshore','DARKSHORE',maxq=22),V('Ashenvale','ASHENVALE',maxq=23),V('Duskwood','DUSKWOOD',maxq=24),V('Stormwind','SW',maxq=25)]
+    """v4.45: koko järjestys tasolta 12 (visits.py / visits_a.py); merkkijono dungeon-kentässä = dungeon-käynti B()"""
+    return [B(v['dungeon'],v['min']) if isinstance(v.get('dungeon'),str) else v for v in _v.VISITS]
 PRUNE_SKIP=set()   # v2.0 (ehdotus C): aika–XP-suhteeltaan heikot questit, r3out.py route()
 NODEFER=set()   # v2.0: dungeon-questit, joiden siirretty palautus jäi tekemättä (myöhempi käynti karsiutui) -> palautus dungeon-käynnillä
 def pruned(vis,level,done):
