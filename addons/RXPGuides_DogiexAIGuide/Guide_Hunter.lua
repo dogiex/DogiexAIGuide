@@ -3040,8 +3040,6 @@ step << Tauren
     .turnin 6065 >>Palauta: The Hunter's Path
     .target Yaw Sharpmane
 step
-    .xp 10 >>Tavoitetaso 10 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
-step
     .zone The Barrens >>Matkusta: The Barrens. Lennä Camp Taurajoon tai Crossroadsiin (The Barrens)
 step
     .goto 1413/1,-2595.75,-437.35
@@ -6980,8 +6978,6 @@ step
     .turnin 98823 >>Palauta: Earthen Echo
     .target Muln Earthfury
 step
-    .xp 28 >>Tavoitetaso 28 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
-step
     .zone Undercity >>Matkusta: Undercity. Vaihda mannerta zeppeliinillä (Orgrimmar - Undercity / Grom'gol) ja lennä perille. Undercity: zeppeliini Orgrimmarin edustalta tai lento Tarren Millistä / Hammerfallista
 step
     .goto 1458/0,266.39,1567.11
@@ -7254,8 +7250,6 @@ step
     >>Puhu: |cRXP_FRIENDLY_Melisara|r
     .turnin 96986 >>Palauta: The Grave Knight
     .target Melisara
-step
-    .xp 30 >>Tavoitetaso 30 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
     .goto 1424/0,-935.25,-24.75
     .vendor >>Myy harmaat roinat (Kayren Soothallow)
@@ -7796,8 +7790,6 @@ step
     .turnin 1431 >>Palauta: Alliance Relations
     .accept 1432 >>Ota: Alliance Relations
     .target Keldran
-step
-    .xp 32 >>Tavoitetaso 32 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
     .goto 1454/1,-4097.74,1580.08
     .vendor >>Myy harmaat roinat ja korjaa varusteet (Ukra'nor)
@@ -8767,8 +8759,6 @@ step
     .turnin 96774 >>Palauta: Ancient Gurubashi Idol
     .target Mazu'kon
 step
-    .xp 30 >>Tavoitetaso 30 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
-step
     .goto 1456/1,26.10,-1196.73
     .fly Freewind Post >>Lennä: Freewind Post
     .target Tal
@@ -8858,8 +8848,6 @@ step
     .isOnQuest 1107
     .turnin 1107 >>Palauta: Encrusted Tail Fins
     .target Wizzle Brassbolts
-step
-    .xp 31 >>Tavoitetaso 31 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
     .goto 1441/1,-2419.49,-5407.23
     .fly Sun Rock Retreat >>Lennä: Sun Rock Retreat
@@ -9438,8 +9426,6 @@ step << Orc
     .turnin 97194 >>Palauta: Learning to Ride
     .target Ogunaro Wolfrunner
 step
-    .xp 38 >>Tavoitetaso 38 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
-step
     .zone Undercity >>Matkusta: Undercity. Vaihda mannerta zeppeliinillä (Orgrimmar - Undercity / Grom'gol) ja lennä perille. Undercity: zeppeliini Orgrimmarin edustalta tai lento Tarren Millistä / Hammerfallista
 step
     .goto 1458/0,266.39,1567.11
@@ -9833,8 +9819,6 @@ step
     >>Puhu: |cRXP_FRIENDLY_Jarkal Mossmeld|r
     .turnin 2341 >>Palauta: Necklace Recovery, Take 3
     .target Jarkal Mossmeld
-step
-    .xp 38 >>Tavoitetaso 38 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
     .zone 2548 >>Matkusta: Riverglades. Badlandsin eteläreunalta (noin 55, 93) etelään Rivergladesiin. Horden kylä Rog'mar on alueen keskellä (58, 45)
 step
@@ -10689,8 +10673,6 @@ step
     .turnin 95433 >>Palauta: Death to the Executioner
     .target Clugfist
 step
-    .xp 37 >>Tavoitetaso 37 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
-step
     .zone Badlands >>Matkusta: Badlands. Lähin haettu lentopaikka on täällä: kulje maata pitkin lentomestarin luo (Gorrik)
 step
     .goto 1418/0,-2178.42,-6632.18
@@ -11090,8 +11072,6 @@ step
     .turnin 613 >>Palauta: Cracking Maury's Foot
     .target "Sea Wolf" MacKinley
 step
-    .xp 33 >>Tavoitetaso 33 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
-step
     .goto 1434/0,468.54,-14467.86
     .vendor >>Myy harmaat roinat (Jutak)
     .target Jutak
@@ -11299,8 +11279,6 @@ step
     .turnin 521 >>Palauta: The Crown of Will
     .target Sharlindra
 step
-    .xp 35 >>Tavoitetaso 35 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
-step
     .zone Orgrimmar >>Matkusta: Orgrimmar. Vaihda mannerta zeppeliinillä (Orgrimmar - Undercity / Grom'gol) ja lennä perille. Orgrimmar: lento (Kalimdor) tai zeppeliini Undercitystä / Grom'golista
 step
     .goto 1454/1,-4313.46,1676.24
@@ -11450,8 +11428,6 @@ step
     .isOnQuest 1173
     .turnin 1173 >>Palauta: Challenge Overlord Mok'Morokk
     .target Draz'Zilb
-step
-    .xp 42 >>Tavoitetaso 42 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
     .hs >>Hearthstone: Innkeeper Thulbek
     .cooldown item,6948,>0
@@ -12066,8 +12042,6 @@ step
     .turnin 96775 >>Palauta: Zum'rah's Head
     .target Mazu'kon
 step
-    .xp 38 >>Tavoitetaso 38 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
-step
     .zone Swamp of Sorrows >>Matkusta: Swamp of Sorrows. Vaihda mannerta zeppeliinillä (Orgrimmar - Undercity / Grom'gol). Lennä Stonardiin. Ensimmäisellä kerralla: Grom'golista pohjoiseen Duskwoodiin, Deadwind Passin läpi itään Swamp of Sorrowsiin
 step
     .goto 1435/0,-3279.65,-10459.28
@@ -12294,8 +12268,6 @@ step
     >>Puhu: |cRXP_FRIENDLY_Arch Druid Hamuul Runetotem|r
     .turnin 3762 >>Palauta: Assisting Arch Druid Runetotem
     .target Arch Druid Hamuul Runetotem
-step
-    .xp 43 >>Tavoitetaso 43 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
     .goto 1456/1,26.10,-1196.73
     .fly Freewind Post >>Lennä: Freewind Post
@@ -13174,8 +13146,6 @@ step
     .turnin 3127 >>Palauta: Mountain Giant Muisek
     .target Witch Doctor Uzer'i
 step
-    .xp 44 >>Tavoitetaso 44 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
-step
     .zone Undercity >>Matkusta: Undercity. Vaihda mannerta zeppeliinillä (Orgrimmar - Undercity / Grom'gol) ja lennä perille. Undercity: zeppeliini Orgrimmarin edustalta tai lento Tarren Millistä / Hammerfallista
 step
     .goto 1458/0,266.39,1567.11
@@ -13727,8 +13697,6 @@ step
     .turnin 8232 >>Palauta: The Green Drake
     .target Ogtinc
 step
-    .xp 46 >>Tavoitetaso 46 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
-step
     .zone Stranglethorn Vale >>Matkusta: Stranglethorn Vale. Vaihda mannerta zeppeliinillä (Orgrimmar - Undercity / Grom'gol) ja lennä perille. Zeppeliini Orgrimmarin edustalta Grom'gol Base Campiin (Stranglethorn Vale)
 step
     .goto 1434/0,144.37,-12417.35
@@ -13817,8 +13785,6 @@ step
     .turnin 7729 >>Palauta: JOB OPPORTUNITY: Culling the Competition
     .turnin 7728 >>Palauta: STOLEN: Smithing Tuyere and Lookout's Spyglass
     .target Taskmaster Scrange
-step
-    .xp 46 >>Tavoitetaso 46 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
     .zone Orgrimmar >>Matkusta: Orgrimmar. Vaihda mannerta zeppeliinillä (Orgrimmar - Undercity / Grom'gol) ja lennä perille. Orgrimmar: lento (Kalimdor) tai zeppeliini Undercitystä / Grom'golista
 step
@@ -13929,8 +13895,6 @@ step
     >>Puhu: |cRXP_FRIENDLY_Apothecary Zinge|r
     .turnin 864 >>Palauta: Return to Apothecary Zinge
     .target Apothecary Zinge
-step
-    .xp 47 >>Tavoitetaso 47 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
     .goto 1458/0,377.10,1399.98
     .vendor >>Myy harmaat roinat (Algernon)
@@ -14523,8 +14487,6 @@ step
     .turnin 91548 >>Palauta: Vek'zol
     .target Zevrost
 step
-    .xp 52 >>Tavoitetaso 52 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
-step
     .zone Western Plaguelands >>Matkusta: Western Plaguelands. Vaihda mannerta zeppeliinillä (Orgrimmar - Undercity / Grom'gol) ja lennä perille. Undercitystä itään Tirisfalin läpi Bulwarkiin ja Western Plaguelandsiin
 step
     .goto 1422/0,-1281.83,1451.73
@@ -14681,8 +14643,6 @@ step
     .isOnQuest 6025
     .turnin 6025 >>Palauta: Unfinished Business
     .target Kirsta Deepshadow
-step
-    .xp 52 >>Tavoitetaso 52 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
     .zone Hillsbrad Foothills >>Matkusta: Hillsbrad Foothills. Lähin haettu lentopaikka on täällä: kulje maata pitkin lentomestarin luo (Zarise)
 step
@@ -15302,8 +15262,6 @@ RXPGuides.RegisterGuide([[
 #next 59-60 Felwood, Barrens, Azshara + Blackmaw (Hunter)
 
 step
-    .xp 50 >>Tavoitetaso 50 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
-step
     .zone Orgrimmar >>Matkusta: Orgrimmar. Vaihda mannerta zeppeliinillä (Orgrimmar - Undercity / Grom'gol) ja lennä perille. Orgrimmar: lento (Kalimdor) tai zeppeliini Undercitystä / Grom'golista
 step
     .goto 1454/1,-4313.46,1676.24
@@ -15627,8 +15585,6 @@ step
     >>Puhu: |cRXP_FRIENDLY_Tran'rek|r
     .turnin 4504 >>Palauta: Super Sticky
     .target Tran'rek
-step
-    .xp 51 >>Tavoitetaso 51 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
     .goto 1446/1,-3779.15,-7045.24
     .fly Splintertree Post >>Lennä: Splintertree Post
@@ -16463,8 +16419,6 @@ step
     .turnin 4743 >>Palauta: Seal of Ascension
     .target Scarshield Infiltrator
 step
-    .xp 54 >>Tavoitetaso 54 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
-step
     .zone Orgrimmar >>Matkusta: Orgrimmar. Vaihda mannerta zeppeliinillä (Orgrimmar - Undercity / Grom'gol) ja lennä perille. Orgrimmar: lento (Kalimdor) tai zeppeliini Undercitystä / Grom'golista
 step
     .goto 1454/1,-4313.46,1676.24
@@ -16697,8 +16651,6 @@ step
     .turnin 6029 >>Palauta: The Everlook Report
     .target Argent Officer Garush
 step
-    .xp 55 >>Tavoitetaso 55 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
-step
     .zone Western Plaguelands >>Matkusta: Western Plaguelands. Undercitystä itään Tirisfalin läpi Bulwarkiin ja Western Plaguelandsiin
 step
     .goto 1422/0,-1234.53,1818.67
@@ -16714,8 +16666,6 @@ step
     >>Puhu: |cRXP_FRIENDLY_Eva Sarkhoff|r
     .accept 5382 >>Ota: Doctor Theolen Krastinov, the Butcher
     .target Eva Sarkhoff
-step
-    .xp 55 >>Tavoitetaso 55 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
     .zone Eastern Plaguelands >>Matkusta: Eastern Plaguelands. Western Plaguelandsin läpi itään Eastern Plaguelandsiin. Light's Hope Chapel on itäosassa
 step
@@ -17729,8 +17679,6 @@ step
     .turnin 4810 >>Palauta: Return to Tinkee
     .target Tinkee Steamboil
 step
-    .xp 56 >>Tavoitetaso 56 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
-step
     .zone Orgrimmar >>Matkusta: Orgrimmar. Vaihda mannerta zeppeliinillä (Orgrimmar - Undercity / Grom'gol) ja lennä perille. Orgrimmar: lento (Kalimdor) tai zeppeliini Undercitystä / Grom'golista
 step
     .goto 1454/1,-4313.46,1676.24
@@ -18016,8 +17964,6 @@ step
     .isOnQuest 105
     .turnin 105 >>Palauta: Alas, Andorhal
     .target High Executor Derrington
-step
-    .xp 58 >>Tavoitetaso 58 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
     .zone Western Plaguelands >>Matkusta: Western Plaguelands. Undercitystä itään Tirisfalin läpi Bulwarkiin ja Western Plaguelandsiin
 step

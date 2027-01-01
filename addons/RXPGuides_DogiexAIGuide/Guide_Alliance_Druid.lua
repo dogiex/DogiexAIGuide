@@ -2366,8 +2366,6 @@ step << NightElf
     .turnin 6001 >>Palauta: Body and Heart
     .target Mathrengyl Bearwalker
 step
-    .xp 11 >>Tavoitetaso 11 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
-step
     .zone Westfall >>Matkusta: Westfall. Vaihda mannerta laivalla (Menethil Harbor - Auberdine / Theramore). Elwynnistä länteen siltaa pitkin Westfalliin. Sentinel Hill on keskellä
 step
     .goto 1436/0,1037.42,-10628.27
@@ -5891,8 +5889,6 @@ RXPGuides.RegisterGuide([[
 #next 31-33 Redridge, Wetlands + Exc. Site (Druid)
 
 step
-    .xp 22 >>Tavoitetaso 22 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
-step
     .hs >>Hearthstone: Innkeeper Trelayne
     .cooldown item,6948,>0
 step
@@ -6425,8 +6421,6 @@ RXPGuides.RegisterGuide([[
 #group Dogiex's AI Guide: 1-60 (Forever)
 #next 33-35 Hillsbrad, Alterac + Gnomer/Dalaran (Druid)
 
-step
-    .xp 22 >>Tavoitetaso 22 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
     .goto 1433/0,-2234.81,-9435.21
     .fly Thelsamar >>Lennä: Thelsamar
@@ -7221,8 +7215,6 @@ step
     .turnin 2962 >>Palauta: The Only Cure is More Green Glow
     .target Ozzie Togglevolt
 step
-    .xp 27 >>Tavoitetaso 27 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
-step
     .goto 1455/0,-1152.39,-4821.12
     .fly Menethil Harbor >>Lennä: Menethil Harbor
     .target Gryth Thurden
@@ -7502,8 +7494,6 @@ RXPGuides.RegisterGuide([[
 #next 37-40 Dustwallow, Arathi, STV + SM (Druid)
 
 step
-    .xp 23 >>Tavoitetaso 23 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
-step
     .zone Darkshore >>Matkusta: Darkshore. Vaihda mannerta laivalla (Menethil Harbor - Auberdine / Theramore) ja lennä perille. Laiva Menethil Harborista Auberdineen tai lento Rut'theranista. Auberdine on länsirannikolla
 step
     .goto 1439/1,561.40,6343.01
@@ -7777,8 +7767,6 @@ step
     >>Varaa vettä
     >>Kerää |cRXP_LOOT_Razorflank's Medallion|r (|cRXP_ENEMY_Charlga Razorflank|r)
     .complete 1101,1
-step
-    .xp 25 >>Tavoitetaso 25 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
     .zone Wetlands >>Matkusta: Wetlands. Vaihda mannerta laivalla (Menethil Harbor - Auberdine / Theramore) ja lennä perille. Loch Modanin luoteiskulmasta Dun Algazin solan läpi Wetlandsiin. Menethil Harbor on länsirannikolla
 step
@@ -8211,8 +8199,6 @@ RXPGuides.RegisterGuide([[
 #group Dogiex's AI Guide: 1-60 (Forever)
 #next 40-42 STV, 1K Needles, Desolace + Drowned City (Druid)
 
-step
-    .xp 30 >>Tavoitetaso 30 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
     .zone Arathi Highlands >>Matkusta: Arathi Highlands. Vaihda mannerta laivalla (Menethil Harbor - Auberdine / Theramore). Lennä Refuge Pointeen. Ensimmäisellä kerralla: Wetlandsista pohjoiseen Thandol Spanin yli
 step
@@ -8694,8 +8680,6 @@ step
     >>Tapa |cRXP_ENEMY_Scarlet Commander Mograine|r
     .complete 1053,1
     .complete 1053,2
-step
-    .xp 31 >>Tavoitetaso 31 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
     .zone Hillsbrad Foothills >>Matkusta: Hillsbrad Foothills. Lähin haettu lentopaikka on täällä: kulje maata pitkin lentomestarin luo (Darla Harris)
 step
@@ -9298,8 +9282,6 @@ step
     .turnin 95791 >>Palauta: The Saltseer Captain
     .target Krazek
 step
-    .xp 30 >>Tavoitetaso 30 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
-step
     .zone Darkshore >>Matkusta: Darkshore. Vaihda mannerta laivalla (Menethil Harbor - Auberdine / Theramore) ja lennä perille. Laiva Menethil Harborista Auberdineen tai lento Rut'theranista. Auberdine on länsirannikolla
 step
     .goto 1439/1,561.40,6343.01
@@ -9336,8 +9318,6 @@ step
     >>Puhu: |cRXP_FRIENDLY_Trackmaster Zherin|r
     .turnin 1175 >>Palauta: A Bump in the Road
     .target Trackmaster Zherin
-step
-    .xp 30 >>Tavoitetaso 30 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
     .zone Feralas >>Matkusta: Feralas. Lähin haettu lentopaikka on täällä: kulje maata pitkin lentomestarin luo (Thyssiana)
 step
@@ -9779,8 +9759,6 @@ step
     >>Dungeonin sisällä - Klikkaa: |cRXP_PICK_Belnistrasz's Brazier|r
     .turnin 3525 >>Palauta: Extinguishing the Idol
 step
-    .xp 38 >>Tavoitetaso 38 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
-step
     .zone Wetlands >>Matkusta: Wetlands. Vaihda mannerta laivalla (Menethil Harbor - Auberdine / Theramore) ja lennä perille. Loch Modanin luoteiskulmasta Dun Algazin solan läpi Wetlandsiin. Menethil Harbor on länsirannikolla
 step
     .goto 1437/0,-782.03,-3793.12
@@ -9945,8 +9923,6 @@ step
     >>Puhu: |cRXP_FRIENDLY_Theldurin the Lost|r
     .turnin 709 >>Palauta: Solution to Doom
     .target Theldurin the Lost
-step
-    .xp 38 >>Tavoitetaso 38 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
     .zone 2548 >>Matkusta: Riverglades. Badlandsin eteläreunalta (noin 55, 93) etelään Rivergladesiin. Alliancen Farhold Keep on alueen etelälaidalla (61, 82)
 step
@@ -11151,8 +11127,6 @@ step
     .accept 2361 >>Ota: Restoring the Necklace
     .target Talvash del Kissel
 step
-    .xp 32 >>Tavoitetaso 32 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
-step
     .goto 1455/0,-1152.39,-4821.12
     .fly Southshore >>Lennä: Southshore
     .target Gryth Thurden
@@ -11249,8 +11223,6 @@ step
     .isOnQuest 504
     .turnin 504 >>Palauta: Crushridge Warmongers
     .target Marshal Redpath
-step
-    .xp 33 >>Tavoitetaso 33 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
     .goto 1424/0,-512.21,-715.09
     .fly Refuge Pointe >>Lennä: Refuge Pointe
@@ -11408,8 +11380,6 @@ step
     .accept 2861 >>Ota: Tabetha's Task
     .target Bink
 step
-    .xp 35 >>Tavoitetaso 35 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
-step
     .goto 1455/0,-896.46,-4653.34
     .vendor >>Myy harmaat roinat (Harick Boulderdrum)
     .target Harick Boulderdrum
@@ -11519,8 +11489,6 @@ step
     >>Puhu: |cRXP_FRIENDLY_Morgan Stern|r
     .turnin 1258 >>Palauta: ... and Bugs
     .target Morgan Stern
-step
-    .xp 37 >>Tavoitetaso 37 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
     .zone Wetlands >>Matkusta: Wetlands. Vaihda mannerta laivalla (Menethil Harbor - Auberdine / Theramore) ja lennä perille. Loch Modanin luoteiskulmasta Dun Algazin solan läpi Wetlandsiin. Menethil Harbor on länsirannikolla
 step
@@ -11696,8 +11664,6 @@ step
     .isOnQuest 717
     .turnin 717 >>Palauta: Tremors of the Earth
     .target Garek
-step
-    .xp 42 >>Tavoitetaso 42 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
     .zone Darkshore >>Matkusta: Darkshore. Vaihda mannerta laivalla (Menethil Harbor - Auberdine / Theramore) ja lennä perille. Laiva Menethil Harborista Auberdineen tai lento Rut'theranista. Auberdine on länsirannikolla
 step
@@ -12189,8 +12155,6 @@ step
     >>Puhu: |cRXP_FRIENDLY_Tyrisius|r
     .turnin 81924 >>Palauta: Wisdom of the Guardians
     .target Tyrisius
-step
-    .xp 43 >>Tavoitetaso 43 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
     .goto 1444/1,2328.07,-4377.53
     >>Puhu: |cRXP_FRIENDLY_Zorbin Fandazzle|r
@@ -12696,8 +12660,6 @@ step
     .accept 95194 >>Ota: Our Man in Theramore
     .target Master Mathias Shaw
 step
-    .xp 40 >>Tavoitetaso 40 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
-step
     .goto 1453/0,388.52,-8759.87
     .vendor >>Myy harmaat roinat ja korjaa varusteet (Officer Areyn)
     .target Officer Areyn
@@ -12902,8 +12864,6 @@ step
     >>Varaa vettä
     >>Kerää |cRXP_LOOT_Document Box|r
     .complete 96377,1
-step
-    .xp 44 >>Tavoitetaso 44 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
     .zone Wetlands >>Matkusta: Wetlands. Vaihda mannerta laivalla (Menethil Harbor - Auberdine / Theramore) ja lennä perille. Loch Modanin luoteiskulmasta Dun Algazin solan läpi Wetlandsiin. Menethil Harbor on länsirannikolla
 step
@@ -13432,8 +13392,6 @@ step
     .turnin 9053 >>Palauta: A Better Ingredient
     .target Torwa Pathfinder
 step
-    .xp 46 >>Tavoitetaso 46 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
-step
     .zone Wetlands >>Matkusta: Wetlands. Vaihda mannerta laivalla (Menethil Harbor - Auberdine / Theramore) ja lennä perille. Loch Modanin luoteiskulmasta Dun Algazin solan läpi Wetlandsiin. Menethil Harbor on länsirannikolla
 step
     .goto 1437/0,-782.03,-3793.12
@@ -13607,8 +13565,6 @@ step
     .accept 3701 >>Ota: The Smoldering Ruins of Thaurissan
     .target Royal Historian Archesonus
 step
-    .xp 46 >>Tavoitetaso 46 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
-step
     .zone Dustwallow Marsh >>Matkusta: Dustwallow Marsh. Vaihda mannerta laivalla (Menethil Harbor - Auberdine / Theramore) ja lennä perille. Lennä Theramoreen tai laiva Menethil Harborista Theramoreen
 step
     .goto 1445/1,-4517.70,-3828.83
@@ -13640,8 +13596,6 @@ step
     >>Puhu: |cRXP_FRIENDLY_Tran'rek|r
     .accept 4504 >>Ota: Super Sticky
     .target Tran'rek
-step
-    .xp 47 >>Tavoitetaso 47 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
     .goto 1446/1,-3738.44,-7224.64
     .fly Astranaar >>Lennä: Astranaar
@@ -13987,8 +13941,6 @@ step
     >>Puhu: |cRXP_FRIENDLY_Renzik "The Shiv"|r
     .turnin 96377 >>Palauta: State Secrets
     .target Renzik "The Shiv"
-step
-    .xp 50 >>Tavoitetaso 50 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
     .goto 1453/0,356.72,-8816.63
     .vendor >>Myy harmaat roinat (Sloan McCoy)
@@ -14416,8 +14368,6 @@ step
     .accept 8275 >>Ota: Taking Back Silithus
     .target Cenarion Emissary Jademoon
 step
-    .xp 52 >>Tavoitetaso 52 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
-step
     .goto 1455/0,-1122.66,-4794.95
     .vendor >>Myy harmaat roinat (Thurgrum Deepforge)
     .target Thurgrum Deepforge
@@ -14434,8 +14384,6 @@ step
     .turnin 96770 >>Palauta: The Witch Doctor's Head
     .turnin 96772 >>Palauta: The Dragon's Journal
     .target Archmage Lan'dalock
-step
-    .xp 52 >>Tavoitetaso 52 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
     .zone Western Plaguelands >>Matkusta: Western Plaguelands. Lennä Chillwind Campiin. Ensimmäisellä kerralla: Southshoresta pohjoiseen Alteracin läpi Western Plaguelandsiin
 step
@@ -14792,8 +14740,6 @@ step
     .isOnQuest 5803
     .turnin 5803 >>Palauta: Araj's Scarab
     .target Alchemist Arbington
-step
-    .xp 52 >>Tavoitetaso 52 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
     .goto 1422/0,-1428.89,928.28
     .fly Thorium Point >>Lennä: Thorium Point
@@ -15512,8 +15458,6 @@ step
     .turnin 4362 >>Palauta: The Fate of the Kingdom
     .accept 4363 >>Ota: The Princess's Surprise
     .target Princess Moira Bronzebeard
-step
-    .xp 51 >>Tavoitetaso 51 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
     .zone Darkshore >>Matkusta: Darkshore. Vaihda mannerta laivalla (Menethil Harbor - Auberdine / Theramore) ja lennä perille. Laiva Menethil Harborista Auberdineen tai lento Rut'theranista. Auberdine on länsirannikolla
 step
@@ -16338,8 +16282,6 @@ step
     .turnin 7488 >>Palauta: Lethtendris's Web
     .target Latronicus Moonspear
 step
-    .xp 54 >>Tavoitetaso 54 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
-step
     .goto 1444/1,3339.99,-4370.58
     .fly Everlook >>Lennä: Everlook
     .target Fyldren Moonfeather
@@ -16558,8 +16500,6 @@ step
     .turnin 4513 >>Palauta: A Little Slime Goes a Long Way
     .target Laris Geardawdle
 step
-    .xp 55 >>Tavoitetaso 55 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
-step
     .goto 1455/0,-1152.39,-4821.12
     .fly Chillwind Camp >>Lennä: Chillwind Camp
     .target Gryth Thurden
@@ -16598,8 +16538,6 @@ step
     .isOnQuest 211
     .turnin 211 >>Palauta: Alas, Andorhal
     .target Commander Ashlam Valorfist
-step
-    .xp 55 >>Tavoitetaso 55 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
     .zone Eastern Plaguelands >>Matkusta: Eastern Plaguelands. Western Plaguelandsin läpi itään Eastern Plaguelandsiin. Light's Hope Chapel on itäosassa
 step
@@ -17467,8 +17405,6 @@ step
     .turnin 4701 >>Palauta: Put Her Down
     .target Helendis Riverhorn
 step
-    .xp 56 >>Tavoitetaso 56 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
-step
     .goto 1428/0,-2762.61,-8366.28
     .vendor >>Myy harmaat roinat (Felder Stover)
     .target Felder Stover
@@ -17675,8 +17611,6 @@ step
     .turnin 95924 >>Palauta: Panic at the Digsite
     .turnin 95925 >>Palauta: Mapping the Way Forward
     .target Curator Thorius
-step
-    .xp 58 >>Tavoitetaso 58 ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa
 step
     .goto 1455/0,-1249.95,-4793.47
     .vendor >>Myy harmaat roinat (Gearcutter Cogspinner)

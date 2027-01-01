@@ -493,7 +493,7 @@ def _to_ir(simsteps,known_fp,bounds,start_level,done0,early,bindlog):
                     i_,p_=min(cand,key=lambda t_:D(t_[1],pos) if pos and cur==z0 else 0)
                     emit_train(i_,z0,p_,lvp6,True); pos=p_
                 SBOX[0]=(z0,bx)
-            elif v.get('min'): add(dict(t='xp',level=v['min']))
+            elif v.get('min'): add(dict(t='xp',level=v['min'],low=lvl>=v['min']))   # v4.48: low = reitti on jo tällä tasolla, askelta ei kirjoiteta
             continue
         level=st['level']; S['lv']=level; ez,ep=effz(st['loc']); indung=st['loc'][0] in DUNG
         if t in('accept','turnin') and not indung and not S['block'] and (level>=bounds[bi] or (chap['lo']>=CH_FIX and level>=chap['lo']+CH_MAX) or (chap['lo']>=60 and len(chap['steps'])>=CH60_MAX)):
@@ -1033,6 +1033,7 @@ def rxp_steps(c):
     for st in c['steps']:
         t=st['t']
         if t=='xp':
+            if st.get('low'): continue
             L+=['step','    .xp %d >>Tavoitetaso %d ennen seuraavaa aluetta. Jos olet alle: toista edellinen dungeon tai grindaa'%(st['level'],st['level'])]
         elif t=='dnote':
             tag,nm,par,p=DUNG[st['d']]
@@ -1131,6 +1132,7 @@ def gl_steps(c):
         return (eg(st['loc']) if st['enter'] else '')+G(DUNG[SM][2],SM_DOOR[st['wing']])
     for st in c['steps']:
         t=st['t']
+        if t=='xp' and st.get('low'): continue
         if t=='xp' and st.get('start'): L.append('[XP%d Tavoitetaso %d: jos olet alle, grindaa aloitusalueella ennen lähtöä]'%(st['level'],st['level']))
         elif t=='xp': L.append('[XP%d Tavoitetaso %d: jos olet alle, toista edellinen dungeon tai grindaa]'%(st['level'],st['level']))
         elif t=='dnote':

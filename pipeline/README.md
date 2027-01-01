@@ -80,6 +80,11 @@ Tämä kansio sisältää kaiken, millä opas rakennetaan uudelleen tyhjästä y
 - Bring Me His Head 94768 odottaa Rise Up! 95432:n palautusta (r3.py): pelaajan havainto, jota QuestieDB ei listaa.
 - Dungeon-questien vaatimukset, esiquestit ja ketjut voi tarkistaa DungeonJournal-addonista (ExehnTV, All Rights Reserved). Käytä sitä vain tarkistamiseen: sisältöä ei kopioida repoon.
 
+## Tavoitetasot (v4.48, käyttäjän päätös 1.1.2027)
+- Aluekäynnin alaraja (`V(..., min=N)`) on lattia simulaatiolle. Askel "Tavoitetaso N" kirjoitetaan vain, jos reitin taso käynnin alussa on alle N (r3out.py `low`, `rxp_steps` ja `gl_steps`). Ennen se kirjoitettiin aina, joten luvuissa oli niiden tasoväliä matalampia tavoitteita.
+- Aina kirjoitetaan aloitusalueen taso 6 (`start`) ja dungeonin viimeisen käynnin questivaatimus (`dqlv`).
+- Askel jätetään pois vasta tekstiä kirjoitettaessa, joten lukujako ja ammattiaskelten välit eivät muutu.
+
 ## Dungeon-questien ulkokohteet (v4.47, käyttäjän päätös 1.1.2027)
 - Dungeon-questin tai sen esiquestin kohde, jonka kaikki lähteet ovat ulkomaailmassa, tehdään siellä (r3.py `plan3`, `obj_location_any`), myös kun lähde on elite. Ennen v4.47:ää elite-kohde sijoitettiin dungeonin sisäänkäynnille.
 - `defer_obj`: jos questin palautus siirtyy myöhemmälle normaalille käynnille (`defer_ok`), myös ulkokohde tehdään silloin.
