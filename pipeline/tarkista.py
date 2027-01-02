@@ -43,6 +43,8 @@ else:
 for c in ('validate7.py', 'luatest.py'):
     k, o, _ = aja(c); print(o.strip().split('\n')[-1] if c == 'luatest.py' else o.strip())
     if k: virheet.append(c + ' ei mennyt läpi')
+k, o, _ = aja('verkko.py'); print(o.strip())   # uusi kulkuverkko vain, jos opas ei heikkene (käyttäjän päätös 2.1.2027)
+if k: virheet.append('uusi kulkuverkko ei kelpaa: python3 verkko.py --hylkaa ja rakenna uudelleen')
 ver = [re.search(r'^## Version: *(\S+)', open('out7/%s/%s.toc' % (a, a), encoding='utf-8').read(), re.M).group(1) for a in AD]
 for a in AD:
     f = 'out7/%s/LUEMINUT.txt' % a
@@ -51,6 +53,8 @@ for a in AD:
 if ver[0] != ver[1] or ('--vie' in arg and arg[arg.index('--vie') + 2] != ver[0]): virheet.append('versiot eivät täsmää: %s' % ver)
 if virheet: print('\nEI SAA JULKAISTA:'); [print(' - ' + v[:3000]) for v in virheet]; sys.exit(1)
 if '--vie' in arg:
+    k, o, _ = aja('verkko.py', '--kirjaa')   # ennen compare.py:tä, joka vaihtaa state.json:n Twinmap-commitin
+    if k: print('VIRHE: verkko.py --kirjaa\n' + o); sys.exit(1)
     i = arg.index('--vie'); k, o, _ = aja('compare.py', 'state.json', '--update', arg[i + 1], arg[i + 2])
     if k: print('VIRHE: compare.py --update\n' + o); sys.exit(1)
     st = json.load(open('state.json')); st['tarkistettu'] = tiiviste('out7'); json.dump(st, open('state.json', 'w'), separators=(',', ':'))

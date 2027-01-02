@@ -16,9 +16,13 @@ for r in Questie RXPGuides Guidelime Twinmap; do git -C $REF/$r checkout -q $(py
 C=Database/Corrections
 QF="$C/QuestieQuestBlacklist.lua $C/questTagInfoCorrections.lua $C/ContentPhases/Forever.lua $C/ContentPhases/ContentPhases.lua"
 TF="app/resources/nav app/src/main/walk.ts app/src/shared/nav-data.ts app/src/shared/towns.ts app/src/shared/transit.ts"
-OLD=$(py QuestieDB); NEW=$(uusin QuestieDB); QOLD=$(py Questie); QNEW=$(uusin Questie); TOLD=$(py Twinmap); TNEW=$(uusin Twinmap)
+OLD=$(git -C $REF/QuestieDB rev-parse $(py QuestieDB)); NEW=$(uusin QuestieDB); QOLD=$(py Questie); QNEW=$(uusin Questie); TOLD=$(py Twinmap); TNEW=$(uusin Twinmap)
 git -C $REF/Questie diff --quiet $QOLD $QNEW -- $QF && QNEW=$QOLD
 git -C $REF/Twinmap diff --quiet $TOLD $TNEW -- $TF && TNEW=$TOLD
+# Hylätty verkko (verkko.py --hylkaa): ei kokeilla uudelleen ennen kuin verkkotiedostot muuttuvat
+for h in $(python3 -c "import json;print(*json.load(open('$STATE')).get('verkko_hylatyt',[]))"); do
+  [ "$TNEW" != "$TOLD" ] && git -C $REF/Twinmap diff --quiet $h $TNEW -- $TF && { echo "Twinmapin uusi verkko on sama kuin hylätty ${h:0:7}, pysytään vanhassa"; TNEW=$TOLD; }
+done
 echo "QuestieDB vanha=$OLD uusi=$NEW"; echo "Questie vanha=$QOLD uusi=$QNEW"; echo "Twinmap vanha=$TOLD uusi=$TNEW"
 [ "$OLD" = "$NEW" ] && [ "$QOLD" = "$QNEW" ] && SAMA=1 || SAMA=
 
@@ -32,7 +36,7 @@ if [ "$(TZ=Europe/Helsinki date +%u)" = 1 ] || [ -n "$LAHTEET" ]; then
   vk Guidelime '*Parser*.lua' '*SkillDB*.lua' '*Data/Data.lua'
 fi
 
-# Kulkuverkko: uusi Twinmap vain, jos opas rakennetaan muutenkin. Jos se ei toimi, jatketaan vanhalla.
+# Kulkuverkko: uusi Twinmap vain, jos opas rakennetaan muutenkin; valmis opas arvioidaan verkko.py:llä. Jos se ei toimi, jatketaan vanhalla.
 verkko(){ git -C $REF/Twinmap checkout -q $1 && bash $W/terrain/setup.sh $REF/Twinmap && python3 $W/terrain/koe.py; }
 if [ -z "$SAMA" ] && [ "$TOLD" != "$TNEW" ]; then
   verkko $TNEW || { echo "VAROITUS: uusi Twinmap $TNEW ei toimi, käytetään vanhaa $TOLD (raportoi)"; rm -f $W/terrain/grid/commit; TNEW=$TOLD; verkko $TOLD || { echo "VIRHE: kulkuverkko"; exit 1; }; }

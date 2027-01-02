@@ -30,6 +30,8 @@ Tämä kansio sisältää kaiken, millä opas rakennetaan uudelleen tyhjästä y
 - QuestieDB ja Questie: uusin joka ajossa. Questiesta seurataan vain putken lukemia tiedostoja: estolista (`QuestieQuestBlacklist.lua`), tagit (`questTagInfoCorrections.lua`) ja sisältövaiheet (`ContentPhases/`). Ennen v4.41:tä Questie oli lukittu 11.11.2026 versioon, joten oppaassa oli questeja, jotka Questie piilottaa Foreverissa.
 - Sisältövaihe (`data.py` `PHASE`): Questien `Forever`-arvo (29.12.2026: 2). Myöhempien vaiheiden questit estetään.
 - Twinmap: vain kulkuverkko ja reitinhaku (`daily.sh` `TF`). Muutos yksin ei käynnistä rakennusta, vaan otetaan mukaan seuraavaan. `terrain/koe.py` mittaa 40 tunnettua matkaa; jos vienti tai koe ei mene läpi, jatketaan vanhalla. Perusteltu verkon muutos: `koe.py --uusi`.
+- Uuden verkon hyväksyntä (`verkko.py`, käyttäjän päätös 2.1.2027; ennen uusi verkko hyväksyttiin pelkällä `koe.py`:llä): valmista opasta verrataan julkaistuun. Ehdot: class- ja dungeon-kattavuus ei laske, minkään luokan aika (huonoin rotu) ei kasva yli 1 % kerralla eikä verkon vaihdoista yhteensä yli 2 % (`state.json` `verkko_kertyma`, alku v4.51). `tarkista.py` vaatii hyväksynnän, ja `--vie` kirjaa kertymän. Kesto noin 35 s.
+- Hylkäys: `python3 verkko.py --hylkaa` palauttaa vanhan verkon ja lisää uuden `state.json`:n `verkko_hylatyt`-listaan; sen jälkeen `runall.sh` ja `runall_ally.sh` uudelleen. `daily.sh` ohittaa hylätyn verkon, kunnes Twinmapin verkkotiedostot muuttuvat. Vie `state.json` repoon myös silloin, kun opas ei muutu.
 - RXPGuides ja Guidelime: lukittu. Maanantaisin (tai `LAHTEET=1`) `daily.sh` tulostaa muutokset raporttiin.
 - `daily.sh` kirjaa käytetyt commitit `lahteet.json`:iin, josta `compare.py --update` vie ne `state.json`:iin.
 
