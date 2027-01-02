@@ -2155,7 +2155,7 @@ step
     .target Aetheen of the Gales
 step
     .goto 2521,46.30,17.90
-    >>Käytä / kerää: |cRXP_PICK_Ley Line|r
+    >>Käytä / kerää: |cRXP_PICK_Leyline|r
     .complete 92597,1
 step
     .goto 2521,43.30,24.90
@@ -5739,10 +5739,10 @@ step
     .zone Darnassus >>Matkusta: Darnassus. Rut'theran Villagen portaalista Darnassukseen
 step
     .goto 1457/1,2256.80,10081.50
-    >>|cRXP_WARN_Ammattitehtävä (Leatherworking 90+)|r: puhu |cRXP_FRIENDLY_Lotherias|r
+    >>|cRXP_WARN_Ammattitehtävä (Leatherworking 65+)|r: puhu |cRXP_FRIENDLY_Lotherias|r
     .accept 1582 >>Ota: Moonglow Vest
     >>Tavoite: Bring 1 Embossed Leather Glove, 5 Embossed Leather Boots and 5 Embossed Leather Cloaks to Lotherias in Darnassus.
-    .skill leatherworking,<90,1
+    .skill leatherworking,<65,1
     .target Lotherias
 step
     .goto 1457/1,2419.46,10088.42

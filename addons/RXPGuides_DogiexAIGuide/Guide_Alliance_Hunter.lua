@@ -2651,10 +2651,10 @@ step
     .target Trianna
 step
     .goto 1457/1,2256.80,10081.50
-    >>|cRXP_WARN_Ammattitehtävä (Leatherworking 90+)|r: puhu |cRXP_FRIENDLY_Lotherias|r
+    >>|cRXP_WARN_Ammattitehtävä (Leatherworking 65+)|r: puhu |cRXP_FRIENDLY_Lotherias|r
     .accept 1582 >>Ota: Moonglow Vest
     >>Tavoite: Bring 1 Embossed Leather Glove, 5 Embossed Leather Boots and 5 Embossed Leather Cloaks to Lotherias in Darnassus.
-    .skill leatherworking,<90,1
+    .skill leatherworking,<65,1
     .target Lotherias
 step
     .goto 1457/1,2419.46,10088.42
@@ -3242,7 +3242,7 @@ step
     .target Aetheen of the Gales
 step
     .goto 2521,46.30,17.90
-    >>Käytä / kerää: |cRXP_PICK_Ley Line|r
+    >>Käytä / kerää: |cRXP_PICK_Leyline|r
     .complete 92597,1
 step
     .goto 2521,43.30,24.90
@@ -3610,7 +3610,7 @@ step
     .accept 94979 >>Ota: Taming the Beast
     .target Quel'ana Quickgale
 step
-    .goto 2521,59.56,72.63
+    .goto 2521,59.57,72.63
     .trainer >>Hunter-trainer (taso 12): Wing Clip, Mend Pet, Great Stamina r2, Natural Armor r2
     .target Quel'ana Quickgale
 step
@@ -3636,7 +3636,7 @@ step
     .accept 94050 >>Ota: Training the Beast
     .target Quel'ana Quickgale
 step
-    .goto 2521,59.90,72.90
+    .goto 2521,59.60,72.50
     >>Puhu: |cRXP_FRIENDLY_Quel'dora Quickgale|r
     .turnin 94050 >>Palauta: Training the Beast
     .target Quel'dora Quickgale
@@ -3869,7 +3869,7 @@ step
     .complete 94897,1
     .mob Resaan Nimbuswalker
 step
-    .goto 2521,59.56,72.63
+    .goto 2521,59.57,72.63
     .trainer >>Hunter-trainer (taso 14): Eagle Eye
     .target Quel'ana Quickgale
 step
@@ -6508,10 +6508,10 @@ step
     .zone Darnassus >>Matkusta: Darnassus. Darnassus: lennä Rut'theran Villageen ja kulje portaalista Darnassukseen
 step
     .goto 1457/1,2256.80,10081.50
-    >>|cRXP_WARN_Ammattitehtävä (Leatherworking 90+)|r: puhu |cRXP_FRIENDLY_Lotherias|r
+    >>|cRXP_WARN_Ammattitehtävä (Leatherworking 65+)|r: puhu |cRXP_FRIENDLY_Lotherias|r
     .accept 1582 >>Ota: Moonglow Vest
     >>Tavoite: Bring 1 Embossed Leather Glove, 5 Embossed Leather Boots and 5 Embossed Leather Cloaks to Lotherias in Darnassus.
-    .skill leatherworking,<90,1
+    .skill leatherworking,<65,1
     .target Lotherias
 step
     .goto 1457/1,2259.55,10081.22

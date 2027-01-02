@@ -2411,7 +2411,7 @@ step
     .accept 94013 >>Ota: Taming the Beast
     .target Quel'ana Quickgale
 step
-    .goto 2521,59.56,72.63
+    .goto 2521,59.57,72.63
     .trainer >>Hunter-trainer (taso 12): Wing Clip, Mend Pet, Great Stamina r2, Natural Armor r2
     .target Quel'ana Quickgale
 step
@@ -2426,7 +2426,7 @@ step
     .accept 94050 >>Ota: Training the Beast
     .target Quel'ana Quickgale
 step
-    .goto 2521,59.90,72.90
+    .goto 2521,59.60,72.50
     >>Puhu: |cRXP_FRIENDLY_Quel'dora Quickgale|r
     .turnin 94050 >>Palauta: Training the Beast
     .target Quel'dora Quickgale
