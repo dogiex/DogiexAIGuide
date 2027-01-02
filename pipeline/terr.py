@@ -52,7 +52,7 @@ def via(p1,p2):
         if s_==SIDE and m==p1[0]==p2[0] and yards(p1,(m,a[1],a[0]))+c+yards((m,b[1],b[0]),p2)<=y*1.03+50: return tx
 # välimuisti luokkien kesken (arvot riippuvat vain pisteistä, puolesta ja kulkuverkosta)
 import pickle,glob
-_C=os.path.join(os.path.dirname(os.path.abspath(__file__)),'terrain','cache'); os.makedirs(_C,exist_ok=True); _T=(FAR,ONE,END); _N0=0
+_C=os.path.join(os.path.dirname(os.path.abspath(__file__)),'terrain','cache',walklib.V); os.makedirs(_C,exist_ok=True); _T=(FAR,ONE,END); _N0=0
 if _C:
     for f_ in glob.glob(_C+'/%s_*.pkl'%SIDE):
         for d_,x_ in zip(_T,pickle.load(open(f_,'rb'))): d_.update(x_)

@@ -25,6 +25,7 @@ for h in $(python3 -c "import json;print(*json.load(open('$STATE')).get('verkko_
 done
 echo "QuestieDB vanha=$OLD uusi=$NEW"; echo "Questie vanha=$QOLD uusi=$QNEW"; echo "Twinmap vanha=$TOLD uusi=$TNEW"
 [ "$OLD" = "$NEW" ] && [ "$QOLD" = "$QNEW" ] && SAMA=1 || SAMA=
+[ -z "$VERKKOKOE" ] || SAMA=   # VERKKOKOE=1: kokeile uutta kulkuverkkoa, vaikka quest-data ei muuttunut
 
 # Viikoittainen tarkistus (maanantai tai LAHTEET=1): RXPGuides ja Guidelime pysyvät lukittuina, muutokset vain raporttiin
 if [ "$(TZ=Europe/Helsinki date +%u)" = 1 ] || [ -n "$LAHTEET" ]; then
@@ -37,13 +38,14 @@ if [ "$(TZ=Europe/Helsinki date +%u)" = 1 ] || [ -n "$LAHTEET" ]; then
 fi
 
 # Kulkuverkko: uusi Twinmap vain, jos opas rakennetaan muutenkin; valmis opas arvioidaan verkko.py:llä. Jos se ei toimi, jatketaan vanhalla.
-verkko(){ git -C $REF/Twinmap checkout -q $1 && bash $W/terrain/setup.sh $REF/Twinmap && python3 $W/terrain/koe.py; }
-if [ -z "$SAMA" ] && [ "$TOLD" != "$TNEW" ]; then
-  verkko $TNEW || { echo "VAROITUS: uusi Twinmap $TNEW ei toimi, käytetään vanhaa $TOLD (raportoi)"; rm -f $W/terrain/grid/commit; TNEW=$TOLD; verkko $TOLD || { echo "VIRHE: kulkuverkko"; exit 1; }; }
-else
-  [ "$TOLD" = "$TNEW" ] || echo "Uusi Twinmap odottaa seuraavaa rakennusta"
-  TNEW=$TOLD; verkko $TOLD || { echo "VIRHE: kulkuverkko"; exit 1; }
-fi
+# Luokilla voi olla eri verkko (enintään 2, verkko.py): kaikki käytössä olevat viedään.
+verkko(){ git -C $REF/Twinmap checkout -q $1 && bash $W/terrain/setup.sh $REF/Twinmap && VERKKO=$1 python3 $W/terrain/koe.py; }
+[ -z "$SAMA" ] || [ "$TOLD" = "$TNEW" ] || { echo "Uusi Twinmap odottaa seuraavaa rakennusta"; TNEW=$TOLD; }
+if [ "$TOLD" != "$TNEW" ]; then verkko $TNEW || { echo "VAROITUS: uusi Twinmap $TNEW ei toimi, käytetään vanhaa (raportoi)"; rm -f $W/terrain/grid/$TNEW/commit; TNEW=$TOLD; }; fi
+VERKOT=$(python3 $W/verkko.py --alusta $TNEW)
+for v in $VERKOT; do [ "$v" = "$TNEW" ] || verkko $v || { echo "VIRHE: kulkuverkko $v"; exit 1; }; done
+verkko $TNEW || { echo "VIRHE: kulkuverkko"; exit 1; }   # viimeisenä: kloonissa ja oletuksena uusin
+echo $TNEW > $W/terrain/grid/oletus
 python3 -c "import json,sys;json.dump(dict(Questie=sys.argv[1],Twinmap=sys.argv[2]),open('$W/lahteet.json','w'))" $QNEW $TNEW
 
 vie(){ git -C $REF/QuestieDB checkout -q $1; python3 $W/export_db.py $REF/QuestieDB $W/dump.lua $2 2>/tmp/export_db.log || { echo "VIRHE: QuestieDB-vienti ($1), ks. /tmp/export_db.log"; exit 1; }; }

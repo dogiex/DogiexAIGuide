@@ -6,7 +6,8 @@ export WOW_FACTION=Alliance
 declare -A R=( [WARRIOR]=Human,Dwarf,NightElf,Gnome,Skyborne [PALADIN]=Human,Dwarf [HUNTER]=Human,Dwarf,NightElf,Skyborne [ROGUE]=Human,Dwarf,NightElf,Gnome,Skyborne [PRIEST]=Human,Dwarf,NightElf,Gnome [SHAMAN]=Dwarf [MAGE]=Human,Gnome,Skyborne [WARLOCK]=Human,Gnome [DRUID]=NightElf,Skyborne )
 declare -A S=( [NORTHSHIRE]=Human [COLDRIDGE]=Dwarf,Gnome [SHADOWGLEN]=NightElf [ZEPHRAS]=Skyborne )
 run_class() {
-  c=$1; races=${R[$c]}
+  c=$1; races=${R[$c]}; export VERKKO=$(python3 verkko.py --luokka Alliance $c)   # luokan kulkuverkko
+  [ -n "$VERKKO" ] || { echo "$c verkko" >> logs_alliance/VIRHEET; return; }
   for z in NORTHSHIRE COLDRIDGE SHADOWGLEN ZEPHRAS; do
     rs=""
     for r in ${S[$z]//,/ }; do [[ ",$races," == *",$r,"* ]] && rs="$rs,$r"; done
@@ -18,6 +19,7 @@ run_class() {
 }
 export -f run_class; export R_DEF="$(declare -p R S)"
 mkdir -p logs_alliance parts_alliance
-rm -f parts_alliance/*.json logs_alliance/*   # vanha osa ei saa jäädä uuden tilalle, jos laskenta kaatuu
-for c in WARRIOR PALADIN HUNTER ROGUE PRIEST SHAMAN MAGE WARLOCK DRUID; do echo $c; done | { while read c; do bash -c "$R_DEF; $(declare -f run_class); run_class $c" & while [ $(jobs -r | wc -l) -ge ${JOBS:-$(nproc)} ]; do sleep 1; done; done; wait; }
+KAIKKI="WARRIOR PALADIN HUNTER ROGUE PRIEST SHAMAN MAGE WARLOCK DRUID"   # CLS="DRUID PRIEST" laskee vain nämä luokat
+rm -f logs_alliance/VIRHEET; for c in ${CLS:-$KAIKKI}; do rm -f parts_alliance/${c}_*.json logs_alliance/${c}_*; done   # vanha osa ei saa jäädä uuden tilalle, jos laskenta kaatuu
+for c in ${CLS:-$KAIKKI}; do echo $c; done | { while read c; do bash -c "$R_DEF; $(declare -f run_class); run_class $c" & while [ $(jobs -r | wc -l) -ge ${JOBS:-$(nproc)} ]; do sleep 1; done; done; wait; }
 [ ! -s logs_alliance/VIRHEET ] || { echo "VIRHE: laskenta kaatui (lokit logs_alliance/):"; cat logs_alliance/VIRHEET; exit 1; }
